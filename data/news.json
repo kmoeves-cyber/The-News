@@ -1,19 +1,28 @@
 {
-  "updated": "2026-12-17T16:41:50+00:00",
+  "updated": "2026-12-17T21:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
-      "blurb": "Google is paying a large fine regarding AI and child privacy. You can use Google Search without Gemini and overviews in schools and for parents.",
-      "tag": "Privacy",
+      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+      "blurb": "You can now talk to the AI chatbot in more languages or speak your text instead of typing it.",
+      "tag": "Apps",
       "impact": 3,
       "source": "Engadget",
-      "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
-      "published": "2026-12-16T18:06:54+00:00"
+      "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+      "published": "2026-12-17T19:05:41+00:00"
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "blurb": "You can now use Claude to speak text directly into other apps on your computer instead of copying and pasting.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "published": "2026-12-17T18:12:25+00:00"
     },
     {
       "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "blurb": "You can now choose a version of Google Search for your school that doesn't force AI summaries on you. This changes how AI features work in educational tools.",
+      "blurb": "You can now choose a version of Google Search for your school that doesn't force AI summaries on you. This changes how AI features are used in educational tools.",
       "tag": "School",
       "impact": 3,
       "source": "The Verge",
@@ -21,58 +30,49 @@
       "published": "2026-12-16T18:20:59+00:00"
     },
     {
-      "title": "The new Apple products and services you can expect in 2027",
-      "blurb": "You can expect bigger changes to Apple products next year, building on the foldable phones and Siri AI introduced recently. Keep an eye out for what comes next.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
-      "published": "2026-12-17T13:15:00+00:00"
-    },
-    {
-      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
-      "blurb": "You will have to pick which AI assistant you use when you wear Meta's smart glasses. The rollout means you won't get all the features from the main Meta AI yet.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-      "published": "2026-12-16T20:46:19+00:00"
-    },
-    {
-      "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-      "blurb": "You can now have more natural, back-and-forth voice and video conversations with Google's AI. This makes interacting with your phone or apps feel more like talking to a person.",
+      "title": "Google Gemini for Mac makes computer use free for personal accounts",
+      "blurb": "You can now use Google Gemini on your Mac for free with your personal account.",
       "tag": "Apps",
       "impact": 3,
-      "source": "The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVZ3eUlwNWtZMW5ZdDJEVkJtRGxrOGlaMTNIUHE4Z0RDLURaU0w0Y2g5czBQTnFUVHlZTFo1M2F2Wi1TU1dYYmVUNFNXVTN2UXBwUU1kZU9FVnZySzNINHJQWGhHSzRmMGRZa3Q5eDRmSjd2TENMUTBNR2cxMmplM1hqUWs1N2RhTS03N25ZMGhja3RKam5wWnpzTEpNanFOeDZrd0dKNFRJdmZqeTVpNjJ2Zw?oc=5",
-      "published": "2026-12-17T11:56:38+00:00"
-    },
-    {
-      "title": "Google’s Gemini Agent Reaches Existing Workspace Accounts: What Changes When You Opt In?",
-      "blurb": "You can now connect Google's Gemini AI agent to your existing Workspace accounts if you choose to opt in.",
-      "tag": "Work",
-      "impact": 3,
-      "source": "TechRepublic",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc0l0ZXY0SXQ5RVdEQXhxc1ZNREdQUVNZQlU0d2laY2x0TFBFNG5EanpJSHpwS1dxSVdaYXVBamtnNE5pY09yamRFSGdGZW1FS3dWWmJQNTdoV3A1YXdFc3BtRzZGcnl3WVl5OWpYZzBfYjJTelNMMGNtUGIwemNTLUtoMEpXYnVR?oc=5",
-      "published": "2026-12-17T15:33:28+00:00"
+      "source": "MacDailyNews",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkJVODNidlFHdWlqN2RYTlFXTjdJenp3RXJ1bExvdlZpMFNMb3BTSkNsVUw4bnAzVjN6aDgyXzNaZlZyNFRudmNQeE93b2N5aWhTT01hcHo0NWFRcEI2SnU4X3RsSWlkaEJIOTJqTG83Z1ZfY1NTSE5CTVlLeTNIUXhBSnBYQnRBN2c3czVNOWpvbEllYk1PSzVKZ1o0Wi1QMEcta0hOc9IBrAFBVV95cUxNQzAtOEg1d1pBdUJFdTYyX29XeGxmSmhJUmF5UW5hamN1aXVUOHFCWnR0YldURUY3eUFlTy1rajNvXzlKS1FrN0tVRE10cnFUWjB1WHNyM2JrOGdQQ0hMeHo3WUZVdEFQbWJQV3hPVFVaNWVsVHR4ZXVpaERyaVNqZXpLWURTRmNGT293NHZjblhsMGV6TUhUWmFMQjQ1b1VtcGQxeFIxMzJvWGIw?oc=5",
+      "published": "2026-12-17T18:30:28+00:00"
     },
     {
       "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "blurb": "A leader in secure messaging warns that AI could significantly impact private messaging within the next two years. You should watch for changes to how your private conversations are handled.",
+      "blurb": "A leader in secure messaging warns that AI development could significantly threaten the privacy of private conversations within the next couple of years.",
       "tag": "Privacy",
-      "impact": 2,
+      "impact": 3,
       "source": "The Verge",
       "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "published": "2026-12-17T15:00:00+00:00"
     },
     {
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "blurb": "Some therapists think AI could assist you with relationship problems. This idea is still being debated among mental health professionals.",
-      "tag": "Health",
+      "title": "ChatGPT is combining Chat and Work so you won’t need to switch tabs anymore",
+      "blurb": "You can now do chatting and work tasks within the same interface. This means you might not have to switch between different windows or applications as often.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORW9hcWtrY1Btcnp4c0p4amR4VWp6RGxTV0tBTGxvNTJMYWZ4WTNLMGlXOGNMVDI4bENXamZmdlh6SERoQ1VaV2xXWFJiN2ZWOVc3X2IxUEV6akc5R0FETktwaDdqTUhkTWk0ckxGdE1mTzBJcnVDeV9mS3RvNFY3S3hpcUE5OVFxVWhid3VZRQ?oc=5",
+      "published": "2026-12-17T19:29:21+00:00"
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "blurb": "You can now use this AI tool to build and submit apps directly to the Apple and Google stores. It helps you create native mobile apps for both iOS and Android.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "published": "2026-12-17T10:00:00+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "published": "2026-12-17T18:09:35+00:00"
+    },
+    {
+      "title": "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
+      "blurb": "You can now control the speed of Gemini Live's voice when using it on your phone. This gives you more control over how the AI speaks to you.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "9to5Google",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBc29kejlQbS01QWlJVmgzdmZ6VmJMa1UwRmJWTXNKeWJndldZTXBrOXdyLTdmUk9tRHM0endnaW1mekpXT2pUUTluZU1iemRKZ3d1Q1NsaFpzMDFLQlVSZkFWeWZjSklVYnc?oc=5",
+      "published": "2026-12-17T19:41:00+00:00"
     }
   ]
 }
