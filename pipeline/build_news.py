@@ -493,6 +493,8 @@ def main() -> int:
             t0 = time.monotonic()
             result = ask_gemma(story)
             log(f"  [{i}/{len(ranked)}] {time.monotonic() - t0:.0f}s  {story['title'][:70]}")
+            if result:
+                log(f"        {result['impact']} {result['tag']}: {result['blurb']}")
             used_model = used_model or result is not None
         story.update(result or fallback_blurb(story))
 
