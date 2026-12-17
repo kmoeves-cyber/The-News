@@ -1,5 +1,78 @@
 {
-  "updated": "2026-12-17T15:42:49+00:00",
-  "model": "none",
-  "items": []
+  "updated": "2026-12-17T15:49:11+00:00",
+  "model": "gemma4:e2b-it-qat",
+  "items": [
+    {
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "blurb": "This means Google has to change how it handles data from children using its AI. You might see changes in how you interact with Google services.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM2NlNUY5eF9OSVpyVlBCdm9PNUJ6Qkd5bS13LVRuYmkxODRlbl9rdm5IMTNtbTdTaTlHZzZuM09YQ0JCNExERmpKZUdwb1IzLWhON3d2M2xHVzJpek9ERHZ2akNVUlA1LXNCZnI4TFUyX2dsVG1FYkM3Uk1DMU9BX2d4bUNXdG9xNzY1T1NWWlNhYzA4UHFrbGxRSGU0Nm9lY01rMTFNM2tMeXEzVDdLN25qVjNsUQ?oc=5",
+      "published": "2026-12-17T15:29:51+00:00"
+    },
+    {
+      "title": "Google launches Gemini Titanium for advanced cybersecurity defense",
+      "blurb": "You will likely see better protection for your online accounts and personal information when you use Google's new AI tools.",
+      "tag": "Safety",
+      "impact": 3,
+      "source": "SC Media",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTEhMbWdEcWthRHBsaFVjUkpjdkNWd2dVUF9VUHFiN25wYUI5X0w0bk5qRVdrejFhYno5MV9ObkVhTzlQcE5OTUlzalBvUjVCV1RBN3VpX2VoUkV3aGYxUWNUVE9IeHRTVDg2MU0wcEtNZHpOeVZxWlpnUkg2ZjBCMjR2S3BJMEFIajRmRzVydFNER2loVXY3R21qQ1g?oc=5",
+      "published": "2026-12-17T13:59:37+00:00"
+    },
+    {
+      "title": "Admiral launches home insurance through ChatGPT",
+      "blurb": "You might soon be able to get home insurance quotes or even buy policies using a simple chat interface instead of filling out long forms.",
+      "tag": "Home",
+      "impact": 3,
+      "source": "Coverager",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Xb1Z3dW9OWElpZ0k0TVQ3cktYZzEtbzctVmhRN0c3X0J0RjY2Q3ZTVktzaVJpS0g5OU5SQ2xHRjJ5SG1jTkZ5Y2FQLXpRMFZ0X0hqSlFqTVJCYldmUFBWX3BjZmZQUWpFRUVJSjFQNV9qY0xRNlJYSTd3?oc=5",
+      "published": "2026-12-17T14:51:04+00:00"
+    },
+    {
+      "title": "The new Apple products and services you can expect in 2027",
+      "blurb": "You can expect new, flexible phone designs and smarter voice assistants in the near future. This means your phone might look and work in new ways.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
+      "published": "2026-12-17T13:15:00+00:00"
+    },
+    {
+      "title": "Google agrees $1B payout after switching Gemini on for kids",
+      "blurb": "You might see new features or different ways to use Google's AI tools for kids. This means the apps you use might change how they work.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "The Register",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWG9FY0dMQWQ4VUNsQ2xNaW9USHktTFZrZXh1M2lRbTJENTdRelotNnUwcnRUX1k1emtQTjZCSXo2Z1VnZ1YwSmRVT0l3UUxsRW9MM2tRZU82eFpmNmhNcXNFTlNRaWZOV05TaHJuYVRwMUN3endGcnV4ZFdQd184aUx1b2dCWWtFWEh4V0w0am01SzlyQ19pZDJnUmtfX2I2ZkVuT1psUmlEV2xwMHRfaFQ3Tm51Zw?oc=5",
+      "published": "2026-12-17T13:14:00+00:00"
+    },
+    {
+      "title": "Google to pay record $1 billion over Gemini privacy violations",
+      "blurb": "This means Google is facing a large fine for not protecting your data properly. It shows that companies are being held accountable for how they handle your personal information.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "CyberInsider",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQTFkUXJVbWlfMnRlQXFtbFp1UzRVZk1EajhDZDFEUkpOZHNiMlJjQlowRl9LdjVoaVVLQ1lldVJTWXg5RkhVdVgyV2paemlZQ3BzSGxUc0ZNZWF3VUVEbkFNZmRpRVhlMU5aLVp4eUpKX3djbHBnYXFiSGRpTk1Kb3BKYWw?oc=5",
+      "published": "2026-12-17T12:05:32+00:00"
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "blurb": "You might see different versions of Google Search in your school tools. This means the way you get answers from Google in school might change soon.",
+      "tag": "Search",
+      "impact": 3,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "published": "2026-12-16T18:20:59+00:00"
+    },
+    {
+      "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+      "blurb": "Google has paid a large fine related to how it handled data from children. This settlement also means you can still use Google Search without the new AI features like Gemini.",
+      "tag": "Search",
+      "impact": 3,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+      "published": "2026-12-16T18:06:54+00:00"
+    }
+  ]
 }
