@@ -27,7 +27,23 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
+      # The same key signs every build, so each new version installs over the last one
+      - name: Load permanent signing key
+        env:
+          KEYSTORE_B64: ${{ secrets.SIGNING_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/thenews.p12"
+            echo "SIGNING_KEYSTORE_PATH=$RUNNER_TEMP/thenews.p12" >> "$GITHUB_ENV"
+            echo "Signing with the permanent key"
+          else
+            echo "::warning title=No permanent key::SIGNING_KEYSTORE_BASE64 secret is missing, so this build uses a throwaway key and won't install over other builds."
+          fi
+
       - name: Build debug APK
+        env:
+          # Only protects the key file; the real secret is SIGNING_KEYSTORE_BASE64
+          SIGNING_PASSWORD: thenews-sideload
         run: |
           set -o pipefail
           ./gradlew assembleDebug --stacktrace 2>&1 | tee build.log
@@ -48,11 +64,15 @@ jobs:
           name: TheNews-debug
           path: TheNews-${{ github.run_number }}.apk
 
-      # A release gives a plain download link that works from your phone
+      # A release gives a plain download link, and the app's Update button looks at the latest one
+      # Only builds signed with the permanent key get published, so the Update button
+      # never offers one Android would refuse
       - name: Publish release
+        if: env.SIGNING_KEYSTORE_PATH != ''
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
           name: The News build ${{ github.run_number }}
-          prerelease: true
+          prerelease: false
+          make_latest: true
           files: TheNews-${{ github.run_number }}.apk

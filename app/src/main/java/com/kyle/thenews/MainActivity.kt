@@ -40,9 +40,11 @@ import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -52,6 +54,9 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.kyle.thenews.widget.NewsWidgetReceiver
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -84,6 +89,52 @@ private fun HomeScreen() {
     var refreshing by remember { mutableStateOf(false) }
     var showSettings by remember { mutableStateOf(false) }
 
+    // App updates
+    val scope = rememberCoroutineScope()
+    var update by remember { mutableStateOf<AppUpdate?>(null) }
+    var updateStatus by remember { mutableStateOf<String?>(null) }
+    var updateError by remember {
+        mutableStateOf(NewsStore.prefs(context).getString(Updater.KEY_UPDATE_ERROR, null))
+    }
+    var checkMessage by remember { mutableStateOf<String?>(null) }
+
+    fun checkForUpdate(manual: Boolean) {
+        scope.launch {
+            if (manual) checkMessage = "Checking…"
+            val result = withContext(Dispatchers.IO) { runCatching { Updater.check() } }
+            result.onSuccess { found ->
+                update = found
+                checkMessage = if (manual && found == null) "You're on the newest version." else null
+            }.onFailure {
+                checkMessage = if (manual) "Couldn't check right now: ${it.message}" else null
+            }
+        }
+    }
+
+    fun startUpdate(newVersion: AppUpdate) {
+        if (!Updater.canInstall(context)) {
+            updateStatus = "Turn on \"Allow from this source\" for The News, then come back and tap Update again."
+            Updater.openInstallPermissionSettings(context)
+            return
+        }
+        scope.launch {
+            updateError = null
+            updateStatus = "Downloading…"
+            try {
+                val apk = withContext(Dispatchers.IO) {
+                    Updater.download(context, newVersion) { percent -> updateStatus = "Downloading… $percent%" }
+                }
+                updateStatus = "Opening Android's installer…"
+                withContext(Dispatchers.IO) { Updater.install(context, apk) }
+            } catch (e: Exception) {
+                updateStatus = null
+                updateError = "Update failed: ${e.message}"
+            }
+        }
+    }
+
+    LaunchedEffect(Unit) { checkForUpdate(manual = false) }
+
     // Redraw whenever the background refresh saves new news (or an error)
     DisposableEffect(Unit) {
         val prefs = NewsStore.prefs(context)
@@ -91,6 +142,10 @@ private fun HomeScreen() {
             feed = NewsStore.feed(context)
             error = NewsStore.error(context)
             refreshing = false
+            prefs.getString(Updater.KEY_UPDATE_ERROR, null)?.let {
+                updateError = it
+                updateStatus = null
+            }
         }
         prefs.registerOnSharedPreferenceChangeListener(listener)
         onDispose { prefs.unregisterOnSharedPreferenceChangeListener(listener) }
@@ -110,6 +165,46 @@ private fun HomeScreen() {
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
+                }
+            }
+
+            val pendingUpdate = update
+            if (pendingUpdate != null || updateStatus != null || updateError != null) {
+                item {
+                    Card(
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
+                    ) {
+                        Column(
+                            modifier = Modifier.padding(14.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
+                            if (pendingUpdate != null) {
+                                Text(
+                                    "New version ready (build ${pendingUpdate.buildNumber})",
+                                    style = MaterialTheme.typography.titleMedium,
+                                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                )
+                                Text(
+                                    "You have build ${Updater.currentBuild}.",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                )
+                            }
+                            updateStatus?.let {
+                                Text(it, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimaryContainer)
+                            }
+                            updateError?.let {
+                                Text(it, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.error)
+                            }
+                            if (pendingUpdate != null) {
+                                Button(
+                                    onClick = { startUpdate(pendingUpdate) },
+                                    enabled = updateStatus?.startsWith("Downloading") != true,
+                                ) { Text("Update") }
+                            }
+                        }
+                    }
                 }
             }
 
@@ -160,6 +255,18 @@ private fun HomeScreen() {
 
             item {
                 Column {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            "Version ${BuildConfig.VERSION_NAME}",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.weight(1f),
+                        )
+                        TextButton(onClick = { checkForUpdate(manual = true) }) { Text("Check for updates") }
+                    }
+                    checkMessage?.let {
+                        Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
                     TextButton(onClick = { showSettings = !showSettings }) {
                         Text(if (showSettings) "Hide GitHub access" else "GitHub access")
                     }
