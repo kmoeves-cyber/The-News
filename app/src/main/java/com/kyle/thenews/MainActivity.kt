@@ -1,0 +1,254 @@
+package com.kyle.thenews
+
+import android.appwidget.AppWidgetManager
+import android.content.ComponentName
+import android.content.Context
+import android.content.Intent
+import android.content.SharedPreferences
+import android.net.Uri
+import android.os.Build
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.dynamicDarkColorScheme
+import androidx.compose.material3.dynamicLightColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.kyle.thenews.widget.NewsWidgetReceiver
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        RefreshWorker.schedule(this)
+        RefreshWorker.runNow(this)
+        setContent { NewsTheme { HomeScreen() } }
+    }
+}
+
+@Composable
+private fun NewsTheme(content: @Composable () -> Unit) {
+    val context = LocalContext.current
+    val dark = isSystemInDarkTheme()
+    val colors = when {
+        Build.VERSION.SDK_INT >= Build.VERSION_CODES.S ->
+            if (dark) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
+        dark -> darkColorScheme()
+        else -> lightColorScheme()
+    }
+    MaterialTheme(colorScheme = colors, content = content)
+}
+
+@Composable
+private fun HomeScreen() {
+    val context = LocalContext.current
+    var feed by remember { mutableStateOf(NewsStore.feed(context)) }
+    var error by remember { mutableStateOf(NewsStore.error(context)) }
+    var refreshing by remember { mutableStateOf(false) }
+    var showSettings by remember { mutableStateOf(false) }
+
+    // Redraw whenever the background refresh saves new news (or an error)
+    DisposableEffect(Unit) {
+        val prefs = NewsStore.prefs(context)
+        val listener = SharedPreferences.OnSharedPreferenceChangeListener { _, _ ->
+            feed = NewsStore.feed(context)
+            error = NewsStore.error(context)
+            refreshing = false
+        }
+        prefs.registerOnSharedPreferenceChangeListener(listener)
+        onDispose { prefs.unregisterOnSharedPreferenceChangeListener(listener) }
+    }
+
+    Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+        LazyColumn(
+            modifier = Modifier.fillMaxSize().safeDrawingPadding(),
+            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            item {
+                Column {
+                    Text("The News", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
+                    Text(
+                        "AI news, and what it means for you",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+
+            item {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    val updated = feed?.updatedMillis?.let { timeAgo(it) }.orEmpty()
+                    Text(
+                        text = when {
+                            refreshing -> "Refreshing…"
+                            updated.isNotEmpty() -> "Updated $updated"
+                            else -> "Not loaded yet"
+                        },
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.weight(1f),
+                    )
+                    Button(onClick = {
+                        refreshing = true
+                        RefreshWorker.runNow(context)
+                    }) { Text("Refresh") }
+                }
+            }
+
+            error?.let { message ->
+                item {
+                    Text(message, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodyMedium)
+                }
+            }
+
+            if (canPinWidget(context)) {
+                item {
+                    OutlinedButton(onClick = { pinWidget(context) }, modifier = Modifier.fillMaxWidth()) {
+                        Text("Add the widget to my home screen")
+                    }
+                }
+            }
+
+            val stories = feed?.items.orEmpty()
+            if (stories.isEmpty() && feed != null) {
+                item {
+                    Text(
+                        "No stories yet. The first batch arrives after the next update on GitHub.",
+                        style = MaterialTheme.typography.bodyMedium,
+                    )
+                }
+            }
+            items(stories, key = { it.url + it.title }) { story -> StoryCard(story) }
+
+            item {
+                Column {
+                    TextButton(onClick = { showSettings = !showSettings }) {
+                        Text(if (showSettings) "Hide GitHub access" else "GitHub access")
+                    }
+                    if (showSettings) TokenSettings()
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun StoryCard(story: NewsItem) {
+    val context = LocalContext.current
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(enabled = story.url.isNotEmpty()) {
+                context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(story.url)))
+            },
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+    ) {
+        Column(modifier = Modifier.padding(14.dp)) {
+            Text(
+                text = listOf(story.tag.uppercase(), story.source, timeAgo(story.publishedMillis))
+                    .filter { it.isNotEmpty() }
+                    .joinToString("  ·  "),
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.primary,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            Spacer(Modifier.height(4.dp))
+            Text(story.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+            if (story.blurb.isNotEmpty() && story.blurb != story.title) {
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    story.blurb,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun TokenSettings() {
+    val context = LocalContext.current
+    var token by remember { mutableStateOf(NewsStore.token(context)) }
+    var saved by remember { mutableStateOf(false) }
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(
+            "Only needed while The-News repo is private. Make a fine-grained token on GitHub " +
+                "with read-only Contents access to just The-News, and paste it here. " +
+                "It stays on this phone.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        OutlinedTextField(
+            value = token,
+            onValueChange = { token = it; saved = false },
+            label = { Text("GitHub token") },
+            singleLine = true,
+            visualTransformation = PasswordVisualTransformation(),
+            modifier = Modifier.fillMaxWidth(),
+        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Button(onClick = {
+                NewsStore.saveToken(context, token)
+                saved = true
+                RefreshWorker.runNow(context)
+            }) { Text("Save") }
+            if (saved) {
+                Text("  Saved", style = MaterialTheme.typography.labelLarge)
+            }
+        }
+    }
+}
+
+private fun canPinWidget(context: Context): Boolean =
+    Build.VERSION.SDK_INT >= Build.VERSION_CODES.O &&
+        AppWidgetManager.getInstance(context).isRequestPinAppWidgetSupported
+
+private fun pinWidget(context: Context) {
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+        AppWidgetManager.getInstance(context).requestPinAppWidget(
+            ComponentName(context, NewsWidgetReceiver::class.java),
+            null,
+            null,
+        )
+    }
+}

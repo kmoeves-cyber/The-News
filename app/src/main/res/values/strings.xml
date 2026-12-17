@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">The News</string>
+    <string name="widget_name">AI Today</string>
+    <string name="widget_description">AI news, and what it means for your day</string>
+</resources>

@@ -1,0 +1,73 @@
+name: Update news
+
+on:
+  schedule:
+    # About 6:17am, 12:17pm and 6:17pm Eastern (GitHub can run these a little late)
+    - cron: "17 11,17,23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      # Small Gemma 4 build that fits a free GitHub runner. If the repo goes
+      # public (bigger runners), gemma4:e4b-it-qat writes better blurbs.
+      GEMMA_MODEL: gemma4:e2b-it-qat
+      OLLAMA_MODELS: /home/runner/.ollama/models
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python packages
+        run: pip install -r pipeline/requirements.txt
+
+      # Keeps the model between runs so it isn't downloaded every time
+      - name: Restore Gemma model
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/.ollama/models
+          key: ollama-${{ env.GEMMA_MODEL }}-v1
+
+      - name: Install and start Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          # The installer starts its own service; run our own so the cached model folder is used
+          sudo systemctl stop ollama 2>/dev/null || true
+          mkdir -p "$OLLAMA_MODELS"
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 60); do
+            curl -sf http://127.0.0.1:11434/api/version && break
+            sleep 1
+          done
+          ollama pull "$GEMMA_MODEL"
+
+      - name: Build news.json
+        run: python pipeline/build_news.py
+
+      - name: Save news.json
+        run: |
+          git config user.name "news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if git diff --cached --quiet; then
+            echo "Nothing new"
+            exit 0
+          fi
+          git commit -m "News update $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase origin main
+          git push
+
+      - name: Ollama log (if something went wrong)
+        if: failure()
+        run: tail -n 60 /tmp/ollama.log || true

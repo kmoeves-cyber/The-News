@@ -1,0 +1,23 @@
+<!-- A folded newspaper with a little AI spark in the corner -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- paper -->
+    <path
+        android:fillColor="#F5F1E8"
+        android:pathData="M34,36h32a4,4 0 0,1 4,4v30a4,4 0 0,1 -4,4h-32a4,4 0 0,1 -4,-4v-30a4,4 0 0,1 4,-4z" />
+    <!-- headline -->
+    <path
+        android:fillColor="#14213D"
+        android:pathData="M36,42h22v4h-22z" />
+    <!-- text lines -->
+    <path
+        android:fillColor="#8A93A6"
+        android:pathData="M36,51h28v2.5h-28zM36,57h28v2.5h-28zM36,63h20v2.5h-20z" />
+    <!-- spark -->
+    <path
+        android:fillColor="#FFB703"
+        android:pathData="M73,28l2.6,6.4l6.4,2.6l-6.4,2.6l-2.6,6.4l-2.6,-6.4l-6.4,-2.6l6.4,-2.6z" />
+</vector>
