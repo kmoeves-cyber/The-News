@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.datastore.preferences.core.booleanPreferencesKey
@@ -11,7 +12,6 @@ import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.glance.ColorFilter
 import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
-import androidx.glance.GlanceTheme
 import androidx.glance.Image
 import androidx.glance.ImageProvider
 import androidx.glance.action.ActionParameters
@@ -36,18 +36,23 @@ import androidx.glance.layout.Box
 import androidx.glance.layout.Column
 import androidx.glance.layout.Row
 import androidx.glance.layout.Spacer
+import androidx.glance.layout.fillMaxHeight
 import androidx.glance.layout.fillMaxSize
 import androidx.glance.layout.fillMaxWidth
 import androidx.glance.layout.height
 import androidx.glance.layout.padding
 import androidx.glance.layout.size
+import androidx.glance.layout.width
+import androidx.glance.text.FontFamily
 import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
+import androidx.glance.unit.ColorProvider
 import com.kyle.thenews.MainActivity
 import com.kyle.thenews.NewsFeed
 import com.kyle.thenews.NewsItem
 import com.kyle.thenews.NewsStore
+import com.kyle.thenews.Palette
 import com.kyle.thenews.R
 import com.kyle.thenews.RefreshWorker
 import com.kyle.thenews.timeAgo
@@ -56,17 +61,15 @@ class NewsWidget : GlanceAppWidget() {
 
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         provideContent {
-            GlanceTheme {
-                // Reading these makes the widget redraw whenever redrawAll() bumps them
-                val version = currentState(VERSION) ?: 0L
-                val refreshing = currentState(REFRESHING) ?: false
-                WidgetBody(
-                    feed = NewsStore.feed(context),
-                    error = NewsStore.error(context),
-                    refreshing = refreshing,
-                    version = version,
-                )
-            }
+            // Reading these makes the widget redraw whenever redrawAll() bumps them
+            val version = currentState(VERSION) ?: 0L
+            val refreshing = currentState(REFRESHING) ?: false
+            WidgetBody(
+                feed = NewsStore.feed(context),
+                error = NewsStore.error(context),
+                refreshing = refreshing,
+                version = version,
+            )
         }
     }
 
@@ -88,29 +91,52 @@ class NewsWidget : GlanceAppWidget() {
     }
 }
 
+private fun neon(argb: Long) = ColorProvider(Color(argb))
+
+private val TEXT = neon(Palette.TEXT)
+private val TEXT_DIM = neon(Palette.TEXT_DIM)
+private val TEXT_FAINT = neon(Palette.TEXT_FAINT)
+private val CYAN = neon(Palette.CYAN)
+private val VIOLET = neon(Palette.VIOLET)
+private val METER_OFF = neon(Palette.METER_OFF)
+
 @Composable
-private fun WidgetBody(feed: NewsFeed?, error: String?, refreshing: Boolean, @Suppress("UNUSED_PARAMETER") version: Long) {
+private fun WidgetBody(
+    feed: NewsFeed?,
+    error: String?,
+    refreshing: Boolean,
+    @Suppress("UNUSED_PARAMETER") version: Long,
+) {
     Column(
         modifier = GlanceModifier
             .fillMaxSize()
             .appWidgetBackground()
-            .cornerRadius(20.dp)
-            .background(GlanceTheme.colors.widgetBackground)
+            .cornerRadius(24.dp)
+            .background(ImageProvider(R.drawable.widget_bg))
             .padding(horizontal = 14.dp, vertical = 12.dp)
     ) {
         Header(feed, refreshing)
-        Spacer(GlanceModifier.height(6.dp))
+        Spacer(GlanceModifier.height(8.dp))
+        // Glowing divider
+        Box(
+            modifier = GlanceModifier
+                .fillMaxWidth()
+                .height(1.dp)
+                .background(ImageProvider(R.drawable.glow_line)),
+        ) {}
+        Spacer(GlanceModifier.height(10.dp))
+
         val stories = feed?.items.orEmpty()
         if (stories.isEmpty()) {
             Text(
-                text = error ?: if (feed == null) "Loading the latest AI news…"
-                else "No stories yet. The first batch shows up after the next update.",
-                style = TextStyle(color = GlanceTheme.colors.onSurfaceVariant, fontSize = 13.sp),
+                text = (error ?: if (feed == null) "Connecting to the news feed…"
+                else "No stories yet. The first batch lands after the next update."),
+                style = TextStyle(color = TEXT_DIM, fontSize = 13.sp),
             )
         } else {
             LazyColumn(modifier = GlanceModifier.fillMaxSize()) {
                 items(stories, itemId = { it.url.hashCode().toLong() + it.title.hashCode() }) { item ->
-                    StoryRow(item)
+                    StoryCard(item)
                 }
             }
         }
@@ -126,77 +152,142 @@ private fun Header(feed: NewsFeed?, refreshing: Boolean) {
         Column(
             modifier = GlanceModifier.defaultWeight().clickable(actionStartActivity<MainActivity>())
         ) {
-            Text(
-                text = "AI Today",
-                style = TextStyle(
-                    color = GlanceTheme.colors.onSurface,
-                    fontSize = 16.sp,
-                    fontWeight = FontWeight.Bold,
-                ),
-            )
-            val updated = feed?.updatedMillis?.let { timeAgo(it) }.orEmpty()
-            Text(
-                text = when {
-                    refreshing -> "Refreshing…"
-                    updated.isNotEmpty() -> "What it means for you · $updated"
-                    else -> "What it means for you"
-                },
-                style = TextStyle(color = GlanceTheme.colors.onSurfaceVariant, fontSize = 11.sp),
-                maxLines = 1,
-            )
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    text = "AI",
+                    style = TextStyle(color = CYAN, fontSize = 19.sp, fontWeight = FontWeight.Bold),
+                )
+                Text(
+                    text = " // ",
+                    style = TextStyle(color = VIOLET, fontSize = 17.sp, fontFamily = FontFamily.Monospace),
+                )
+                Text(
+                    text = "TODAY",
+                    style = TextStyle(color = TEXT, fontSize = 19.sp, fontWeight = FontWeight.Bold),
+                )
+            }
+            Spacer(GlanceModifier.height(2.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Image(
+                    provider = ImageProvider(R.drawable.live_dot),
+                    contentDescription = null,
+                    modifier = GlanceModifier.size(10.dp),
+                )
+                Spacer(GlanceModifier.width(6.dp))
+                val updated = feed?.updatedMillis?.let { timeAgo(it) }.orEmpty().uppercase()
+                Text(
+                    text = when {
+                        refreshing -> "SYNCING…"
+                        updated.isNotEmpty() -> "LIVE FEED · $updated"
+                        else -> "LIVE FEED"
+                    },
+                    style = TextStyle(
+                        color = if (refreshing) CYAN else TEXT_FAINT,
+                        fontSize = 10.sp,
+                        fontFamily = FontFamily.Monospace,
+                    ),
+                    maxLines = 1,
+                )
+            }
         }
-        Image(
-            provider = ImageProvider(R.drawable.ic_refresh),
-            contentDescription = "Refresh",
-            colorFilter = ColorFilter.tint(GlanceTheme.colors.primary),
+        Box(
             modifier = GlanceModifier
                 .size(36.dp)
-                .padding(6.dp)
+                .background(ImageProvider(R.drawable.refresh_ring))
                 .clickable(actionRunCallback<RefreshCallback>()),
-        )
+            contentAlignment = Alignment.Center,
+        ) {
+            Image(
+                provider = ImageProvider(R.drawable.ic_refresh),
+                contentDescription = "Refresh",
+                colorFilter = ColorFilter.tint(CYAN),
+                modifier = GlanceModifier.size(18.dp),
+            )
+        }
     }
 }
 
 @Composable
-private fun StoryRow(item: NewsItem) {
+private fun StoryCard(item: NewsItem) {
+    val accent = neon(Palette.forTag(item.tag))
     val open = if (item.url.isNotEmpty()) {
         GlanceModifier.clickable(actionStartActivity(Intent(Intent.ACTION_VIEW, Uri.parse(item.url))))
     } else {
         GlanceModifier
     }
-    Column(modifier = GlanceModifier.fillMaxWidth().padding(vertical = 6.dp).then(open)) {
-        Text(
-            text = listOf(item.tag.uppercase(), item.source).filter { it.isNotEmpty() }.joinToString("  ·  "),
-            style = TextStyle(
-                color = GlanceTheme.colors.primary,
-                fontSize = 10.sp,
-                fontWeight = FontWeight.Bold,
-            ),
-            maxLines = 1,
-        )
-        Text(
-            text = item.title,
-            style = TextStyle(
-                color = GlanceTheme.colors.onSurface,
-                fontSize = 14.sp,
-                fontWeight = FontWeight.Medium,
-            ),
-            maxLines = 2,
-        )
-        if (item.blurb.isNotEmpty() && item.blurb != item.title) {
-            Text(
-                text = item.blurb,
-                style = TextStyle(color = GlanceTheme.colors.onSurfaceVariant, fontSize = 12.sp),
-                maxLines = 3,
-            )
-        }
-        Spacer(GlanceModifier.height(6.dp))
-        Box(
+    // Outer column only adds the gap between cards
+    Column(modifier = GlanceModifier.fillMaxWidth().padding(bottom = 8.dp)) {
+        Row(
             modifier = GlanceModifier
                 .fillMaxWidth()
-                .height(1.dp)
-                .background(GlanceTheme.colors.outline),
-        ) {}
+                .cornerRadius(14.dp)
+                .background(ImageProvider(R.drawable.card_bg))
+                .then(open),
+        ) {
+            // Neon edge in the topic's color
+            Box(
+                modifier = GlanceModifier
+                    .width(3.dp)
+                    .fillMaxHeight()
+                    .background(accent),
+            ) {}
+            Column(
+                modifier = GlanceModifier
+                    .defaultWeight()
+                    .padding(start = 11.dp, end = 11.dp, top = 9.dp, bottom = 10.dp),
+            ) {
+                Row(
+                    modifier = GlanceModifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(
+                        text = listOf(item.tag, item.source)
+                            .filter { it.isNotEmpty() }
+                            .joinToString("  ›  ")
+                            .uppercase(),
+                        style = TextStyle(
+                            color = accent,
+                            fontSize = 10.sp,
+                            fontWeight = FontWeight.Bold,
+                            fontFamily = FontFamily.Monospace,
+                        ),
+                        maxLines = 1,
+                        modifier = GlanceModifier.defaultWeight(),
+                    )
+                    if (item.impact > 0) ImpactMeter(item.impact, accent)
+                }
+                Spacer(GlanceModifier.height(4.dp))
+                Text(
+                    text = item.title,
+                    style = TextStyle(color = TEXT, fontSize = 14.sp, fontWeight = FontWeight.Medium),
+                    maxLines = 2,
+                )
+                if (item.blurb.isNotEmpty() && item.blurb != item.title) {
+                    Spacer(GlanceModifier.height(4.dp))
+                    Text(
+                        text = "→ ${item.blurb}",
+                        style = TextStyle(color = TEXT_DIM, fontSize = 12.sp),
+                        maxLines = 3,
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** Five little bars: how much this story changes everyday life. */
+@Composable
+private fun ImpactMeter(level: Int, accent: ColorProvider) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        for (i in 1..5) {
+            Box(
+                modifier = GlanceModifier
+                    .size(width = 7.dp, height = 4.dp)
+                    .cornerRadius(2.dp)
+                    .background(if (i <= level) accent else METER_OFF),
+            ) {}
+            if (i < 5) Spacer(GlanceModifier.width(2.dp))
+        }
     }
 }
 

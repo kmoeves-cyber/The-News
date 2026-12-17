@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Neon ring behind the refresh arrow -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="#1A22D3EE" />
+    <stroke
+        android:width="1dp"
+        android:color="#8022D3EE" />
+</shape>

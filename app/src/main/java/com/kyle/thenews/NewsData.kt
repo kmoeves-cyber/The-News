@@ -16,6 +16,8 @@ data class NewsItem(
     val source: String,
     val url: String,
     val publishedMillis: Long,
+    /** 1-5: how much Gemma thinks this changes everyday life. */
+    val impact: Int,
 )
 
 data class NewsFeed(
@@ -77,6 +79,7 @@ object NewsSource {
                             source = o.optString("source").trim(),
                             url = o.optString("url").trim(),
                             publishedMillis = parseTime(o.optString("published")),
+                            impact = o.optInt("impact", 0).coerceIn(0, 5),
                         )
                     )
                 }
