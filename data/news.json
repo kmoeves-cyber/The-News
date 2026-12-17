@@ -1,78 +1,78 @@
 {
-  "updated": "2026-12-17T15:57:38+00:00",
-  "model": "gemma4:e2b-it-qat",
+  "updated": "2026-12-17T16:41:50+00:00",
+  "model": "gemma4:e4b-it-qat",
   "items": [
     {
       "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
-      "blurb": "Google paid a billion dollars to settle a case about how it handled child privacy with AI. You will be able to use Google Search without Gemini and overviews.",
+      "blurb": "Google is paying a large fine regarding AI and child privacy. You can use Google Search without Gemini and overviews in schools and for parents.",
       "tag": "Privacy",
-      "impact": 4,
+      "impact": 3,
       "source": "Engadget",
       "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
       "published": "2026-12-16T18:06:54+00:00"
     },
     {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "blurb": "You can now choose a version of Google Search for your school that doesn't force AI summaries on you. This changes how AI features work in educational tools.",
+      "tag": "School",
+      "impact": 3,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "published": "2026-12-16T18:20:59+00:00"
+    },
+    {
       "title": "The new Apple products and services you can expect in 2027",
-      "blurb": "You can expect new foldable iPhones and advanced AI features on Apple products in 2026. These updates will continue to expand in 2027.",
+      "blurb": "You can expect bigger changes to Apple products next year, building on the foldable phones and Siri AI introduced recently. Keep an eye out for what comes next.",
       "tag": "Phones",
-      "impact": 5,
+      "impact": 2,
       "source": "Engadget",
       "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
       "published": "2026-12-17T13:15:00+00:00"
     },
     {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "blurb": "You should expect private messaging to change soon as experts warn AI could affect how you communicate securely.",
-      "tag": "Privacy",
-      "impact": 4,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "published": "2026-12-17T15:00:00+00:00"
-    },
-    {
       "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
-      "blurb": "You will have to choose between two different AI assistants on Meta's smart glasses. This means you will have to decide which AI tool you want to use.",
+      "blurb": "You will have to pick which AI assistant you use when you wear Meta's smart glasses. The rollout means you won't get all the features from the main Meta AI yet.",
       "tag": "Apps",
-      "impact": 3,
+      "impact": 2,
       "source": "Engadget",
       "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
       "published": "2026-12-16T20:46:19+00:00"
     },
     {
-      "title": "OpenAI works on new social features for ChatGPT profiles",
-      "blurb": "You will see new ways to interact with ChatGPT profiles. This means the way you use the AI chatbot might change.",
-      "tag": "Apps",
-      "impact": 4,
-      "source": "TestingCatalog AI News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1BQSExaOGVuRldnRVI3dThNNm93N2VfQ2dUX1d2Vzc4T0x1empxWkFic0FUejllZ0NWWEo2Y1pRLXBZR29WdXQzQS1fSnI1bGwxc21sMFJxSGRkTFNscWppYkNUOXIxd21TQXZSTjh2eDVMRkN1bWFYZ00yS1l6U1UzVk50WkxzNUlNLTFxendVdw?oc=5",
-      "published": "2026-12-17T12:39:33+00:00"
-    },
-    {
       "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-      "blurb": "You can now have real-time voice and video conversations with Google's AI. This lets you interact with the AI using your voice.",
+      "blurb": "You can now have more natural, back-and-forth voice and video conversations with Google's AI. This makes interacting with your phone or apps feel more like talking to a person.",
       "tag": "Apps",
-      "impact": 4,
+      "impact": 3,
       "source": "The Decoder",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVZ3eUlwNWtZMW5ZdDJEVkJtRGxrOGlaMTNIUHE4Z0RDLURaU0w0Y2g5czBQTnFUVHlZTFo1M2F2Wi1TU1dYYmVUNFNXVTN2UXBwUU1kZU9FVnZySzNINHJQWGhHSzRmMGRZa3Q5eDRmSjd2TENMUTBNR2cxMmplM1hqUWs1N2RhTS03N25ZMGhja3RKam5wWnpzTEpNanFOeDZrd0dKNFRJdmZqeTVpNjJ2Zw?oc=5",
       "published": "2026-12-17T11:56:38+00:00"
     },
     {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "blurb": "You can now use a voice control mode in the ChatGPT desktop app that is quick and silent. This feature is part of ChatGPT.",
-      "tag": "Apps",
-      "impact": 4,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "published": "2026-12-16T13:00:00+00:00"
-    },
-    {
       "title": "Google’s Gemini Agent Reaches Existing Workspace Accounts: What Changes When You Opt In?",
-      "blurb": "You can now use Google's Gemini Agent within your existing work accounts. This means you can use this AI tool in the places you already use for work.",
+      "blurb": "You can now connect Google's Gemini AI agent to your existing Workspace accounts if you choose to opt in.",
       "tag": "Work",
-      "impact": 4,
+      "impact": 3,
       "source": "TechRepublic",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc0l0ZXY0SXQ5RVdEQXhxc1ZNREdQUVNZQlU0d2laY2x0TFBFNG5EanpJSHpwS1dxSVdaYXVBamtnNE5pY09yamRFSGdGZW1FS3dWWmJQNTdoV3A1YXdFc3BtRzZGcnl3WVl5OWpYZzBfYjJTelNMMGNtUGIwemNTLUtoMEpXYnVR?oc=5",
       "published": "2026-12-17T15:33:28+00:00"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "blurb": "A leader in secure messaging warns that AI could significantly impact private messaging within the next two years. You should watch for changes to how your private conversations are handled.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "published": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+      "blurb": "Some therapists think AI could assist you with relationship problems. This idea is still being debated among mental health professionals.",
+      "tag": "Health",
+      "impact": 2,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "published": "2026-12-17T10:00:00+00:00"
     }
   ]
 }
