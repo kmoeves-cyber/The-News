@@ -11,7 +11,7 @@ object Palette {
     const val CYAN = 0xFF22D3EE
     const val MAGENTA = 0xFFE879F9
     const val VIOLET = 0xFFA78BFA
-    const val METER_OFF = 0x26FFFFFF
+    const val METER_OFF = 0x26FFFFFFL
 
     private val TAGS = mapOf(
         "Phones" to CYAN,
