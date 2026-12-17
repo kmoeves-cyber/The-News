@@ -5,6 +5,11 @@ on:
     # About 6:17am, 12:17pm and 6:17pm Eastern (GitHub can run these a little late)
     - cron: "17 11,17,23 * * *"
   workflow_dispatch:
+    inputs:
+      model:
+        description: "Ollama model to try (leave blank for the default)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -20,7 +25,7 @@ jobs:
     env:
       # Small Gemma 4 build that fits a free GitHub runner. If the repo goes
       # public (bigger runners), gemma4:e4b-it-qat writes better blurbs.
-      GEMMA_MODEL: gemma4:e2b-it-qat
+      GEMMA_MODEL: ${{ inputs.model || 'gemma4:e2b-it-qat' }}
       OLLAMA_MODELS: /home/runner/.ollama/models
     steps:
       - uses: actions/checkout@v4
@@ -41,6 +46,7 @@ jobs:
 
       - name: Install and start Ollama
         run: |
+          echo "Runner: $(nproc) CPUs"; free -h
           curl -fsSL https://ollama.com/install.sh | sh
           # The installer starts its own service; run our own so the cached model folder is used
           sudo systemctl stop ollama 2>/dev/null || true

@@ -134,7 +134,8 @@ def collect_stories(max_age_hours: int) -> list[dict]:
             continue
         feed = feedparser.parse(raw)
         kept = 0
-        for entry in feed.entries[:40]:
+        # Google News returns a flood of near-identical headlines; keep a sample
+        for entry in feed.entries[: 25 if source == "Google News" else 40]:
             title = clean_text(entry.get("title", ""))
             link = entry.get("link", "")
             if not title or not link:
@@ -169,8 +170,44 @@ def collect_stories(max_age_hours: int) -> list[dict]:
 
 # ---------------------------------------------------------------- ranking
 
+STOPWORDS = set(
+    "the and for with from after over into about are was were been has have had its this that these "
+    "those new says say said will can could may might not now just more most than how why what who "
+    "when your you our their they them his her via amid its it's ai".split()
+)
+SYNONYMS = {
+    "kids": "child", "kid": "child", "children": "child", "childrens": "child", "teens": "teen",
+    "payout": "pay", "pays": "pay", "paying": "pay", "paid": "pay", "fine": "pay", "fined": "pay",
+    "settles": "settle", "settlement": "settle", "settled": "settle", "settling": "settle",
+    "agrees": "agree", "agreed": "agree",
+    "launches": "launch", "launched": "launch", "unveils": "launch", "unveiled": "launch",
+    "introduces": "launch", "introduced": "launch", "releases": "launch", "released": "launch",
+    "debuts": "launch", "announces": "launch", "announced": "launch",
+}
+
+
 def words(title: str) -> set[str]:
-    return {w for w in re.findall(r"[a-z0-9]+", title.lower()) if len(w) > 2}
+    """Meaningful words of a headline, normalized so paraphrases line up."""
+    text = title.lower().replace("’", "'")
+    # "$1B", "$1 billion" and "1bn" all become "1billion"
+    text = re.sub(r"\$?(\d+(?:\.\d+)?)\s*(?:b|bn|billion)\b", r" \1billion ", text)
+    text = re.sub(r"\$?(\d+(?:\.\d+)?)\s*(?:m|mn|million)\b", r" \1million ", text)
+    out = set()
+    for w in re.findall(r"[a-z0-9.]+", text):
+        w = w.strip(".")
+        if w in STOPWORDS or len(w) < 3:
+            continue
+        w = SYNONYMS.get(w, w)
+        if len(w) > 4 and w.endswith("s") and not w.endswith("ss"):
+            w = w[:-1]
+        out.add(w)
+    return out
+
+
+def overlap(a: set[str], b: set[str]) -> float:
+    if not a or not b:
+        return 0.0
+    return len(a & b) / min(len(a), len(b))
 
 
 def everyday_score(story: dict) -> float:
@@ -184,37 +221,68 @@ def everyday_score(story: dict) -> float:
             score += weight
     if not AI_WORDS.search(text):
         score -= 3
+    if not story["summary"]:
+        score -= 1  # the model has less to go on
     age_hours = (datetime.now(timezone.utc) - datetime.fromisoformat(story["published"])).total_seconds() / 3600
     score += max(0.0, 3.0 - age_hours / 8)  # fresher is better
     return score
 
 
-def dedupe_and_rank(stories: list[dict]) -> list[dict]:
+def merge_into(kept: dict, other: dict) -> None:
+    kept["also_covered"] += 1 + other["also_covered"]
+    if not kept["summary"] and other["summary"]:
+        kept["summary"] = other["summary"]
+    kept["_members"].extend(other["_members"])
+
+
+def similarity(story: dict, cluster: dict) -> float:
+    """Best headline match between a story and any headline already in a cluster."""
+    return max(overlap(a, b) for a in story["_members"] for b in cluster["_members"])
+
+
+def dedupe_and_rank(stories: list[dict], use_model: bool) -> list[dict]:
     for story in stories:
         story["score"] = everyday_score(story)
-        story["_words"] = words(story["title"])
+        story["_members"] = [words(story["title"])]
         story["also_covered"] = 0
 
-    ranked = sorted(stories, key=lambda s: s["score"], reverse=True)
+    # Pass 1: fold obvious repeats together (same story, nearly the same headline).
+    clusters: list[dict] = []
+    for story in sorted(stories, key=lambda s: s["score"], reverse=True):
+        twin = next((c for c in clusters if similarity(story, c) >= 0.6), None)
+        if twin:
+            merge_into(twin, story)
+        else:
+            clusters.append(dict(story, _members=list(story["_members"])))
+
+    # A story lots of outlets are covering is probably a big deal.
+    for c in clusters:
+        c["score"] += min(c["also_covered"], 4) * 1.5
+    clusters.sort(key=lambda s: s["score"], reverse=True)
+
+    # Pass 2: catch the same event told with different words. Gemma settles the close calls.
     unique: list[dict] = []
-    for story in ranked:
+    for story in clusters:
+        if len(unique) >= CANDIDATES:
+            break
         twin = None
         for kept in unique:
-            union = story["_words"] | kept["_words"]
-            if union and len(story["_words"] & kept["_words"]) / len(union) >= 0.5:
+            score = similarity(story, kept)
+            if score < 0.3:
+                continue
+            if score >= 0.6:
+                verdict = True
+            else:
+                verdict = ask_same_event(kept["title"], story["title"]) if use_model else None
+            if verdict is None:
+                verdict = score >= 0.5
+            if verdict:
                 twin = kept
                 break
         if twin:
-            twin["also_covered"] += 1
-            if not twin["summary"] and story["summary"]:
-                twin["summary"] = story["summary"]
+            merge_into(twin, story)
         else:
             unique.append(story)
-
-    # A story several outlets are covering is probably a big deal.
-    for story in unique:
-        story["score"] += min(story["also_covered"], 3) * 1.5
-    unique.sort(key=lambda s: s["score"], reverse=True)
     return unique
 
 
@@ -224,11 +292,19 @@ SYSTEM_PROMPT = (
     "You explain AI news to busy people who are not technical. "
     "For each story, say in plain words what it changes for an ordinary person: "
     "their phone, apps, job, money, privacy, safety, school, health, shopping or home. "
-    "Be concrete and honest. If it doesn't change much for regular people yet, say so plainly. "
-    "No hype, no jargon, no exclamation marks, and never add facts that aren't in the story."
+    "Use only facts from the headline and summary. If the story doesn't say how regular people "
+    "are affected, don't guess: say who it mainly matters to, or what to watch for. "
+    "Lead with the practical takeaway. Skip filler like 'This means' or 'You might see changes'. "
+    "No hype, no jargon, no exclamation marks.\n\n"
+    "How to score impact:\n"
+    "5 = millions of people will notice it within weeks (e.g. an AI feature arriving on most phones).\n"
+    "4 = changes a common app, price, or right many people have (e.g. ChatGPT's free tier changes).\n"
+    "3 = touches some people's daily life or a clear near-term change (e.g. a new scam trend, a school policy).\n"
+    "2 = matters later, or to a narrow group (e.g. a law that starts next year, a niche gadget).\n"
+    "1 = mostly matters to companies, investors, or researchers (e.g. funding, chips, enterprise tools)."
 )
 
-RESPONSE_SCHEMA = {
+BLURB_SCHEMA = {
     "type": "object",
     "properties": {
         "blurb": {"type": "string"},
@@ -237,6 +313,16 @@ RESPONSE_SCHEMA = {
     },
     "required": ["blurb", "tag", "impact"],
 }
+
+SAME_EVENT_SCHEMA = {
+    "type": "object",
+    "properties": {"same": {"type": "boolean"}},
+    "required": ["same"],
+}
+
+MAX_SAME_EVENT_CHECKS = 30
+_same_event_checks = 0
+_think_supported = True
 
 
 def ollama_ready() -> bool:
@@ -259,42 +345,28 @@ def post_json(path: str, payload: dict, timeout: int) -> dict:
         return json.loads(resp.read())
 
 
-_think_supported = True
-
-
-def ask_gemma(story: dict) -> dict | None:
+def chat_json(system: str, user: str, schema: dict, max_tokens: int) -> dict | None:
+    """One Gemma call that must come back as JSON matching `schema`."""
     global _think_supported
-    user_prompt = (
-        f"Headline: {story['title']}\n"
-        f"Source: {story['source']}\n"
-        f"Summary: {story['summary'][:900] or '(no summary, use the headline)'}\n\n"
-        "Reply in JSON with:\n"
-        '- "blurb": one or two short sentences, at most 40 words, talking to the reader as "you", '
-        "about what this means for their everyday life.\n"
-        f'- "tag": one of {", ".join(TAGS)}.\n'
-        '- "impact": 1 to 5, how much this changes everyday life for a typical person soon '
-        "(5 = lots of people will notice it this month, 1 = mostly matters to companies or researchers)."
-    )
     payload = {
         "model": MODEL,
         "stream": False,
-        "format": RESPONSE_SCHEMA,
-        "options": {"temperature": 0.3, "num_ctx": 2048, "num_predict": 220},
+        "format": schema,
+        "options": {"temperature": 0.2, "num_ctx": 2048, "num_predict": max_tokens},
         "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": user_prompt},
+            {"role": "system", "content": system},
+            {"role": "user", "content": user},
         ],
     }
     if _think_supported:
         payload["think"] = False
-
     try:
         result = post_json("/api/chat", payload, timeout=240)
     except urllib.error.HTTPError as exc:
         body = exc.read().decode(errors="replace")
         if "think" in body.lower() and _think_supported:
             _think_supported = False
-            return ask_gemma(story)
+            return chat_json(system, user, schema, max_tokens)
         log(f"  ! model error {exc.code}: {body[:200]}")
         return None
     except Exception as exc:  # noqa: BLE001
@@ -308,11 +380,45 @@ def ask_gemma(story: dict) -> dict | None:
         log(f"  ! no JSON in reply: {content[:120]}")
         return None
     try:
-        data = json.loads(match.group(0))
+        return json.loads(match.group(0))
     except json.JSONDecodeError:
         log(f"  ! bad JSON in reply: {content[:120]}")
         return None
 
+
+def ask_same_event(title_a: str, title_b: str) -> bool | None:
+    """Do two headlines report the same specific event? None if the model can't say."""
+    global _same_event_checks
+    if _same_event_checks >= MAX_SAME_EVENT_CHECKS:
+        return None
+    _same_event_checks += 1
+    data = chat_json(
+        "You compare news headlines.",
+        f"Headline A: {title_a}\nHeadline B: {title_b}\n\n"
+        "Do A and B report the same specific news event? Sharing a company or topic is not enough; "
+        'it has to be the same announcement, case, or incident. Reply in JSON: {"same": true} or {"same": false}',
+        SAME_EVENT_SCHEMA,
+        max_tokens=12,
+    )
+    if not data or not isinstance(data.get("same"), bool):
+        return None
+    log(f"  same event? {'yes' if data['same'] else 'no '}  {title_a[:45]} | {title_b[:45]}")
+    return data["same"]
+
+
+def ask_gemma(story: dict) -> dict | None:
+    user_prompt = (
+        f"Headline: {story['title']}\n"
+        f"Source: {story['source']}\n"
+        f"Summary: {story['summary'][:900] or '(none, only the headline is available)'}\n\n"
+        "Reply in JSON with:\n"
+        '- "blurb": one or two short sentences, at most 40 words, talking to the reader as "you".\n'
+        f'- "tag": one of {", ".join(TAGS)}.\n'
+        '- "impact": 1 to 5, using the scale above.'
+    )
+    data = chat_json(SYSTEM_PROMPT, user_prompt, BLURB_SCHEMA, max_tokens=200)
+    if not data:
+        return None
     blurb = tidy_blurb(str(data.get("blurb", "")))
     if len(blurb) < 20:
         return None
@@ -375,11 +481,11 @@ def main() -> int:
         log("No stories at all (feeds down?). Leaving the old file alone.")
         return 0
 
-    ranked = dedupe_and_rank(stories)[:CANDIDATES]
-    log(f"{len(ranked)} candidates after dedupe")
-
     use_model = ollama_ready()
     started = time.monotonic()
+    ranked = dedupe_and_rank(stories, use_model)[:CANDIDATES]
+    log(f"{len(ranked)} candidates after dedupe ({_same_event_checks} same-event checks)")
+
     used_model = False
     for i, story in enumerate(ranked, 1):
         result = None
