@@ -284,7 +284,7 @@ def group_same_news(clusters: list[dict], use_model: bool) -> list[dict] | None:
             merge_into(twin, story)
         else:
             unique.append(story)
-    return unique[:CANDIDATES]
+    return unique
 
 
 def merge_into(kept: dict, other: dict) -> None:
@@ -323,33 +323,38 @@ def dedupe_and_rank(stories: list[dict], use_model: bool) -> list[dict]:
     # "ChatGPT's voice mode can see now too"), so Gemma looks at the top headlines together
     # and groups the ones that report the same thing.
     grouped = group_same_news(clusters, use_model)
-    if grouped is not None:
-        return grouped
+    pool = grouped if grouped is not None else clusters
 
-    # Fallback if that call fails: compare close pairs one at a time
+    # Pass 3: the group call misses some, so check pairs one at a time too: any two stories
+    # about the same company, or with overlapping headlines. Gemma decides each pair.
     unique: list[dict] = []
-    for story in clusters:
-        if len(unique) >= CANDIDATES:
+    for story in pool:
+        if len(unique) >= CANDIDATES * 2:
             break
+        company = main_company(story["title"])
         twin = None
         for kept in unique:
             score = similarity(story, kept)
-            if score < 0.3:
-                continue
+            same_company = company is not None and company == main_company(kept["title"])
             if score >= 0.6:
                 verdict = True
+            elif score >= 0.3 or same_company:
+                verdict = ask_same_event(kept, story) if use_model else None
+                if verdict is None:
+                    verdict = score >= 0.5
             else:
-                verdict = ask_same_event(kept["title"], story["title"]) if use_model else None
-            if verdict is None:
-                verdict = score >= 0.5
+                continue
             if verdict:
                 twin = kept
                 break
         if twin:
             merge_into(twin, story)
+            twin["score"] += 1.5
         else:
             unique.append(story)
-    return unique
+    unique.sort(key=lambda s: s["score"], reverse=True)
+    # Gemma writes blurbs for these, so spread them across companies too
+    return with_variety(unique, CANDIDATES, max_per_company=3)
 
 
 # ---------------------------------------------------------------- Gemma
@@ -386,7 +391,7 @@ SAME_EVENT_SCHEMA = {
     "required": ["same"],
 }
 
-MAX_SAME_EVENT_CHECKS = 30
+MAX_SAME_EVENT_CHECKS = 40
 _same_event_checks = 0
 _think_supported = True
 
@@ -452,17 +457,21 @@ def chat_json(system: str, user: str, schema: dict, max_tokens: int) -> dict | N
         return None
 
 
-def ask_same_event(title_a: str, title_b: str) -> bool | None:
-    """Do two headlines report the same specific event? None if the model can't say."""
+def ask_same_event(a: dict, b: dict) -> bool | None:
+    """Do two stories report the same specific news? None if the model can't say."""
     global _same_event_checks
     if _same_event_checks >= MAX_SAME_EVENT_CHECKS:
         return None
     _same_event_checks += 1
+    title_a, title_b = a["title"], b["title"]
+    about_a = f" ({a['summary'][:160]})" if a["summary"] else ""
+    about_b = f" ({b['summary'][:160]})" if b["summary"] else ""
     data = chat_json(
-        "You compare news headlines.",
-        f"Headline A: {title_a}\nHeadline B: {title_b}\n\n"
-        "Do A and B report the same specific news event? Sharing a company or topic is not enough; "
-        'it has to be the same announcement, case, or incident. Reply in JSON: {"same": true} or {"same": false}',
+        "You compare news stories from different outlets.",
+        f"Story A: {title_a}{about_a}\nStory B: {title_b}{about_b}\n\n"
+        "Do A and B report the same specific news, even if worded differently? Sharing a company "
+        "or topic is not enough; it has to be the same launch, feature, announcement, deal, case or "
+        'incident. Reply in JSON: {"same": true} or {"same": false}',
         SAME_EVENT_SCHEMA,
         max_tokens=12,
     )
@@ -601,12 +610,12 @@ def main_company(title: str) -> str | None:
 MAX_PER_COMPANY = 2
 
 
-def with_variety(ranked: list[dict], count: int) -> list[dict]:
-    """Best stories first, but no more than MAX_PER_COMPANY about any one company (unless short)."""
+def with_variety(ranked: list[dict], count: int, max_per_company: int = MAX_PER_COMPANY) -> list[dict]:
+    """Best stories first, but no more than max_per_company about any one company (unless short)."""
     picked, overflow, per_company = [], [], {}
     for story in ranked:
         company = main_company(story["title"])
-        if company and per_company.get(company, 0) >= MAX_PER_COMPANY:
+        if company and per_company.get(company, 0) >= max_per_company:
             overflow.append(story)
             continue
         per_company[company] = per_company.get(company, 0) + 1
