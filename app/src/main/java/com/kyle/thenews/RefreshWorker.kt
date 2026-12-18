@@ -27,7 +27,19 @@ class RefreshWorker(context: Context, params: WorkerParameters) : CoroutineWorke
             NewsStore.saveFeed(context, json)
             // News over 2 hours old? Ask GitHub to make more, then look again once it's had time
             val asked = withContext(Dispatchers.IO) { RunTrigger.maybeTrigger(context, feed) }
-            if (asked) fetchLater(context, minutes = 8)
+            val now = System.currentTimeMillis()
+            val askedAt = RunTrigger.lastTrigger(context)
+            when {
+                asked -> fetchLater(context, minutes = 9)
+                // Still waiting on a batch we asked for: look again in a few minutes (for up to 40)
+                askedAt > feed.updatedMillis && now - askedAt < 40 * 60_000L &&
+                    RunTrigger.problem(context) == null -> fetchLater(context, minutes = 4)
+                // Otherwise check right when this batch turns 2 hours old, so the ask isn't late
+                NewsStore.token(context).isNotBlank() -> {
+                    val due = feed.updatedMillis + RunTrigger.STALE_AFTER_MILLIS + 60_000L
+                    if (due > now) fetchLater(context, minutes = (due - now + 59_999L) / 60_000L)
+                }
+            }
         } catch (e: Exception) {
             NewsStore.saveError(context, e.message ?: "Couldn't reach GitHub")
         }

@@ -156,17 +156,31 @@ fun timeAgo(millis: Long): String =
  * GitHub can start scheduled runs hours late, so it says "after", and admits it when overdue.
  */
 fun nextBatchLabel(context: Context, feed: NewsFeed?, now: Long = System.currentTimeMillis()): String? {
+    val updated = feed?.updatedMillis ?: 0L
+    val phoneAsks = NewsStore.token(context).isNotBlank() && RunTrigger.problem(context) == null
+    if (phoneAsks && updated > 0L) {
+        // The phone asks GitHub once the news is 2 hours old, and a batch takes about 10 minutes
+        val expected = updated + RunTrigger.STALE_AFTER_MILLIS + BATCH_MAKING_MILLIS
+        return when {
+            now < expected -> "NEXT BATCH AROUND " + clockTime(context, expected, now)
+            now < expected + 45 * 60_000L -> "NEXT BATCH ON ITS WAY"
+            else -> "NEXT BATCH RUNNING LATE"
+        }
+    }
+    // No token: only GitHub's own schedule, which never runs early but often runs late
     val next = feed?.nextUpdateMillis ?: 0L
     if (next <= 0L) return null
     if (next <= now) return "NEXT BATCH RUNNING LATE"
+    return "NEXT BATCH AFTER " + clockTime(context, next, now)
+}
+
+private const val BATCH_MAKING_MILLIS = 12 * 60_000L
+
+/** "6:17 PM", or "TMRW 6:17 AM" when it's not today. */
+private fun clockTime(context: Context, millis: Long, now: Long): String {
     val zone = ZoneId.systemDefault()
-    val nextDay = Instant.ofEpochMilli(next).atZone(zone).toLocalDate()
+    val day = Instant.ofEpochMilli(millis).atZone(zone).toLocalDate()
     val today = Instant.ofEpochMilli(now).atZone(zone).toLocalDate()
-    val time = DateFormat.getTimeFormat(context).format(Date(next)).uppercase()
-    val day = when (nextDay) {
-        today -> ""
-        today.plusDays(1) -> "TMRW "
-        else -> ""
-    }
-    return "NEXT BATCH AFTER $day$time"
+    val time = DateFormat.getTimeFormat(context).format(Date(millis)).uppercase()
+    return if (day == today.plusDays(1)) "TMRW $time" else time
 }
