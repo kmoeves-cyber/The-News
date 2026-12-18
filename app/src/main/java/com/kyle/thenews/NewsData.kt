@@ -37,29 +37,18 @@ object NewsSource {
     private const val PATH = "data/news.json"
 
     private const val PUBLIC_URL = "https://raw.githubusercontent.com/$OWNER/$REPO/main/$PATH"
-    private const val PRIVATE_URL = "https://api.github.com/repos/$OWNER/$REPO/contents/$PATH?ref=main"
 
-    /** Downloads news.json. Uses the token only if one is saved (needed while the repo is private). */
-    fun download(token: String): String {
-        val useToken = token.isNotBlank()
-        val conn = URL(if (useToken) PRIVATE_URL else PUBLIC_URL).openConnection() as HttpURLConnection
+    /** Downloads news.json from the public repo; no token needed. */
+    fun download(): String {
+        val conn = URL(PUBLIC_URL).openConnection() as HttpURLConnection
         try {
             conn.connectTimeout = 15_000
             conn.readTimeout = 20_000
             conn.useCaches = false
             conn.setRequestProperty("Cache-Control", "no-cache")
-            if (useToken) {
-                conn.setRequestProperty("Authorization", "Bearer ${token.trim()}")
-                conn.setRequestProperty("Accept", "application/vnd.github.raw+json")
-                conn.setRequestProperty("X-GitHub-Api-Version", "2022-11-28")
-            }
             when (val code = conn.responseCode) {
                 200 -> return conn.inputStream.bufferedReader().use { it.readText() }
-                401 -> throw IOException("GitHub didn't accept the token. Check it in the app.")
-                403, 404 -> throw IOException(
-                    if (useToken) "The token can't read The-News repo (HTTP $code)."
-                    else "Can't see the news file. The repo is private, so add a token in the app."
-                )
+                403, 404 -> throw IOException("Can't see the news file. Is The-News repo still public?")
                 else -> throw IOException("GitHub answered HTTP $code")
             }
         } finally {
@@ -106,7 +95,7 @@ object NewsSource {
         }
 }
 
-/** Small on-device store for the latest news, the token and the last error. */
+/** Small on-device store for the latest news, the GitHub token and the last error. */
 object NewsStore {
     private const val PREFS = "news_store"
     const val KEY_JSON = "json"
@@ -143,7 +132,12 @@ object NewsStore {
     fun token(context: Context): String = prefs(context).getString(KEY_TOKEN, "") ?: ""
 
     fun saveToken(context: Context, token: String) {
-        prefs(context).edit().putString(KEY_TOKEN, token.trim()).apply()
+        // A new token gets a fresh start: no old warning, no waiting out the cooldown
+        prefs(context).edit()
+            .putString(KEY_TOKEN, token.trim())
+            .remove(RunTrigger.KEY_TRIGGER_PROBLEM)
+            .remove(RunTrigger.KEY_LAST_TRIGGER)
+            .apply()
     }
 }
 

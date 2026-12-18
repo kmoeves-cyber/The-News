@@ -1,5 +1,6 @@
 package com.kyle.thenews.widget
 
+import android.appwidget.AppWidgetManager
 import android.content.Context
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
@@ -55,6 +56,7 @@ import com.kyle.thenews.OpenStoryActivity
 import com.kyle.thenews.Palette
 import com.kyle.thenews.R
 import com.kyle.thenews.RefreshWorker
+import com.kyle.thenews.RunTrigger
 import com.kyle.thenews.StoryState
 import com.kyle.thenews.nextBatchLabel
 import com.kyle.thenews.timeAgo
@@ -72,6 +74,7 @@ class NewsWidget : GlanceAppWidget() {
                 error = NewsStore.error(context),
                 status = when {
                     refreshing -> "SYNCING…"
+                    RunTrigger.problem(context) != null -> "GITHUB KEY NEEDS A LOOK · OPEN APP"
                     else -> nextBatchLabel(context, feed)
                         ?: feed?.updatedMillis?.let { "LIVE FEED · " + timeAgo(it).uppercase() }
                         ?: "LIVE FEED"
@@ -342,6 +345,14 @@ class NewsWidgetReceiver : GlanceAppWidgetReceiver() {
         super.onEnabled(context)
         RefreshWorker.schedule(context)
         RefreshWorker.runNow(context)
+    }
+
+    // Android's own 30-minute widget tick: a second path to fresh news in case
+    // the phone has paused the app's background checks
+    override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
+        super.onUpdate(context, appWidgetManager, appWidgetIds)
+        RefreshWorker.schedule(context)
+        RefreshWorker.runSoon(context)
     }
 
     override fun onDisabled(context: Context) {

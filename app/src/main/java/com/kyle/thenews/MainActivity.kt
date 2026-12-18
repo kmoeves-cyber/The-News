@@ -96,7 +96,8 @@ private fun HomeScreen() {
     var feed by remember { mutableStateOf(NewsStore.feed(context)) }
     var error by remember { mutableStateOf(NewsStore.error(context)) }
     var refreshing by remember { mutableStateOf(false) }
-    var showSettings by remember { mutableStateOf(false) }
+    // Opens by itself when the GitHub token needs attention
+    var showSettings by remember { mutableStateOf(RunTrigger.problem(context) != null) }
     var storyState by remember { mutableStateOf(StoryState.snapshot(context)) }
 
     // App updates
@@ -358,17 +359,43 @@ private fun TokenSettings() {
     val context = LocalContext.current
     var token by remember { mutableStateOf(NewsStore.token(context)) }
     var saved by remember { mutableStateOf(false) }
+    var testResult by remember { mutableStateOf<String?>(null) }
+    val scope = rememberCoroutineScope()
+    var lastAsked by remember { mutableStateOf(RunTrigger.lastTrigger(context)) }
+    var problem by remember { mutableStateOf(RunTrigger.problem(context)) }
+
+    DisposableEffect(Unit) {
+        val prefs = NewsStore.prefs(context)
+        val listener = SharedPreferences.OnSharedPreferenceChangeListener { _, _ ->
+            lastAsked = RunTrigger.lastTrigger(context)
+            problem = RunTrigger.problem(context)
+        }
+        prefs.registerOnSharedPreferenceChangeListener(listener)
+        onDispose { prefs.unregisterOnSharedPreferenceChangeListener(listener) }
+    }
+
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(
-            "Only needed while The-News repo is private. Make a fine-grained token on GitHub " +
-                "with read-only Contents access to just The-News, and paste it here. " +
+            "GitHub's own schedule often runs late. With a token here, the app asks GitHub " +
+                "for a fresh batch whenever the news is over 2 hours old. Make a fine-grained " +
+                "token with access to only The-News and Actions: Read and write. " +
                 "It stays on this phone.",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
+        problem?.let {
+            Text(it, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.error)
+        }
+        if (problem == null && lastAsked > 0L && NewsStore.token(context).isNotBlank()) {
+            Text(
+                "Last asked GitHub for fresh news ${timeAgo(lastAsked)}.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.primary,
+            )
+        }
         OutlinedTextField(
             value = token,
-            onValueChange = { token = it; saved = false },
+            onValueChange = { token = it; saved = false; testResult = null },
             label = { Text("GitHub token") },
             singleLine = true,
             visualTransformation = PasswordVisualTransformation(),
@@ -378,11 +405,22 @@ private fun TokenSettings() {
             Button(onClick = {
                 NewsStore.saveToken(context, token)
                 saved = true
+                testResult = "Checking the token…"
                 RefreshWorker.runNow(context)
+                scope.launch {
+                    val problemFound = withContext(Dispatchers.IO) { RunTrigger.testToken(token) }
+                    testResult = problemFound ?: (
+                        if (token.isBlank()) "Token removed. The app won't ask GitHub for runs."
+                        else "Token works. The app will ask GitHub for fresh news whenever it's over 2 hours old."
+                    )
+                }
             }) { Text("Save") }
-            if (saved) {
+            if (saved && testResult == null) {
                 Text("  Saved", style = MaterialTheme.typography.labelLarge)
             }
+        }
+        testResult?.let {
+            Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
         }
     }
 }

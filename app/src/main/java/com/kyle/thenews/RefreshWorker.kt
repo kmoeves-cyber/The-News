@@ -21,12 +21,13 @@ class RefreshWorker(context: Context, params: WorkerParameters) : CoroutineWorke
     override suspend fun doWork(): Result {
         val context = applicationContext
         try {
-            val json = withContext(Dispatchers.IO) {
-                NewsSource.download(NewsStore.token(context))
-            }
+            val json = withContext(Dispatchers.IO) { NewsSource.download() }
             val feed = NewsSource.parse(json) // make sure it's valid before keeping it
             StoryState.recordBatch(context, feed.items)
             NewsStore.saveFeed(context, json)
+            // News over 2 hours old? Ask GitHub to make more, then look again once it's had time
+            val asked = withContext(Dispatchers.IO) { RunTrigger.maybeTrigger(context, feed) }
+            if (asked) fetchLater(context, minutes = 8)
         } catch (e: Exception) {
             NewsStore.saveError(context, e.message ?: "Couldn't reach GitHub")
         }
@@ -38,6 +39,8 @@ class RefreshWorker(context: Context, params: WorkerParameters) : CoroutineWorke
     companion object {
         private const val PERIODIC = "news-refresh"
         private const val NOW = "news-refresh-now"
+        private const val SOON = "news-refresh-soon"
+        private const val AFTER_RUN = "news-refresh-after-run"
 
         /** Every 30 minutes, whenever there's internet. */
         fun schedule(context: Context) {
@@ -55,6 +58,29 @@ class RefreshWorker(context: Context, params: WorkerParameters) : CoroutineWorke
             val request = OneTimeWorkRequestBuilder<RefreshWorker>().build()
             WorkManager.getInstance(context)
                 .enqueueUniqueWork(NOW, ExistingWorkPolicy.REPLACE, request)
+        }
+
+        /** One more fetch after a delay, to pick up a batch we just asked GitHub for. */
+        fun fetchLater(context: Context, minutes: Long) {
+            val request = OneTimeWorkRequestBuilder<RefreshWorker>()
+                .setInitialDelay(minutes, TimeUnit.MINUTES)
+                .setConstraints(
+                    Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()
+                )
+                .build()
+            WorkManager.getInstance(context)
+                .enqueueUniqueWork(AFTER_RUN, ExistingWorkPolicy.REPLACE, request)
+        }
+
+        /** A fetch soon, unless one is already waiting. Used by the widget's own 30-minute tick. */
+        fun runSoon(context: Context) {
+            val request = OneTimeWorkRequestBuilder<RefreshWorker>()
+                .setConstraints(
+                    Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()
+                )
+                .build()
+            WorkManager.getInstance(context)
+                .enqueueUniqueWork(SOON, ExistingWorkPolicy.KEEP, request)
         }
 
         fun cancel(context: Context) {
