@@ -212,6 +212,17 @@ def overlap(a: set[str], b: set[str]) -> float:
     return len(a & b) / min(len(a), len(b))
 
 
+def previous_urls() -> set[str]:
+    """Stories in the last batch, so a story doesn't sit at the top run after run."""
+    try:
+        return {i["url"] for i in json.loads(OUT_FILE.read_text(encoding="utf-8")).get("items", [])}
+    except Exception:  # noqa: BLE001 - first run or unreadable file
+        return set()
+
+
+PREVIOUS_URLS = previous_urls()
+
+
 def everyday_score(story: dict) -> float:
     text = f"{story['title']} {story['summary'][:400]}".lower()
     score = 0.0
@@ -226,7 +237,10 @@ def everyday_score(story: dict) -> float:
     if not story["summary"]:
         score -= 1  # the model has less to go on
     age_hours = (datetime.now(timezone.utc) - datetime.fromisoformat(story["published"])).total_seconds() / 3600
-    score += max(0.0, 3.0 - age_hours / 8)  # fresher is better
+    # Fresher is better, and day-old stories now sink: +4 brand new, 0 at 16h, -2 at 24h
+    score += 4.0 - age_hours / 4
+    if story["url"] in PREVIOUS_URLS:
+        score -= 1.0  # nudge the lineup to rotate between runs
     return score
 
 
@@ -489,7 +503,7 @@ def next_scheduled_run(now: datetime) -> datetime:
 
 def main() -> int:
     log("Collecting stories")
-    stories = collect_stories(max_age_hours=36)
+    stories = collect_stories(max_age_hours=30)
     if len(stories) < MAX_ITEMS:
         log("Not much in the last 36 hours, widening to 4 days")
         stories = collect_stories(max_age_hours=96)
