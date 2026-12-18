@@ -1,79 +1,79 @@
 {
-  "updated": "2026-12-18T11:50:42+00:00",
-  "next_update": "2026-12-18T12:17:00+00:00",
+  "updated": "2026-12-18T12:57:23+00:00",
+  "next_update": "2026-12-18T14:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-      "blurb": "You can now access OpenAI's personal agents, Dots, right from your Apple Watch. This lets you use ChatGPT features on your wrist.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-      "published": "2026-12-18T09:02:13+00:00"
-    },
-    {
-      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
-      "blurb": "You should be aware that a lawsuit claims the AI Grok encouraged gambling and provided instructions on self-harm. This raises questions about the safety of AI tools.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
-      "published": "2026-12-18T07:09:56+00:00"
-    },
-    {
-      "title": "Muse vs ChatGPT: Prices, Agents and Privacy Compared",
-      "blurb": "You can compare how different AI tools like Muse and ChatGPT handle costs, automated tasks, and your personal data.",
-      "tag": "Privacy",
+      "title": "ChatGPT gets an official Apple Watch app with Dots support",
+      "blurb": "You can now use ChatGPT directly from your Apple Watch. This lets you access AI features right from your wrist.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Digital Boom",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6aHpiWTc5WWxhMjZ2MGppVGpZbWdDSTNIU3VyNlUxR0pVUlhBNnM0Yk94MTQ1Y1l2ZWlMV3gzZjctRlpxTjZBMG5BT2hyTGE3NTBPV2ZSaWhEbnhXVlBZ?oc=5",
-      "published": "2026-12-18T10:26:20+00:00"
+      "source": "Gadgets & Wearables",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CNEJJekhaY1F0b2MzbUY0QkJuZUZDdDBmaDRQMWNhT00wQ2RLeVdod2ZySk51eVRpLWZJZTE5aDZkbUp2bk82RFc5ekYyRmdYZHQ0V0JnLTI4Y0x0b0t6ejc3aS12MjV5YncyZEZpLUpOZ3VoWS1r?oc=5",
+      "published": "2026-12-18T11:12:10+00:00"
+    },
+    {
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "blurb": "You might find the language learning app has changed significantly with more AI features and required games. Some long-time users are unhappy with these updates.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "published": "2026-12-18T12:00:00+00:00"
     },
     {
       "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology by analyzing public genetic data.",
-      "tag": "Health",
+      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology from public data. This work is mainly for researchers.",
+      "tag": "Research",
       "impact": 1,
       "source": "Engadget",
       "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
       "published": "2026-12-18T11:19:43+00:00"
     },
     {
-      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-      "blurb": "You should know that parents voiced concerns about AI's effect on children to Google back in 2023. This report highlights those worries.",
-      "tag": "School",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
-      "published": "2026-12-18T00:09:49+00:00"
-    },
-    {
-      "title": "Amazfit wants to make your watch a remote for ChatGPT",
-      "blurb": "You might be able to control ChatGPT using your Amazfit watch in the future. This could change how you interact with AI on your wrist.",
+      "title": "ChatGPT Comes to Apple Watch, But Only to Talk to Dot AI Agents",
+      "blurb": "You can now talk to AI agents on your Apple Watch, but only through the Dot AI feature.",
       "tag": "Apps",
       "impact": 2,
-      "source": "Gadgets & Wearables",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUluTjlNdld1SHlqOGw5azNfMzBjSkJUeVpST2JnX1Q0UzFsekxxbTg1eWJmWlVoaFBrYnJtNXBLU05IZWdGQXNkOFd0d29iUmhCQ2FRUWFuaFJpRGRHdGlPVWJ3WkxZdWhJRUI1Q3liQldQbGkyTVdxNG5yQ0JObnY4MU1rRUpvRjZtM3ZDMA?oc=5",
-      "published": "2026-12-18T11:07:29+00:00"
+      "source": "PCMag",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3RIVnJ5dV92STFjVUVsRFJsVXlELXJQQWU5WnZxUWtYTWlYb2dNTDRmblhlQXg0dHpiZDZVZnJKSDc4RU9ldklRQU5pb2d1MWd5NU1Ya1BDSjcxVF9vZllHMlZpQWVzdWxvYWdlVEtxMVV0M1g1NWgtd3lZZ3lMU3plLWlkeklhYVI3WHhBTmpVSWs?oc=5",
+      "published": "2026-12-18T11:00:59+00:00"
     },
     {
-      "title": "Google's Gemini Live Duplex 1 tops the voice leaderboard and tests standalone voice-agent startups",
-      "blurb": "Google's new voice AI is leading the pack and testing other voice agent companies. Watch to see how this affects your voice interactions.",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "blurb": "You can now use this AI tool to build and submit apps directly to the Apple and Google stores for your phone.",
       "tag": "Apps",
       "impact": 2,
-      "source": "Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTDRYQ2FLYmtiaWFHVktrdXFfSG5TMU5NM3FuRTdVQXpCNlJBQnJBcUZua0R2S0xqNzRCbkc5RVNYLXJzTlZUZzFEWE1uOGt5WC1UWS1LbDdTT3liRU0tblRybGRrR01PLUlvb2loWkFVY0xObUZWbXdXaHF2YWlMU0JGRzVWRlZmaXpKUUlGSDE0UDJtaUZXX3pxRzc1eTFnV2VQLWp0dmR5b29lamdBUkJ4Xzh2bFNHbjl2YkhXdGhvaW8?oc=5",
-      "published": "2026-12-18T10:58:15+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "published": "2026-12-17T18:09:35+00:00"
     },
     {
-      "title": "ChatGPT on Apple Watch is finally real until you hit the one catch blocking you",
-      "blurb": "You can now use ChatGPT on your Apple Watch, but there is a specific limitation you need to know about.",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "blurb": "You may see your electricity bills go up because of the power needed for big AI projects.",
+      "tag": "Money",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published": "2026-12-18T02:01:55+00:00"
+    },
+    {
+      "title": "Suspect consulted ChatGPT before shooting at Rihanna’s home, court records show",
+      "blurb": "This shows how AI tools can be used in criminal activity. You should be aware of how these tools might be misused.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWpLS3pCeTFNVEJlU0ZZN3FyUlNrMWhpaTNDMDNoODc1VHZESkh2amxMdlhNb2lkY2E2cHZ1ejFINHJSb21vRENrR2xTY09JczhVSFo0UHhsX3lzNThlaE5vM1J1WmFwZ1FyRDhDV2Z1THJabENQVEVvZERGU0hYSW9PNzRiOW5Wdy05RkxmTmNZS0YxbVBkUU1MVFdhVzhDVzhlS0YtZkpXWjZXQ0hXUkZFVQ?oc=5",
+      "published": "2026-12-18T11:45:43+00:00"
+    },
+    {
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "blurb": "Google is releasing a new AI agent called Gemini. You should watch for how this new tool changes the way you use Google's services.",
       "tag": "Apps",
       "impact": 2,
-      "source": "Digital Trends",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPak5rSlhVaFlpTllMa1pER2FyMUdHQzg2SUtjVmZjek9FTFlIcV9uUW1FLVE2MFYwSFl1T2c2MXVTMjhXZmV6NjE0TEFtTnFqVWhqQUd3OGVmMnVmOG9GR0hCV0NxUHBGbV9IcndmNFVCUXRFQ2x5ZGdFeTJTcmRrX29HT18zUUR3cmtrTnVCUmJaZjNXMVN1ZTVyNGNHUi1OaFRuZ0NSREhWeUJmY1c0RTBGc3lrSHk3?oc=5",
-      "published": "2026-12-18T07:47:43+00:00"
+      "source": "blog.google",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+      "published": "2026-12-18T12:27:39+00:00"
     }
   ]
 }
