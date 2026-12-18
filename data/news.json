@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:17:00+00:00",
+  "updated": "2026-12-18T02:22:12+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -12,17 +12,8 @@
       "published": "2026-12-17T19:05:41+00:00"
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "blurb": "You can now use Claude to speak text directly into other apps on your computer instead of copying and pasting.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "published": "2026-12-17T18:12:25+00:00"
-    },
-    {
       "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "blurb": "You can now choose a version of Google Search for your school that doesn't force AI summaries on you. This changes how AI features are used in educational tools.",
+      "blurb": "You can now choose a version of Google Search for your school's products that doesn't force AI summaries on students.",
       "tag": "School",
       "impact": 3,
       "source": "The Verge",
@@ -30,31 +21,22 @@
       "published": "2026-12-16T18:20:59+00:00"
     },
     {
-      "title": "Google Gemini for Mac makes computer use free for personal accounts",
-      "blurb": "You can now use Google Gemini on your Mac for free with your personal account.",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "blurb": "You can now use Claude to speak text directly into other apps on your computer instead of copying and pasting. This makes using the AI for writing much faster.",
       "tag": "Apps",
-      "impact": 3,
-      "source": "MacDailyNews",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkJVODNidlFHdWlqN2RYTlFXTjdJenp3RXJ1bExvdlZpMFNMb3BTSkNsVUw4bnAzVjN6aDgyXzNaZlZyNFRudmNQeE93b2N5aWhTT01hcHo0NWFRcEI2SnU4X3RsSWlkaEJIOTJqTG83Z1ZfY1NTSE5CTVlLeTNIUXhBSnBYQnRBN2c3czVNOWpvbEllYk1PSzVKZ1o0Wi1QMEcta0hOc9IBrAFBVV95cUxNQzAtOEg1d1pBdUJFdTYyX29XeGxmSmhJUmF5UW5hamN1aXVUOHFCWnR0YldURUY3eUFlTy1rajNvXzlKS1FrN0tVRE10cnFUWjB1WHNyM2JrOGdQQ0hMeHo3WUZVdEFQbWJQV3hPVFVaNWVsVHR4ZXVpaERyaVNqZXpLWURTRmNGT293NHZjblhsMGV6TUhUWmFMQjQ1b1VtcGQxeFIxMzJvWGIw?oc=5",
-      "published": "2026-12-17T18:30:28+00:00"
-    },
-    {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "blurb": "A leader in secure messaging warns that AI development could significantly threaten the privacy of private conversations within the next couple of years.",
-      "tag": "Privacy",
       "impact": 3,
       "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "published": "2026-12-17T15:00:00+00:00"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "published": "2026-12-17T18:12:25+00:00"
     },
     {
-      "title": "ChatGPT is combining Chat and Work so you won’t need to switch tabs anymore",
-      "blurb": "You can now do chatting and work tasks within the same interface. This means you might not have to switch between different windows or applications as often.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORW9hcWtrY1Btcnp4c0p4amR4VWp6RGxTV0tBTGxvNTJMYWZ4WTNLMGlXOGNMVDI4bENXamZmdlh6SERoQ1VaV2xXWFJiN2ZWOVc3X2IxUEV6akc5R0FETktwaDdqTUhkTWk0ckxGdE1mTzBJcnVDeV9mS3RvNFY3S3hpcUE5OVFxVWhid3VZRQ?oc=5",
-      "published": "2026-12-17T19:29:21+00:00"
+      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+      "blurb": "Google was warned by parents in 2023 about concerns regarding AI use with children. You should watch for how Google addresses these parental worries.",
+      "tag": "School",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+      "published": "2026-12-18T00:09:49+00:00"
     },
     {
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
@@ -66,13 +48,31 @@
       "published": "2026-12-17T18:09:35+00:00"
     },
     {
-      "title": "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
-      "blurb": "You can now control the speed of Gemini Live's voice when using it on your phone. This gives you more control over how the AI speaks to you.",
-      "tag": "Apps",
+      "title": "The new Apple products and services you can expect in 2027",
+      "blurb": "You can expect bigger changes to Apple products next year, building on the foldable phones and Siri AI introduced recently.",
+      "tag": "Phones",
       "impact": 2,
-      "source": "9to5Google",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBc29kejlQbS01QWlJVmgzdmZ6VmJMa1UwRmJWTXNKeWJndldZTXBrOXdyLTdmUk9tRHM0endnaW1mekpXT2pUUTluZU1iemRKZ3d1Q1NsaFpzMDFLQlVSZkFWeWZjSklVYnc?oc=5",
-      "published": "2026-12-17T19:41:00+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
+      "published": "2026-12-17T13:15:00+00:00"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "blurb": "You might see your local electricity bills go up as companies build huge AI facilities that require a lot of power.",
+      "tag": "Money",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published": "2026-12-18T02:01:55+00:00"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "blurb": "You should watch how AI develops, as experts warn it could significantly impact private messaging within the next couple of years.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "published": "2026-12-17T15:00:00+00:00"
     }
   ]
 }
