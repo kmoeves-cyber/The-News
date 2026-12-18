@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T21:09:25+00:00",
+  "updated": "2026-12-18T21:15:20+00:00",
   "next_update": "2026-12-18T22:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
       "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "blurb": "This new AI model helps developers write code more cheaply. It mainly matters to software companies and tech workers.",
+      "blurb": "This new AI model helps programmers write code more cheaply. It mainly matters to software developers and tech companies.",
       "tag": "Work",
       "impact": 1,
       "source": "CNBC",
@@ -13,35 +13,26 @@
       "published": "2026-12-18T16:00:01+00:00"
     },
     {
+      "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
+      "blurb": "You can now use ChatGPT directly from your Apple Watch. This adds a new way to access the AI assistant on your wrist.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "MacRumors",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEMtaTY3aFNlYTRqX29RNHZGZFVkRUxTdlotLTZvM0FPc0Jjc1pvMWtEbkNMZWRaYkszQVN0b085ZzhIVU1jNThMLWM3Q2x2TlJabjN4VzlFWjR2SlczaEw5LUR6d1duUUg3LU5UcTZOLWVkclhHemVlaUpzdGlKWWd6SWVlRGxyMGc2N2FqOA?oc=5",
+      "published": "2026-12-18T15:46:59+00:00"
+    },
+    {
       "title": "OpenAI adds live video chat to ChatGPT",
       "blurb": "You can now show your phone camera to ChatGPT to get answers about what you are seeing in real time.",
-      "tag": "Apps",
+      "tag": "Phones",
       "impact": 4,
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "published": "2026-12-18T16:00:00+00:00"
     },
     {
-      "title": "ChatGPT's voice mode can see now too",
-      "blurb": "You can now use ChatGPT's voice mode to see what your camera is looking at. The camera won't turn on by itself.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
-      "published": "2026-12-18T16:03:45+00:00"
-    },
-    {
-      "title": "Google Maps Is Getting Gemini AI In CarPlay",
-      "blurb": "You can now get AI features from Gemini directly inside your car's navigation system through CarPlay.",
-      "tag": "Cars",
-      "impact": 3,
-      "source": "InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
-      "published": "2026-12-18T17:06:47+00:00"
-    },
-    {
       "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology from public data. This helps researchers explore new scientific ideas.",
+      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology by analyzing public genetic data.",
       "tag": "Research",
       "impact": 1,
       "source": "Engadget",
@@ -49,31 +40,40 @@
       "published": "2026-12-18T11:19:43+00:00"
     },
     {
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "blurb": "You can't expect AI to solve biology on its own. Scientists are needed to help test the ideas Claude comes up with.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "published": "2026-12-18T17:00:22+00:00"
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "blurb": "Google is releasing a new AI agent called Gemini. You should watch for how this new tool changes the way you interact with Google's services.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "blog.google",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+      "published": "2026-12-18T21:02:42+00:00"
     },
     {
-      "title": "York Students Explore Readiness for Artificial Intelligence",
-      "blurb": "This news is about students learning about AI at a college. It does not describe any changes for you right now.",
-      "tag": "School",
-      "impact": 1,
-      "source": "York College",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
-      "published": "2026-12-18T20:35:57+00:00"
-    },
-    {
-      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
-      "blurb": "You can now use your Apple Watch to handle calls, texts, and tasks using ChatGPT. This brings AI assistance directly to your wrist.",
+      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
+      "blurb": "You can get clear calls and AI note-taking features in these earbuds without paying for the most expensive brands.",
       "tag": "Phones",
-      "impact": 4,
-      "source": "ZDNET",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhZTBBekk0SnJYYjRNNUNrYktCQ2FkQ3JNbzhDbWNBSGJrNjhqOTF5OHRVY19MMkg1dW9OU0pGSTd1NkxiVThkb01XclE0UDlvYlNtc0lCb3NmVHFwUElOdFVLa01KckNhT01DemNDMDNjeGM?oc=5",
-      "published": "2026-12-18T16:54:16+00:00"
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+      "published": "2026-12-18T20:30:00+00:00"
+    },
+    {
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "blurb": "You might find the language learning experience in Duolingo has changed with more AI features and required games. Some long-time users are unhappy with the new direction.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "published": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "blurb": "You will see different views on how fast AI should advance. Investors are betting on huge profits while safety groups push for slower, more careful development.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-18T20:48:26+00:00"
     }
   ]
 }
