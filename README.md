@@ -4,7 +4,7 @@ A home screen widget that shows the day's AI news and what each story means for 
 
 ## How it works
 
-1. **Update news** (`.github/workflows/news.yml`) runs about 6am, noon and 6pm Eastern.
+1. **Update news** (`.github/workflows/news.yml`) runs every 2 hours (at :17).
    It pulls AI stories from a few news feeds, ranks them by how much they touch everyday
    life, and has a small Gemma 4 model (run through Ollama on the GitHub runner) write a
    plain "what this means for you" line for each one. The result goes into `data/news.json`.

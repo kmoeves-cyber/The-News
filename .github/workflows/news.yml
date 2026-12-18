@@ -2,8 +2,9 @@ name: Update news
 
 on:
   schedule:
-    # About 6:17am, 12:17pm and 6:17pm Eastern (GitHub can run these a little late)
-    - cron: "17 11,17,23 * * *"
+    # Every 2 hours at :17 (1:17, 3:17, 5:17... Eastern). GitHub sometimes starts these
+    # hours late, so running often keeps the news fresh anyway. Public repo = free minutes.
+    - cron: "17 0,2,4,6,8,10,12,14,16,18,20,22 * * *"
   workflow_dispatch:
     inputs:
       model:
@@ -28,7 +29,7 @@ jobs:
       GEMMA_MODEL: ${{ inputs.model || 'gemma4:e4b-it-qat' }}
       OLLAMA_MODELS: /home/runner/.ollama/models
       # Same minute and hours as the cron line above; tells the widget when the next batch is due
-      NEWS_SCHEDULE_UTC: "17 11,17,23"
+      NEWS_SCHEDULE_UTC: "17 0,2,4,6,8,10,12,14,16,18,20,22"
     steps:
       - uses: actions/checkout@v4
 
