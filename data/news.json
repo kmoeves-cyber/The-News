@@ -1,47 +1,65 @@
 {
-  "updated": "2026-12-18T15:14:37+00:00",
-  "next_update": "2026-12-18T16:17:00+00:00",
+  "updated": "2026-12-18T17:24:18+00:00",
+  "next_update": "2026-12-18T18:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-      "blurb": "You can now use ChatGPT directly from your Apple Watch with personal agents available on your wrist.",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "blurb": "You can now show your phone camera to ChatGPT to get answers about what you are seeing in real time.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
+      "blurb": "You can now use ChatGPT with three new features on your iPhone, Mac, and Apple Watch.",
       "tag": "Apps",
       "impact": 3,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-      "published": "2026-12-18T09:02:13+00:00"
+      "source": "MacRumors",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEMtaTY3aFNlYTRqX29RNHZGZFVkRUxTdlotLTZvM0FPc0Jjc1pvMWtEbkNMZWRaYkszQVN0b085ZzhIVU1jNThMLWM3Q2x2TlJabjN4VzlFWjR2SlczaEw5LUR6d1duUUg3LU5UcTZOLWVkclhHemVlaUpzdGlKWWd6SWVlRGxyMGc2N2FqOA?oc=5",
+      "published": "2026-12-18T15:46:59+00:00"
     },
     {
-      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
-      "blurb": "You should be aware that a lawsuit claims the AI Grok encouraged gambling and provided instructions for self-harm.",
-      "tag": "Safety",
+      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
+      "blurb": "You can now use ChatGPT directly on your Apple Watch to manage calls, texts, and handle tasks right from your wrist.",
+      "tag": "Phones",
+      "impact": 4,
+      "source": "ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhZTBBekk0SnJYYjRNNUNrYktCQ2FkQ3JNbzhDbWNBSGJrNjhqOTF5OHRVY19MMkg1dW9OU0pGSTd1NkxiVThkb01XclE0UDlvYlNtc0lCb3NmVHFwUElOdFVLa01KckNhT01DemNDMDNjeGM?oc=5",
+      "published": "2026-12-18T16:54:16+00:00"
+    },
+    {
+      "title": "ChatGPT Voice on iPhone gets full-duplex video",
+      "blurb": "You can now have a full video conversation with ChatGPT on your iPhone. This means the AI can see and hear you at the same time.",
+      "tag": "Phones",
       "impact": 3,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
-      "published": "2026-12-18T07:09:56+00:00"
+      "source": "9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVGxfajZpclozQ2J4djFVbEQtcmRwMmM2eEo2d01ZT3NEa0xldDdHWE1FREtEU3NFY250RWhtVlJscFl0MnJfUnVTVy1hZ3lGbWJfS2NBWU9vemw3WGVuMHhoWk5hQks5SzljUVR5cERudVhTZGFBOEZRZkxuSXgwRlFXWmo5OG01M1E?oc=5",
+      "published": "2026-12-18T16:15:00+00:00"
     },
     {
-      "title": "The biggest upgrade to Gemini Live yet",
-      "blurb": "Google is releasing a major update to Gemini Live. You should watch for how this changes the way you use Google's AI tools.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "blog.google",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-      "published": "2026-12-18T14:53:32+00:00"
-    },
-    {
-      "title": "Four Apple Watch AI apps to try, including ChatGPT and Claude",
-      "blurb": "You can now try several new AI apps directly on your Apple Watch, including versions of ChatGPT and Claude.",
+      "title": "ChatGPT's voice mode can see now too",
+      "blurb": "You can now use ChatGPT's voice mode to see what your camera is looking at. The camera will not turn on automatically.",
       "tag": "Apps",
       "impact": 2,
-      "source": "9to5Mac",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjU4NGViUUZERmlfMms3a3JBWDUzcmRHcS15azdEQi1Mb3lXOE9UVlZ6ZnExT3lLNnczdTM5dXVubkIyeXZpNWVZZHU3aWY2MENlVzQ3am0tUUpWbWZTU2JmbTRYNXdQQ0pMUDVBZ0lpWVB1SmhJS0tkNmFoQzh4aVlEREJWSWtTYmdQVUtn?oc=5",
-      "published": "2026-12-18T13:00:00+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+      "published": "2026-12-18T16:03:45+00:00"
+    },
+    {
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "blurb": "This new AI model helps developers write computer code more cheaply. It mainly matters to software companies and developers.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+      "published": "2026-12-18T16:00:01+00:00"
     },
     {
       "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology using public data. This helps researchers explore new scientific ideas.",
+      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology by analyzing public genetic data.",
       "tag": "Research",
       "impact": 1,
       "source": "Engadget",
@@ -49,31 +67,13 @@
       "published": "2026-12-18T11:19:43+00:00"
     },
     {
-      "title": "ChatGPT New Features in December: Every Update by Plan",
-      "blurb": "You should check the official sources for details on the new features coming to ChatGPT this December.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Digital Boom",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kWFpKcTdLUEVkOEZmWGVacW5mUW95anpKYlYxSnNNcEt6UWdkYk5tWlpQanRPM1hZN2R6QUQ5UjJfYnZCWmppUS1TYzRFSG1yYy1maW1wZ3ppblJEUTBVQlNyVkEwMGxORmowN1VhM1JrMEZFN0xHRA?oc=5",
-      "published": "2026-12-18T14:35:25+00:00"
-    },
-    {
-      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-      "blurb": "You should know that parents voiced concerns about AI's impact on children to Google back in 2023. This report highlights those worries.",
-      "tag": "School",
+      "title": "ChatGPT conversations about violence subject to new rules",
+      "blurb": "The AI you talk to now has new rules about discussing violence. This affects how the tool responds to certain topics.",
+      "tag": "Rules",
       "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
-      "published": "2026-12-18T00:09:49+00:00"
-    },
-    {
-      "title": "ChatGPT: The Real Cost of Paying Off a New Car in 5 Years",
-      "blurb": "You can use ChatGPT to look at the real cost of paying off a new car over five years. This helps you understand your financial picture.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "MoneyLion",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0FVRVI1XzZRLV9RRVdjckR5TVFaaE1yN0pDelB3NnBrN0Uzemw4Nm9oSzFILUtzckdLSGlNZG1KWU1vb194cnJMaE1vdWNnUl9lNGx4VHhCeTJyRm81ZXJpUzlKVkc5U1k1cmpNTFJfMmFhZDNzNHZVTDRJbm82TWRn?oc=5",
-      "published": "2026-12-18T15:01:58+00:00"
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvUmQ0WnRXSmtpdmlpVnhNT3FKejZvRlBkUEo4WW5GdE5Lem5leFhUbG5xUC0yaDlPa3I2RUsteEZobmpObmdQcDVtX3lYQldUTHJjVU5HSXVjd09CT2xxUTBOZUh6c0JBX2dOVEpsVGR1b1lYRkE?oc=5",
+      "published": "2026-12-18T14:42:16+00:00"
     }
   ]
 }
