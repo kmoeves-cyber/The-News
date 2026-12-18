@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T04:29:48+00:00",
-  "next_update": "2026-12-18T11:17:00+00:00",
+  "updated": "2026-12-18T04:46:48+00:00",
+  "next_update": "2026-12-18T06:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
       "title": "Google’s $1B Kids Payout: Gemini Was On by Default",
-      "blurb": "Google is allowing schools to use its search engine even if they ban AI tools. This changes how schools can use Google's technology.",
+      "blurb": "Google is changing its rules for schools regarding AI tools. You can now use its search engine even if your school bans other AI.",
       "tag": "School",
       "impact": 3,
       "source": "shattered.io",
@@ -14,7 +14,7 @@
     },
     {
       "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "blurb": "You can now choose a version of Google Search for your school that doesn't force AI summaries onto your work. This changes how AI features are used in educational tools.",
+      "blurb": "You can now choose a version of Google Search for your school that doesn't force AI summaries on you. This changes how educational tools work.",
       "tag": "School",
       "impact": 3,
       "source": "The Verge",
@@ -32,7 +32,7 @@
     },
     {
       "title": "You can use Claude to dictate text in other apps and websites now",
-      "blurb": "You can now use Claude to speak text directly into other apps on your computer instead of copying and pasting.",
+      "blurb": "You can now use Claude to speak text directly into other apps and websites on your computer. This lets you dictate without copying and pasting.",
       "tag": "Apps",
       "impact": 3,
       "source": "The Verge",
@@ -40,17 +40,8 @@
       "published": "2026-12-17T18:12:25+00:00"
     },
     {
-      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-      "blurb": "You should know that parents expressed concerns about AI's effect on children to Google back in 2023. This report highlights those worries.",
-      "tag": "School",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
-      "published": "2026-12-18T00:09:49+00:00"
-    },
-    {
       "title": "ChatGPT debuts official Apple Watch app for Dot users",
-      "blurb": "You can now use ChatGPT directly on your Apple Watch if you use Dot. Check the app store for the new functionality.",
+      "blurb": "You can now use ChatGPT directly from your Apple Watch if you have a Dot account. This adds a new way to access the AI on your wrist.",
       "tag": "Apps",
       "impact": 2,
       "source": "Ticker News",
@@ -59,7 +50,7 @@
     },
     {
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "blurb": "You can now use this AI tool to build and submit apps directly to the Apple and Google stores for your phone.",
+      "blurb": "You can now use this AI tool to build and submit apps directly to the Apple and Google app stores.",
       "tag": "Apps",
       "impact": 2,
       "source": "TechCrunch",
@@ -74,6 +65,15 @@
       "source": "Engadget",
       "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
       "published": "2026-12-17T13:15:00+00:00"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "blurb": "You could see higher electricity bills in your area as utilities build new power plants to support big AI projects.",
+      "tag": "Home",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published": "2026-12-18T02:01:55+00:00"
     }
   ]
 }
