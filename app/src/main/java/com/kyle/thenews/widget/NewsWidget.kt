@@ -1,8 +1,6 @@
 package com.kyle.thenews.widget
 
 import android.content.Context
-import android.content.Intent
-import android.net.Uri
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
@@ -14,6 +12,7 @@ import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
 import androidx.glance.Image
 import androidx.glance.ImageProvider
+import androidx.glance.LocalContext
 import androidx.glance.action.ActionParameters
 import androidx.glance.action.actionStartActivity
 import androidx.glance.action.clickable
@@ -52,9 +51,12 @@ import com.kyle.thenews.MainActivity
 import com.kyle.thenews.NewsFeed
 import com.kyle.thenews.NewsItem
 import com.kyle.thenews.NewsStore
+import com.kyle.thenews.OpenStoryActivity
 import com.kyle.thenews.Palette
 import com.kyle.thenews.R
 import com.kyle.thenews.RefreshWorker
+import com.kyle.thenews.StoryState
+import com.kyle.thenews.nextBatchLabel
 import com.kyle.thenews.timeAgo
 
 class NewsWidget : GlanceAppWidget() {
@@ -64,10 +66,18 @@ class NewsWidget : GlanceAppWidget() {
             // Reading these makes the widget redraw whenever redrawAll() bumps them
             val version = currentState(VERSION) ?: 0L
             val refreshing = currentState(REFRESHING) ?: false
+            val feed = NewsStore.feed(context)
             WidgetBody(
-                feed = NewsStore.feed(context),
+                feed = feed,
                 error = NewsStore.error(context),
+                status = when {
+                    refreshing -> "SYNCING…"
+                    else -> nextBatchLabel(context, feed)
+                        ?: feed?.updatedMillis?.let { "LIVE FEED · " + timeAgo(it).uppercase() }
+                        ?: "LIVE FEED"
+                },
                 refreshing = refreshing,
+                stories = StoryState.snapshot(context),
                 version = version,
             )
         }
@@ -99,12 +109,15 @@ private val TEXT_FAINT = neon(Palette.TEXT_FAINT)
 private val CYAN = neon(Palette.CYAN)
 private val VIOLET = neon(Palette.VIOLET)
 private val METER_OFF = neon(Palette.METER_OFF)
+private val SPACE = neon(Palette.SPACE)
 
 @Composable
 private fun WidgetBody(
     feed: NewsFeed?,
     error: String?,
+    status: String,
     refreshing: Boolean,
+    stories: StoryState.Snapshot,
     @Suppress("UNUSED_PARAMETER") version: Long,
 ) {
     Column(
@@ -115,7 +128,7 @@ private fun WidgetBody(
             .background(ImageProvider(R.drawable.widget_bg))
             .padding(horizontal = 14.dp, vertical = 12.dp)
     ) {
-        Header(feed, refreshing)
+        Header(status, refreshing)
         Spacer(GlanceModifier.height(8.dp))
         // Glowing divider
         Box(
@@ -126,8 +139,8 @@ private fun WidgetBody(
         ) {}
         Spacer(GlanceModifier.height(10.dp))
 
-        val stories = feed?.items.orEmpty()
-        if (stories.isEmpty()) {
+        val items = feed?.items.orEmpty()
+        if (items.isEmpty()) {
             Text(
                 text = (error ?: if (feed == null) "Connecting to the news feed…"
                 else "No stories yet. The first batch lands after the next update."),
@@ -135,8 +148,8 @@ private fun WidgetBody(
             )
         } else {
             LazyColumn(modifier = GlanceModifier.fillMaxSize()) {
-                items(stories, itemId = { it.url.hashCode().toLong() + it.title.hashCode() }) { item ->
-                    StoryCard(item)
+                items(items, itemId = { it.url.hashCode().toLong() + it.title.hashCode() }) { item ->
+                    StoryCard(item, isNew = stories.isNew(item))
                 }
             }
         }
@@ -144,7 +157,7 @@ private fun WidgetBody(
 }
 
 @Composable
-private fun Header(feed: NewsFeed?, refreshing: Boolean) {
+private fun Header(status: String, refreshing: Boolean) {
     Row(
         modifier = GlanceModifier.fillMaxWidth(),
         verticalAlignment = Alignment.CenterVertically,
@@ -174,13 +187,8 @@ private fun Header(feed: NewsFeed?, refreshing: Boolean) {
                     modifier = GlanceModifier.size(10.dp),
                 )
                 Spacer(GlanceModifier.width(6.dp))
-                val updated = feed?.updatedMillis?.let { timeAgo(it) }.orEmpty().uppercase()
                 Text(
-                    text = when {
-                        refreshing -> "SYNCING…"
-                        updated.isNotEmpty() -> "LIVE FEED · $updated"
-                        else -> "LIVE FEED"
-                    },
+                    text = status,
                     style = TextStyle(
                         color = if (refreshing) CYAN else TEXT_FAINT,
                         fontSize = 10.sp,
@@ -208,10 +216,12 @@ private fun Header(feed: NewsFeed?, refreshing: Boolean) {
 }
 
 @Composable
-private fun StoryCard(item: NewsItem) {
+private fun StoryCard(item: NewsItem, isNew: Boolean) {
+    val context = LocalContext.current
     val accent = neon(Palette.forTag(item.tag))
     val open = if (item.url.isNotEmpty()) {
-        GlanceModifier.clickable(actionStartActivity(Intent(Intent.ACTION_VIEW, Uri.parse(item.url))))
+        // Goes through OpenStoryActivity so the NEW badge clears once you've read it
+        GlanceModifier.clickable(actionStartActivity(OpenStoryActivity.intentFor(context, item)))
     } else {
         GlanceModifier
     }
@@ -240,6 +250,10 @@ private fun StoryCard(item: NewsItem) {
                     modifier = GlanceModifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
+                    if (isNew) {
+                        NewBadge()
+                        Spacer(GlanceModifier.width(6.dp))
+                    }
                     Text(
                         text = listOf(item.tag, item.source)
                             .filter { it.isNotEmpty() }
@@ -272,6 +286,28 @@ private fun StoryCard(item: NewsItem) {
                 }
             }
         }
+    }
+}
+
+/** Magenta pill shown for a story's first hour on your phone, until you open it. */
+@Composable
+private fun NewBadge() {
+    Box(
+        modifier = GlanceModifier
+            .background(ImageProvider(R.drawable.badge_new))
+            .padding(horizontal = 5.dp, vertical = 1.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            text = "NEW",
+            style = TextStyle(
+                color = SPACE,
+                fontSize = 9.sp,
+                fontWeight = FontWeight.Bold,
+                fontFamily = FontFamily.Monospace,
+            ),
+            maxLines = 1,
+        )
     }
 }
 

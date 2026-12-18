@@ -12,6 +12,8 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -95,6 +97,7 @@ private fun HomeScreen() {
     var error by remember { mutableStateOf(NewsStore.error(context)) }
     var refreshing by remember { mutableStateOf(false) }
     var showSettings by remember { mutableStateOf(false) }
+    var storyState by remember { mutableStateOf(StoryState.snapshot(context)) }
 
     // App updates
     val scope = rememberCoroutineScope()
@@ -148,6 +151,7 @@ private fun HomeScreen() {
         val listener = SharedPreferences.OnSharedPreferenceChangeListener { _, _ ->
             feed = NewsStore.feed(context)
             error = NewsStore.error(context)
+            storyState = StoryState.snapshot(context)
             refreshing = false
             prefs.getString(Updater.KEY_UPDATE_ERROR, null)?.let {
                 updateError = it
@@ -218,9 +222,16 @@ private fun HomeScreen() {
             item {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     val updated = feed?.updatedMillis?.let { timeAgo(it) }.orEmpty()
+                    val next = nextBatchLabel(context, feed)
+                        ?.lowercase()
+                        ?.replaceFirstChar { it.uppercase() }
+                        ?.replace("tmrw", "tomorrow")
+                        ?.replace(" am", " AM")
+                        ?.replace(" pm", " PM")
                     Text(
                         text = when {
                             refreshing -> "Refreshing…"
+                            updated.isNotEmpty() && next != null -> "Updated $updated\n$next"
                             updated.isNotEmpty() -> "Updated $updated"
                             else -> "Not loaded yet"
                         },
@@ -258,7 +269,12 @@ private fun HomeScreen() {
                     )
                 }
             }
-            items(stories, key = { it.url + it.title }) { story -> StoryCard(story) }
+            items(stories, key = { it.url + it.title }) { story ->
+                StoryCard(story, isNew = storyState.isNew(story)) {
+                    OpenStoryActivity.markOpenedAndRedraw(context, StoryState.id(story))
+                    storyState = StoryState.snapshot(context)
+                }
+            }
 
             item {
                 Column {
@@ -285,18 +301,32 @@ private fun HomeScreen() {
 }
 
 @Composable
-private fun StoryCard(story: NewsItem) {
+private fun StoryCard(story: NewsItem, isNew: Boolean, onOpened: () -> Unit) {
     val context = LocalContext.current
     Card(
         modifier = Modifier
             .fillMaxWidth()
             .clickable(enabled = story.url.isNotEmpty()) {
+                onOpened()
                 context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(story.url)))
             },
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
         border = BorderStroke(1.dp, Color(Palette.forTag(story.tag)).copy(alpha = 0.35f)),
     ) {
         Column(modifier = Modifier.padding(14.dp)) {
+            if (isNew) {
+                Text(
+                    "NEW",
+                    style = MaterialTheme.typography.labelSmall,
+                    fontFamily = FontFamily.Monospace,
+                    fontWeight = FontWeight.Bold,
+                    color = Color(Palette.SPACE),
+                    modifier = Modifier
+                        .background(Color(Palette.MAGENTA), RoundedCornerShape(6.dp))
+                        .padding(horizontal = 6.dp, vertical = 1.dp),
+                )
+                Spacer(Modifier.height(6.dp))
+            }
             Text(
                 text = listOf(story.tag, story.source, timeAgo(story.publishedMillis))
                     .filter { it.isNotEmpty() }

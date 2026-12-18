@@ -34,6 +34,8 @@ OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
 MAX_ITEMS = int(os.environ.get("MAX_ITEMS", "8"))
 CANDIDATES = int(os.environ.get("CANDIDATES", "12"))
 MODEL_BUDGET_SECONDS = int(os.environ.get("MODEL_BUDGET_SECONDS", str(25 * 60)))
+# Minute and hours (UTC) of the scheduled runs, same as the cron line in news.yml
+NEWS_SCHEDULE_UTC = os.environ.get("NEWS_SCHEDULE_UTC", "17 11,17,23")
 
 USER_AGENT = "Mozilla/5.0 (compatible; TheNewsWidget/1.0; +https://github.com)"
 
@@ -471,6 +473,20 @@ def fallback_blurb(story: dict) -> dict:
 
 # ---------------------------------------------------------------- main
 
+def next_scheduled_run(now: datetime) -> datetime:
+    """First scheduled start after `now`, from NEWS_SCHEDULE_UTC ("minute hour,hour,...")."""
+    minute_text, hours_text = NEWS_SCHEDULE_UTC.split()
+    minute = int(minute_text)
+    hours = sorted(int(h) for h in hours_text.split(","))
+    for days_ahead in range(2):
+        day = (now + timedelta(days=days_ahead)).replace(second=0, microsecond=0)
+        for hour in hours:
+            slot = day.replace(hour=hour, minute=minute)
+            if slot > now:
+                return slot
+    return now + timedelta(hours=6)  # unreachable with a valid schedule
+
+
 def main() -> int:
     log("Collecting stories")
     stories = collect_stories(max_age_hours=36)
@@ -513,8 +529,11 @@ def main() -> int:
         for s in ranked[:MAX_ITEMS]
     ]
 
+    now = datetime.now(timezone.utc)
     out = {
-        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "updated": now.isoformat(timespec="seconds"),
+        # The next scheduled start. GitHub never runs early but can run late, so the app says "after".
+        "next_update": next_scheduled_run(now).isoformat(timespec="seconds"),
         "model": MODEL if used_model else "none",
         "items": items,
     }

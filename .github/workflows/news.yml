@@ -27,6 +27,8 @@ jobs:
       # get too slow, gemma4:e2b-it-qat is about 4x faster with weaker blurbs.
       GEMMA_MODEL: ${{ inputs.model || 'gemma4:e4b-it-qat' }}
       OLLAMA_MODELS: /home/runner/.ollama/models
+      # Same minute and hours as the cron line above; tells the widget when the next batch is due
+      NEWS_SCHEDULE_UTC: "17 11,17,23"
     steps:
       - uses: actions/checkout@v4
 

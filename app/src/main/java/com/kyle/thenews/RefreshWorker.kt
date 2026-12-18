@@ -24,7 +24,8 @@ class RefreshWorker(context: Context, params: WorkerParameters) : CoroutineWorke
             val json = withContext(Dispatchers.IO) {
                 NewsSource.download(NewsStore.token(context))
             }
-            NewsSource.parse(json) // make sure it's valid before keeping it
+            val feed = NewsSource.parse(json) // make sure it's valid before keeping it
+            StoryState.recordBatch(context, feed.items)
             NewsStore.saveFeed(context, json)
         } catch (e: Exception) {
             NewsStore.saveError(context, e.message ?: "Couldn't reach GitHub")

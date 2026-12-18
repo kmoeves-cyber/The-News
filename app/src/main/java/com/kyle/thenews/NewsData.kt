@@ -2,12 +2,15 @@ package com.kyle.thenews
 
 import android.content.Context
 import android.content.SharedPreferences
+import android.text.format.DateFormat
 import android.text.format.DateUtils
 import org.json.JSONObject
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
 import java.time.Instant
+import java.time.ZoneId
+import java.util.Date
 
 data class NewsItem(
     val title: String,
@@ -22,6 +25,8 @@ data class NewsItem(
 
 data class NewsFeed(
     val updatedMillis: Long,
+    /** When the next GitHub run is scheduled to start (0 if unknown). It can start late, never early. */
+    val nextUpdateMillis: Long,
     val items: List<NewsItem>,
 )
 
@@ -85,7 +90,11 @@ object NewsSource {
                 }
             }
         }
-        return NewsFeed(parseTime(root.optString("updated")), items)
+        return NewsFeed(
+            updatedMillis = parseTime(root.optString("updated")),
+            nextUpdateMillis = parseTime(root.optString("next_update")),
+            items = items,
+        )
     }
 
     private fun parseTime(iso: String): Long =
@@ -147,3 +156,23 @@ fun timeAgo(millis: Long): String =
         DateUtils.MINUTE_IN_MILLIS,
         DateUtils.FORMAT_ABBREV_RELATIVE,
     ).toString()
+
+/**
+ * The header line about the next batch, e.g. "NEXT BATCH AFTER 6:17 PM".
+ * GitHub can start scheduled runs hours late, so it says "after", and admits it when overdue.
+ */
+fun nextBatchLabel(context: Context, feed: NewsFeed?, now: Long = System.currentTimeMillis()): String? {
+    val next = feed?.nextUpdateMillis ?: 0L
+    if (next <= 0L) return null
+    if (next <= now) return "NEXT BATCH RUNNING LATE"
+    val zone = ZoneId.systemDefault()
+    val nextDay = Instant.ofEpochMilli(next).atZone(zone).toLocalDate()
+    val today = Instant.ofEpochMilli(now).atZone(zone).toLocalDate()
+    val time = DateFormat.getTimeFormat(context).format(Date(next)).uppercase()
+    val day = when (nextDay) {
+        today -> ""
+        today.plusDays(1) -> "TMRW "
+        else -> ""
+    }
+    return "NEXT BATCH AFTER $day$time"
+}

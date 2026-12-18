@@ -21,6 +21,15 @@
             </intent-filter>
         </activity>
 
+        <!-- Invisible: records that a story was opened, then hands off to the browser -->
+        <activity
+            android:name=".OpenStoryActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
         <receiver
             android:name=".InstallResultReceiver"
             android:exported="false" />
