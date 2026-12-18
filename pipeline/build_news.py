@@ -244,6 +244,49 @@ def everyday_score(story: dict) -> float:
     return score
 
 
+GROUP_WINDOW = 22  # how many top headlines Gemma sees at once when grouping repeats
+
+
+def group_same_news(clusters: list[dict], use_model: bool) -> list[dict] | None:
+    """Merges stories Gemma says are the same news. None if the model isn't available or fails."""
+    if not use_model:
+        return None
+    top, rest = clusters[:GROUP_WINDOW], clusters[GROUP_WINDOW:]
+    groups = ask_groups(top)
+    if groups is None:
+        return None
+
+    absorbed: set[int] = set()
+    for group in groups:
+        idx = sorted({i - 1 for i in group if isinstance(i, int) and 1 <= i <= len(top)})
+        if len(idx) < 2 or len(idx) > 6:  # a giant group means the model lumped topics together
+            continue
+        keep = next((i for i in idx if i not in absorbed), None)
+        if keep is None:
+            continue
+        for j in idx:
+            if j == keep or j in absorbed:
+                continue
+            # Safety net: the headlines must share at least one meaningful word
+            if not any(a & b for a in top[keep]["_members"] for b in top[j]["_members"]):
+                continue
+            merge_into(top[keep], top[j])
+            top[keep]["score"] += 1.5  # several outlets covering it = probably a big deal
+            absorbed.add(j)
+            log(f"  same news: {top[keep]['title'][:45]} | {top[j]['title'][:45]}")
+
+    unique = [c for i, c in enumerate(top) if i not in absorbed]
+    unique.sort(key=lambda s: s["score"], reverse=True)
+    # Anything further down only joins if it isn't an obvious repeat
+    for story in rest:
+        twin = next((k for k in unique if similarity(story, k) >= 0.6), None)
+        if twin:
+            merge_into(twin, story)
+        else:
+            unique.append(story)
+    return unique[:CANDIDATES]
+
+
 def merge_into(kept: dict, other: dict) -> None:
     kept["also_covered"] += 1 + other["also_covered"]
     if not kept["summary"] and other["summary"]:
@@ -276,7 +319,14 @@ def dedupe_and_rank(stories: list[dict], use_model: bool) -> list[dict]:
         c["score"] += min(c["also_covered"], 4) * 1.5
     clusters.sort(key=lambda s: s["score"], reverse=True)
 
-    # Pass 2: catch the same event told with different words. Gemma settles the close calls.
+    # Pass 2: outlets word the same news very differently ("OpenAI adds live video chat" vs
+    # "ChatGPT's voice mode can see now too"), so Gemma looks at the top headlines together
+    # and groups the ones that report the same thing.
+    grouped = group_same_news(clusters, use_model)
+    if grouped is not None:
+        return grouped
+
+    # Fallback if that call fails: compare close pairs one at a time
     unique: list[dict] = []
     for story in clusters:
         if len(unique) >= CANDIDATES:
@@ -422,6 +472,38 @@ def ask_same_event(title_a: str, title_b: str) -> bool | None:
     return data["same"]
 
 
+GROUPS_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "groups": {"type": "array", "items": {"type": "array", "items": {"type": "integer"}}},
+    },
+    "required": ["groups"],
+}
+
+
+def ask_groups(stories: list[dict]) -> list[list[int]] | None:
+    """One call: which of these numbered headlines report the same news?"""
+    lines = []
+    for n, story in enumerate(stories, 1):
+        hint = f" ({story['summary'][:110]})" if story["summary"] else ""
+        lines.append(f"{n}. {story['title']}{hint}")
+    data = chat_json(
+        "You group news headlines from different outlets.",
+        "These headlines come from different news sites, so several may be reporting the same news "
+        "in different words: the same product launch or new feature, deal, lawsuit, study or report.\n\n"
+        + "\n".join(lines)
+        + "\n\nGroup the numbers of headlines that report the same news. Only group them when it is "
+        "really the same announcement or event, not just the same company or topic. Leave out "
+        'headlines that are not repeated. Reply in JSON like {"groups": [[1, 4], [2, 7, 9]]}, '
+        'or {"groups": []} if nothing repeats.',
+        GROUPS_SCHEMA,
+        max_tokens=200,
+    )
+    if not data or not isinstance(data.get("groups"), list):
+        return None
+    return [g for g in data["groups"] if isinstance(g, list)]
+
+
 def ask_gemma(story: dict) -> dict | None:
     user_prompt = (
         f"Headline: {story['title']}\n"
@@ -487,6 +569,51 @@ def fallback_blurb(story: dict) -> dict:
 
 # ---------------------------------------------------------------- main
 
+# Which company a headline is mainly about, so one busy company can't take over the widget.
+# AI product names win over platform names: "Your Apple Watch just got ChatGPT" is OpenAI news.
+COMPANIES = {
+    #             (AI products / the AI company,                 platforms and the rest)
+    "OpenAI": (r"\b(openai|chatgpt|sora|gpt-?\d[\w.]*)\b", None),
+    "Google": (r"\b(gemini|deepmind|gemma|notebooklm)\b", r"\b(google|pixel|android|chrome|youtube)\b"),
+    "Anthropic": (r"\b(anthropic|claude)\b", None),
+    "Meta": (r"\b(meta ai|llama|muse)\b", r"\b(meta|instagram|whatsapp|facebook)\b"),
+    "Apple": (r"\b(siri|apple intelligence)\b", r"\b(apple|iphone|ipad|macos|ios)\b"),
+    "Microsoft": (r"\b(copilot)\b", r"\b(microsoft|windows|bing)\b"),
+    "xAI": (r"\b(xai|grok)\b", None),
+    "Amazon": (r"\b(alexa)\b", r"\b(amazon|aws)\b"),
+}
+
+
+def main_company(title: str) -> str | None:
+    """The company whose AI is named first in the headline; else the first company named."""
+    for tier in (0, 1):
+        best, best_pos = None, len(title) + 1
+        for name, patterns in COMPANIES.items():
+            pattern = patterns[tier]
+            m = re.search(pattern, title, re.I) if pattern else None
+            if m and m.start() < best_pos:
+                best, best_pos = name, m.start()
+        if best:
+            return best
+    return None
+
+
+MAX_PER_COMPANY = 2
+
+
+def with_variety(ranked: list[dict], count: int) -> list[dict]:
+    """Best stories first, but no more than MAX_PER_COMPANY about any one company (unless short)."""
+    picked, overflow, per_company = [], [], {}
+    for story in ranked:
+        company = main_company(story["title"])
+        if company and per_company.get(company, 0) >= MAX_PER_COMPANY:
+            overflow.append(story)
+            continue
+        per_company[company] = per_company.get(company, 0) + 1
+        picked.append(story)
+    return (picked + overflow)[:count]
+
+
 def next_scheduled_run(now: datetime) -> datetime:
     """First scheduled start after `now`, from NEWS_SCHEDULE_UTC ("minute hour,hour,...")."""
     minute_text, hours_text = NEWS_SCHEDULE_UTC.split()
@@ -530,6 +657,7 @@ def main() -> int:
 
     # Impact from the model counts most, then the everyday score.
     ranked.sort(key=lambda s: (s["impact"] * 3 + s["score"]), reverse=True)
+    ranked = with_variety(ranked, MAX_ITEMS)
     items = [
         {
             "title": s["title"],
