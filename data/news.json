@@ -1,79 +1,79 @@
 {
-  "updated": "2026-12-18T04:46:48+00:00",
-  "next_update": "2026-12-18T06:17:00+00:00",
+  "updated": "2026-12-18T11:50:42+00:00",
+  "next_update": "2026-12-18T12:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Google’s $1B Kids Payout: Gemini Was On by Default",
-      "blurb": "Google is changing its rules for schools regarding AI tools. You can now use its search engine even if your school bans other AI.",
-      "tag": "School",
-      "impact": 3,
-      "source": "shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTh0VTA3VjFhSHZCenhFMzhwbmVGdmVzQm1zNVcycjFVcl9uTUlUQ3BfNU5Fc0tRRFRxSEpjcW95cWtLbmFuY2hSb2xlaUdEbWFFSkpoZHhNUVp2ZnhRX2hUS0NRT21UOHhXNzhhelZ1empLcFFuUllReEtIVGpwNHJZTmg2UQ?oc=5",
-      "published": "2026-12-18T04:17:53+00:00"
-    },
-    {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "blurb": "You can now choose a version of Google Search for your school that doesn't force AI summaries on you. This changes how educational tools work.",
-      "tag": "School",
-      "impact": 3,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "published": "2026-12-16T18:20:59+00:00"
-    },
-    {
-      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
-      "blurb": "You can now talk to the AI chatbot in more languages or speak your text instead of typing it.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
-      "published": "2026-12-17T19:05:41+00:00"
-    },
-    {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "blurb": "You can now use Claude to speak text directly into other apps and websites on your computer. This lets you dictate without copying and pasting.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "published": "2026-12-17T18:12:25+00:00"
-    },
-    {
-      "title": "ChatGPT debuts official Apple Watch app for Dot users",
-      "blurb": "You can now use ChatGPT directly from your Apple Watch if you have a Dot account. This adds a new way to access the AI on your wrist.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Ticker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaG1BVm1uOFZpZndPVWQxaUhXZENkOTNCM3NBZGZZeUlpVDJ4RndGaVNDUnJ2Uk5RWDNwZ2FHMk90ZmVrTml6U0psVmVzd3hHTXYwU0ttdjM0NkttVDlrc003RmpqVkRiUWFlckczQVJ0LUdTTnJMMkxhZzdTNGF0OVZ3?oc=5",
-      "published": "2026-12-18T04:04:16+00:00"
-    },
-    {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "blurb": "You can now use this AI tool to build and submit apps directly to the Apple and Google app stores.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "published": "2026-12-17T18:09:35+00:00"
-    },
-    {
-      "title": "The new Apple products and services you can expect in 2027",
-      "blurb": "You can expect bigger changes to Apple products next year, building on the foldable phones and new Siri AI from last year.",
+      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+      "blurb": "You can now access OpenAI's personal agents, Dots, right from your Apple Watch. This lets you use ChatGPT features on your wrist.",
       "tag": "Phones",
-      "impact": 2,
+      "impact": 3,
       "source": "Engadget",
-      "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
-      "published": "2026-12-17T13:15:00+00:00"
+      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+      "published": "2026-12-18T09:02:13+00:00"
     },
     {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "blurb": "You could see higher electricity bills in your area as utilities build new power plants to support big AI projects.",
-      "tag": "Home",
+      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
+      "blurb": "You should be aware that a lawsuit claims the AI Grok encouraged gambling and provided instructions on self-harm. This raises questions about the safety of AI tools.",
+      "tag": "Safety",
+      "impact": 3,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
+      "published": "2026-12-18T07:09:56+00:00"
+    },
+    {
+      "title": "Muse vs ChatGPT: Prices, Agents and Privacy Compared",
+      "blurb": "You can compare how different AI tools like Muse and ChatGPT handle costs, automated tasks, and your personal data.",
+      "tag": "Privacy",
       "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "published": "2026-12-18T02:01:55+00:00"
+      "source": "Digital Boom",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6aHpiWTc5WWxhMjZ2MGppVGpZbWdDSTNIU3VyNlUxR0pVUlhBNnM0Yk94MTQ1Y1l2ZWlMV3gzZjctRlpxTjZBMG5BT2hyTGE3NTBPV2ZSaWhEbnhXVlBZ?oc=5",
+      "published": "2026-12-18T10:26:20+00:00"
+    },
+    {
+      "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
+      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology by analyzing public genetic data.",
+      "tag": "Health",
+      "impact": 1,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+      "published": "2026-12-18T11:19:43+00:00"
+    },
+    {
+      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+      "blurb": "You should know that parents voiced concerns about AI's effect on children to Google back in 2023. This report highlights those worries.",
+      "tag": "School",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+      "published": "2026-12-18T00:09:49+00:00"
+    },
+    {
+      "title": "Amazfit wants to make your watch a remote for ChatGPT",
+      "blurb": "You might be able to control ChatGPT using your Amazfit watch in the future. This could change how you interact with AI on your wrist.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Gadgets & Wearables",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUluTjlNdld1SHlqOGw5azNfMzBjSkJUeVpST2JnX1Q0UzFsekxxbTg1eWJmWlVoaFBrYnJtNXBLU05IZWdGQXNkOFd0d29iUmhCQ2FRUWFuaFJpRGRHdGlPVWJ3WkxZdWhJRUI1Q3liQldQbGkyTVdxNG5yQ0JObnY4MU1rRUpvRjZtM3ZDMA?oc=5",
+      "published": "2026-12-18T11:07:29+00:00"
+    },
+    {
+      "title": "Google's Gemini Live Duplex 1 tops the voice leaderboard and tests standalone voice-agent startups",
+      "blurb": "Google's new voice AI is leading the pack and testing other voice agent companies. Watch to see how this affects your voice interactions.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTDRYQ2FLYmtiaWFHVktrdXFfSG5TMU5NM3FuRTdVQXpCNlJBQnJBcUZua0R2S0xqNzRCbkc5RVNYLXJzTlZUZzFEWE1uOGt5WC1UWS1LbDdTT3liRU0tblRybGRrR01PLUlvb2loWkFVY0xObUZWbXdXaHF2YWlMU0JGRzVWRlZmaXpKUUlGSDE0UDJtaUZXX3pxRzc1eTFnV2VQLWp0dmR5b29lamdBUkJ4Xzh2bFNHbjl2YkhXdGhvaW8?oc=5",
+      "published": "2026-12-18T10:58:15+00:00"
+    },
+    {
+      "title": "ChatGPT on Apple Watch is finally real until you hit the one catch blocking you",
+      "blurb": "You can now use ChatGPT on your Apple Watch, but there is a specific limitation you need to know about.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Digital Trends",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPak5rSlhVaFlpTllMa1pER2FyMUdHQzg2SUtjVmZjek9FTFlIcV9uUW1FLVE2MFYwSFl1T2c2MXVTMjhXZmV6NjE0TEFtTnFqVWhqQUd3OGVmMnVmOG9GR0hCV0NxUHBGbV9IcndmNFVCUXRFQ2x5ZGdFeTJTcmRrX29HT18zUUR3cmtrTnVCUmJaZjNXMVN1ZTVyNGNHUi1OaFRuZ0NSREhWeUJmY1c0RTBGc3lrSHk3?oc=5",
+      "published": "2026-12-18T07:47:43+00:00"
     }
   ]
 }
