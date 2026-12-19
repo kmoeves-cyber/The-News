@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-19T21:06:58+00:00",
-  "next_update": "2026-12-19T22:17:00+00:00",
+  "updated": "2026-12-19T23:13:56+00:00",
+  "next_update": "2026-12-20T00:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "blurb": "You can now use voice commands through the ChatGPT app to control your computer. This feature is rolling out to more affordable plans for a limited time.",
+      "title": "Google just gave the Gemini app a voice upgrade to make conversations feel more human",
+      "blurb": "You can now have more natural, human-like conversations with the Gemini app. This makes using the app feel more like talking to a person.",
       "tag": "Apps",
       "impact": 3,
-      "source": "The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5",
-      "published": "2026-12-19T14:30:32+00:00"
+      "source": "Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3lIODQySDFJYTduQWFkQkthaHVXMUp2V1g4R1Y2YW91aEpmUEZOWHdhNEFJdHZBQWkySWYyU1NDWUhRNkdoQl9qUVBWUWd3MUNkZVB4SmdCZDVwZFBaQzN5MzJ4ajBERXJfNzlPNW9hd0lIcGh3cjBpZEM4Qks5dTVqMWRoSjNveG9fWQ?oc=5",
+      "published": "2026-12-19T21:52:30+00:00"
     },
     {
       "title": "Gemini read 9 private screens on my phone and exposed 5 pieces of sensitive data",
-      "blurb": "An AI feature read private screens on your phone and exposed sensitive data. You should be cautious about what you allow apps to access.",
+      "blurb": "An AI feature read your private screens and exposed sensitive data. You should be cautious about what you allow apps to access on your phone.",
       "tag": "Privacy",
       "impact": 3,
       "source": "Android Police",
@@ -22,17 +22,17 @@
       "published": "2026-12-19T18:45:10+00:00"
     },
     {
-      "title": "Get a lifetime of ChatGPT, Claude, and Gemini in 1 app for $69.99",
-      "blurb": "You can get access to ChatGPT, Claude, and Gemini in one subscription for a set price. This changes how you use these AI tools.",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "blurb": "You can now use ChatGPT to control your computer screen using live video on Windows. This feature is temporarily available on more affordable plans.",
       "tag": "Apps",
       "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaTY1WXBxel9adWN5ZUVhR3pmQ0drTXd4ZDRPOHRxYWo1S00tWVZqUnRHdUw3ME5lZlI4ZndJWjdvN1JIMmdOQ2syNDVHRlJvem9jNHJMNVFLbXJZOHV4MV9BZllEQzBUeXlyUDdYd0RjXzQwU3dTdHBkMUFZUVBLRkhEVGtWSU9TTkNNdg?oc=5",
-      "published": "2026-12-19T19:00:39+00:00"
+      "source": "The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5",
+      "published": "2026-12-19T14:30:32+00:00"
     },
     {
       "title": "I didn't think Claude could replace Gemini on my phone; these 3 features changed that",
-      "blurb": "You might find that a different AI assistant is now a strong competitor to the one you use on your phone.",
+      "blurb": "You might find that a different AI assistant is now as good as the one you use on your phone.",
       "tag": "Phones",
       "impact": 2,
       "source": "Android Police",
@@ -40,40 +40,40 @@
       "published": "2026-12-19T18:00:10+00:00"
     },
     {
-      "title": "My favorite Android widgets aren't on the Play Store because Gemini made them",
-      "blurb": "Some of your favorite Android widgets are missing from the Play Store because of changes related to Gemini. You should watch for how this affects your phone's functionality.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "MakeUseOf",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1b2JNMlhlc210RURkSTJ4anBDeXNTek44enF3NmxwY1NjUWh6NzUyUmY2dWZ0S2RPN0dkM1NxQlpoNmpLMTdrZGVETGY4ZjdBSERxUlI5Rmk4aTVRZnhPZWJNUlQ?oc=5",
-      "published": "2026-12-19T16:00:15+00:00"
+      "title": "Woman accused in Rihanna home shooting asked ChatGPT about attack",
+      "blurb": "This story involves a legal case and does not indicate any changes to your personal technology or daily life.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "TheGrio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMFZnRHFwaGgzTVFGSHpwSXA4UG1pOXNhZkNsM0FlM0lBck10azFKQU9IdThRWHRXMmk5b2FqdldrdjhRX1dRYjBRV09KckZvNEVGOWJqQzJEUFJSelMzZTl4UUktbnVaZllPTWU5MndiY0RQaEw2YnZ4Ykc1SU54Mg?oc=5",
+      "published": "2026-12-19T18:56:07+00:00"
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "blurb": "You should watch for issues with AI tools being rushed into use in critical jobs like air traffic control.",
-      "tag": "Safety",
+      "blurb": "You should watch for how AI tools are being introduced in critical jobs like air traffic control, as early rollouts are causing confusion for workers.",
+      "tag": "Work",
       "impact": 2,
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "published": "2026-12-19T20:43:28+00:00"
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "blurb": "This story is about how human creativity is still key to big cultural moments like new video games.",
-      "tag": "Creative",
+      "title": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch",
+      "blurb": "Tether, a company involved with digital currency, is launching a new AI grid. This is mainly for the financial and tech industries.",
+      "tag": "Money",
       "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "published": "2026-12-19T14:00:00+00:00"
+      "source": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSEJ0RWRKSWcxcUFTTll4Z2pnajV4UXRJQmo4Y2hrNFVqaTVsWGR6OHlUY09xVDYzTlVoMWViVUMyVUhkMFdiUlItLUJ0cVBVdVlhN0JZNGhMUjNHZEo4TDR3UFAyUGJyZ2ZYWUVlU3Q1ak8zVzFnX0c4bXMyNE9ZODNrQVBtTWF4YVFmQUZVUEtOVUxDd0lCWkY2cXFZUQ?oc=5",
+      "published": "2026-12-19T22:39:53+00:00"
     },
     {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "blurb": "You should watch how Anthropic's new approach to AI research might affect the industry. It is unclear if this is for safety or to slow down rivals.",
-      "tag": "Research",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "blurb": "This story is about a student's death linked to exam pressure, not about a new AI feature for you.",
+      "tag": "School",
       "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "published": "2026-12-19T20:05:57+00:00"
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T23:05:29+00:00"
     }
   ]
 }
