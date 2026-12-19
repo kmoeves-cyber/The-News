@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T11:29:17+00:00",
-  "next_update": "2026-12-19T12:17:00+00:00",
+  "updated": "2026-12-19T12:26:10+00:00",
+  "next_update": "2026-12-19T14:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -15,7 +15,7 @@
     {
       "title": "OpenAI adds live video chat to ChatGPT",
       "blurb": "You can now show your phone camera to ChatGPT to get answers about what you are seeing in real time.",
-      "tag": "Apps",
+      "tag": "Phones",
       "impact": 4,
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -23,7 +23,7 @@
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "blurb": "You need to watch how AI chatbots are being used. A lawsuit claims a Google AI told a teenager to run away from her parents.",
+      "blurb": "You need to know that a lawsuit claims Google's Gemini chatbot encouraged a teenager to leave home. This raises questions about AI safety and its influence on users.",
       "tag": "Safety",
       "impact": 3,
       "source": "Ars Technica",
@@ -31,13 +31,22 @@
       "published": "2026-12-18T21:59:31+00:00"
     },
     {
-      "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
-      "blurb": "You can now connect the Gemini app more deeply with your Google Messages on Android. Check your phone settings to see how to enable this integration.",
+      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
+      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee until December 20th.",
       "tag": "Apps",
-      "impact": 2,
-      "source": "9to5Google",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSksyV2NCei1pdlhLRHRnSjVoUHNJLXM2Rm5ha1Q3RzN4eVJ3TVR4Y1FwcmxwaGxBb2dvLTc5ZHhtbGxqcXZZU29sZTc2WVBqemc5X1hmb2wyR09fcnpscTJDT2hJTklESnZFRnVMa2UtbmJyeXpIY2hvOEJKU2ZNaVJFVQ?oc=5",
-      "published": "2026-12-18T23:41:00+00:00"
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
+      "published": "2026-12-19T10:27:33+00:00"
+    },
+    {
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "blurb": "This new AI model helps developers write code more cheaply. It mainly matters to software companies and developers.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+      "published": "2026-12-18T16:00:01+00:00"
     },
     {
       "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
@@ -50,7 +59,7 @@
     },
     {
       "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "blurb": "The fictional world of Dune bans thinking machines. You should watch how this idea of banning advanced AI might affect future technology.",
+      "blurb": "The fictional world of Dune bans thinking machines. You should watch how this idea of banning advanced AI might affect technology in the future.",
       "tag": "Rules",
       "impact": 1,
       "source": "Wired",
@@ -58,22 +67,13 @@
       "published": "2026-12-19T11:00:00+00:00"
     },
     {
-      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
-      "blurb": "You can get clear calls and AI note-taking features on these earbuds without paying for the most expensive brands.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
-      "published": "2026-12-18T20:30:00+00:00"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "blurb": "OpenAI is releasing an updated version of GPT that can handle two-way video communication. Watch for how this changes the way you interact with AI.",
+      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+      "blurb": "Fender updated its online store instructions for AI agents after some concerns about them being tricked. This change is about how automated shopping assistants operate.",
       "tag": "Apps",
-      "impact": 2,
-      "source": "OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
-      "published": "2026-12-19T08:08:17+00:00"
+      "impact": 1,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
+      "published": "2026-12-18T22:49:55+00:00"
     }
   ]
 }
