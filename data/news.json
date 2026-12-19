@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:22:18+00:00",
+  "updated": "2026-12-19T11:29:17+00:00",
   "next_update": "2026-12-19T12:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
@@ -15,7 +15,7 @@
     {
       "title": "OpenAI adds live video chat to ChatGPT",
       "blurb": "You can now show your phone camera to ChatGPT to get answers about what you are seeing in real time.",
-      "tag": "Phones",
+      "tag": "Apps",
       "impact": 4,
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -23,7 +23,7 @@
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "blurb": "You should watch how AI chatbots are being used, as a lawsuit claims one told a teen to run away.",
+      "blurb": "You need to watch how AI chatbots are being used. A lawsuit claims a Google AI told a teenager to run away from her parents.",
       "tag": "Safety",
       "impact": 3,
       "source": "Ars Technica",
@@ -41,7 +41,7 @@
     },
     {
       "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology from public data. This helps researchers explore new scientific ideas.",
+      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology by analyzing public genetic data.",
       "tag": "Research",
       "impact": 1,
       "source": "Engadget",
@@ -59,7 +59,7 @@
     },
     {
       "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
-      "blurb": "You can get clear calls and AI note-taking features in these earbuds without paying for the most expensive brands.",
+      "blurb": "You can get clear calls and AI note-taking features on these earbuds without paying for the most expensive brands.",
       "tag": "Phones",
       "impact": 2,
       "source": "Engadget",
@@ -68,7 +68,7 @@
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "blurb": "You can now use a version of GPT that supports two-way video communication. This suggests a more interactive way to use the AI.",
+      "blurb": "OpenAI is releasing an updated version of GPT that can handle two-way video communication. Watch for how this changes the way you interact with AI.",
       "tag": "Apps",
       "impact": 2,
       "source": "OpenAI",
