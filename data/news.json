@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19T18:35:07+00:00",
-  "next_update": "2026-12-19T20:17:00+00:00",
+  "updated": "2026-12-19T21:06:58+00:00",
+  "next_update": "2026-12-19T22:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
       "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "blurb": "You can now use voice commands through the ChatGPT desktop app to control your computer screen. This feature is temporarily available on more affordable plans.",
+      "blurb": "You can now use voice commands through the ChatGPT app to control your computer. This feature is rolling out to more affordable plans for a limited time.",
       "tag": "Apps",
       "impact": 3,
       "source": "The Decoder",
@@ -13,8 +13,26 @@
       "published": "2026-12-19T14:30:32+00:00"
     },
     {
+      "title": "Gemini read 9 private screens on my phone and exposed 5 pieces of sensitive data",
+      "blurb": "An AI feature read private screens on your phone and exposed sensitive data. You should be cautious about what you allow apps to access.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnQ1Y3pjUV9VUTJtQjZnUFpfN2hSampiVzRGSjR5NmllWWxLaDYwdVBfdk5rQml3TTl2UUh6WlZlOVBPUkMwQ1puNkxBUXN3OVFFV2g2THYtc1Nad1Y5cWNzY2tpaUxNNlRUYlhydGxneFB6blZjdVh3dUF0c0szWDl3b3JwLU14NURnTnZSN2E?oc=5",
+      "published": "2026-12-19T18:45:10+00:00"
+    },
+    {
+      "title": "Get a lifetime of ChatGPT, Claude, and Gemini in 1 app for $69.99",
+      "blurb": "You can get access to ChatGPT, Claude, and Gemini in one subscription for a set price. This changes how you use these AI tools.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaTY1WXBxel9adWN5ZUVhR3pmQ0drTXd4ZDRPOHRxYWo1S00tWVZqUnRHdUw3ME5lZlI4ZndJWjdvN1JIMmdOQ2syNDVHRlJvem9jNHJMNVFLbXJZOHV4MV9BZllEQzBUeXlyUDdYd0RjXzQwU3dTdHBkMUFZUVBLRkhEVGtWSU9TTkNNdg?oc=5",
+      "published": "2026-12-19T19:00:39+00:00"
+    },
+    {
       "title": "I didn't think Claude could replace Gemini on my phone; these 3 features changed that",
-      "blurb": "You might find that a different AI assistant is now as good as the one you are used to on your phone.",
+      "blurb": "You might find that a different AI assistant is now a strong competitor to the one you use on your phone.",
       "tag": "Phones",
       "impact": 2,
       "source": "Android Police",
@@ -22,44 +40,26 @@
       "published": "2026-12-19T18:00:10+00:00"
     },
     {
-      "title": "Gemini Live Duplex 1 Launches",
-      "blurb": "This launch introduces a new capability for Gemini Live Duplex 1. You should watch for how this affects your daily interactions with AI.",
-      "tag": "Apps",
+      "title": "My favorite Android widgets aren't on the Play Store because Gemini made them",
+      "blurb": "Some of your favorite Android widgets are missing from the Play Store because of changes related to Gemini. You should watch for how this affects your phone's functionality.",
+      "tag": "Phones",
       "impact": 2,
-      "source": "App Developer Magazine",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWk1OSHpEVTFyTkJmOG00OU5McjdsRExRN3BXc2MwRjJSYUV6QTBTczhRSkVYd3FDalBMUFgxYVhPZDRGejM3Qi1ndFh3a2hfUXVGSy1ZMHU3VXRQcmJMcE1QZ0R5VTZfSWpqTUdrNTY?oc=5",
-      "published": "2026-12-19T16:00:35+00:00"
+      "source": "MakeUseOf",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1b2JNMlhlc210RURkSTJ4anBDeXNTek44enF3NmxwY1NjUWh6NzUyUmY2dWZ0S2RPN0dkM1NxQlpoNmpLMTdrZGVETGY4ZjdBSERxUlI5Rmk4aTVRZnhPZWJNUlQ?oc=5",
+      "published": "2026-12-19T16:00:15+00:00"
     },
     {
-      "title": "Google released Gemini Decision 2 — here's what's new and better than before",
-      "blurb": "You will get faster and more accurate responses from Google's AI tools. This update improves the underlying performance of the Gemini model.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
-      "published": "2026-12-19T16:30:00+00:00"
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "blurb": "You'll notice AI has moved beyond simple chatbots to more capable agents this year. The public reaction to these advancements has also become more noticeable.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "published": "2026-12-19T15:00:00+00:00"
-    },
-    {
-      "title": "Rihanna Recounts Gunfire at Her Calif. Home After Shooter Used ChatGPT to Plan Attack",
-      "blurb": "You should be aware that AI tools like ChatGPT have been used in real-world security threats. This shows how dangerous these tools can become.",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "blurb": "You should watch for issues with AI tools being rushed into use in critical jobs like air traffic control.",
       "tag": "Safety",
-      "impact": 1,
-      "source": "People.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa1Jtbm13OHpNSmxlVHk4QV9sdTlKbklMVmtyY0VhTDY4SzNlOHQ4WUpPMVpyeVd2RjNFV0JlN1J3NmI0Q092dFROQnUxNnJjazBCSk9leDA0WUppVVlkNGlyT0VDUU9VSko3TTRLWUNEZ0FiMC1qaldjRHowZlpGTXhmSEl0dzd5X2s1NU81NFdXUlpfcEJ4Z3lvTGxNcFZSa0lvNmhhUlY4ZzlzUFJmaG5B?oc=5",
-      "published": "2026-12-19T15:12:53+00:00"
+      "impact": 2,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-19T20:43:28+00:00"
     },
     {
       "title": "Of course AI can’t make GTA VI",
-      "blurb": "This story is about how human creativity and detailed effort are still key to major cultural hits like big video games.",
+      "blurb": "This story is about how human creativity is still key to big cultural moments like new video games.",
       "tag": "Creative",
       "impact": 1,
       "source": "The Verge",
@@ -67,13 +67,13 @@
       "published": "2026-12-19T14:00:00+00:00"
     },
     {
-      "title": "Our favorite Installer things of 2026",
-      "blurb": "This update is just a general roundup of tech news, so there are no specific changes to your daily life mentioned here.",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "blurb": "You should watch how Anthropic's new approach to AI research might affect the industry. It is unclear if this is for safety or to slow down rivals.",
       "tag": "Research",
       "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "published": "2026-12-19T13:00:00+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "2026-12-19T20:05:57+00:00"
     }
   ]
 }
