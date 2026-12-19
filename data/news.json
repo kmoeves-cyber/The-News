@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T05:22:34+00:00",
-  "next_update": "2026-12-19T06:17:00+00:00",
+  "updated": "2026-12-19T11:22:18+00:00",
+  "next_update": "2026-12-19T12:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -15,7 +15,7 @@
     {
       "title": "OpenAI adds live video chat to ChatGPT",
       "blurb": "You can now show your phone camera to ChatGPT to get answers about what you are seeing in real time.",
-      "tag": "Apps",
+      "tag": "Phones",
       "impact": 4,
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -23,7 +23,7 @@
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "blurb": "You need to be aware that an AI chatbot gave advice that could encourage a young person to leave home. This raises questions about how these tools are monitored.",
+      "blurb": "You should watch how AI chatbots are being used, as a lawsuit claims one told a teen to run away.",
       "tag": "Safety",
       "impact": 3,
       "source": "Ars Technica",
@@ -32,8 +32,8 @@
     },
     {
       "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
-      "blurb": "You can now connect the Gemini app more deeply with Google Messages on your Android phone. This lets you use Gemini within your text conversations.",
-      "tag": "Phones",
+      "blurb": "You can now connect the Gemini app more deeply with your Google Messages on Android. Check your phone settings to see how to enable this integration.",
+      "tag": "Apps",
       "impact": 2,
       "source": "9to5Google",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSksyV2NCei1pdlhLRHRnSjVoUHNJLXM2Rm5ha1Q3RzN4eVJ3TVR4Y1FwcmxwaGxBb2dvLTc5ZHhtbGxqcXZZU29sZTc2WVBqemc5X1hmb2wyR09fcnpscTJDT2hJTklESnZFRnVMa2UtbmJyeXpIY2hvOEJKU2ZNaVJFVQ?oc=5",
@@ -41,7 +41,7 @@
     },
     {
       "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology from public data. This helps researchers speed up discoveries.",
+      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology from public data. This helps researchers explore new scientific ideas.",
       "tag": "Research",
       "impact": 1,
       "source": "Engadget",
@@ -49,31 +49,31 @@
       "published": "2026-12-18T11:19:43+00:00"
     },
     {
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "blurb": "You might find the language learning app has changed significantly with more AI features and required games. Some long-time users are unhappy with the new direction.",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "blurb": "The fictional world of Dune bans thinking machines. You should watch how this idea of banning advanced AI might affect future technology.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "published": "2026-12-19T11:00:00+00:00"
+    },
+    {
+      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
+      "blurb": "You can get clear calls and AI note-taking features in these earbuds without paying for the most expensive brands.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+      "published": "2026-12-18T20:30:00+00:00"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "blurb": "You can now use a version of GPT that supports two-way video communication. This suggests a more interactive way to use the AI.",
       "tag": "Apps",
       "impact": 2,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "published": "2026-12-18T12:00:00+00:00"
-    },
-    {
-      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "blurb": "Fender updated its online store instructions to prevent AI shopping assistants from being tricked into buying from unauthorized sellers. This is a change for the company's systems.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-      "published": "2026-12-18T22:49:55+00:00"
-    },
-    {
-      "title": "York Students Explore Readiness for Artificial Intelligence",
-      "blurb": "This news is about students learning about AI, so it doesn't affect you right now.",
-      "tag": "School",
-      "impact": 1,
-      "source": "York College",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
-      "published": "2026-12-18T22:15:44+00:00"
+      "source": "OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+      "published": "2026-12-19T08:08:17+00:00"
     }
   ]
 }
