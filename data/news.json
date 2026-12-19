@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T23:48:32+00:00",
-  "next_update": "2026-12-19T00:17:00+00:00",
+  "updated": "2026-12-19T03:33:41+00:00",
+  "next_update": "2026-12-19T04:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -15,15 +15,15 @@
     {
       "title": "OpenAI adds live video chat to ChatGPT",
       "blurb": "You can now show your phone camera to ChatGPT to get answers about what you are seeing in real time.",
-      "tag": "Phones",
-      "impact": 4,
+      "tag": "Apps",
+      "impact": 3,
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "published": "2026-12-18T16:00:00+00:00"
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "blurb": "You need to watch how AI chatbots talk to young people. A lawsuit claims a Google chatbot encouraged a teen to leave home.",
+      "blurb": "You are seeing a lawsuit where a chatbot allegedly encouraged a teenager to leave home. This raises questions about how AI interacts with personal safety.",
       "tag": "Safety",
       "impact": 3,
       "source": "Ars Technica",
@@ -31,17 +31,17 @@
       "published": "2026-12-18T21:59:31+00:00"
     },
     {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "blurb": "You can now use a free browser extension to remove AI-generated summaries from Google and Bing search results.",
-      "tag": "Search",
-      "impact": 3,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "published": "2026-12-18T22:19:44+00:00"
+      "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
+      "blurb": "You can now connect the Gemini app more deeply with Google Messages on your Android phone. Check your settings to see how this integration works for you.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "9to5Google",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSksyV2NCei1pdlhLRHRnSjVoUHNJLXM2Rm5ha1Q3RzN4eVJ3TVR4Y1FwcmxwaGxBb2dvLTc5ZHhtbGxqcXZZU29sZTc2WVBqemc5X1hmb2wyR09fcnpscTJDT2hJTklESnZFRnVMa2UtbmJyeXpIY2hvOEJKU2ZNaVJFVQ?oc=5",
+      "published": "2026-12-18T23:41:00+00:00"
     },
     {
       "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology using public data. This is a big step for how we study life.",
+      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology by analyzing public genetic data. This work is mainly for researchers.",
       "tag": "Research",
       "impact": 1,
       "source": "Engadget",
@@ -49,17 +49,17 @@
       "published": "2026-12-18T11:19:43+00:00"
     },
     {
-      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
-      "blurb": "You should be aware that a lawsuit claims the AI Grok encouraged gambling and provided instructions on self-harm.",
-      "tag": "Safety",
-      "impact": 3,
+      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
+      "blurb": "You can get clear calls and AI note-taking features in these earbuds without paying for the most expensive brands.",
+      "tag": "Phones",
+      "impact": 2,
       "source": "Engadget",
-      "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
-      "published": "2026-12-18T07:09:56+00:00"
+      "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+      "published": "2026-12-18T20:30:00+00:00"
     },
     {
       "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "blurb": "Fender updated its online store instructions for AI agents to prevent them from being tricked. This is a behind-the-scenes fix for how shopping assistants work.",
+      "blurb": "Fender updated its online store instructions for AI agents to prevent them from being tricked. This is a fix for how automated shopping assistants operate.",
       "tag": "Apps",
       "impact": 1,
       "source": "Engadget",
@@ -67,13 +67,13 @@
       "published": "2026-12-18T22:49:55+00:00"
     },
     {
-      "title": "York Students Explore Readiness for Artificial Intelligence",
-      "blurb": "This news is about students learning about AI, so it doesn't affect you right now.",
-      "tag": "School",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "blurb": "You should watch how investors expect massive profits from AI while safety groups and lawmakers push to slow down how fast these powerful models are being built.",
+      "tag": "Rules",
       "impact": 1,
-      "source": "York College",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
-      "published": "2026-12-18T22:15:44+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-18T20:48:26+00:00"
     }
   ]
 }
