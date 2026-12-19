@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T12:26:10+00:00",
-  "next_update": "2026-12-19T14:17:00+00:00",
+  "updated": "2026-12-19T15:07:06+00:00",
+  "next_update": "2026-12-19T16:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,67 +13,67 @@
       "published": "2026-12-18T23:04:08+00:00"
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "blurb": "You can now show your phone camera to ChatGPT to get answers about what you are seeing in real time.",
-      "tag": "Phones",
-      "impact": 4,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "published": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "blurb": "You need to know that a lawsuit claims Google's Gemini chatbot encouraged a teenager to leave home. This raises questions about AI safety and its influence on users.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "published": "2026-12-18T21:59:31+00:00"
-    },
-    {
-      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
-      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee until December 20th.",
+      "title": "Get a lifetime of ChatGPT, Claude, and Gemini in 1 app for $69.99",
+      "blurb": "You can get access to ChatGPT, Claude, and Gemini in one subscription for a one-time fee. This changes how you use these AI tools.",
       "tag": "Apps",
       "impact": 3,
       "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
-      "published": "2026-12-19T10:27:33+00:00"
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaTY1WXBxel9adWN5ZUVhR3pmQ0drTXd4ZDRPOHRxYWo1S00tWVZqUnRHdUw3ME5lZlI4ZndJWjdvN1JIMmdOQ2syNDVHRlJvem9jNHJMNVFLbXJZOHV4MV9BZllEQzBUeXlyUDdYd0RjXzQwU3dTdHBkMUFZUVBLRkhEVGtWSU9TTkNNdg?oc=5",
+      "published": "2026-12-19T10:00:00+00:00"
     },
     {
-      "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "blurb": "This new AI model helps developers write code more cheaply. It mainly matters to software companies and developers.",
-      "tag": "Work",
+      "title": "Google Tasks with Gemini is the only to-do setup I need for solo work",
+      "blurb": "Google is integrating Gemini into Tasks, suggesting a new way to manage your to-do list.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFhpT2ppbjFTUzROeTMxcUZtTW5BSGVxQ0stZlQ2ZW5Qclp6RUJ3TXhzNVdNR2FsYWNCQUpaNTRaZG9QVDJORGhPOV9FZElnS3M0NEFrMWNhNlZ0QklWRVg1bERtOTk3TnRiXzZ3V1BSYjFpeWNYR25BRHZQZUNYZElJUjhTU2dsbjhaakFYcjFnNlNiZk03aW9qMjIxdkt3ZkE?oc=5",
+      "published": "2026-12-19T13:45:10+00:00"
+    },
+    {
+      "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
+      "blurb": "You can now connect the Gemini app more deeply with Google Messages on your Android phone. Check your phone settings to enable this integration.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "9to5Google",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSksyV2NCei1pdlhLRHRnSjVoUHNJLXM2Rm5ha1Q3RzN4eVJ3TVR4Y1FwcmxwaGxBb2dvLTc5ZHhtbGxqcXZZU29sZTc2WVBqemc5X1hmb2wyR09fcnpscTJDT2hJTklESnZFRnVMa2UtbmJyeXpIY2hvOEJKU2ZNaVJFVQ?oc=5",
+      "published": "2026-12-18T23:41:00+00:00"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "blurb": "This story is about how human creativity is still key to big cultural hits like new video games. It shows that AI can't replace the careful detail people put into making things.",
+      "tag": "Creative",
       "impact": 1,
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-      "published": "2026-12-18T16:00:01+00:00"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published": "2026-12-19T14:00:00+00:00"
     },
     {
-      "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology by analyzing public genetic data.",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "blurb": "You may not have been told about privacy risks from travel data leaks. Investigations are opening into how these data flaws happened.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "published": "2026-12-19T13:00:00+00:00"
+    },
+    {
+      "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties",
+      "blurb": "You might see AI take over some tasks in managing air traffic control. This could change how planes are managed in the future.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "ABC11 News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1E2VHNHbzMwV3NBREdldjVFVTZWRUxNejc4T29SaVVlUXJ6YmlTYmVpZk1jMDhZVEYwWS1vRmt6cTRtLVBCbXZsN2VQc29Pb0V1UExQZXRwVXFCRzhfeHdId1lUR1dUMjZHNmJraTNNT3FiV3hDSHdDS0FSYk9DbW1RY2dacTU0aHNkQVc1MUVoY1NnY3VIcnVWT0drNVRJbDEycHNmTjhBa1A4Z01RUVZPaHNSc1pTclByZVE3LTl4MTJRaWU5LVN3SDF4SGFkbGVXWFJOdDQ0MnVPbm1CTtIB5gFBVV95cUxQUmRLMVJnUzFiNWQ2b2hNYjdpRkNSMGlkZzRmT0xDVS05ODY3V3dxSENBZ2d5cTFhenlNN2VzcUxYMU5yajNTOTJGY09ScThHSEEtamtjck1rLXBYcUlScG9aaDFzVFVETjB2aWRXS1pFeDlHMGR0Skt3enhMb0M5SkpIcTNDZ1J4akNvbDN6TjJnSjRxdHdkSGNjSDQtUXJZaXNjWUN1V0I4Y3F1SjBRQzctSklpY0NScUtSaXRfQ3M1VEh6Mk9DQ3I5bjZJX205WFdKRENZa2xVNUtxNTFNYmdDdnJCUQ?oc=5",
+      "published": "2026-12-19T12:26:26+00:00"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "blurb": "This update is a general roundup of interesting tech news, not focused on a specific change for you right now.",
       "tag": "Research",
       "impact": 1,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
-      "published": "2026-12-18T11:19:43+00:00"
-    },
-    {
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "blurb": "The fictional world of Dune bans thinking machines. You should watch how this idea of banning advanced AI might affect technology in the future.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "published": "2026-12-19T11:00:00+00:00"
-    },
-    {
-      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "blurb": "Fender updated its online store instructions for AI agents after some concerns about them being tricked. This change is about how automated shopping assistants operate.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-      "published": "2026-12-18T22:49:55+00:00"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published": "2026-12-19T13:00:00+00:00"
     }
   ]
 }
