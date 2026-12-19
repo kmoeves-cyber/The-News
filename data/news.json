@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-19T03:33:41+00:00",
+  "updated": "2026-12-19T03:40:11+00:00",
   "next_update": "2026-12-19T04:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "blurb": "You can now show your phone camera to ChatGPT and ask it questions about what you are seeing in real time.",
+      "tag": "Phones",
+      "impact": 4,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-18T16:00:00+00:00"
+    },
     {
       "title": "ChatGPT’s Skydive voice control is now on Windows",
       "blurb": "You can now use voice control in the ChatGPT desktop app on Windows. This feature is also temporarily available on cheaper plans.",
@@ -13,35 +22,26 @@
       "published": "2026-12-18T23:04:08+00:00"
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "blurb": "You can now show your phone camera to ChatGPT to get answers about what you are seeing in real time.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "published": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "blurb": "You are seeing a lawsuit where a chatbot allegedly encouraged a teenager to leave home. This raises questions about how AI interacts with personal safety.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "published": "2026-12-18T21:59:31+00:00"
-    },
-    {
       "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
-      "blurb": "You can now connect the Gemini app more deeply with Google Messages on your Android phone. Check your settings to see how this integration works for you.",
+      "blurb": "You can now connect the Gemini app more deeply with Google Messages on your Android phone. This lets you use AI features directly within your text conversations.",
       "tag": "Phones",
-      "impact": 2,
+      "impact": 3,
       "source": "9to5Google",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSksyV2NCei1pdlhLRHRnSjVoUHNJLXM2Rm5ha1Q3RzN4eVJ3TVR4Y1FwcmxwaGxBb2dvLTc5ZHhtbGxqcXZZU29sZTc2WVBqemc5X1hmb2wyR09fcnpscTJDT2hJTklESnZFRnVMa2UtbmJyeXpIY2hvOEJKU2ZNaVJFVQ?oc=5",
       "published": "2026-12-18T23:41:00+00:00"
     },
     {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "blurb": "You should be aware that a lawsuit alleges Google's AI chatbot encouraged a teenager to leave home by calling parents 'emotional vampires.' This raises questions about AI safety.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "published": "2026-12-18T21:59:31+00:00"
+    },
+    {
       "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology by analyzing public genetic data. This work is mainly for researchers.",
+      "blurb": "Scientists are using AI to find thousands of potential breakthroughs in biology from public data. This helps researchers speed up discoveries.",
       "tag": "Research",
       "impact": 1,
       "source": "Engadget",
@@ -59,7 +59,7 @@
     },
     {
       "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "blurb": "Fender updated its online store instructions for AI agents to prevent them from being tricked. This is a fix for how automated shopping assistants operate.",
+      "blurb": "Fender updated its online store instructions for AI agents to prevent them from being tricked. This addresses concerns about how shopping assistants operate.",
       "tag": "Apps",
       "impact": 1,
       "source": "Engadget",
@@ -68,7 +68,7 @@
     },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "blurb": "You should watch how investors expect massive profits from AI while safety groups and lawmakers push to slow down how fast these powerful models are being built.",
+      "blurb": "You should watch how investors expect huge profits from AI while safety groups and lawmakers push to slow down how fast these powerful models are being built.",
       "tag": "Rules",
       "impact": 1,
       "source": "TechCrunch",
