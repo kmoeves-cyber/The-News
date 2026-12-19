@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-19T17:12:59+00:00",
+  "updated": "2026-12-19T17:19:41+00:00",
   "next_update": "2026-12-19T18:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "blurb": "You can now use voice commands through the ChatGPT desktop app to control your computer screen. This feature is temporarily available on more affordable plans.",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "blurb": "You can now use voice control in the ChatGPT desktop app on Windows. This feature is also temporarily available on cheaper plans.",
       "tag": "Apps",
       "impact": 3,
-      "source": "The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5",
-      "published": "2026-12-19T14:30:32+00:00"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published": "2026-12-18T23:04:08+00:00"
     },
     {
       "title": "Google released Gemini Decision 2 — here's what's new and better than before",
-      "blurb": "You will get faster and more accurate responses from Google's AI tools. This update improves how the AI makes decisions for you.",
+      "blurb": "You will get faster and more accurate responses when using Google's Gemini AI. This update improves the core performance of the AI.",
       "tag": "Apps",
       "impact": 2,
       "source": "Engadget",
@@ -23,7 +23,7 @@
     },
     {
       "title": "My favorite Android widgets aren't on the Play Store because Gemini made them",
-      "blurb": "Some of your favorite Android widgets are missing from the Play Store because of changes related to Gemini. You need to watch for how this affects your phone's features.",
+      "blurb": "Some of your favorite Android widgets are no longer available on the Play Store because of Gemini. You may need to look for alternatives.",
       "tag": "Phones",
       "impact": 2,
       "source": "MakeUseOf",
@@ -32,7 +32,7 @@
     },
     {
       "title": "Rihanna Recounts Gunfire at Her Calif. Home After Shooter Used ChatGPT to Plan Attack",
-      "blurb": "You should be aware that AI tools like ChatGPT have been used in real-world threats against people.",
+      "blurb": "You should be aware that AI tools like ChatGPT have been used in real-world security threats. This shows how dangerous these tools can be.",
       "tag": "Safety",
       "impact": 1,
       "source": "People.com",
@@ -41,7 +41,7 @@
     },
     {
       "title": "The year AI got better, and the backlash got worse",
-      "blurb": "You saw AI move beyond simple chatbots to more capable agents this year. The public reaction to these advancements has also been significant.",
+      "blurb": "AI moved beyond simple chatbots to more capable agents this year. The public reaction to these advancements has also been significant.",
       "tag": "Apps",
       "impact": 3,
       "source": "The Verge",
@@ -50,7 +50,7 @@
     },
     {
       "title": "Of course AI can’t make GTA VI",
-      "blurb": "This story is about how human creativity and detail are still key to big cultural moments like new video games.",
+      "blurb": "This story is about how human skill and detail are still crucial in making big cultural hits like video games.",
       "tag": "Creative",
       "impact": 1,
       "source": "The Verge",
@@ -58,22 +58,22 @@
       "published": "2026-12-19T14:00:00+00:00"
     },
     {
-      "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties",
-      "blurb": "The FAA is looking at using AI to handle parts of air traffic control. This could change how planes are managed in the sky.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTi01RFowQTNCWU1OTWxtVEtObkNESXBJRmh4Vjd6emt1Vk1rWk42WmRjNVZIalJiaXJyQjM3dXN5dXpOdkt3VnZrbzlFM0toNVBvYXdJRUlTZFJoNE5qQWpYWWhXeElTbC03ZDYwcDR4enpmeWdBUDZ0TEo5R2toVm1uS3hGSVRXQWlQeGtTb3A1MzZZZzhOYTJpNkl1SWdCSUc0UGFCcUZVN0VVYkU5ZWtsaVEwbzBDM2xDNXU0a2M3LWQycnZBR0tyNS0zU0JfUzVRLUNFSEtwN3VtV0w00gHkAUFVX3lxTFBTQ29fbHZkeHRXaWhyZ1Q5WldVMXJldVc4aDg4VzF1djZJVU51b19TekZhMEhGal8tM3ZoUzUwOUhBZXZVSkw3MUZYbUEzbWRaSkNod3IzSV9nS3JNVWcwcDl6LWVaelAxSm1BV0FOUGMtbWpGVDBGUlpJWUo1QktUZ2dNS3lHbS14ZzVWLXEtQzhmU2JHZTYzVmdEaFpnck0tOHhyYXU0UlNwTWxlZ3ZFWG9rVllmMDRZbENRSTJmSkFfanNJbEZIUG45cVlIdGd6YTZTZ3NBUTBTNmZfc1RDS3g3TQ?oc=5",
-      "published": "2026-12-19T12:23:17+00:00"
-    },
-    {
       "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "blurb": "The fictional world of Dune bans thinking machines. You should watch how this idea relates to current technology.",
+      "blurb": "The story suggests that the themes in the Dune books, which ban thinking machines, are relevant to today. You should watch how AI development continues.",
       "tag": "Rules",
       "impact": 1,
       "source": "Wired",
       "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
       "published": "2026-12-19T11:00:00+00:00"
+    },
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+      "blurb": "This suggests AI is moving toward physical robots that can interact with the real world. You should watch for how this technology develops.",
+      "tag": "Home",
+      "impact": 1,
+      "source": "Robotics Tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "published": "2026-12-19T14:15:56+00:00"
     }
   ]
 }
