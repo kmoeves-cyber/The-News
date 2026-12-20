@@ -1,34 +1,43 @@
 {
-  "updated": "2026-12-20T18:31:06+00:00",
-  "next_update": "2026-12-20T20:17:00+00:00",
+  "updated": "2026-12-20T21:43:53+00:00",
+  "next_update": "2026-12-20T22:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "blurb": "Google is releasing a new AI agent called Gemini. You should watch for what new features this brings to your daily use of Google products.",
+      "title": "Google Gemini explained: New features, pricing and how to use it",
+      "blurb": "You can learn about the new features and pricing for Google Gemini. Check out how these updates might affect your use of the service.",
       "tag": "Apps",
       "impact": 2,
-      "source": "blog.google",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "published": "2026-12-20T18:23:27+00:00"
+      "source": "Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN05oWHF1Mnk5NWVWSEZzOFl3dTBlVzdfeG9oNnlRMTRNajByWm5yZU1qSkgxN1dJc0REWmdCaUxGTmdUMUhUQ0pjSHQyYXBpVEZId2dnTndBenpRUHVVTGdOOHREWlpIU2RsR3lRblJWMmJhZVh1Y1RVZFdSOXJYazBBeUQyZGJFRW1r?oc=5",
+      "published": "2026-12-20T19:31:43+00:00"
     },
     {
-      "title": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic",
-      "blurb": "Google is releasing a faster and cheaper AI model. This could affect the cost and speed of AI tools you use.",
-      "tag": "Money",
+      "title": "Is Google Gemini safe for children? What parents should know",
+      "blurb": "You should look into what Google Gemini can do for kids before using it. This is about understanding the safety features for children.",
+      "tag": "Safety",
       "impact": 2,
-      "source": "International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5",
-      "published": "2026-12-20T12:31:53+00:00"
+      "source": "Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWktSmpadXBFaUVoOG9lbXhENGdxSHBZQkFxeE9ZUmkzLS1WQkNnVUJHbUhmeEdST1d6dzlFeVBTS1ROSXBJc293ZkNJWjFmdFkyYUhBQ0tkVVRnZjVrTHprLVRRaGZ3bGtDNGk5R2w2RDFIQnkydEhSZWxRVmxuX1g5TWdjU2c?oc=5",
+      "published": "2026-12-20T18:38:05+00:00"
     },
     {
-      "title": "OpenAI Launches ChatGPT for Marketing Beyond Enterprise",
-      "blurb": "You can now use ChatGPT for marketing tasks outside of just big companies. This makes the tool available to a wider range of users.",
-      "tag": "Work",
-      "impact": 3,
-      "source": "https://www.thekeyword.co/",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnT3JrVzBKdnBTQU1GTTFDeUhjWi1LNzY1c1pKaWZ0b2xpSHB1bVMxSFV1dDlWSEFSeHd6SEVBeW52RFNnZklBMm1mRWhaZDFuZ3dUNjJURVp0YThyNG5FNHlUdmZBUHZHRW8w?oc=5",
-      "published": "2026-12-20T10:37:00+00:00"
+      "title": "3 cool AI features you can try on your Apple Watch",
+      "blurb": "You can now try three new AI features directly on your Apple Watch with the latest models.",
+      "tag": "Health",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+      "published": "2026-12-20T19:30:00+00:00"
+    },
+    {
+      "title": "Randall Ford's ChatGPT car negotiation video and AI overspending study explained",
+      "blurb": "You can watch a video about using ChatGPT to negotiate car prices. There is also a study about AI spending.",
+      "tag": "Cars",
+      "impact": 2,
+      "source": "Attack of the Fanboy",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRTZIYUhxRU1ZdXBMZUFDSUQ5al9JTEdtdlNsNGxoaGY0ek9RbnE2QTdEcUVjdHJZNS1RMVFTZGU5UHQzMFRvNlJKaXk0bEd5WEtOSE5qVHNzUUw0ZGFramQ1NFFLZnVEdk1rblFZczU1LXh5WVRwR2FIWGpOcUZBNnViZlQ4V1dqd016VEo4Q1RlLUdZQ1dVUjVPcWNXVUZHa2psN2ZLN2xnRWFTbjdUckxHWmtwcHFrZWNwUi1mT0ZrU2x2c1VoNUNEemc4REtEdHQ4WG50OFdjRUY4UmdzdEdKRm1tRzNLX1EyVHhwNmdEMjk1eFpFT1ZiUm9nVFJ6WDlXdVA5aDJ2QQ?oc=5",
+      "published": "2026-12-20T19:00:00+00:00"
     },
     {
       "title": "Claude Duet is replacing Google Gemini on my Android",
@@ -40,6 +49,24 @@
       "published": "2026-12-20T14:30:10+00:00"
     },
     {
+      "title": "Can ChatGPT Help You Secure Lower Monthly Bills? Here's What To Know",
+      "blurb": "You can look into using ChatGPT to see if it can help you find ways to lower your monthly bills. The headline suggests it might offer some financial assistance.",
+      "tag": "Money",
+      "impact": 2,
+      "source": "AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb1dBcWUxdl9JZm90QUU4MldiVUhBbDFOcFNIZ1pFYXE0ZnlkQlpGZHNqbTY3aHMxQjhnUExSV3BETm5FN3NfaWJCRjJxWVFoalZqT0hOV2RhN2RTSjJhY1ZkbThnWUtvN3Bwc0tKRzVMS2h1MENOUWhhWlFuZWNsTU55dw?oc=5",
+      "published": "2026-12-20T21:00:15+00:00"
+    },
+    {
+      "title": "😺 Your AI coworker is getting faster",
+      "blurb": "Your AI coworker is getting faster. This means the AI tools you use for work or tasks will likely become quicker to respond.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "The Neuron",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BamNUcVBzOVhOV2hOQU5pa0hGWGUzeFAzT1JrcnBoZHNfRDVZQTh4M3dKUDZERmxMUVFVQk04aVh3S1JxQkRtZnBJYXJ5QWVYX0NLTU1LckZNT1ZKOTM0bUtYbGN3Z3k3Zm0teV9Pc3JhM1Z2TGc?oc=5",
+      "published": "2026-12-20T18:33:42+00:00"
+    },
+    {
       "title": "Dieter Bohn and Alex Kuscher show how Gemini turns Googlebook into a custom app machine",
       "blurb": "You can now see how Gemini is being used to build custom applications from Google Books.",
       "tag": "Apps",
@@ -47,33 +74,6 @@
       "source": "Chrome Unboxed",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGpBZGRCdElScjRVRnZ3YkdSbFo4QmttazdVVDR4TlJrdUhfNFZaZVJFeHdVeUplemJiQW1ISWM2NVFvM3p2cE4ycHU1bk1wdVJCYkpmV1VJX19LeVNrdVhWbzJrMHhOUjFvUTFFM0F6cGJWVm9SNEI3T0xqancxR19LblJOZlI2SDRWcGVQZ1NnRVNFUlZEM3RjWlZZUW9sWmh2ZVdZZlRuRUdhWF85M0Z4Qjg?oc=5",
       "published": "2026-12-20T17:35:49+00:00"
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "blurb": "You heard a celebrity ask for rules for AI. This is a call for the AI industry to slow down and be more careful.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "published": "2026-12-20T17:26:34+00:00"
-    },
-    {
-      "title": "ChatGPT vs. Gemini vs. Claude vs. Grok: Full Pros and Cons as AI Rivalry Heads Into 2027",
-      "blurb": "You can expect more choices in AI tools as different companies compete. This rivalry will affect how you use AI in the future.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zUjVkalhiUjg3R2RzdHBjYm92R05ZM0FIczhmcEVqTkljRUZnMENuS0s1TXRNWWFjSl9taVAzb21fTEUzRWlWTkNfc1c5Wi0xUThhemxPQlBXQ3FyNWNVVHp5WEdhSFdESmY3TTFkWS1wUk0?oc=5",
-      "published": "2026-12-20T12:33:46+00:00"
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "blurb": "You can watch as a developer uses AI to build a complex, persistent digital world inside his home.",
-      "tag": "Home",
-      "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "published": "2026-12-20T16:10:00+00:00"
     }
   ]
 }
