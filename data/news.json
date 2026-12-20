@@ -1,52 +1,43 @@
 {
-  "updated": "2026-12-20T11:54:49+00:00",
-  "next_update": "2026-12-20T12:17:00+00:00",
+  "updated": "2026-12-20T12:29:26+00:00",
+  "next_update": "2026-12-20T14:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "ChatGPT Skydive on iPhone and Android, what it really does and how to try it",
-      "blurb": "You can now use a version of ChatGPT directly on your phone to do things like reply to messages or help you shop.",
-      "tag": "Phones",
-      "impact": 4,
-      "source": "Meteora Web",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWNwYUVGbk1GZ3E2OEliU1c2VmVwRDVKcXVyY0ZSamFONDZHMmpjR1ktMTJKM1lMOFVrbnJfS0dROUY5Nk42QXBac1VaNlM3aGwzbUhfMnRxOHZjRXNNRXQ2QU9FUW0zZGhwcTdVWmk3NmdyeHZqVVdsSXVWMkFKb0xDbGpocENE?oc=5",
-      "published": "2026-12-20T10:45:13+00:00"
+      "title": "I let Google’s new free Gemini agent make calls for me – and it actually worked",
+      "blurb": "You can now use Google's free Gemini agent to make phone calls for you. This tests the capability of AI assistants to handle real-world tasks.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44OFFGVWpMQnM2TmpnZUZ4V1oyUWdiREFQb2kxenM0VWVtT3FkV2lpUVE5Y3ZEZGFmNHVaaWYwZXpleWNQV21nc3ZmNlpIa2RyaGR6Q2lHa0ZFTnVZZnhnd09NaXhzUjhDdmw4UHBBZV9NczhH?oc=5",
+      "published": "2026-12-20T12:04:00+00:00"
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "blurb": "You saw an AI agent handle tasks like playing games, replying to messages, and getting you a discount. It shows how quickly these tools are becoming capable of handling real-world errands.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "published": "2026-12-20T10:30:00+00:00"
+    },
+    {
+      "title": "Gemini Plans and Prices: Free, AI Plus, Pro and Ultra",
+      "blurb": "You will have different paid levels for Gemini, ranging from free to Ultra. Check the details to see which version fits your needs.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Digital Boom",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Uclppc3JfWmhiOV96YU4tZEpGSnpaQS1PMlU0UlpBNktubXB3dkJLdDJpNGxWSklGVlVkeW0tV1RHRDFaVEtfcUoxaVZJalIwRVEwVGFVWUZHS0U?oc=5",
+      "published": "2026-12-20T12:12:42+00:00"
     },
     {
       "title": "Apple Watch Artificial Intelligence Apps: ChatGPT Dots",
-      "blurb": "Apple is adding AI features, like ChatGPT, to the Apple Watch. You can expect new ways to interact with your watch.",
+      "blurb": "You might see new AI features integrated into your Apple Watch through apps like ChatGPT Dots.",
       "tag": "Apps",
-      "impact": 3,
+      "impact": 2,
       "source": "Bitcoin Foundation",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEp6YmhKaUd3NVlFRmV6RE9WeE5hRlhUTDdFemlHUmI5bHdiR2RIUGZFMHJ2QlhPNkxoa29odW40THROYS1KdkpDdVVvSk5OWUc1cXc5cGswS0xPOU1temNBR3UwUEw0STFLZVM0bWMyMjdnWTFHZVQwNjVfaDNkb09HNjg1ZC1ULXB0WjhHR2xQcDM1cmlJb2hlVERreHg0MUdtLUVTX3ZFZXRGNmdJVVlLSQ?oc=5",
       "published": "2026-12-20T11:21:54+00:00"
-    },
-    {
-      "title": "Gemini read 9 private screens on my phone and exposed 5 pieces of sensitive data",
-      "blurb": "An AI feature read private screens and exposed sensitive data. You should watch for how these tools handle your private information.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnQ1Y3pjUV9VUTJtQjZnUFpfN2hSampiVzRGSjR5NmllWWxLaDYwdVBfdk5rQml3TTl2UUh6WlZlOVBPUkMwQ1puNkxBUXN3OVFFV2g2THYtc1Nad1Y5cWNzY2tpaUxNNlRUYlhydGxneFB6blZjdVh3dUF0c0szWDl3b3JwLU14NURnTnZSN2E?oc=5",
-      "published": "2026-12-19T18:45:10+00:00"
-    },
-    {
-      "title": "I didn't think Claude could replace Gemini on my phone; these 3 features changed that",
-      "blurb": "You might find that a different AI assistant on your phone is now more capable than you expected. Check out these three new features.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHdrMUlEamdmOHZ4U0ZyMDA2NTd4ZHpRUkxhb1pKeGRUOVRndmtFMjl6dVZ4UnUtczVDRFQ3TXZvQjhDcjRZWkhPZ3ByelFiT280UVA5Nk12M2diNzF6VkVFeVNVTWl4RTlNUTgxaU9hZWtiWjBCVHRXT3Q1UWEyajhSMVNONmt3Y0ZybnFaa2loVlExeHRBZlpKRDVoYmxFS2pFcnZ0cEdVZjNqT0k3anhn?oc=5",
-      "published": "2026-12-19T18:00:10+00:00"
-    },
-    {
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "blurb": "Google is rolling out a new AI agent called Gemini. You should watch for how this new tool changes the way you use Google's services.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "blog.google",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "published": "2026-12-20T11:30:30+00:00"
     },
     {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
@@ -58,17 +49,26 @@
       "published": "2026-12-20T00:40:33+00:00"
     },
     {
-      "title": "Artificial intelligence is catching hidden lung cancers in South Florida",
-      "blurb": "AI is being used to find lung cancers in South Florida. This could change how health screenings are done.",
-      "tag": "Health",
+      "title": "I didn't think Claude could replace Gemini on my phone; these 3 features changed that",
+      "blurb": "You might find that a different AI assistant is now as good as the one you use on your phone.",
+      "tag": "Phones",
       "impact": 2,
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGZOSFVYU0xRa1N2NHBZRnZ4UWVmeFd1cE5WNmM2LWZBcTAxQkZGVERsMzV3cTdpOURmY1g0am5tdk13YkZaTTFQMU1taHJtYXNKaVhzdnJMbXRCb0JoOXJwVEduaUxWSWpTRUZscy03RlFYQUwtYXZTdWRsdVZxSE5DbXdNWkZBUTlpLXctcVBLeFFMdEEtUG5RMXdqaDV5ZEVHMnVB?oc=5",
-      "published": "2026-12-20T10:00:00+00:00"
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHdrMUlEamdmOHZ4U0ZyMDA2NTd4ZHpRUkxhb1pKeGRUOVRndmtFMjl6dVZ4UnUtczVDRFQ3TXZvQjhDcjRZWkhPZ3ByelFiT280UVA5Nk12M2diNzF6VkVFeVNVTWl4RTlNUTgxaU9hZWtiWjBCVHRXT3Q1UWEyajhSMVNONmt3Y0ZybnFaa2loVlExeHRBZlpKRDVoYmxFS2pFcnZ0cEdVZjNqT0k3anhn?oc=5",
+      "published": "2026-12-19T18:00:10+00:00"
+    },
+    {
+      "title": "4K Ultra HD Review – A.I. Artificial Intelligence (2001)",
+      "blurb": "This headline refers to an old movie and does not contain any current AI news affecting you.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Flickering Myth",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnJrUVNYeHBVRkkyUWJOVFJqdkkzT2JUWlRwc1hMVXYycEItTDlXWUVBN3QwMUQxQ21zOGMtUEVNX01mTlMtbU9kMUxCYjhZdGRCWVhwRDV2WmxuYWVMMGtvbWdzbUtVVHd5akJUdVpVZm1pZEpYeGFZVXk4b0tYUVE2aFhaT0o3TDFv?oc=5",
+      "published": "2026-12-20T10:40:14+00:00"
     },
     {
       "title": "How to submit | Artificial intelligence in metabolism: From discovery to translation",
-      "blurb": "This research is about how AI is being used to understand and change how your body uses energy. It focuses on the science behind the process.",
+      "blurb": "This research is about using AI to understand how your body uses energy. It focuses on moving these discoveries into real-world applications.",
       "tag": "Health",
       "impact": 1,
       "source": "Nature",
