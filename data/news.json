@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T21:43:53+00:00",
-  "next_update": "2026-12-20T22:17:00+00:00",
+  "updated": "2026-12-20T23:40:32+00:00",
+  "next_update": "2026-12-21T00:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,13 +13,31 @@
       "published": "2026-12-20T19:31:43+00:00"
     },
     {
-      "title": "Is Google Gemini safe for children? What parents should know",
-      "blurb": "You should look into what Google Gemini can do for kids before using it. This is about understanding the safety features for children.",
-      "tag": "Safety",
+      "title": "Dutch watchdog sets nine conditions before a school can switch on Gemini",
+      "blurb": "You need to know that a Dutch watchdog is setting rules before schools can start using Gemini.",
+      "tag": "School",
       "impact": 2,
-      "source": "Latest news from Azerbaijan",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWktSmpadXBFaUVoOG9lbXhENGdxSHBZQkFxeE9ZUmkzLS1WQkNnVUJHbUhmeEdST1d6dzlFeVBTS1ROSXBJc293ZkNJWjFmdFkyYUhBQ0tkVVRnZjVrTHprLVRRaGZ3bGtDNGk5R2w2RDFIQnkydEhSZWxRVmxuX1g5TWdjU2c?oc=5",
-      "published": "2026-12-20T18:38:05+00:00"
+      "source": "PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOakphUkNTVzl2bENzS2dzWjdzdG1ubXVCZ3hqSWxaTzJ0UW9URGRPV1NDQnFHR1hKYVE1MldRWVFIN3Z5anBWOTRNNDFpYzZaS043cW5Rakl1Z1dhZVlrX2JaRGc3UXVfZG4xQnNqejRTcUZ4Vm9lVVIwLUJFMXUxRUx5RVMxeDJ5djdSeWRTcWpBVVFQ?oc=5",
+      "published": "2026-12-20T22:06:25+00:00"
+    },
+    {
+      "title": "Is OpenAI Skydive on Windows? Yes, and ChatGPT Plus users can try it free until January 2",
+      "blurb": "You can now try OpenAI's Skydive feature on Windows. ChatGPT Plus users get free access until January 2.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXBQZERBVHVQZFJDa2FyelZIUm1RY1lWY3IyV0pDT0xxTUpORGZIWGgxSXg1NEtKOHFhNmQ2WXgxc3hwTWRBRThKbHVfMEVlNmUyS3hwSUJVcC1QUGg5ZktCLUpia2MwQXZ2ZzFDbjVub2pheW9BZHlGakhuak5LekdBOTF6TWtFVktHZlB0S3NlODE3MFdpc1dYcmwzRUJQaVE?oc=5",
+      "published": "2026-12-20T17:54:59+00:00"
+    },
+    {
+      "title": "OpenAI is reportedly developing a loyalty program for ChatGPT Plus and Pro users",
+      "blurb": "You might get rewards or perks for sticking with ChatGPT Plus and Pro. Watch for details on how this program works.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ldHFGSVdvN0ZmODdDMTRWc2NvdHpqYzEtb05uR09sNW53SWl1MUx5NjNLa3lCdy03djFVNUR5TU9SekFVU2J1YzE1Z2tRYUItcVl1dDB0UnE4WE9nMmNqbHJTblh0TnVlbkxQSkVYS3FOOUd3N2c?oc=5",
+      "published": "2026-12-20T22:37:55+00:00"
     },
     {
       "title": "3 cool AI features you can try on your Apple Watch",
@@ -31,49 +49,31 @@
       "published": "2026-12-20T19:30:00+00:00"
     },
     {
-      "title": "Randall Ford's ChatGPT car negotiation video and AI overspending study explained",
-      "blurb": "You can watch a video about using ChatGPT to negotiate car prices. There is also a study about AI spending.",
-      "tag": "Cars",
-      "impact": 2,
-      "source": "Attack of the Fanboy",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRTZIYUhxRU1ZdXBMZUFDSUQ5al9JTEdtdlNsNGxoaGY0ek9RbnE2QTdEcUVjdHJZNS1RMVFTZGU5UHQzMFRvNlJKaXk0bEd5WEtOSE5qVHNzUUw0ZGFramQ1NFFLZnVEdk1rblFZczU1LXh5WVRwR2FIWGpOcUZBNnViZlQ4V1dqd016VEo4Q1RlLUdZQ1dVUjVPcWNXVUZHa2psN2ZLN2xnRWFTbjdUckxHWmtwcHFrZWNwUi1mT0ZrU2x2c1VoNUNEemc4REtEdHQ4WG50OFdjRUY4UmdzdEdKRm1tRzNLX1EyVHhwNmdEMjk1eFpFT1ZiUm9nVFJ6WDlXdVA5aDJ2QQ?oc=5",
-      "published": "2026-12-20T19:00:00+00:00"
-    },
-    {
-      "title": "Claude Duet is replacing Google Gemini on my Android",
-      "blurb": "Your default AI assistant on Android might switch from Google Gemini to Claude Duet. This changes how you interact with AI on your phone.",
+      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+      "blurb": "Apple's AI photo tools might be adding a hidden mark to your pictures after you edit them. You can learn how to find this mark.",
       "tag": "Phones",
-      "impact": 3,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzhhNFhQbEF2UjZWZFJjY0xVakpEd3lFSVdTMDM2UUpvTkxNYWxod3pVVGZYendSUTVHZDlUYk91ZDVsQ1N5WXd2N29SbXl5VmNhSUw2WEUtVEQ4VmtDQnVkOG5GeEFDd0NzTDkzeHJtcGkzQ2FjSGh4Wi1ReWJNUUZONkk2WmxZemZN?oc=5",
-      "published": "2026-12-20T14:30:10+00:00"
-    },
-    {
-      "title": "Can ChatGPT Help You Secure Lower Monthly Bills? Here's What To Know",
-      "blurb": "You can look into using ChatGPT to see if it can help you find ways to lower your monthly bills. The headline suggests it might offer some financial assistance.",
-      "tag": "Money",
       "impact": 2,
-      "source": "AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb1dBcWUxdl9JZm90QUU4MldiVUhBbDFOcFNIZ1pFYXE0ZnlkQlpGZHNqbTY3aHMxQjhnUExSV3BETm5FN3NfaWJCRjJxWVFoalZqT0hOV2RhN2RTSjJhY1ZkbThnWUtvN3Bwc0tKRzVMS2h1MENOUWhhWlFuZWNsTU55dw?oc=5",
-      "published": "2026-12-20T21:00:15+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+      "published": "2026-12-20T22:00:00+00:00"
     },
     {
-      "title": "😺 Your AI coworker is getting faster",
-      "blurb": "Your AI coworker is getting faster. This means the AI tools you use for work or tasks will likely become quicker to respond.",
-      "tag": "Work",
+      "title": "FAA Explores Using Artificial Intelligence to Take Over Some Air Traffic Control Duties",
+      "blurb": "The government is looking into using AI to help manage air traffic. This could change how planes are controlled in the future.",
+      "tag": "Safety",
       "impact": 2,
-      "source": "The Neuron",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BamNUcVBzOVhOV2hOQU5pa0hGWGUzeFAzT1JrcnBoZHNfRDVZQTh4M3dKUDZERmxMUVFVQk04aVh3S1JxQkRtZnBJYXJ5QWVYX0NLTU1LckZNT1ZKOTM0bUtYbGN3Z3k3Zm0teV9Pc3JhM1Z2TGc?oc=5",
-      "published": "2026-12-20T18:33:42+00:00"
+      "source": "NBC Palm Springs",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMDhqU3pIYkx5a29UM3kyd0FVYTQ1WHo5RWljWXVCdzF0ajMzekRWVmZQOVZYWkJfblNKNDF3MGxGZUZQWnYwWEwxNVdJXzg1NzlndDVQbFZLbm9FekpNZjdyMHdnWXZDVFRlTURzZEY2bllzV2pVX0ZxcHQwSDZETUdTTTl1cm9wWllMbVJtLWJoR2tySnNXVlo3SUJ4QjBFdDh0X3FoWGFlVDVGV2ItRlRtOVdRZGtERHpXZ2d5WEpjcVBYcndUOEpZTUhaTGEtUUZwdzd0Z0k?oc=5",
+      "published": "2026-12-20T19:21:56+00:00"
     },
     {
-      "title": "Dieter Bohn and Alex Kuscher show how Gemini turns Googlebook into a custom app machine",
-      "blurb": "You can now see how Gemini is being used to build custom applications from Google Books.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Chrome Unboxed",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGpBZGRCdElScjRVRnZ3YkdSbFo4QmttazdVVDR4TlJrdUhfNFZaZVJFeHdVeUplemJiQW1ISWM2NVFvM3p2cE4ycHU1bk1wdVJCYkpmV1VJX19LeVNrdVhWbzJrMHhOUjFvUTFFM0F6cGJWVm9SNEI3T0xqancxR19LblJOZlI2SDRWcGVQZ1NnRVNFUlZEM3RjWlZZUW9sWmh2ZVdZZlRuRUdhWF85M0Z4Qjg?oc=5",
-      "published": "2026-12-20T17:35:49+00:00"
+      "title": "Is Google Gemini safe for children? What parents should know",
+      "blurb": "You should look into what Google Gemini can do for kids before using it. This is about understanding the safety features for children.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWktSmpadXBFaUVoOG9lbXhENGdxSHBZQkFxeE9ZUmkzLS1WQkNnVUJHbUhmeEdST1d6dzlFeVBTS1ROSXBJc293ZkNJWjFmdFkyYUhBQ0tkVVRnZjVrTHprLVRRaGZ3bGtDNGk5R2w2RDFIQnkydEhSZWxRVmxuX1g5TWdjU2c?oc=5",
+      "published": "2026-12-20T18:38:05+00:00"
     }
   ]
 }
