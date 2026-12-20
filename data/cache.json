@@ -73,6 +73,36 @@
    "tag": "School",
    "impact": 1,
    "at": "2026-12-20T13:58:31+00:00"
+  },
+  "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": {
+   "blurb": "You saw an AI agent handle tasks like playing games and negotiating prices for you. It performed these actions very quickly.",
+   "tag": "Apps",
+   "impact": 3,
+   "at": "2026-12-20T14:02:55+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvWmJyOXM4STRUYzRGOUp5R1o5cVZmOGJldEEyVV8xdnE2MjJCazliR1FwVzdRdmtmX2RXRzFRam1hbGFTSkY2cjhva1JqekxIWUZvbU1Cd3hfLU0tUHJ6UHRjTDhoelFWREJLRWhfTF94OGxKMktXUQ?oc=5": {
+   "blurb": "This update focuses on how AI processes different types of information, like images and text, more quickly.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-20T14:03:12+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Yjd5em9BaDBMV2JrR0xBb0pWdnRnQ0tDZEtQYkV0Y2VGNHNISzNUVGo3aWRsQXdTS2hILVpSN1ZHazROaGg4a052U3VfR0htV29ZaFE1bGdGdGlmYjViR3NQT1Zia1ZNUVhmUGJLSlE?oc=5": {
+   "blurb": "You can now use AI to help you organize and improve your home spaces just by sending it a picture.",
+   "tag": "Home",
+   "impact": 2,
+   "at": "2026-12-20T14:03:31+00:00"
+  },
+  "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/": {
+   "blurb": "An AI named GPT-6.2 Astra identified the likely artist of an old sketchbook very quickly. This shows how fast AI can solve complex historical puzzles.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-20T14:03:51+00:00"
+  },
+  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": {
+   "blurb": "You should watch for issues with AI systems being rushed into use in critical jobs like air traffic control.",
+   "tag": "Safety",
+   "impact": 2,
+   "at": "2026-12-20T14:04:10+00:00"
   }
  },
  "same": {
@@ -235,6 +265,46 @@
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYlBtMERVOWtRay0tX3RmQVpDWVEwcmRpQlF5SF9tOVlRVmExUjBSczJ0NHF6eXJRQ1Q5MjhjLWtmX0dHVS1Uck9LYkxwRDdvN041Z2Q4QjZSMU0yaEc4dFl4OE5mOUhEeVlzUWVMUlRacDVCY3g4cUtldUlGTWIxa3Excy1uVnZ0UXJkQ1J2RlhDYmo4Wk1jaWJ6eE9ISENCak1QYkRXSQ?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": {
    "same": false,
    "at": "2026-12-20T13:54:42+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5 | https://news.google.com/rss/articles/CBMieEFVX3lxTFBvWmJyOXM4STRUYzRGOUp5R1o5cVZmOGJldEEyVV8xdnE2MjJCazliR1FwVzdRdmtmX2RXRzFRam1hbGFTSkY2cjhva1JqekxIWUZvbU1Cd3hfLU0tUHJ6UHRjTDhoelFWREJLRWhfTF94OGxKMktXUQ?oc=5": {
+   "same": false,
+   "at": "2026-12-20T14:01:44+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE44OFFGVWpMQnM2TmpnZUZ4V1oyUWdiREFQb2kxenM0VWVtT3FkV2lpUVE5Y3ZEZGFmNHVaaWYwZXpleWNQV21nc3ZmNlpIa2RyaGR6Q2lHa0ZFTnVZZnhnd09NaXhzUjhDdmw4UHBBZV9NczhH?oc=5 | https://news.google.com/rss/articles/CBMieEFVX3lxTFBvWmJyOXM4STRUYzRGOUp5R1o5cVZmOGJldEEyVV8xdnE2MjJCazliR1FwVzdRdmtmX2RXRzFRam1hbGFTSkY2cjhva1JqekxIWUZvbU1Cd3hfLU0tUHJ6UHRjTDhoelFWREJLRWhfTF94OGxKMktXUQ?oc=5": {
+   "same": false,
+   "at": "2026-12-20T14:01:49+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zUjVkalhiUjg3R2RzdHBjYm92R05ZM0FIczhmcEVqTkljRUZnMENuS0s1TXRNWWFjSl9taVAzb21fTEUzRWlWTkNfc1c5Wi0xUThhemxPQlBXQ3FyNWNVVHp5WEdhSFdESmY3TTFkWS1wUk0?oc=5 | https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": {
+   "same": false,
+   "at": "2026-12-20T14:01:55+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Yjd5em9BaDBMV2JrR0xBb0pWdnRnQ0tDZEtQYkV0Y2VGNHNISzNUVGo3aWRsQXdTS2hILVpSN1ZHazROaGg4a052U3VfR0htV29ZaFE1bGdGdGlmYjViR3NQT1Zia1ZNUVhmUGJLSlE?oc=5 | https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": {
+   "same": false,
+   "at": "2026-12-20T14:02:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlg1bUdvbGQ2alNJa3BsdWQ1ck9aYkhIekMxVmlpVmlfZ09TXzFYa3VhT2RWV3NIU0UxQzI0aWpta0RYVXdSUEtYOFhGSjJPdGZibWExdDl3OGhTMVhMWExMYVBzSGZkdWFwTEtIbmR3bTRiQjJyazBzalZTUXBfVWZzVDlvQ0twNWdKLXAxdVQ?oc=5 | https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": {
+   "same": false,
+   "at": "2026-12-20T14:02:07+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnT3JrVzBKdnBTQU1GTTFDeUhjWi1LNzY1c1pKaWZ0b2xpSHB1bVMxSFV1dDlWSEFSeHd6SEVBeW52RFNnZklBMm1mRWhaZDFuZ3dUNjJURVp0YThyNG5FNHlUdmZBUHZHRW8w?oc=5 | https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": {
+   "same": false,
+   "at": "2026-12-20T14:02:12+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xWGl2aGZ4WlAzQ2ljTFR4RkhnaEpvYUl0N3JYN0FablVFdzNBeHZWbFQ5T1BOcWtuaGZrS0tDRjZ5c0xMNXVJdGFaQ19rQVBLTU80VGt3dHVfSTBIemVzUnJIXzktaWFjT2ZjOXI5OA?oc=5 | https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": {
+   "same": false,
+   "at": "2026-12-20T14:02:18+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvWmJyOXM4STRUYzRGOUp5R1o5cVZmOGJldEEyVV8xdnE2MjJCazliR1FwVzdRdmtmX2RXRzFRam1hbGFTSkY2cjhva1JqekxIWUZvbU1Cd3hfLU0tUHJ6UHRjTDhoelFWREJLRWhfTF94OGxKMktXUQ?oc=5 | https://news.google.com/rss/articles/CBMipgFBVV95cUxORXBRQ0FpLW0zZWVLOEFtMDdKV3BfQW0wWkEySkllUWw5ek8yYVh4Ri10cE5BUkpMWjFKRzhfQXlDQVp3NU54bWhtLTdwUlNjM3BURW9vanZyQWZiQ3VuMi1pUTdaT3diUXNVd1pXNU1JazE5XzZ3V0xGbHpkSHYzUnNRXzhyLTdLaUc5U3YtMUlHN3d6NXIzNGZsc09QTlRqSDc4dEhn?oc=5": {
+   "same": false,
+   "at": "2026-12-20T14:02:22+00:00"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem | https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": {
+   "same": false,
+   "at": "2026-12-20T14:02:29+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYlBtMERVOWtRay0tX3RmQVpDWVEwcmRpQlF5SF9tOVlRVmExUjBSczJ0NHF6eXJRQ1Q5MjhjLWtmX0dHVS1Uck9LYkxwRDdvN041Z2Q4QjZSMU0yaEc4dFl4OE5mOUhEeVlzUWVMUlRacDVCY3g4cUtldUlGTWIxa3Excy1uVnZ0UXJkQ1J2RlhDYmo4Wk1jaWJ6eE9ISENCak1QYkRXSQ?oc=5 | https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": {
+   "same": false,
+   "at": "2026-12-20T14:02:35+00:00"
   }
  }
 }
