@@ -1,79 +1,79 @@
 {
-  "updated": "2026-12-20T07:20:49+00:00",
-  "next_update": "2026-12-20T08:17:00+00:00",
+  "updated": "2026-12-20T09:30:58+00:00",
+  "next_update": "2026-12-20T10:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "Google Launches Gemini Helium, A Faster, Cheaper AI Model That Escalates Price War With OpenAI And Anthropic",
+      "blurb": "Google is releasing a faster and cheaper AI model, which could change how you access AI tools.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NWDVpYm9MTkRPM1JEOXZOcmI4eFAtZmF2RU02UXZCU0Y4TzFKTkVUUVg3RlJZMElXakJvTjdGYzJRYU1JbS1ueEpIZTNFYmhDTlc2SkszQk9qQnlmMW0tdTh1ZDB6RTk2ZHhTd0hpMHpyQnhlX2xLQnlwNElNZw?oc=5",
+      "published": "2026-12-20T04:08:44+00:00"
+    },
+    {
+      "title": "How to Use Gemini Live: Camera, Screen Sharing and Cost",
+      "blurb": "You can now use Gemini with your camera and screen sharing. Check the details on how this works and what it costs you.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Digital Boom",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oZUJNYV84TnZyYTNtLTg1Wmk4b3ZHVWtvdFBnQllsWU1JYl9FMm9qZm1KajFtTnUyR1hvcnZkSHpxbFlrYUFwdkpCMkpXek9xd1JCaGloLWE3TjdocUtqZFV1b0hzOGF2?oc=5",
+      "published": "2026-12-20T00:59:15+00:00"
+    },
+    {
+      "title": "Robinhood lets ChatGPT and Grok trade for users, says 250,000 opened AI accounts",
+      "blurb": "You can now use AI tools like ChatGPT and Grok to make trades through Robinhood. This lets you use AI for your investing.",
+      "tag": "Money",
+      "impact": 3,
+      "source": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCQ3JsaWlURzl0ZVdHMTQ1cHVyVEdnVGEwTHFodTdtQTEyNDVjQTRJbzAtQzZ2cmZGQXNPVkdVVjdHTkZjeWtmbmtsYVlSTTVHbnJxZHJua1loazNGemhKcjUyU3d0LUh6YllMc0pn?oc=5",
+      "published": "2026-12-20T05:36:35+00:00"
+    },
+    {
+      "title": "I didn't think Claude could replace Gemini on my phone; these 3 features changed that",
+      "blurb": "You might find that a different AI assistant is now as good as the one you use on your phone.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHdrMUlEamdmOHZ4U0ZyMDA2NTd4ZHpRUkxhb1pKeGRUOVRndmtFMjl6dVZ4UnUtczVDRFQ3TXZvQjhDcjRZWkhPZ3ByelFiT280UVA5Nk12M2diNzF6VkVFeVNVTWl4RTlNUTgxaU9hZWtiWjBCVHRXT3Q1UWEyajhSMVNONmt3Y0ZybnFaa2loVlExeHRBZlpKRDVoYmxFS2pFcnZ0cEdVZjNqT0k3anhn?oc=5",
+      "published": "2026-12-19T18:00:10+00:00"
+    },
+    {
+      "title": "ChatGPT Read Aloud: How to Use It and Get the Old Voice Back",
+      "blurb": "You can now control the voice ChatGPT uses when it reads text aloud. You can also get back the older voice if you prefer it.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OYllRWlcyU0Z5X1g2Z3dOTmtQeXd5M0JRLXFEOHZiMlU1VGZKblByUVlNQWNDbnhBbUFleUNJNVlNMlR6TnctWkVsTHlTSm9K?oc=5",
+      "published": "2026-12-20T07:07:53+00:00"
+    },
     {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
       "blurb": "AI bots are now making phone calls for people. You should be aware of the warnings surrounding this technology.",
       "tag": "Phones",
-      "impact": 3,
+      "impact": 2,
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T00:40:33+00:00"
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "blurb": "AI moved beyond simple chatbots to more capable agents this year. You should watch how these more advanced systems change your daily interactions.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "published": "2026-12-19T15:00:00+00:00"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "blurb": "You should watch for how AI tools are being introduced into jobs like air traffic control, as some workers are finding the rollout confusing.",
-      "tag": "Work",
-      "impact": 2,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "published": "2026-12-19T20:43:28+00:00"
-    },
-    {
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "blurb": "This story is about a student's death linked to exam pressure, not about a new AI feature for you.",
-      "tag": "School",
+      "title": "Claude Pricing vs ChatGPT: $100 and $200 Tiers Compared",
+      "blurb": "You can compare the cost of using different AI tools. This lets you decide which service fits your budget.",
+      "tag": "Money",
       "impact": 1,
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T23:05:29+00:00"
+      "source": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckdNOENQSEd0T0FZSzBLMWQ4MU9qUmJ5T0R2bGZhcFlOSFRETGlCN2MyZTRWY1lUMjR4aXZ6clVhNnBjMTI5akRfdTJhUWNWR0M1dnVNQW43aG5EUC1BSlhaUmVfMDFidmZ6RERvUjVydm9WQzJZZWdwMGFFbEVlNGFNeUJ4MjNOQjNiMExn?oc=5",
+      "published": "2026-12-20T05:13:17+00:00"
     },
     {
-      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
-      "blurb": "An AI named GPT-6.2 Astra identified the likely artist of an old sketchbook very quickly. This shows how fast AI can solve difficult historical puzzles.",
+      "title": "A 3000-year-old poem meets AI: How researchers used artificial intelligence to recover ancient hymn writt",
+      "blurb": "Researchers used AI to help bring back a very old poem. This shows how AI can help with history and old texts.",
       "tag": "Research",
       "impact": 1,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-      "published": "2026-12-19T22:30:00+00:00"
-    },
-    {
-      "title": "Of course AI can’t make GTA VI",
-      "blurb": "This story is about how big games like GTA VI rely on human skill, not just AI, to create their detailed worlds.",
-      "tag": "Creative",
-      "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "published": "2026-12-19T14:00:00+00:00"
-    },
-    {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "blurb": "You may not know if your travel data was exposed, and countries are now investigating the security flaws.",
-      "tag": "Privacy",
-      "impact": 2,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "published": "2026-12-19T13:00:00+00:00"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "blurb": "You should watch how Anthropic manages its research limits, as the company has indicated its approach might face pushback.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "published": "2026-12-19T20:05:57+00:00"
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQMFF1Rk8xMjVQS2dxOEc0NlNIX3pIeDhoS3ExX1FzZXAwWWw2bER2bHNKWl9aUXF4bnY2SnA2Ny1nUG1KWmJ5RVRQYkZON1Q5U09qX3JzYWtMMFJ3QnoyU2VtMVR2WmhWSE1adE5IdGdOVExwejl6ZHhzcFR6YWdHaVF1VkJWekZoUzZEZDZhRzlLRVhlSlhBQVN5SnZRbDFxSzVRYllrZll3V0o2dEYzejdPQng3NTVsMmtwU1Z0MzJSOENzVU1KbDB5eVdEOUpPbGl2ZktGRXdENUM4SHlVdnNxckYtdVFpbm5FVGFZVWtJRl83OUdMN3lqZWhoWUdsUlczckpDaFE2UFZYazhMbWJqakpTREhiQ1VNUVJfQmlSUDlJYUpTT1pqeXRRTDF10gG2AkFVX3lxTE1SYnMyUVJFR0dmOVVFSVo1cnF6M1NCNGlacEVjSTVHWWtzOG9tSi1IcUNTRjVaNUhtOTNNYUpzMkpuMU8weEl2eGhibU9GTGlwS0pEaWc2cnlFRW4weWJabzVvUEdFNU12bUY3M3VRYVN2Z012dGRUSXEyWWdfSlJWc1ljNWh1QktFWlNBZ1l2a0FyRDRvZ0FFbEM4T2pwRWJMbWdNR3UxRTRqTklpMjd6dmJxWl9obVZqWHcySlJjYlZ1Snc4YlJLLVRaVm54TTBxbTJCQ2dPTHBfSUY0YTM5S2hTSElZamtZdHhLSzZIVUZPUGYycW1BYUpaTDg1bVFfQ2dlNjdtWTg1Ny1lOG9xOVppN0t6R3RiMFI5OGlLQ3ZkMi00M0c2cFNsTHYwaUNUc0E0Ymc?oc=5",
+      "published": "2026-12-20T08:31:00+00:00"
     }
   ]
 }
