@@ -287,6 +287,16 @@ def cache_now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
+# First-person reviews ("I let Gemini make my calls", "Here's what happened") are one writer's
+# experience, not news. They still show, just below actual news.
+FIRST_PERSON = re.compile(
+    r"^(i|i've|i'm|we)\s|\b(here's what happened|here's how it|my (week|month|day) with)\b|"
+    r"\bi (let|tried|tested|asked|used|sent|spent|gave|made|switched|replaced|put|had|didn't|did)\b",
+    re.I,
+)
+FIRST_PERSON_PENALTY = 4.0
+
+
 def everyday_score(story: dict) -> float:
     text = f"{story['title']} {story['summary'][:400]}".lower()
     score = 0.0
@@ -303,6 +313,8 @@ def everyday_score(story: dict) -> float:
     age_hours = (datetime.now(timezone.utc) - datetime.fromisoformat(story["published"])).total_seconds() / 3600
     # Fresher is better, and day-old stories now sink: +4 brand new, 0 at 16h, -2 at 24h
     score += 4.0 - age_hours / 4
+    if FIRST_PERSON.search(story["title"].replace("’", "'")):
+        score -= FIRST_PERSON_PENALTY
     if story["url"] in PREVIOUS_URLS:
         score -= 1.0  # nudge the lineup to rotate between runs
     return score
