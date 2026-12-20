@@ -291,6 +291,7 @@ def cache_now() -> str:
 # experience, not news. They still show, just below actual news.
 FIRST_PERSON = re.compile(
     r"^(i|i've|i'm|we)\s|\b(here's what happened|here's how it|my (week|month|day) with)\b|"
+    r"\bon my (phone|android|iphone|pixel|galaxy|mac|pc|laptop)\b|"
     r"\bi (let|tried|tested|asked|used|sent|spent|gave|made|switched|replaced|put|had|didn't|did)\b",
     re.I,
 )
