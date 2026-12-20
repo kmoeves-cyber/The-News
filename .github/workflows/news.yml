@@ -11,6 +11,11 @@ on:
         description: "Ollama model to try (leave blank for the default)"
         required: false
         default: ""
+      force:
+        description: "Run even if the news is less than 90 minutes old"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -30,51 +35,102 @@ jobs:
       OLLAMA_MODELS: /home/runner/.ollama/models
       # Same minute and hours as the cron line above; tells the widget when the next batch is due
       NEWS_SCHEDULE_UTC: "17 0,2,4,6,8,10,12,14,16,18,20,22"
+      # Pinned so a surprise Ollama release can't break a run; bump it on purpose
+      OLLAMA_VERSION: "0.40.25"
+      OLLAMA_HOME: /home/runner/ollama
+      # Skip a run when the news is younger than this (the phone and the cron can overlap)
+      FRESH_MINUTES: "90"
     steps:
+      # Newest main, not the commit from when the run was asked for: a run that waited
+      # in line should see the batch the run before it just saved
       - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Skip if the news is still fresh
+        id: fresh
+        env:
+          FORCE: ${{ inputs.force || inputs.model != '' }}
+        run: |
+          if [ "$FORCE" = "true" ]; then echo "Forced run"; echo "skip=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          age=$(python3 -c "
+          import json, datetime as d
+          u = json.load(open('data/news.json'))['updated']
+          print(int((d.datetime.now(d.timezone.utc) - d.datetime.fromisoformat(u)).total_seconds() // 60))
+          " 2>/dev/null || echo 9999)
+          echo "News is $age minutes old"
+          if [ "$age" -lt "$FRESH_MINUTES" ]; then
+            echo "::notice title=Skipped::News is only $age minutes old, so this run stops here."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-python@v5
+        if: steps.fresh.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: Install Python packages
+        if: steps.fresh.outputs.skip != 'true'
         run: pip install -r pipeline/requirements.txt
 
       # Keeps the model between runs so it isn't downloaded every time
       - name: Restore Gemma model
+        if: steps.fresh.outputs.skip != 'true'
         uses: actions/cache@v4
         with:
           path: /home/runner/.ollama/models
           key: ollama-${{ env.GEMMA_MODEL }}-v1
 
-      - name: Install and start Ollama
+      # Just the CPU parts of Ollama (about 85 MB instead of 2.7 GB of GPU libraries),
+      # kept between runs like the model
+      - name: Restore Ollama
+        if: steps.fresh.outputs.skip != 'true'
+        id: ollama-cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.OLLAMA_HOME }}
+          key: ollama-bin-${{ env.OLLAMA_VERSION }}-cpu-v1
+
+      - name: Download Ollama (only when it isn't saved yet)
+        if: steps.fresh.outputs.skip != 'true' && steps.ollama-cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p "$OLLAMA_HOME"
+          curl -fsSL "https://github.com/ollama/ollama/releases/download/v${OLLAMA_VERSION}/ollama-linux-amd64.tar.zst" \
+            | tar --zstd -x -C "$OLLAMA_HOME" --exclude='*cuda*' --exclude='*rocm*' --exclude='*vulkan*'
+          du -sh "$OLLAMA_HOME"
+
+      - name: Start Ollama
+        if: steps.fresh.outputs.skip != 'true'
         run: |
           echo "Runner: $(nproc) CPUs"; free -h
-          curl -fsSL https://ollama.com/install.sh | sh
-          # The installer starts its own service; run our own so the cached model folder is used
-          sudo systemctl stop ollama 2>/dev/null || true
           mkdir -p "$OLLAMA_MODELS"
-          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          nohup "$OLLAMA_HOME/bin/ollama" serve > /tmp/ollama.log 2>&1 &
           for i in $(seq 1 60); do
             curl -sf http://127.0.0.1:11434/api/version && break
             sleep 1
           done
-          ollama pull "$GEMMA_MODEL"
+          "$OLLAMA_HOME/bin/ollama" pull "$GEMMA_MODEL"
 
       - name: Build news.json
+        if: steps.fresh.outputs.skip != 'true'
         run: python pipeline/build_news.py
 
       # Lays the fresh file on top of the newest main, so a run that waited
       # in line behind another one never hits a merge conflict
       - name: Save news.json
+        if: steps.fresh.outputs.skip != 'true'
         run: |
           git config user.name "news-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp data/news.json "$RUNNER_TEMP/news.json"
+          [ -f data/cache.json ] && cp data/cache.json "$RUNNER_TEMP/cache.json"
           git fetch origin main
           git reset --hard origin/main
           cp "$RUNNER_TEMP/news.json" data/news.json
-          git add data/news.json
+          [ -f "$RUNNER_TEMP/cache.json" ] && cp "$RUNNER_TEMP/cache.json" data/cache.json
+          git add data/news.json data/cache.json 2>/dev/null || git add data/news.json
           if git diff --cached --quiet; then
             echo "Nothing new"
             exit 0

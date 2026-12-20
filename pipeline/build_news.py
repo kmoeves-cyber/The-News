@@ -96,6 +96,27 @@ INSIDER = {
 }
 
 
+# Outlets (mostly reached through Google News) that keep sending SEO explainers, crypto
+# spam or film reviews instead of news. Matched against the story's source name.
+BLOCKED_SOURCES = {
+    "digital boom", "bitcoin foundation", "flickering myth", "meteora web", "fello ai",
+    "shattered.io", "moneylion", "coinpaper",
+}
+
+# Headlines that are never news: journal submission pages, movie reviews, tag pages...
+JUNK_TITLE = re.compile(
+    r"how to submit|call for papers|special issue|genre keyword|"
+    r"\b(4k|ultra hd|blu-?ray|dvd)\b.*\breview\b|"
+    r"\ba\.i\. artificial intelligence\b|"  # the 2001 Spielberg film
+    r"\b(webinar|sponsored|press kit)\b",
+    re.I,
+)
+
+
+def is_junk(title: str, source: str) -> bool:
+    return source.strip().lower() in BLOCKED_SOURCES or bool(JUNK_TITLE.search(title))
+
+
 def log(msg: str) -> None:
     print(msg, flush=True)
 
@@ -135,7 +156,7 @@ def collect_stories(max_age_hours: int) -> list[dict]:
         if not raw:
             continue
         feed = feedparser.parse(raw)
-        kept = 0
+        kept = junk = 0
         # Google News returns a flood of near-identical headlines; keep a sample
         for entry in feed.entries[: 25 if source == "Google News" else 40]:
             title = clean_text(entry.get("title", ""))
@@ -156,6 +177,9 @@ def collect_stories(max_age_hours: int) -> list[dict]:
                 summary = ""  # Google News summaries are just the headline again
             if ai_only and not AI_WORDS.search(f"{title} {summary}"):
                 continue
+            if is_junk(title, story_source):
+                junk += 1
+                continue
             stories.append(
                 {
                     "title": title,
@@ -166,7 +190,7 @@ def collect_stories(max_age_hours: int) -> list[dict]:
                 }
             )
             kept += 1
-        log(f"  {source}: {kept} stories")
+        log(f"  {source}: {kept} stories" + (f" ({junk} junk skipped)" if junk else ""))
     return stories
 
 
@@ -221,6 +245,44 @@ def previous_urls() -> set[str]:
 
 
 PREVIOUS_URLS = previous_urls()
+
+
+# ---------------------------------------------------------------- cache
+
+# Gemma's answers from earlier runs, so stories that stick around between batches don't get
+# rewritten every 2 hours. Bump CACHE_VERSION after changing a prompt, to start fresh.
+CACHE_FILE = ROOT / "data" / "cache.json"
+CACHE_VERSION = 1
+CACHE_DAYS = 4
+
+
+def load_cache() -> dict:
+    empty = {"version": CACHE_VERSION, "model": MODEL, "blurbs": {}, "same": {}}
+    try:
+        cache = json.loads(CACHE_FILE.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001 - first run or unreadable file
+        return empty
+    if cache.get("version") != CACHE_VERSION or cache.get("model") != MODEL:
+        return empty  # new prompt or new model: old answers don't count
+    cache.setdefault("blurbs", {})
+    cache.setdefault("same", {})
+    return cache
+
+
+def save_cache(cache: dict) -> None:
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=CACHE_DAYS)).isoformat(timespec="seconds")
+    for section in ("blurbs", "same"):
+        cache[section] = {k: v for k, v in cache[section].items() if v.get("at", "") >= cutoff}
+    CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    CACHE_FILE.write_text(json.dumps(cache, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+CACHE = load_cache()
+_cache_hits = {"blurbs": 0, "same": 0}
+
+
+def cache_now() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
 def everyday_score(story: dict) -> float:
@@ -462,7 +524,12 @@ def ask_same_event(a: dict, b: dict) -> bool | None:
     global _same_event_checks
     if _same_event_checks >= MAX_SAME_EVENT_CHECKS:
         return None
-    _same_event_checks += 1
+    _same_event_checks += 1  # cached answers count too, so dedupe reach stays the same, just faster
+    key = " | ".join(sorted((a["url"], b["url"])))
+    cached = CACHE["same"].get(key)
+    if cached is not None:
+        _cache_hits["same"] += 1
+        return cached["same"]
     title_a, title_b = a["title"], b["title"]
     about_a = f" ({a['summary'][:160]})" if a["summary"] else ""
     about_b = f" ({b['summary'][:160]})" if b["summary"] else ""
@@ -478,6 +545,7 @@ def ask_same_event(a: dict, b: dict) -> bool | None:
     if not data or not isinstance(data.get("same"), bool):
         return None
     log(f"  same event? {'yes' if data['same'] else 'no '}  {title_a[:45]} | {title_b[:45]}")
+    CACHE["same"][key] = {"same": data["same"], "at": cache_now()}
     return data["same"]
 
 
@@ -655,18 +723,32 @@ def main() -> int:
     used_model = False
     for i, story in enumerate(ranked, 1):
         result = None
-        if use_model and time.monotonic() - started < MODEL_BUDGET_SECONDS:
+        cached = CACHE["blurbs"].get(story["url"]) if use_model else None
+        if cached:
+            result = {k: cached[k] for k in ("blurb", "tag", "impact")}
+            _cache_hits["blurbs"] += 1
+            used_model = True
+            log(f"  [{i}/{len(ranked)}] saved  {story['title'][:70]}")
+        elif use_model and time.monotonic() - started < MODEL_BUDGET_SECONDS:
             t0 = time.monotonic()
             result = ask_gemma(story)
             log(f"  [{i}/{len(ranked)}] {time.monotonic() - t0:.0f}s  {story['title'][:70]}")
             if result:
                 log(f"        {result['impact']} {result['tag']}: {result['blurb']}")
+                CACHE["blurbs"][story["url"]] = dict(result, at=cache_now())
             used_model = used_model or result is not None
         story.update(result or fallback_blurb(story))
 
     # Impact from the model counts most, then the everyday score.
     ranked.sort(key=lambda s: (s["impact"] * 3 + s["score"]), reverse=True)
-    ranked = with_variety(ranked, MAX_ITEMS)
+    # Impact 1 = "mostly matters to companies or researchers": only used to fill empty slots
+    worth_it = [s for s in ranked if s["impact"] >= 2]
+    filler = [s for s in ranked if s["impact"] < 2]
+    ranked = with_variety(worth_it, MAX_ITEMS)
+    if len(ranked) < MAX_ITEMS and filler:
+        extra = with_variety(filler, MAX_ITEMS - len(ranked))
+        log(f"Only {len(ranked)} stories above impact 1, adding {len(extra)} impact-1 stories")
+        ranked += extra
     items = [
         {
             "title": s["title"],
@@ -691,6 +773,9 @@ def main() -> int:
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUT_FILE.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     log(f"Wrote {len(items)} stories to {OUT_FILE}")
+    if use_model:
+        save_cache(CACHE)
+        log(f"Reused {_cache_hits['blurbs']} blurbs and {_cache_hits['same']} same-story answers from earlier runs")
     return 0
 
 
