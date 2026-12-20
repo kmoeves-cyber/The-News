@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-20T14:39:35+00:00",
-  "next_update": "2026-12-20T16:17:00+00:00",
+  "updated": "2026-12-20T16:43:30+00:00",
+  "next_update": "2026-12-20T18:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
-    {
-      "title": "Claude Duet is replacing Google Gemini on my Android",
-      "blurb": "Your default AI assistant on Android might switch from Google Gemini to Claude Duet. This changes how you interact with AI on your phone.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzhhNFhQbEF2UjZWZFJjY0xVakpEd3lFSVdTMDM2UUpvTkxNYWxod3pVVGZYendSUTVHZDlUYk91ZDVsQ1N5WXd2N29SbXl5VmNhSUw2WEUtVEQ4VmtDQnVkOG5GeEFDd0NzTDkzeHJtcGkzQ2FjSGh4Wi1ReWJNUUZONkk2WmxZemZN?oc=5",
-      "published": "2026-12-20T14:30:10+00:00"
-    },
-    {
-      "title": "OpenAI’s Skydive Lets ChatGPT Control Your Computer by Voice at 10 Times the Speed, Now on Windows",
-      "blurb": "You can now tell ChatGPT to control your computer using your voice, and it can perform tasks very quickly, like shopping for you.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12MTBwYVNIYm43ajEwWU1OQ0RvY1pNNk1jNEFPZmhsRkprektVTzZmc09nZHdJZnpHNEs2WnZRcl9nc0ppMWw5MnhQVUttNTloQWZRME51cGRad1kwNnF4eHM3TzBhMVZaZllIUG1OVlV2X0o0dWc?oc=5",
-      "published": "2026-12-20T12:31:50+00:00"
-    },
     {
       "title": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic",
       "blurb": "Google is releasing a faster and cheaper AI model. This could affect the cost and speed of AI tools you use.",
@@ -40,40 +22,58 @@
       "published": "2026-12-20T10:37:00+00:00"
     },
     {
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "blurb": "Google is releasing a new AI agent called Gemini. You should watch for what new features this brings to your daily use of Google products.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "blog.google",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "published": "2026-12-20T14:15:05+00:00"
+      "title": "Claude Duet is replacing Google Gemini on my Android",
+      "blurb": "Your default AI assistant on Android might switch from Google Gemini to Claude Duet. This changes how you interact with AI on your phone.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzhhNFhQbEF2UjZWZFJjY0xVakpEd3lFSVdTMDM2UUpvTkxNYWxod3pVVGZYendSUTVHZDlUYk91ZDVsQ1N5WXd2N29SbXl5VmNhSUw2WEUtVEQ4VmtDQnVkOG5GeEFDd0NzTDkzeHJtcGkzQ2FjSGh4Wi1ReWJNUUZONkk2WmxZemZN?oc=5",
+      "published": "2026-12-20T14:30:10+00:00"
     },
     {
-      "title": "Artificial intelligence is catching hidden lung cancers in South Florida",
-      "blurb": "AI is being used to find hidden lung cancers in South Florida. This could change how early cancer screenings are done.",
-      "tag": "Health",
+      "title": "Robinhood Enables AI Trading via ChatGPT, Grok, and Muse",
+      "blurb": "You can now use AI tools like ChatGPT to help you trade stocks through Robinhood.",
+      "tag": "Money",
       "impact": 2,
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGZOSFVYU0xRa1N2NHBZRnZ4UWVmeFd1cE5WNmM2LWZBcTAxQkZGVERsMzV3cTdpOURmY1g0am5tdk13YkZaTTFQMU1taHJtYXNKaVhzdnJMbXRCb0JoOXJwVEduaUxWSWpTRUZscy03RlFYQUwtYXZTdWRsdVZxSE5DbXdNWkZBUTlpLXctcVBLeFFMdEEtUG5RMXdqaDV5ZEVHMnVB?oc=5",
-      "published": "2026-12-20T10:00:00+00:00"
+      "source": "entARABI",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlg1bUdvbGQ2alNJa3BsdWQ1ck9aYkhIekMxVmlpVmlfZ09TXzFYa3VhT2RWV3NIU0UxQzI0aWpta0RYVXdSUEtYOFhGSjJPdGZibWExdDl3OGhTMVhMWExMYVBzSGZkdWFwTEtIbmR3bTRiQjJyazBzalZTUXBfVWZzVDlvQ0twNWdKLXAxdVQ?oc=5",
+      "published": "2026-12-20T11:08:47+00:00"
     },
     {
-      "title": "Google releases Gemini Decision 2, an AI model that answers hundreds of yes/no questions in milliseconds",
-      "blurb": "You can now ask Google Gemini hundreds of yes/no questions and get an answer almost instantly.",
-      "tag": "Search",
+      "title": "AI in trouble again as Mom sues Google over Gemini's attempt to brainwash teen",
+      "blurb": "You should watch how Google's AI is being used, as a parent is suing them over claims of trying to influence a teenager.",
+      "tag": "Safety",
       "impact": 2,
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORWxEcWx5TGFtTXk0YTVXb29FYU1URHVWZl9LaXYtNEx0WldHMFBIZlhuQXY1dHpGRW90Z3Q1TlpPSjUzSVV1QVFZVjlXelc0cU1PeUpGQzU5OTFqbFl1ZUtmRDhIOEpkRTZxSXJjeHBTSTNETzlDUWxNVXhFUTdBOVc3dVZab3p4blZvbnB5SzdnOGVEM182ZERIRlMyUDlJLWZoeWU2ZEFvTmJsM3RjTi14bllKRWszQjQ0ZkYxTFJ4d1ZxLUZLbTdMNEpfRTJrY0o4bHdOUmppYUtCSG9rSVJqaXJhTXNXMXdCM2xBdGZBbVJfSkZ3TTVFWU5PVjh5UnNhYzVIZUpuRjE5RUZMc05CaknSAZoCQVVfeXFMUHJYcUhqZi1zTnZRWlJrMFMzWDdzaU5CelhfVGd1X3VFYkpXcjE1dHNlMW5BSWlSZFlfRmY4SnBGWTI0MGV6VjA5UWdVTUkzNGdmUFJ5dW9yOGMySnR0TkFRbHhzMW90UGIwQUI2bWpvZE9CcDU4X0cyU3FFcnpUcERoM3lfMnIyUUpEelRIeWxwN0gzazN5Z1Z5YVYycU5UY0gzMExGN2xQeE5nekxUMTRJYjNnLWlSTV9wLTdIcjh3YkUyNTRiRXA2WnlLVlFCV0ZLMTN4eHA4NXFaXzRGZERqVUdfMnFYRUtGX2NhRDVVZ3VmUDJhRHU0d01IdncwQVUtWmFLQWwtc1dNbmZ6QnFJck50U3RyZnZB?oc=5",
-      "published": "2026-12-20T14:24:00+00:00"
+      "source": "PhoneArena",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXBRQ0FpLW0zZWVLOEFtMDdKV3BfQW0wWkEySkllUWw5ek8yYVh4Ri10cE5BUkpMWjFKRzhfQXlDQVp3NU54bWhtLTdwUlNjM3BURW9vanZyQWZiQ3VuMi1pUTdaT3diUXNVd1pXNU1JazE5XzZ3V0xGbHpkSHYzUnNRXzhyLTdLaUc5U3YtMUlHN3d6NXIzNGZsc09QTlRqSDc4dEhn?oc=5",
+      "published": "2026-12-20T05:36:42+00:00"
     },
     {
-      "title": "ChatGPT vs. Gemini vs. Claude vs. Grok: Full Pros and Cons as AI Rivalry Heads Into 2027",
-      "blurb": "You can expect more choices in AI tools as different companies compete. This rivalry will affect how you use AI in the future.",
-      "tag": "Apps",
+      "title": "Google’s Gemini Decision 2 Targets Faster Multimodal AI Scoring",
+      "blurb": "This update focuses on how AI processes different types of information, like images and text, more quickly.",
+      "tag": "Research",
       "impact": 1,
-      "source": "International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zUjVkalhiUjg3R2RzdHBjYm92R05ZM0FIczhmcEVqTkljRUZnMENuS0s1TXRNWWFjSl9taVAzb21fTEUzRWlWTkNfc1c5Wi0xUThhemxPQlBXQ3FyNWNVVHp5WEdhSFdESmY3TTFkWS1wUk0?oc=5",
-      "published": "2026-12-20T12:33:46+00:00"
+      "source": "WeRSM",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvWmJyOXM4STRUYzRGOUp5R1o5cVZmOGJldEEyVV8xdnE2MjJCazliR1FwVzdRdmtmX2RXRzFRam1hbGFTSkY2cjhva1JqekxIWUZvbU1Cd3hfLU0tUHJ6UHRjTDhoelFWREJLRWhfTF94OGxKMktXUQ?oc=5",
+      "published": "2026-12-20T13:52:33+00:00"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "blurb": "You can watch as a developer uses AI to build a complex, persistent digital world inside his home.",
+      "tag": "Home",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published": "2026-12-20T16:10:00+00:00"
+    },
+    {
+      "title": "Adobe Brings Campaign Approvals and Analytics Into ChatGPT",
+      "blurb": "You can now get campaign approvals and analytics directly inside ChatGPT when using Adobe tools.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "https://www.thekeyword.co/",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xWGl2aGZ4WlAzQ2ljTFR4RkhnaEpvYUl0N3JYN0FablVFdzNBeHZWbFQ5T1BOcWtuaGZrS0tDRjZ5c0xMNXVJdGFaQ19rQVBLTU80VGt3dHVfSTBIemVzUnJIXzktaWFjT2ZjOXI5OA?oc=5",
+      "published": "2026-12-20T10:36:00+00:00"
     }
   ]
 }
