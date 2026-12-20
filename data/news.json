@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T04:12:47+00:00",
-  "next_update": "2026-12-20T04:17:00+00:00",
+  "updated": "2026-12-20T04:17:55+00:00",
+  "next_update": "2026-12-20T06:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
       "title": "Gemini read 9 private screens on my phone and exposed 5 pieces of sensitive data",
-      "blurb": "An AI feature read private screens and exposed sensitive data. You should be cautious about what you allow apps to access on your phone.",
+      "blurb": "An AI feature read your private screens and exposed sensitive data. You should be cautious about what you allow apps to access on your phone.",
       "tag": "Privacy",
       "impact": 3,
       "source": "Android Police",
@@ -14,7 +14,7 @@
     },
     {
       "title": "How to Use Gemini Live: Camera, Screen Sharing and Cost",
-      "blurb": "You can now use Gemini with your camera and screen sharing. You should check the details on how this affects your usage and cost.",
+      "blurb": "You can now use Gemini with your camera and screen sharing. You should check the details on how this affects your usage costs.",
       "tag": "Apps",
       "impact": 2,
       "source": "Digital Boom",
@@ -32,7 +32,7 @@
     },
     {
       "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "blurb": "You can now use ChatGPT to control your computer using live video on Windows. This feature is temporarily available on more affordable plans.",
+      "blurb": "You can now use voice commands through the ChatGPT app to control your computer. This feature is rolling out to more affordable plans for now.",
       "tag": "Apps",
       "impact": 3,
       "source": "The Decoder",
@@ -41,7 +41,7 @@
     },
     {
       "title": "I didn't think Claude could replace Gemini on my phone; these 3 features changed that",
-      "blurb": "You might find that the AI features on your phone are changing, with new capabilities from different AI models.",
+      "blurb": "You might find that a different AI assistant is now a strong competitor to the one you use on your phone.",
       "tag": "Phones",
       "impact": 2,
       "source": "Android Police",
@@ -50,7 +50,7 @@
     },
     {
       "title": "How to Use ChatGPT Search: Web Search, Sources and Chrome",
-      "blurb": "You can learn how to use ChatGPT to search the web, see where it gets its information, and use it within Chrome.",
+      "blurb": "You can now learn how to use ChatGPT's web search feature, including how to check its sources within Chrome.",
       "tag": "Search",
       "impact": 2,
       "source": "Digital Boom",
@@ -59,7 +59,7 @@
     },
     {
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "blurb": "This story highlights the pressure young people face regarding exams. It focuses on the role of testing in determining futures.",
+      "blurb": "This story is about a student's death linked to exam pressure, not about a change to your daily technology.",
       "tag": "School",
       "impact": 1,
       "source": "BBC",
@@ -68,7 +68,7 @@
     },
     {
       "title": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch",
-      "blurb": "Tether, a company involved with digital currency, is launching a new AI grid. This mainly matters to investors and the crypto industry.",
+      "blurb": "Tether, a company involved with digital currency, is launching a new AI grid. This is mainly for the financial and tech industry.",
       "tag": "Money",
       "impact": 1,
       "source": "Coinpaper",
