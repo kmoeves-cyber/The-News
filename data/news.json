@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-20T14:04:10+00:00",
-  "next_update": "2026-12-20T14:17:00+00:00",
+  "updated": "2026-12-20T14:39:35+00:00",
+  "next_update": "2026-12-20T16:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "blurb": "You saw an AI agent handle tasks like playing games and negotiating prices for you. It performed these actions very quickly.",
-      "tag": "Apps",
+      "title": "Claude Duet is replacing Google Gemini on my Android",
+      "blurb": "Your default AI assistant on Android might switch from Google Gemini to Claude Duet. This changes how you interact with AI on your phone.",
+      "tag": "Phones",
       "impact": 3,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "published": "2026-12-20T10:30:00+00:00"
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzhhNFhQbEF2UjZWZFJjY0xVakpEd3lFSVdTMDM2UUpvTkxNYWxod3pVVGZYendSUTVHZDlUYk91ZDVsQ1N5WXd2N29SbXl5VmNhSUw2WEUtVEQ4VmtDQnVkOG5GeEFDd0NzTDkzeHJtcGkzQ2FjSGh4Wi1ReWJNUUZONkk2WmxZemZN?oc=5",
+      "published": "2026-12-20T14:30:10+00:00"
     },
     {
-      "title": "I let Google’s new free Gemini agent make calls for me – and it actually worked",
-      "blurb": "You can now use Google's free AI agent to make phone calls for you. This tests the capability of AI to handle real-world tasks.",
+      "title": "OpenAI’s Skydive Lets ChatGPT Control Your Computer by Voice at 10 Times the Speed, Now on Windows",
+      "blurb": "You can now tell ChatGPT to control your computer using your voice, and it can perform tasks very quickly, like shopping for you.",
       "tag": "Apps",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44OFFGVWpMQnM2TmpnZUZ4V1oyUWdiREFQb2kxenM0VWVtT3FkV2lpUVE5Y3ZEZGFmNHVaaWYwZXpleWNQV21nc3ZmNlpIa2RyaGR6Q2lHa0ZFTnVZZnhnd09NaXhzUjhDdmw4UHBBZV9NczhH?oc=5",
-      "published": "2026-12-20T12:04:00+00:00"
+      "impact": 3,
+      "source": "International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12MTBwYVNIYm43ajEwWU1OQ0RvY1pNNk1jNEFPZmhsRkprektVTzZmc09nZHdJZnpHNEs2WnZRcl9nc0ppMWw5MnhQVUttNTloQWZRME51cGRad1kwNnF4eHM3TzBhMVZaZllIUG1OVlV2X0o0dWc?oc=5",
+      "published": "2026-12-20T12:31:50+00:00"
     },
     {
       "title": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic",
@@ -31,22 +31,22 @@
       "published": "2026-12-20T12:31:53+00:00"
     },
     {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "blurb": "AI bots are now making phone calls for people. You should be aware of the warnings surrounding this technology.",
-      "tag": "Phones",
+      "title": "OpenAI Launches ChatGPT for Marketing Beyond Enterprise",
+      "blurb": "You can now use ChatGPT for marketing tasks outside of just big companies. This makes the tool available to a wider range of users.",
+      "tag": "Work",
       "impact": 3,
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:40:33+00:00"
+      "source": "https://www.thekeyword.co/",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnT3JrVzBKdnBTQU1GTTFDeUhjWi1LNzY1c1pKaWZ0b2xpSHB1bVMxSFV1dDlWSEFSeHd6SEVBeW52RFNnZklBMm1mRWhaZDFuZ3dUNjJURVp0YThyNG5FNHlUdmZBUHZHRW8w?oc=5",
+      "published": "2026-12-20T10:37:00+00:00"
     },
     {
-      "title": "I Sent ChatGPT a Photo of My Messy Closet—Here’s How It Helped Me Transform the Space",
-      "blurb": "You can now use AI to help you organize and improve your home spaces just by sending it a picture.",
-      "tag": "Home",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "blurb": "Google is releasing a new AI agent called Gemini. You should watch for what new features this brings to your daily use of Google products.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Real Simple",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Yjd5em9BaDBMV2JrR0xBb0pWdnRnQ0tDZEtQYkV0Y2VGNHNISzNUVGo3aWRsQXdTS2hILVpSN1ZHazROaGg4a052U3VfR0htV29ZaFE1bGdGdGlmYjViR3NQT1Zia1ZNUVhmUGJLSlE?oc=5",
-      "published": "2026-12-20T12:00:00+00:00"
+      "source": "blog.google",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+      "published": "2026-12-20T14:15:05+00:00"
     },
     {
       "title": "Artificial intelligence is catching hidden lung cancers in South Florida",
@@ -58,22 +58,22 @@
       "published": "2026-12-20T10:00:00+00:00"
     },
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "blurb": "You should watch for issues with AI systems being rushed into use in critical jobs like air traffic control.",
-      "tag": "Safety",
+      "title": "Google releases Gemini Decision 2, an AI model that answers hundreds of yes/no questions in milliseconds",
+      "blurb": "You can now ask Google Gemini hundreds of yes/no questions and get an answer almost instantly.",
+      "tag": "Search",
       "impact": 2,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "published": "2026-12-19T20:43:28+00:00"
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORWxEcWx5TGFtTXk0YTVXb29FYU1URHVWZl9LaXYtNEx0WldHMFBIZlhuQXY1dHpGRW90Z3Q1TlpPSjUzSVV1QVFZVjlXelc0cU1PeUpGQzU5OTFqbFl1ZUtmRDhIOEpkRTZxSXJjeHBTSTNETzlDUWxNVXhFUTdBOVc3dVZab3p4blZvbnB5SzdnOGVEM182ZERIRlMyUDlJLWZoeWU2ZEFvTmJsM3RjTi14bllKRWszQjQ0ZkYxTFJ4d1ZxLUZLbTdMNEpfRTJrY0o4bHdOUmppYUtCSG9rSVJqaXJhTXNXMXdCM2xBdGZBbVJfSkZ3TTVFWU5PVjh5UnNhYzVIZUpuRjE5RUZMc05CaknSAZoCQVVfeXFMUHJYcUhqZi1zTnZRWlJrMFMzWDdzaU5CelhfVGd1X3VFYkpXcjE1dHNlMW5BSWlSZFlfRmY4SnBGWTI0MGV6VjA5UWdVTUkzNGdmUFJ5dW9yOGMySnR0TkFRbHhzMW90UGIwQUI2bWpvZE9CcDU4X0cyU3FFcnpUcERoM3lfMnIyUUpEelRIeWxwN0gzazN5Z1Z5YVYycU5UY0gzMExGN2xQeE5nekxUMTRJYjNnLWlSTV9wLTdIcjh3YkUyNTRiRXA2WnlLVlFCV0ZLMTN4eHA4NXFaXzRGZERqVUdfMnFYRUtGX2NhRDVVZ3VmUDJhRHU0d01IdncwQVUtWmFLQWwtc1dNbmZ6QnFJck50U3RyZnZB?oc=5",
+      "published": "2026-12-20T14:24:00+00:00"
     },
     {
-      "title": "Google’s Gemini Decision 2 Targets Faster Multimodal AI Scoring",
-      "blurb": "This update focuses on how AI processes different types of information, like images and text, more quickly.",
-      "tag": "Research",
+      "title": "ChatGPT vs. Gemini vs. Claude vs. Grok: Full Pros and Cons as AI Rivalry Heads Into 2027",
+      "blurb": "You can expect more choices in AI tools as different companies compete. This rivalry will affect how you use AI in the future.",
+      "tag": "Apps",
       "impact": 1,
-      "source": "WeRSM",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvWmJyOXM4STRUYzRGOUp5R1o5cVZmOGJldEEyVV8xdnE2MjJCazliR1FwVzdRdmtmX2RXRzFRam1hbGFTSkY2cjhva1JqekxIWUZvbU1Cd3hfLU0tUHJ6UHRjTDhoelFWREJLRWhfTF94OGxKMktXUQ?oc=5",
-      "published": "2026-12-20T13:52:33+00:00"
+      "source": "International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zUjVkalhiUjg3R2RzdHBjYm92R05ZM0FIczhmcEVqTkljRUZnMENuS0s1TXRNWWFjSl9taVAzb21fTEUzRWlWTkNfc1c5Wi0xUThhemxPQlBXQ3FyNWNVVHp5WEdhSFdESmY3TTFkWS1wUk0?oc=5",
+      "published": "2026-12-20T12:33:46+00:00"
     }
   ]
 }
