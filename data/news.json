@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-20T05:15:43+00:00",
-  "next_update": "2026-12-20T06:17:00+00:00",
+  "updated": "2026-12-20T07:20:49+00:00",
+  "next_update": "2026-12-20T08:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
-    {
-      "title": "Google Launches Gemini Helium, A Faster, Cheaper AI Model That Escalates Price War With OpenAI And Anthropic",
-      "blurb": "Google is releasing a faster and cheaper AI model. This could affect how much you pay for AI services.",
-      "tag": "Money",
-      "impact": 3,
-      "source": "International Business Times Australia",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NWDVpYm9MTkRPM1JEOXZOcmI4eFAtZmF2RU02UXZCU0Y4TzFKTkVUUVg3RlJZMElXakJvTjdGYzJRYU1JbS1ueEpIZTNFYmhDTlc2SkszQk9qQnlmMW0tdTh1ZDB6RTk2ZHhTd0hpMHpyQnhlX2xLQnlwNElNZw?oc=5",
-      "published": "2026-12-20T04:08:44+00:00"
-    },
-    {
-      "title": "Google just gave the Gemini app a voice upgrade to make conversations feel more human",
-      "blurb": "You can now have more natural conversations with the Gemini app. The voice interactions feel more human.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3lIODQySDFJYTduQWFkQkthaHVXMUp2V1g4R1Y2YW91aEpmUEZOWHdhNEFJdHZBQWkySWYyU1NDWUhRNkdoQl9qUVBWUWd3MUNkZVB4SmdCZDVwZFBaQzN5MzJ4ajBERXJfNzlPNW9hd0lIcGh3cjBpZEM4Qks5dTVqMWRoSjNveG9fWQ?oc=5",
-      "published": "2026-12-19T21:52:30+00:00"
-    },
     {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
       "blurb": "AI bots are now making phone calls for people. You should be aware of the warnings surrounding this technology.",
@@ -31,35 +13,44 @@
       "published": "2026-12-20T00:40:33+00:00"
     },
     {
-      "title": "I didn't think Claude could replace Gemini on my phone; these 3 features changed that",
-      "blurb": "You might find that a different AI assistant is now a strong competitor to the one you use on your phone.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHdrMUlEamdmOHZ4U0ZyMDA2NTd4ZHpRUkxhb1pKeGRUOVRndmtFMjl6dVZ4UnUtczVDRFQ3TXZvQjhDcjRZWkhPZ3ByelFiT280UVA5Nk12M2diNzF6VkVFeVNVTWl4RTlNUTgxaU9hZWtiWjBCVHRXT3Q1UWEyajhSMVNONmt3Y0ZybnFaa2loVlExeHRBZlpKRDVoYmxFS2pFcnZ0cEdVZjNqT0k3anhn?oc=5",
-      "published": "2026-12-19T18:00:10+00:00"
+      "title": "The year AI got better, and the backlash got worse",
+      "blurb": "AI moved beyond simple chatbots to more capable agents this year. You should watch how these more advanced systems change your daily interactions.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T15:00:00+00:00"
     },
     {
-      "title": "LG AIbyME Sends Screen Images to ChatGPT or Gemini on New UltraGear Monitors",
-      "blurb": "Your new LG monitors can now send what you see on the screen to AI tools like ChatGPT or Gemini.",
-      "tag": "Home",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "blurb": "You should watch for how AI tools are being introduced into jobs like air traffic control, as some workers are finding the rollout confusing.",
+      "tag": "Work",
       "impact": 2,
-      "source": "gHacks",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWQ2U3NBV1hTUlFtX2pMNnJ0UWNSNE42SXpzc05HTWZQZjBNMnprR0lobXp5Z0RkU0lxd0k4aGYxZXhIdk1Ebk1MTFVYNDVXYjd0TnhJdS1BMVFzV0V1SnlkbTAxVHZmNVVZZG5Fdl9wUEtianlPbzdBUEdweV81RGFMYjZiZE9fVHlKUQ?oc=5",
-      "published": "2026-12-20T03:33:47+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-19T20:43:28+00:00"
     },
     {
-      "title": "ChatGPT Image Generator: How to Make and Edit Images",
-      "blurb": "You can learn how to create and change pictures using ChatGPT's image generator. This tool lets you make visuals with text prompts.",
-      "tag": "Creative",
-      "impact": 2,
-      "source": "Digital Boom",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sQ1RyMHh2Mm1PalNRcHpadEYycHJpcUNZaVgwSGJyd2g2NUhuUlZYY1U0d1VHM2pFU2V4M0FQNWVfNmFZVW1CaHZ6aUotTUwyZF8tRnZrdkh5QmZZU0pPZ2hYNjZJR2FheGc?oc=5",
-      "published": "2026-12-20T01:58:56+00:00"
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "blurb": "This story is about a student's death linked to exam pressure, not about a new AI feature for you.",
+      "tag": "School",
+      "impact": 1,
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T23:05:29+00:00"
+    },
+    {
+      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+      "blurb": "An AI named GPT-6.2 Astra identified the likely artist of an old sketchbook very quickly. This shows how fast AI can solve difficult historical puzzles.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+      "published": "2026-12-19T22:30:00+00:00"
     },
     {
       "title": "Of course AI can’t make GTA VI",
-      "blurb": "This story is about how human creativity and detail are still key to big cultural moments like major video game releases.",
+      "blurb": "This story is about how big games like GTA VI rely on human skill, not just AI, to create their detailed worlds.",
       "tag": "Creative",
       "impact": 1,
       "source": "The Verge",
@@ -67,13 +58,22 @@
       "published": "2026-12-19T14:00:00+00:00"
     },
     {
-      "title": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch",
-      "blurb": "Tether, a company involved with digital currency, is launching a new grid related to artificial intelligence. The headline does not detail how this affects you.",
-      "tag": "Money",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "blurb": "You may not know if your travel data was exposed, and countries are now investigating the security flaws.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "published": "2026-12-19T13:00:00+00:00"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "blurb": "You should watch how Anthropic manages its research limits, as the company has indicated its approach might face pushback.",
+      "tag": "Research",
       "impact": 1,
-      "source": "Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSEJ0RWRKSWcxcUFTTll4Z2pnajV4UXRJQmo4Y2hrNFVqaTVsWGR6OHlUY09xVDYzTlVoMWViVUMyVUhkMFdiUlItLUJ0cVBVdVlhN0JZNGhMUjNHZEo4TDR3UFAyUGJyZ2ZYWUVlU3Q1ak8zVzFnX0c4bXMyNE9ZODNrQVBtTWF4YVFmQUZVUEtOVUxDd0lCWkY2cXFZUQ?oc=5",
-      "published": "2026-12-19T22:39:53+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "2026-12-19T20:05:57+00:00"
     }
   ]
 }
