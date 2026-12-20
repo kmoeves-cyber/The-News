@@ -100,12 +100,14 @@ INSIDER = {
 # spam or film reviews instead of news. Matched against the story's source name.
 BLOCKED_SOURCES = {
     "digital boom", "bitcoin foundation", "flickering myth", "meteora web", "fello ai",
-    "shattered.io", "moneylion", "coinpaper",
+    "shattered.io", "moneylion", "coinpaper", "tradingview",
 }
 
 # Headlines that are never news: journal submission pages, movie reviews, tag pages...
 JUNK_TITLE = re.compile(
-    r"how to submit|call for papers|special issue|genre keyword|"
+    r"how to submit|call for papers|special issue|collection polic|author guidelines|aims and scope|"
+    r"editorial board|genre keyword|"
+    r"\b(zcash|bitcoin|ethereum|crypto|stablecoins?|solana|xrp|memecoins?)\b|"  # "Gemini" the exchange
     r"\b(4k|ultra hd|blu-?ray|dvd)\b.*\breview\b|"
     r"\ba\.i\. artificial intelligence\b|"  # the 2001 Spielberg film
     r"\b(webinar|sponsored|press kit)\b",
