@@ -1,20 +1,11 @@
 {
-  "updated": "2026-12-20T01:47:56+00:00",
-  "next_update": "2026-12-20T02:17:00+00:00",
+  "updated": "2026-12-20T04:12:47+00:00",
+  "next_update": "2026-12-20T04:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Google just gave the Gemini app a voice upgrade to make conversations feel more human",
-      "blurb": "You can now have more natural, human-like conversations with the Gemini app. This makes using the app feel more like talking to a person.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3lIODQySDFJYTduQWFkQkthaHVXMUp2V1g4R1Y2YW91aEpmUEZOWHdhNEFJdHZBQWkySWYyU1NDWUhRNkdoQl9qUVBWUWd3MUNkZVB4SmdCZDVwZFBaQzN5MzJ4ajBERXJfNzlPNW9hd0lIcGh3cjBpZEM4Qks5dTVqMWRoSjNveG9fWQ?oc=5",
-      "published": "2026-12-19T21:52:30+00:00"
-    },
-    {
       "title": "Gemini read 9 private screens on my phone and exposed 5 pieces of sensitive data",
-      "blurb": "An AI feature read your private screens and exposed sensitive data. You need to watch how these tools handle your personal information.",
+      "blurb": "An AI feature read private screens and exposed sensitive data. You should be cautious about what you allow apps to access on your phone.",
       "tag": "Privacy",
       "impact": 3,
       "source": "Android Police",
@@ -22,8 +13,26 @@
       "published": "2026-12-19T18:45:10+00:00"
     },
     {
+      "title": "How to Use Gemini Live: Camera, Screen Sharing and Cost",
+      "blurb": "You can now use Gemini with your camera and screen sharing. You should check the details on how this affects your usage and cost.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Digital Boom",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oZUJNYV84TnZyYTNtLTg1Wmk4b3ZHVWtvdFBnQllsWU1JYl9FMm9qZm1KajFtTnUyR1hvcnZkSHpxbFlrYUFwdkpCMkpXek9xd1JCaGloLWE3TjdocUtqZFV1b0hzOGF2?oc=5",
+      "published": "2026-12-20T00:59:15+00:00"
+    },
+    {
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "blurb": "AI bots are now making phone calls for people. You should be aware of the warnings surrounding this technology.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:40:33+00:00"
+    },
+    {
       "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "blurb": "You can now use voice commands through the ChatGPT desktop app to control your computer screen. This feature is temporarily available on lower-cost plans.",
+      "blurb": "You can now use ChatGPT to control your computer using live video on Windows. This feature is temporarily available on more affordable plans.",
       "tag": "Apps",
       "impact": 3,
       "source": "The Decoder",
@@ -31,17 +40,8 @@
       "published": "2026-12-19T14:30:32+00:00"
     },
     {
-      "title": "Get a lifetime of ChatGPT, Claude, and Gemini in 1 app for $69.99",
-      "blurb": "You can get access to ChatGPT, Claude, and Gemini in one subscription for a one-time fee. This bundles several AI tools together for a single price.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaTY1WXBxel9adWN5ZUVhR3pmQ0drTXd4ZDRPOHRxYWo1S00tWVZqUnRHdUw3ME5lZlI4ZndJWjdvN1JIMmdOQ2syNDVHRlJvem9jNHJMNVFLbXJZOHV4MV9BZllEQzBUeXlyUDdYd0RjXzQwU3dTdHBkMUFZUVBLRkhEVGtWSU9TTkNNdg?oc=5",
-      "published": "2026-12-19T19:00:39+00:00"
-    },
-    {
       "title": "I didn't think Claude could replace Gemini on my phone; these 3 features changed that",
-      "blurb": "You might find that a different AI assistant is now as good as the one you use on your phone. Check out these three new features.",
+      "blurb": "You might find that the AI features on your phone are changing, with new capabilities from different AI models.",
       "tag": "Phones",
       "impact": 2,
       "source": "Android Police",
@@ -49,26 +49,26 @@
       "published": "2026-12-19T18:00:10+00:00"
     },
     {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "blurb": "AI bots are now making phone calls for people. You should be aware of the warnings surrounding this technology.",
-      "tag": "Phones",
+      "title": "How to Use ChatGPT Search: Web Search, Sources and Chrome",
+      "blurb": "You can learn how to use ChatGPT to search the web, see where it gets its information, and use it within Chrome.",
+      "tag": "Search",
       "impact": 2,
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:40:33+00:00"
+      "source": "Digital Boom",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IV1o2SU9GYlRCMGVYbF80Sk00R0l5Q3lXdjM2am0yaXd5MlphRHpNWEZGWTF0UEp3X2VTVmhER1JzZ0Z3MUVpTFdjWjZyLXJFaUxfUWVWRlZ2TU4wZm1jZ29KdXdtMjdUaFBQZw?oc=5",
+      "published": "2026-12-20T00:52:29+00:00"
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "blurb": "This story is about how human skill and detail are still key to making big cultural hits like video games.",
-      "tag": "Creative",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "blurb": "This story highlights the pressure young people face regarding exams. It focuses on the role of testing in determining futures.",
+      "tag": "School",
       "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "published": "2026-12-19T14:00:00+00:00"
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T23:05:29+00:00"
     },
     {
       "title": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch",
-      "blurb": "Tether is expanding into AI with a new grid launch. This mainly matters to those watching the cryptocurrency and financial technology space.",
+      "blurb": "Tether, a company involved with digital currency, is launching a new AI grid. This mainly matters to investors and the crypto industry.",
       "tag": "Money",
       "impact": 1,
       "source": "Coinpaper",
