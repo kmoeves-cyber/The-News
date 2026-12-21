@@ -110,7 +110,7 @@ BLOCKED_SOURCES = {
 # Headlines that are never news: journal submission pages, movie reviews, tag pages...
 JUNK_TITLE = re.compile(
     r"how to submit|call for papers|special issue|collection polic|author guidelines|aims and scope|"
-    r"editorial board|genre keyword|"
+    r"editorial board|genre keyword|horoscope|zodiac|"  # "Gemini" the star sign
     r"\b(zcash|bitcoin|ethereum|crypto|stablecoins?|solana|xrp|memecoins?)\b|"  # "Gemini" the exchange
     r"\b(4k|ultra hd|blu-?ray|dvd)\b.*\breview\b|"
     r"\ba\.i\. artificial intelligence\b|"  # the 2001 Spielberg film
