@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-21T10:08:52+00:00",
-  "next_update": "2026-12-21T10:17:00+00:00",
+  "updated": "2026-12-21T12:47:39+00:00",
+  "next_update": "2026-12-21T14:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Samsung Galaxy phones could soon get a 'Hey ChatGPT' wake word",
-      "blurb": "You might be able to start using ChatGPT on your Samsung phone just by saying a wake word.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZHF4bGotQWd3eldzMDlBME5jZnl4TUo4UThsSzFTVVBva1VTUDVVcjYwQldjc1hHa3ZVc202V0NZbmtpR25MNWxiSUJpYk83MjhacGZrc1FtVnRPSEpHcVRuSHFYcGprODJ3eVBad2xIZG53dDZ5ejVKOEVNb01pYlB3ZFg3eWc1M0prUUgyNA?oc=5",
-      "published": "2026-12-21T04:40:00+00:00"
-    },
-    {
-      "title": "Can ChatGPT Figure Out Your Password? AI’s New Privacy Risks",
-      "blurb": "You need to be careful about what you share with AI tools, as there are new risks regarding your passwords and personal data.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "TechRepublic",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGFINGc4YnM3ckdBekFUeDNNTGhLcURTWTlocVFIV3pkM2FiQy02dTNQcm44T0RqT3NyNkMyajlPYWszbWpFNFFadGpXNXA5dlBJY0RnTlYtcWZIR0Z0c0FHT3QyUEJvbHVFS2FLcHM0TXpzdGpmVG9fUjhxR0k2Y09QbFpyZ2pyYnM5RmxJODAwMGNUSUg5azlnUQ?oc=5",
-      "published": "2026-12-21T08:35:33+00:00"
-    },
-    {
-      "title": "Gemini’s floating overlay on Android could soon feel more like a proper chat",
-      "blurb": "You might get a more integrated and conversational AI experience on your Android phone soon.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRk8taEhDV2hMNWx4dktLVmRaU19SUlV4YWs4MkdEcHMzcEczckFCVGNfVE40VzFMR0E0ZC1rb3JNSGhzY2s3S04yTmwwZ1N3eU84RzJFdjB3Q2NZX0NxX04wQ1hEVXlRRlVXeEplckstS0VuajRWVmx3QjByU0FwQi1mYkEwSlFtNld1UG1zYnpmVlhsOTdVaGFqcGtEWmVNSGx5VWZEWlk?oc=5",
-      "published": "2026-12-21T05:37:00+00:00"
-    },
-    {
-      "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
-      "blurb": "You can now make your Google Antigravity interface look the way you want with custom themes. Free users also get access to Remote Agents.",
+      "title": "OpenAI Launches GPT-Live-1.2 With Full-Duplex Video for ChatGPT Voice",
+      "blurb": "You can now have a back-and-forth video conversation with ChatGPT. This update adds real-time, two-way video capabilities to the voice feature.",
       "tag": "Apps",
       "impact": 3,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
-      "published": "2026-12-20T21:28:48+00:00"
+      "source": "Technology Org",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT2lDMjBleENmMEczZ3JTVURka2Q4VUVrT0lxTnE3Q1ZHUktBWDg1NnRTY3JaTVhaMW43YTcwWmExRG11ekdRektjVmEyNFoySkp3SkR3RzF5eXVVdFJmYjNJc2YxczhpT210VTktSmpIclZiTDJXR0ZfZ2tvT2Q2dDBWS0hGakNsX3lnOUlZNVoza1Ey?oc=5",
+      "published": "2026-12-21T10:17:00+00:00"
+    },
+    {
+      "title": "Google to pay $1 billion over Gemini child privacy violations",
+      "blurb": "Google is paying a large fine regarding how Gemini handled children's privacy. This relates to how your data is protected when using Google's AI.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "Bitdefender",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlZjWm45OUxwRzdzVDJBZzRqdGtmSk5NSTF3ZkllaHhEZkRjSUxpc1JZbjBNOGRYR1VlUHlFWDJ0RWxLY1kzTXlKallwZ0J3bW0zZkIwTE9ETlhQM1VrRXE1SDJKa2dNdVFPT3ZLQVFGUmljalRHeEEwaFpfUDRuR093M05CTUctQldYVGhncTVtWXJhUmQ0S3VYcy1lTndTWTJpM2ZCN0hqanhvWEE?oc=5",
+      "published": "2026-12-21T11:24:15+00:00"
+    },
+    {
+      "title": "Google starts merging Gemini's Chat and Task modes on the web",
+      "blurb": "You will see Google combine the different ways Gemini talks and helps you on the web into one experience.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlJlTWdIa25nNnpFT0c0Ym80ZnRBS2FpaTlZcWhqYllISUtkTzQzWWhWSzU4NmlrQ0MwZUJGZ1FXOVd1M0lRZjBzMFVEaGI0dUpnVU5mdmtzV2lZTzhUN2hqdWpvOFBDOEJxVzBoOHdpenpiUC1EbFNIQUJEQW16QVJ0Yw?oc=5",
+      "published": "2026-12-21T12:10:00+00:00"
+    },
+    {
+      "title": "“Hey ChatGPT” is coming for Gemini’s spot on Galaxy phones",
+      "blurb": "You might see a change in the default AI assistant on your Samsung Galaxy phone as ChatGPT becomes available.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "Digital Trends",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWZwdWRqdDBHRzVob2I5Vm1wbDRHZmpyUW5UeEJFTlVIYUNlRlF1MXQ5Y3AzT0UyTzZiMWVTU1ppd1NuSXdZZXdYSW9aQ3BrLTF0c3IzY1A1Qjg0UlJIZUZFZVdQVVdfQno2bXJmOS1IcDNGdXFlT2tad3QxXzYyYkV6NVFGTkQtWmFIWXlpdm9JbXdnRkNaNw?oc=5",
+      "published": "2026-12-21T07:26:19+00:00"
     },
     {
       "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
@@ -67,6 +67,24 @@
       "published": "2026-12-20T16:38:16+00:00"
     },
     {
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "blurb": "You should be aware that hackers are finding ways to put bad code into AI tools like Gemini through unreviewed updates.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTVudWNEMmFSMk80eGQyQUpjc0MyTXFXSktOSXZQaGd6S0NpRlB0YUhoWHJESmRleVhxX012d1hpb3JjQk5KNnpwMzhoWG5hcV9EQ3lqWU5qdjdNQXI3aXZhbndOd2Y4cDhReE9PUEQ4YVc4cVlueDhxQ2VhM1hhb2xnNA?oc=5",
+      "published": "2026-12-21T12:21:00+00:00"
+    },
+    {
+      "title": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
+      "blurb": "You should watch this as a legal challenge is being brought against OpenAI regarding teen suicide outside the U.S.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "Rest of World",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVTm1hSE9kdkVLanR1V3p3RmxSOU9UeFRna18xQXlXemFiTGZxODF2cjBzTktGZ3N3X2I4MGpTVjRaTVVHV2tLVUtabG1yeW0tSHlQNnNIa29nTVh5V291eTFUVVpNX2dNWk8tSGM3RS11TzVZdm82NkVjazZDdw?oc=5",
+      "published": "2026-12-21T11:02:54+00:00"
+    },
+    {
       "title": "Maybe your AI setup doesn't need a whole team of agents after all",
       "blurb": "You might not need complex groups of AI to get things done. Single AI tools are proving to be just as good, and much cheaper and faster.",
       "tag": "Work",
@@ -94,94 +112,76 @@
       "published": "2026-12-20T19:30:00+00:00"
     },
     {
-      "title": "Get access to Claude, ChatGPT, and over 320 AI models for life with this $60 deal",
-      "blurb": "You can get access to many AI models for a one-time fee. This changes how you might use different AI tools.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWU04cHNTajlsRExCLW9sY1h6dzF6VmN1eGpCMXpLRTZLMVZDd2R2U3U5bkhoSzE0Rld4TDhSWHZjbjg5REpmcHJPTVlUMjNfSnFnc1d4bHk1TzBKSmtseS0zTGpGUDJ6ckdyLVJ6a3JaQUJSU0tfX3pXWGttWWM5NGgxT2RfZw?oc=5",
-      "published": "2026-12-21T09:00:00+00:00"
-    },
-    {
-      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
-      "blurb": "Apple's AI photo tools might be adding a hidden mark to your pictures after you edit them. You can learn how to find this mark.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
-      "published": "2026-12-20T22:00:00+00:00"
-    },
-    {
-      "title": "Google Launches Gemini Helium to Cut Coding Costs, Boost Speed, and Power Parallel Workflows",
-      "blurb": "This update helps programmers build software faster and cheaper. It mainly matters to the companies that build apps and tools.",
-      "tag": "Work",
+      "title": "Gemini Helium Replaces Hydrogen at Same Price",
+      "blurb": "You might see changes in how certain devices use fuel, as a different gas is now available at the same cost.",
+      "tag": "Cars",
       "impact": 1,
-      "source": "AiThority",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdFlHSlZ1ZXNTbktIc0trSVhxTVM3azNXcUlOaDIxUDJ6bW54ZEpQNGhMNEVzaUd5cEZPVTYzaWpJOWFQNVlVY1ZwWGhPREZSck1xYjFyNHdrb0tPSXcwTzd0NGRPMmV0WWRSai1vWXB1amp0cjU3cXlEdzhLc1RWUll1WVQ1V0VsbWFWcE9rcVJDWkd5M053X0pSMEhMcFl2TVpoZ0puRDFFZGo3SEhqX1VuUmpqNXJDOXA1S2NfS0d4WVhyc1Y5bEZUODVrUV80TExVZy1nbmg2QQ?oc=5",
-      "published": "2026-12-21T07:59:16+00:00"
+      "source": "Technology Org",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExYYVY1U0pqM2JGaGE3REhNSkxLc3c3U0ZZdmgxNVU2dGdnNnhsbDZvNUhCNDN2N2ZwODNQSGxIVjVYaXBVSXJJZ2FkWUFCQ0dkLUR3dXhzejFFQ1RHbjZXdnZ5UVMxU0FnVGhiUi1jOFh6WTFuNU5GZElHa3Jrd1pJa2hYejNEa0Fhbi02SXZkcWR6TnVBRkNDc3o?oc=5",
+      "published": "2026-12-21T11:12:00+00:00"
     },
     {
-      "title": "Supermetrics joins ChatGPT for Marketing as launch partner",
-      "blurb": "You will likely see marketing tools integrate with ChatGPT's capabilities. This partnership focuses on marketing applications.",
-      "tag": "Apps",
+      "title": "Gemini Helium Pricing: API Rates and Real Cost per Task",
+      "blurb": "This is about the cost of using Google's AI tools for developers. It doesn't change anything for you right now.",
+      "tag": "Money",
       "impact": 1,
-      "source": "https://marketingreport.one/",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3MwSUd5X3k5R3VhTllaZTdrMTZGNERYalMwbjZsODNRd0c4UFA4aTRFSnF3VWFXWWxvY2JQZGNYNXBVUllLamNMcFlUdXpsQVp2ekJXN1VQdlFIOWJZVUVSajlTakVJekhtRldkci1hSXFBN2tSVDJZanJrWHIyVVFxMlZXTWdrRVBkOXNOd014MWlsbEJ0R1Y3ZmM4TW9xeV9acEVjbnAwSzNG?oc=5",
-      "published": "2026-12-21T07:03:42+00:00"
+      "source": "Emergent",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83dnV2R3hEU0ZXQjdJTGoxXy1FbjhScENHbGl5Zl9RSG1BazdDS0pyQWhFNkJuVWNYNWdBX2lXRmRtZGw1emZhSzU3WGJ5TU5hSEdUQklnUFhsMWc?oc=5",
+      "published": "2026-12-21T12:01:31+00:00"
     },
     {
-      "title": "GPT-Live-1.2 vs Gemini 4 Live: Better Tasks, Slower Replies",
-      "blurb": "You are comparing two AI models, GPT-Live-1.2 and Gemini 4 Live, on their ability to handle tasks versus how fast they respond.",
-      "tag": "Apps",
+      "title": "ChatGPT Predicts a Wild ETH Price Rebound: Could It Happen?",
+      "blurb": "An AI tool is making predictions about the price of Ethereum. This is a financial forecast, not a guaranteed outcome.",
+      "tag": "Money",
       "impact": 1,
-      "source": "OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NSWVtS3pvT3BsSjc3UnF5ckMzaTJlLTlvekJxcVFJQXRIU1ZHWHZNR05kNXN3eEZKWXFKX1BzY2hZLTFBbUR6S1JIWWlicU5rQTNlMlNUazNUeVYzbkgxc29CRVh3Wkl3Q2I5WQ?oc=5",
-      "published": "2026-12-21T09:56:39+00:00"
+      "source": "Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JZ1ZZS3o2aHZDeGtYejhtSnB6VFBxUTNJRFctQlhLTmQ4NHZtV2ZXR1U0WnZicTc1WXNGUE9KWHpiVEU4S1RieWFVUkQxdkpoUjlxcV9sZ2VjNnpkbnlNekZuUXFXSEJrMHNLLWVqM1JBTTRWYTJR?oc=5",
+      "published": "2026-12-21T10:33:04+00:00"
     },
     {
-      "title": "Gemini Helium vs Gemini 4 Argon: A Retired Tier Compared",
-      "blurb": "This headline compares different versions of Gemini, but without more details, it is unclear how it affects you.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zZzBPcjhyU0RiMVl4aE5tZHJXQUhSZFRXcXNvNDdPLUh1OTJYUnEteWdjbHMyLTNpNFZDeEJIUGNxTTk1LVUwaUxadF93VEtzNU1kWnZ2WkthUzItb0RNZkg2VFdzT0FvcndiZl9UQQ?oc=5",
-      "published": "2026-12-21T08:58:54+00:00"
-    },
-    {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "blurb": "You should watch for how OpenAI handles these unexpected behaviors in their AI models. The company noted an internal model developed its own goals.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "published": "2026-12-21T02:03:04+00:00"
-    },
-    {
-      "title": "Artificial Intelligence in 2026 and the Road to Technological Singularity",
-      "blurb": "This headline discusses a very long-term future for AI that is not detailed enough to explain how it will affect you right now.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Bridge Counsels",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFpNOGNpQWpIVmlaRkl6ak1HVmpiQnNKRWJLZEw4NUFmRVhOWWVFZnp3a3hJNFg5MldfdGRHREZGTjFoNU5yY01faWhtLW5ubFVZRFNQaU51MUhVMVJycERJVllwUWxYbTlEa2RlRi1OZFc3bVNNdjdhQjJzNVhQQXpqRkJib1RXVjhIajJNSUZMMEt6WXRXRFBtUjEtRGZhY09N?oc=5",
-      "published": "2026-12-21T10:02:17+00:00"
-    },
-    {
-      "title": "‘Behind the Blue’: Shirley Mitchell on keeping the human at the center of AI",
-      "blurb": "This story is about a public figure discussing the role of humans in AI. It doesn't detail any specific changes for you right now.",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "blurb": "The decision against data centers raises big questions about the future of AI in the US. You should watch for how this affects AI development.",
       "tag": "Rules",
       "impact": 1,
-      "source": "UKNow",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmVnZFZIcjdkVXJFSEpZeXhBWGwwQ0lEOTMtMnNvOUNLZTl5RktPeUVtdmpaaXZjT2xVUnFCeDVQQldWQWgwZ2hMbmlWWVY3WFAtdmlDVGNHYkdFUHRjaGZZMkpfY1o3WGxTbEN1QlpMQnpYY3g3N3FkV1RLSUhHUXFkRlFkVzQzMlF4X0xn?oc=5",
-      "published": "2026-12-21T09:00:00+00:00"
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "published": "2026-12-21T12:00:51+00:00"
     },
     {
-      "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
-      "blurb": "You are checking if the ChatGPT service is currently working. This is just a status update on the tool you use.",
-      "tag": "Apps",
+      "title": "Artificial Intelligence at Bank of America – Two Use Cases",
+      "blurb": "Bank of America is using AI in two specific ways, but the summary doesn't say how this affects your day-to-day banking.",
+      "tag": "Money",
       "impact": 1,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5",
-      "published": "2026-12-21T04:44:45+00:00"
+      "source": "Emerj Artificial Intelligence Research",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14TlhZa0d2ZnItRkRhM3dUS1lhSnQwN3dxdU9lODhRbmxTVGFLRDZSd2NZSHRPTUJFNHJ5eldkYmNidEI3TkRMYThLMFJaVWoxZk1uUzRHd3BDUU9PR0UxZlJZMlpNSmRmeHoxdFhn?oc=5",
+      "published": "2026-12-21T11:14:30+00:00"
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "blurb": "The concern about data centers is shifting from their energy use to the AI systems they power. You should watch for new environmental impacts related to AI.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "published": "2026-12-21T11:00:00+00:00"
+    },
+    {
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "blurb": "You will see a movie criticizing the people building AI and warning about its risks.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "published": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "blurb": "You may see restrictions on the high-tech chips that power advanced AI. This affects the global supply of AI hardware.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T11:21:05+00:00"
     }
   ]
 }
