@@ -6,13 +6,13 @@ import org.json.JSONObject
 
 /**
  * Remembers, on this phone, when each story first showed up and which ones you've opened.
- * A story counts as NEW for its first hour, or until you open it.
+ * A story counts as NEW for its first 2 hours (one batch), or until you open it.
  */
 object StoryState {
     private const val PREFS = "story_state"
     private const val KEY_FIRST_SEEN = "first_seen"
     private const val KEY_OPENED = "opened"
-    const val NEW_FOR_MILLIS = 60 * 60 * 1000L
+    const val NEW_FOR_MILLIS = 2 * 60 * 60 * 1000L
 
     fun id(item: NewsItem): String = item.url.ifEmpty { item.title }
 

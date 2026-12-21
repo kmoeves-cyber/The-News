@@ -21,6 +21,12 @@
             </intent-filter>
         </activity>
 
+        <!-- Every story in the batch; opens from the widget's "See all" row -->
+        <activity
+            android:name=".StoryListActivity"
+            android:exported="false"
+            android:label="All stories" />
+
         <!-- Invisible: records that a story was opened, then hands off to the browser -->
         <activity
             android:name=".OpenStoryActivity"

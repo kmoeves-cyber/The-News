@@ -71,7 +71,7 @@ class MainActivity : ComponentActivity() {
 
 /** Same deep-space neon look as the widget. */
 @Composable
-private fun NewsTheme(content: @Composable () -> Unit) {
+internal fun NewsTheme(content: @Composable () -> Unit) {
     val colors = darkColorScheme(
         primary = Color(Palette.CYAN),
         onPrimary = Color(Palette.SPACE),
@@ -302,7 +302,7 @@ private fun HomeScreen() {
 }
 
 @Composable
-private fun StoryCard(story: NewsItem, isNew: Boolean, onOpened: () -> Unit) {
+internal fun StoryCard(story: NewsItem, isNew: Boolean, onOpened: () -> Unit) {
     val context = LocalContext.current
     Card(
         modifier = Modifier

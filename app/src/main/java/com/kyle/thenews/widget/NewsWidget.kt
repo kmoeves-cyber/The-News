@@ -57,7 +57,9 @@ import com.kyle.thenews.Palette
 import com.kyle.thenews.R
 import com.kyle.thenews.RefreshWorker
 import com.kyle.thenews.RunTrigger
+import com.kyle.thenews.StoryListActivity
 import com.kyle.thenews.StoryState
+import com.kyle.thenews.WIDGET_STORIES
 import com.kyle.thenews.nextBatchLabel
 import com.kyle.thenews.timeAgo
 
@@ -142,7 +144,9 @@ private fun WidgetBody(
         ) {}
         Spacer(GlanceModifier.height(10.dp))
 
-        val items = feed?.items.orEmpty()
+        val allItems = feed?.items.orEmpty()
+        // The batch has about 20 stories; the widget shows the best few, the full list has the rest
+        val items = allItems.take(WIDGET_STORIES)
         if (items.isEmpty()) {
             Text(
                 text = (error ?: if (feed == null) "Connecting to the news feed…"
@@ -153,6 +157,9 @@ private fun WidgetBody(
             LazyColumn(modifier = GlanceModifier.fillMaxSize()) {
                 items(items, itemId = { it.url.hashCode().toLong() + it.title.hashCode() }) { item ->
                     StoryCard(item, isNew = stories.isNew(item))
+                }
+                if (allItems.size > items.size) {
+                    item(itemId = SEE_ALL_ITEM_ID) { SeeAllButton(allItems.size) }
                 }
             }
         }
@@ -292,7 +299,35 @@ private fun StoryCard(item: NewsItem, isNew: Boolean) {
     }
 }
 
-/** Magenta pill shown for a story's first hour on your phone, until you open it. */
+/** Far outside the range of story ids (two Int hash codes added together). */
+private const val SEE_ALL_ITEM_ID = 1L shl 40
+
+/** Last row of the widget: opens the full list of this batch's stories. */
+@Composable
+private fun SeeAllButton(total: Int) {
+    Box(
+        modifier = GlanceModifier
+            .fillMaxWidth()
+            .cornerRadius(14.dp)
+            .background(ImageProvider(R.drawable.card_bg))
+            .clickable(actionStartActivity<StoryListActivity>())
+            .padding(vertical = 10.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            text = "SEE ALL $total STORIES  →",
+            style = TextStyle(
+                color = CYAN,
+                fontSize = 11.sp,
+                fontWeight = FontWeight.Bold,
+                fontFamily = FontFamily.Monospace,
+            ),
+            maxLines = 1,
+        )
+    }
+}
+
+/** Magenta pill shown for a story's first 2 hours on your phone, until you open it. */
 @Composable
 private fun NewBadge() {
     Box(

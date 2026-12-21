@@ -30,6 +30,9 @@ data class NewsFeed(
     val items: List<NewsItem>,
 )
 
+/** How many of the batch's stories (about 20) the widget shows; the full list shows them all. */
+const val WIDGET_STORIES = 8
+
 /** Where the GitHub Action saves the news. */
 object NewsSource {
     private const val OWNER = "kmoeves-cyber"

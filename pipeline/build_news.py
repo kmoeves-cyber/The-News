@@ -31,8 +31,8 @@ OUT_FILE = ROOT / "data" / "news.json"
 
 MODEL = os.environ.get("GEMMA_MODEL", "gemma4:e2b-it-qat")
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
-MAX_ITEMS = int(os.environ.get("MAX_ITEMS", "8"))
-CANDIDATES = int(os.environ.get("CANDIDATES", "12"))
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS", "20"))  # the widget shows the top 8, the app list all
+CANDIDATES = int(os.environ.get("CANDIDATES", "26"))
 MODEL_BUDGET_SECONDS = int(os.environ.get("MODEL_BUDGET_SECONDS", str(25 * 60)))
 # Minute and hours (UTC) of the scheduled runs, same as the cron line in news.yml
 NEWS_SCHEDULE_UTC = os.environ.get("NEWS_SCHEDULE_UTC", "17 11,17,23")
@@ -49,6 +49,10 @@ FEEDS = [
     ("VentureBeat", "https://venturebeat.com/category/ai/feed/", False),
     ("Engadget", "https://www.engadget.com/rss.xml", True),
     ("BBC", "https://feeds.bbci.co.uk/news/technology/rss.xml", True),
+    ("ZDNET", "https://www.zdnet.com/topic/artificial-intelligence/rss.xml", False),
+    ("The Decoder", "https://the-decoder.com/feed/", False),
+    ("9to5Google", "https://9to5google.com/feed/", True),
+    ("9to5Mac", "https://9to5mac.com/feed/", True),
     (
         "Google News",
         "https://news.google.com/rss/search?q=%22artificial%20intelligence%22%20OR%20%22AI%20feature%22"
@@ -431,7 +435,7 @@ def dedupe_and_rank(stories: list[dict], use_model: bool) -> list[dict]:
             unique.append(story)
     unique.sort(key=lambda s: s["score"], reverse=True)
     # Gemma writes blurbs for these, so spread them across companies too
-    return with_variety(unique, CANDIDATES, max_per_company=3)
+    return with_variety(unique, CANDIDATES, max_per_company=5)
 
 
 # ---------------------------------------------------------------- Gemma
@@ -468,7 +472,7 @@ SAME_EVENT_SCHEMA = {
     "required": ["same"],
 }
 
-MAX_SAME_EVENT_CHECKS = 40
+MAX_SAME_EVENT_CHECKS = 60  # cached answers count too, so repeat runs stay quick
 _same_event_checks = 0
 _think_supported = True
 
@@ -690,7 +694,7 @@ def main_company(title: str) -> str | None:
     return None
 
 
-MAX_PER_COMPANY = 2
+MAX_PER_COMPANY = 4
 
 
 def with_variety(ranked: list[dict], count: int, max_per_company: int = MAX_PER_COMPANY) -> list[dict]:
