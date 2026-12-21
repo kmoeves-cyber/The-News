@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-21T17:03:01+00:00",
-  "next_update": "2026-12-21T18:17:00+00:00",
+  "updated": "2026-12-21T19:38:55+00:00",
+  "next_update": "2026-12-21T20:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+      "blurb": "You might not know it, but major AI chatbot companies are making it hard for outside groups to test if their apps are safe for your mental health.",
+      "tag": "Safety",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+      "published": "2026-12-21T17:47:33+00:00"
+    },
     {
       "title": "FTC’s Gemini order asks Google to delete children’s data and keep the proof",
       "blurb": "The FTC is ordering Google to delete data it collected from children and keep records of that deletion.",
@@ -11,6 +20,33 @@
       "source": "JD Supra",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0Y3MTJQbmVSaERZcU1ET09pbVRUbkRyMVpBS2h1RTdZVFRzYk9nX3Q0bnhaYkdlRGxEYXNidDMyQ09Wc19vdlFrb2tvMmkwMHJwckpqZVhGbzZEakRBT0ZsR0JkY09wUGJvOE5GeXJ2MUkyZlJ0Zi1jeTlBOXIteFB3?oc=5",
       "published": "2026-12-21T16:47:05+00:00"
+    },
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "blurb": "You can use this translation service knowing your conversations and documents won't be saved or used to train AI. It offers privacy while translating text, images, and documents.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "published": "2026-12-21T17:42:29+00:00"
+    },
+    {
+      "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+      "blurb": "You can try a new AI agent called Skydive for free through ChatGPT Plus or Business, but this free access is temporary.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+      "published": "2026-12-21T17:04:07+00:00"
+    },
+    {
+      "title": "The biggest upgrade to Gemini Live yet",
+      "blurb": "Google is releasing a major update to Gemini Live. You should watch for how this new feature changes your experience with the AI.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "blog.google",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
+      "published": "2026-12-21T18:29:39+00:00"
     },
     {
       "title": "Amazon shopping comes to Apple’s iMessage",
@@ -22,22 +58,22 @@
       "published": "2026-12-21T14:29:21+00:00"
     },
     {
-      "title": "Google starts merging Gemini's Chat and Task modes on the web",
-      "blurb": "You will see Google combine the different ways Gemini talks and helps you on the web into one experience.",
+      "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats",
+      "blurb": "Google is making it easier to move your old conversations from ChatGPT into its own AI, Gemini.",
       "tag": "Apps",
       "impact": 3,
-      "source": "Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlJlTWdIa25nNnpFT0c0Ym80ZnRBS2FpaTlZcWhqYllISUtkTzQzWWhWSzU4NmlrQ0MwZUJGZ1FXOVd1M0lRZjBzMFVEaGI0dUpnVU5mdmtzV2lZTzhUN2hqdWpvOFBDOEJxVzBoOHdpenpiUC1EbFNIQUJEQW16QVJ0Yw?oc=5",
-      "published": "2026-12-21T12:10:00+00:00"
+      "source": "Digital Trends",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5",
+      "published": "2026-12-21T18:20:17+00:00"
     },
     {
-      "title": "OpenAI Launches ChatGPT App for Apple Watch with Dedicated Dots Support",
-      "blurb": "You can now use ChatGPT directly on your Apple Watch with dedicated dots for quick access.",
-      "tag": "Apps",
+      "title": "New York requires AI developers to disclose what data they train their models on",
+      "blurb": "You can expect AI developers to share summaries of the data they use to train their models in New York. This is a new requirement for AI companies operating there.",
+      "tag": "Rules",
       "impact": 2,
-      "source": "MacDailyNews",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2dZV01mai1BaDdPazdUQkd1R012dWVfSlVNUUNTNzl2b3IzVEZOWC1CY1oyRjJCVFNaMm5OVVk5UjFCOEw3NVdXdXJ6M3pkWHdpT0hyWHN6cnFGekNieU5fb09oZWtYenFaWWNKRGhLRTJXYkJLOEtyU1VVS3BoSGV3Tk1XUTlhLXAwb0NJNDlsZ212SWQyOWxqSllwRzB0YXlqand1aG9Fb1FI0gGyAUFVX3lxTE81aXFtaU5Gc2tTUWFtM0dUcmFZbHk4MUNuMHROQzdESjVBZlNjTEJaRzVndFFhelRQaEYwXzg3NFdDTnp6dlJpMUtsSW93amEtNG5rUjU1NTJvTjRpQWVOU1NXTlRvUkxleThYMHZRcmdJR19KcTc1NmNSelg2bDQtSVgzQTdkRnRfY0Nzc05EVHc4TE9zc005dkhYQm9UMGtYME5nd2FZQmRCOG9Kd195UEE?oc=5",
-      "published": "2026-12-21T15:05:59+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "published": "2026-12-21T17:44:41+00:00"
     },
     {
       "title": "How to use Claude to check for redundant Mac apps and login items",
@@ -49,49 +85,13 @@
       "published": "2026-12-21T14:22:52+00:00"
     },
     {
-      "title": "This $60 Payment Covers More Than 320 AI Models, From ChatGPT to Gemini",
-      "blurb": "You can access over 320 different AI models for a single $60 payment. This suggests a way to use many different AI tools without paying for each one individually.",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "blurb": "You can now get product recommendations directly from Amazon through the Instinct AI assistant. This is a new way to shop using your personal AI.",
       "tag": "Apps",
       "impact": 2,
-      "source": "PCMag",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHYtY2k0bnRNWFVSMnE3aHE2V2tPMExUU01FclpTdGhKN3BkZ2p6X0hubHJoRGJobG5WcWFFQ3FlQ09ERXRuMElhOUhLbF8xSjIyRXdwTHByazlVeVo5U29FM0JqcDFXWllvNzZZTl9zZk1WNUdJWUJ3MjVldlFNX3dBd3ZjSzhUM3NqR3k0RzFIU003ekhKQXk3SE9idw?oc=5",
-      "published": "2026-12-21T14:00:16+00:00"
-    },
-    {
-      "title": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
-      "blurb": "You can turn your iPhone or Mac into a smart agent, but early tests suggest it might not be practical or safe for everyday use yet.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/",
-      "published": "2026-12-21T13:21:59+00:00"
-    },
-    {
-      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-      "blurb": "Your conversations with Meta's AI will now be used to build a profile for personalized ads on Facebook and Instagram. You can turn this data sharing off.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-      "published": "2026-12-20T13:38:00+00:00"
-    },
-    {
-      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-      "blurb": "You should watch for increased cyber threats as AI tools become easier for hackers to use. Tech leaders are pushing AI developers to build better defenses.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-      "published": "2026-12-20T16:38:16+00:00"
-    },
-    {
-      "title": "ChatGPT Upgrades Live Video With GPT-Live-1.2: Who Gets It?",
-      "blurb": "You can now use ChatGPT with live video capabilities. This update adds a new way to interact with the AI.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "TechRepublic",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2kxYkNUMlJaRDA5a1JJUGZWY2tETHdqWHdXRzlnTDd4eDFCVjliSEtqV3g0dXF0RGFsc0EtRE1RYzhaTnVpVGR4YUt1dXJlRld3S2dFWHg4MzBsNl9Eb0Q1NV92UlczUlhhaDJMbDJuY2hPUG1LU0JJdlNGNzVldVAxOVpLVUM0YXdJMA?oc=5",
-      "published": "2026-12-21T12:33:54+00:00"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "published": "2026-12-21T14:00:00+00:00"
     },
     {
       "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
@@ -103,85 +103,85 @@
       "published": "2026-12-21T16:09:51+00:00"
     },
     {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "blurb": "You can now use the AI agent Instinct to look around Amazon, but you must still use Alexa to complete your purchase.",
+      "title": "Google To Launch Gemini Helium, Replacing Gemini 4 Hydrogen",
+      "blurb": "Google is updating its AI models, Gemini Helium, to replace the older Gemini 4 Hydrogen.",
       "tag": "Apps",
-      "impact": 2,
+      "impact": 1,
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5",
+      "published": "2026-12-21T19:07:00+00:00"
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "blurb": "You won't see changes yet because OpenAI is looking for partners to test a new, powerful AI model called GPT-Ada.",
+      "tag": "Research",
+      "impact": 1,
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "published": "2026-12-21T14:52:36+00:00"
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "published": "2026-12-21T18:05:35+00:00"
     },
     {
-      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-      "blurb": "You might not need complex groups of AI to get things done. Single AI tools are proving to be just as good, and much cheaper and faster.",
-      "tag": "Work",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-      "published": "2026-12-20T13:15:42+00:00"
+      "title": "Waiting for Quantum’s ChatGPT moment is a mistake",
+      "blurb": "This headline suggests you should not wait for a specific AI breakthrough to happen. It implies current AI tools are relevant now.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm0wRVdyWWJrVmdTd1lMaGhSa3VKNGpXaVF4Y1ZpUUdQNVNBdHRVa0hqbmNFVk9QcHNib3NScEM4UGt0V0JKLVJkRWFtaHVTWDMxOGhOUkl4M09RU1J1YnJYdXNEemVYRklJZlM3ZHYybzNjdGo5LU9LUXZRWVBLSTBhWXdQRUprTk8yVW1HdkFkODUtOVE?oc=5",
+      "published": "2026-12-21T18:46:00+00:00"
     },
     {
-      "title": "Alphabet jumps as Google’s Gemini Helium wins praise for lower costs",
-      "blurb": "Google's Gemini AI is getting praise for being cheaper to run. This could affect how Google offers its AI tools to you.",
+      "title": "Gemini Gems have disappeared for good; skills already made me forget them",
+      "blurb": "The Gemini Gems feature is gone. You won't be able to use them anymore.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHc3eHAxOTBnTHZfQ0VNUWRJWVhxUjFFUF9icGlqbFE1WjRBdk9uVG54RUVCNjZrcUlnZHdRaFdRMElwYVkyODdsZHBaRVBXWm1mQk9jcV9GUTlYYklxSVI2RDF0WHk5M2NFVm9FQThlRWIzREt1dk5fWFViQTVKZm1ibEhURjkxaHNicGxTVlp3Zw?oc=5",
+      "published": "2026-12-21T18:45:10+00:00"
+    },
+    {
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "blurb": "A new way to measure how smart AI is could help set limits on its power, though researchers note some areas are still unclear.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-21T14:34:10+00:00"
+    },
+    {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "blurb": "The decision against data centers raises big questions about the future of AI in the US. You should watch for how this affects AI development.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "published": "2026-12-21T12:00:51+00:00"
+    },
+    {
+      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+      "blurb": "You may see changes in the availability or cost of certain technology components due to new export rules.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+      "published": "2026-12-21T12:34:08+00:00"
+    },
+    {
+      "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
+      "blurb": "This story is about the financial performance of an AI company. It mainly matters to investors watching the stock.",
       "tag": "Money",
       "impact": 1,
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjFES3JRZTNmcFlHNzYzT2dtd2lGakEwYnJMemZMOE1NdjlqU0pkT09TSWNmYjR5WHVOcE42bF9tYUFINTR1SDFnTWU0TVFvQVNrdVU0cjliVWRIX3BYcHBxeko3WEpUajRfbGFlQXFlTVp0ZTM4WWota1E0d0VYbWc2UkNvckhvTlVsZ2pUNjhiQ3llOHU1SWE0YnJabURnNWpLd3M2aTBvb2hFV3FSSk1FcjlVWkZOTkpLVHpVRE1Qdw?oc=5",
-      "published": "2026-12-21T14:04:04+00:00"
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRlJiUTlYZ1dvTklWUUJqS0NQWFFqUk1Bd1hTLUVDZzNxQnNzX1VaZ3ZXNVM2UmUxOWNxdXpCemtyM29XdVdfQUZ5a1hGSTZzaTZyWjNyY082bWg1UnhwcE5IZmczZ0dSUUpYVVZLUlZMZlQtb3RWU3pjMnZGTG5TMzNySFJrdks2Rmhfc24tWUJQV3RCWU9rME5mbGt6bmd1NWRpYlVOUklOSWpYaXh4WFBTRGtJaE90OC00VVQ3N0RwSzNuWEE?oc=5",
+      "published": "2026-12-21T18:10:02+00:00"
     },
     {
-      "title": "Google co-founder Sergey Brin pushes developers to use Gemini to build its successor",
-      "blurb": "Google's co-founder is encouraging developers to use Gemini to create the next big AI tool. This is a move focused on the future of AI development.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM1hQT1Nqa0RJTXRoT0dHWVJiWkhWXzM1QXlNckVhYXJMYVdTUDFVS29YN2s1dWpmUFpQeGEzeWI0Yk52RlJwNnJxbEZlbThDY1FnSGRCVXIzRk5iNmZ4b3pGdFRqc3hHSlczSUhiVmo1Q2pVNElxTGFTTnRTNDAySWRGVklOS1dzVVVFTzBCUlJOd0U3R3dtb1pKWXplcWdYT0VRTWlHNElIak1YLTUtLWFvSTljRHc3aUNGNVBwel95MWNXRUE?oc=5",
-      "published": "2026-12-21T16:30:54+00:00"
-    },
-    {
-      "title": "ChatGPT releases plug-in designed to help marketers master tech stack",
-      "blurb": "This tool helps marketers manage the technology they use for their campaigns. It mainly matters to marketing professionals.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "Marketing Dive",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFFieWNDM0pHODVmYjRvOXVhVmZRV0YwUGx3NE84NDM3bUpMZHpnMEVGWlh1OW9qZlItSkdjWUxuQWxIQ1NHZzV5ZF83TjlvbnpDdmRlckJyZV9UamZUOFE3Z2gwRHpsYlduQlRlM0JVOUtnMVd0WFVFUXlpSzNOMzJtTW56NTRKTW5xQm96eEdMSGhUcDQ5RmJKcWNKWGdmRnpWMzNDakctQlBnSmV5SE13?oc=5",
-      "published": "2026-12-21T16:31:46+00:00"
-    },
-    {
-      "title": "Google Gemini joins The Masked Singer as the show’s Official Clue Companion",
-      "blurb": "You can now use Google Gemini to help you guess who is on The Masked Singer.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Roastbrief US",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTnFibnNCY2pnVTlMOUp6a0ttNzduUm95RjFTbE8tendpUzZBUFdpbjl5eHJCM2ZEQ1lTN3ZqNWFESGxLd2d0NEU3S0NjTnNnUE9yYmNVSVM4T0o2Tmp3YWg4aHREOFYtNlpENnlTMGd5QTRJeVFVX3lyNnVKTGs0dllTMzRJQk83X0hEb2Z6eGttMGp1ci1KeWhTLTgtZw?oc=5",
-      "published": "2026-12-21T14:29:27+00:00"
-    },
-    {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "blurb": "You may see restrictions on the high-tech chips that power advanced AI. This affects the global supply of AI hardware.",
+      "title": "How should NYC prep for an artificial intelligence boom or bust?",
+      "blurb": "You should watch how New York City plans to handle the coming changes from artificial intelligence.",
       "tag": "Rules",
       "impact": 1,
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T15:54:41+00:00"
-    },
-    {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "blurb": "You can listen to an interview where Nilay Patel discusses major figures like Bill Gates, Elon Musk, and AI.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "published": "2026-12-21T15:00:00+00:00"
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "blurb": "The concern about data centers is shifting from their energy use to the AI systems they power. You should watch for new environmental impacts related to AI.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "published": "2026-12-21T11:00:00+00:00"
+      "source": "Gothamist",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk1qVE10TWg2bVNUWEZNRE14c2Vtd1FJbGNiNnNxVnBpR1pGamdBaVFKZkVTQ1ppSWg5eE5CdldCaVAzaXR2OWdHdzZIS2NUaUFmT3VtakNiblQ4UnhSdEJNSUlCU3k4ZlVhV0RLMTM2OU1DM0I1ZnRjS0ZDdk5KWTdZcXZPckFxMHkxeGJKQzdYLWVX?oc=5",
+      "published": "2026-12-21T18:08:00+00:00"
     }
   ]
 }

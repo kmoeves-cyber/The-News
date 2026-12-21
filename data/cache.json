@@ -799,6 +799,84 @@
    "tag": "Apps",
    "impact": 2,
    "at": "2026-12-21T17:03:01+00:00"
+  },
+  "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "blurb": "You can try a new AI agent called Skydive for free through ChatGPT Plus or Business, but this free access is temporary.",
+   "tag": "Apps",
+   "impact": 2,
+   "at": "2026-12-21T19:35:10+00:00"
+  },
+  "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/": {
+   "blurb": "You might not know it, but major AI chatbot companies are making it hard for outside groups to test if their apps are safe for your mental health.",
+   "tag": "Safety",
+   "impact": 3,
+   "at": "2026-12-21T19:35:31+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5": {
+   "blurb": "Google is updating its AI models, Gemini Helium, to replace the older Gemini 4 Hydrogen.",
+   "tag": "Apps",
+   "impact": 1,
+   "at": "2026-12-21T19:35:48+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+   "blurb": "You can use this translation service knowing your conversations and documents won't be saved or used to train AI. It offers privacy while translating text, images, and documents.",
+   "tag": "Privacy",
+   "impact": 3,
+   "at": "2026-12-21T19:36:08+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
+   "blurb": "You won't see changes yet because OpenAI is looking for partners to test a new, powerful AI model called GPT-Ada.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-21T19:36:26+00:00"
+  },
+  "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/": {
+   "blurb": "You can expect AI developers to share summaries of the data they use to train their models in New York. This is a new requirement for AI companies operating there.",
+   "tag": "Rules",
+   "impact": 2,
+   "at": "2026-12-21T19:36:48+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5": {
+   "blurb": "Google is making it easier to move your old conversations from ChatGPT into its own AI, Gemini.",
+   "tag": "Apps",
+   "impact": 3,
+   "at": "2026-12-21T19:37:05+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm0wRVdyWWJrVmdTd1lMaGhSa3VKNGpXaVF4Y1ZpUUdQNVNBdHRVa0hqbmNFVk9QcHNib3NScEM4UGt0V0JKLVJkRWFtaHVTWDMxOGhOUkl4M09RU1J1YnJYdXNEemVYRklJZlM3ZHYybzNjdGo5LU9LUXZRWVBLSTBhWXdQRUprTk8yVW1HdkFkODUtOVE?oc=5": {
+   "blurb": "This headline suggests you should not wait for a specific AI breakthrough to happen. It implies current AI tools are relevant now.",
+   "tag": "Apps",
+   "impact": 1,
+   "at": "2026-12-21T19:37:23+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHc3eHAxOTBnTHZfQ0VNUWRJWVhxUjFFUF9icGlqbFE1WjRBdk9uVG54RUVCNjZrcUlnZHdRaFdRMElwYVkyODdsZHBaRVBXWm1mQk9jcV9GUTlYYklxSVI2RDF0WHk5M2NFVm9FQThlRWIzREt1dk5fWFViQTVKZm1ibEhURjkxaHNicGxTVlp3Zw?oc=5": {
+   "blurb": "The Gemini Gems feature is gone. You won't be able to use them anymore.",
+   "tag": "Apps",
+   "impact": 1,
+   "at": "2026-12-21T19:37:40+00:00"
+  },
+  "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": {
+   "blurb": "You can now get product recommendations directly from Amazon through the Instinct AI assistant. This is a new way to shop using your personal AI.",
+   "tag": "Apps",
+   "impact": 2,
+   "at": "2026-12-21T19:38:00+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRlJiUTlYZ1dvTklWUUJqS0NQWFFqUk1Bd1hTLUVDZzNxQnNzX1VaZ3ZXNVM2UmUxOWNxdXpCemtyM29XdVdfQUZ5a1hGSTZzaTZyWjNyY082bWg1UnhwcE5IZmczZ0dSUUpYVVZLUlZMZlQtb3RWU3pjMnZGTG5TMzNySFJrdks2Rmhfc24tWUJQV3RCWU9rME5mbGt6bmd1NWRpYlVOUklOSWpYaXh4WFBTRGtJaE90OC00VVQ3N0RwSzNuWEE?oc=5": {
+   "blurb": "This story is about the financial performance of an AI company. It mainly matters to investors watching the stock.",
+   "tag": "Money",
+   "impact": 1,
+   "at": "2026-12-21T19:38:18+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMEI3RWtMQnRfMVhHejVRR0R0TjBWNjkyd2lnd2ptYnF1RVJEY014WmE4Mk54YkpoV0o3VXhBZy1FdUw5aVEwVl9QeEZPM2RnV0dsQmZlblZ1MHBjb0ZDcDM0SnhNdElfYTBsVXRLYzZROG93S1NKcDhVcTg5dmtOUzJBczVLU2UtT1AtSGhQaUR4UlpiNzEtakYzclRaczU2UDRfV2ozc1BrNGt3cVZRMk45d1BoVkhHTTZRSFFveHhBbzJJMzdNT3Y2Wi1yOXpUVVhsWURWSUtOb09lcEVGSW9Ea2FPamlOUTZr?oc=5": {
+   "blurb": "This headline suggests AI is creating interesting things, but it doesn't say how it affects your daily life right now.",
+   "tag": "Creative",
+   "impact": 1,
+   "at": "2026-12-21T19:38:36+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": {
+   "blurb": "You can now look at a new open-source operating system called Pi Roam. This is a development in the tech space.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-21T19:38:55+00:00"
   }
  },
  "same": {
@@ -2685,6 +2763,230 @@
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5 | https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2kxYkNUMlJaRDA5a1JJUGZWY2tETHdqWHdXRzlnTDd4eDFCVjliSEtqV3g0dXF0RGFsc0EtRE1RYzhaTnVpVGR4YUt1dXJlRld3S2dFWHg4MzBsNl9Eb0Q1NV92UlczUlhhaDJMbDJuY2hPUG1LU0JJdlNGNzVldVAxOVpLVUM0YXdJMA?oc=5": {
    "same": false,
    "at": "2026-12-21T17:01:27+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0Y3MTJQbmVSaERZcU1ET09pbVRUbkRyMVpBS2h1RTdZVFRzYk9nX3Q0bnhaYkdlRGxEYXNidDMyQ09Wc19vdlFrb2tvMmkwMHJwckpqZVhGbzZEakRBT0ZsR0JkY09wUGJvOE5GeXJ2MUkyZlJ0Zi1jeTlBOXIteFB3?oc=5 | https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:30:11+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0Y3MTJQbmVSaERZcU1ET09pbVRUbkRyMVpBS2h1RTdZVFRzYk9nX3Q0bnhaYkdlRGxEYXNidDMyQ09Wc19vdlFrb2tvMmkwMHJwckpqZVhGbzZEakRBT0ZsR0JkY09wUGJvOE5GeXJ2MUkyZlJ0Zi1jeTlBOXIteFB3?oc=5 | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+   "same": false,
+   "at": "2026-12-21T19:30:17+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5 | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+   "same": false,
+   "at": "2026-12-21T19:30:22+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5 | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T19:30:27+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5 | https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:30:31+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/ | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T19:30:37+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5 | https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
+   "same": false,
+   "at": "2026-12-21T19:30:42+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm0wRVdyWWJrVmdTd1lMaGhSa3VKNGpXaVF4Y1ZpUUdQNVNBdHRVa0hqbmNFVk9QcHNib3NScEM4UGt0V0JKLVJkRWFtaHVTWDMxOGhOUkl4M09RU1J1YnJYdXNEemVYRklJZlM3ZHYybzNjdGo5LU9LUXZRWVBLSTBhWXdQRUprTk8yVW1HdkFkODUtOVE?oc=5 | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T19:30:47+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm0wRVdyWWJrVmdTd1lMaGhSa3VKNGpXaVF4Y1ZpUUdQNVNBdHRVa0hqbmNFVk9QcHNib3NScEM4UGt0V0JKLVJkRWFtaHVTWDMxOGhOUkl4M09RU1J1YnJYdXNEemVYRklJZlM3ZHYybzNjdGo5LU9LUXZRWVBLSTBhWXdQRUprTk8yVW1HdkFkODUtOVE?oc=5 | https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:30:51+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm0wRVdyWWJrVmdTd1lMaGhSa3VKNGpXaVF4Y1ZpUUdQNVNBdHRVa0hqbmNFVk9QcHNib3NScEM4UGt0V0JKLVJkRWFtaHVTWDMxOGhOUkl4M09RU1J1YnJYdXNEemVYRklJZlM3ZHYybzNjdGo5LU9LUXZRWVBLSTBhWXdQRUprTk8yVW1HdkFkODUtOVE?oc=5 | https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
+   "same": false,
+   "at": "2026-12-21T19:30:56+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0Y3MTJQbmVSaERZcU1ET09pbVRUbkRyMVpBS2h1RTdZVFRzYk9nX3Q0bnhaYkdlRGxEYXNidDMyQ09Wc19vdlFrb2tvMmkwMHJwckpqZVhGbzZEakRBT0ZsR0JkY09wUGJvOE5GeXJ2MUkyZlJ0Zi1jeTlBOXIteFB3?oc=5 | https://news.google.com/rss/articles/CBMikgFBVV95cUxObHc3eHAxOTBnTHZfQ0VNUWRJWVhxUjFFUF9icGlqbFE1WjRBdk9uVG54RUVCNjZrcUlnZHdRaFdRMElwYVkyODdsZHBaRVBXWm1mQk9jcV9GUTlYYklxSVI2RDF0WHk5M2NFVm9FQThlRWIzREt1dk5fWFViQTVKZm1ibEhURjkxaHNicGxTVlp3Zw?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:31:00+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5 | https://news.google.com/rss/articles/CBMikgFBVV95cUxObHc3eHAxOTBnTHZfQ0VNUWRJWVhxUjFFUF9icGlqbFE1WjRBdk9uVG54RUVCNjZrcUlnZHdRaFdRMElwYVkyODdsZHBaRVBXWm1mQk9jcV9GUTlYYklxSVI2RDF0WHk5M2NFVm9FQThlRWIzREt1dk5fWFViQTVKZm1ibEhURjkxaHNicGxTVlp3Zw?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:31:04+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHc3eHAxOTBnTHZfQ0VNUWRJWVhxUjFFUF9icGlqbFE1WjRBdk9uVG54RUVCNjZrcUlnZHdRaFdRMElwYVkyODdsZHBaRVBXWm1mQk9jcV9GUTlYYklxSVI2RDF0WHk5M2NFVm9FQThlRWIzREt1dk5fWFViQTVKZm1ibEhURjkxaHNicGxTVlp3Zw?oc=5 | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+   "same": false,
+   "at": "2026-12-21T19:31:09+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/ | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T19:31:15+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5 | https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": {
+   "same": false,
+   "at": "2026-12-21T19:31:21+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/ | https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
+   "same": false,
+   "at": "2026-12-21T19:31:26+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm0wRVdyWWJrVmdTd1lMaGhSa3VKNGpXaVF4Y1ZpUUdQNVNBdHRVa0hqbmNFVk9QcHNib3NScEM4UGt0V0JKLVJkRWFtaHVTWDMxOGhOUkl4M09RU1J1YnJYdXNEemVYRklJZlM3ZHYybzNjdGo5LU9LUXZRWVBLSTBhWXdQRUprTk8yVW1HdkFkODUtOVE?oc=5 | https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": {
+   "same": false,
+   "at": "2026-12-21T19:31:31+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5 | https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:31:35+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5 | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+   "same": false,
+   "at": "2026-12-21T19:31:40+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5 | https://news.google.com/rss/articles/CBMikgFBVV95cUxObHc3eHAxOTBnTHZfQ0VNUWRJWVhxUjFFUF9icGlqbFE1WjRBdk9uVG54RUVCNjZrcUlnZHdRaFdRMElwYVkyODdsZHBaRVBXWm1mQk9jcV9GUTlYYklxSVI2RDF0WHk5M2NFVm9FQThlRWIzREt1dk5fWFViQTVKZm1ibEhURjkxaHNicGxTVlp3Zw?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:31:44+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0Y3MTJQbmVSaERZcU1ET09pbVRUbkRyMVpBS2h1RTdZVFRzYk9nX3Q0bnhaYkdlRGxEYXNidDMyQ09Wc19vdlFrb2tvMmkwMHJwckpqZVhGbzZEakRBT0ZsR0JkY09wUGJvOE5GeXJ2MUkyZlJ0Zi1jeTlBOXIteFB3?oc=5 | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
+   "same": false,
+   "at": "2026-12-21T19:31:49+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5 | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
+   "same": false,
+   "at": "2026-12-21T19:31:54+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/ | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+   "same": false,
+   "at": "2026-12-21T19:32:00+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHc3eHAxOTBnTHZfQ0VNUWRJWVhxUjFFUF9icGlqbFE1WjRBdk9uVG54RUVCNjZrcUlnZHdRaFdRMElwYVkyODdsZHBaRVBXWm1mQk9jcV9GUTlYYklxSVI2RDF0WHk5M2NFVm9FQThlRWIzREt1dk5fWFViQTVKZm1ibEhURjkxaHNicGxTVlp3Zw?oc=5 | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
+   "same": false,
+   "at": "2026-12-21T19:32:05+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5 | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
+   "same": false,
+   "at": "2026-12-21T19:32:09+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHYtY2k0bnRNWFVSMnE3aHE2V2tPMExUU01FclpTdGhKN3BkZ2p6X0hubHJoRGJobG5WcWFFQ3FlQ09ERXRuMElhOUhLbF8xSjIyRXdwTHByazlVeVo5U29FM0JqcDFXWllvNzZZTl9zZk1WNUdJWUJ3MjVldlFNX3dBd3ZjSzhUM3NqR3k0RzFIU003ekhKQXk3SE9idw?oc=5 | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T19:32:15+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHYtY2k0bnRNWFVSMnE3aHE2V2tPMExUU01FclpTdGhKN3BkZ2p6X0hubHJoRGJobG5WcWFFQ3FlQ09ERXRuMElhOUhLbF8xSjIyRXdwTHByazlVeVo5U29FM0JqcDFXWllvNzZZTl9zZk1WNUdJWUJ3MjVldlFNX3dBd3ZjSzhUM3NqR3k0RzFIU003ekhKQXk3SE9idw?oc=5 | https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:32:19+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHYtY2k0bnRNWFVSMnE3aHE2V2tPMExUU01FclpTdGhKN3BkZ2p6X0hubHJoRGJobG5WcWFFQ3FlQ09ERXRuMElhOUhLbF8xSjIyRXdwTHByazlVeVo5U29FM0JqcDFXWllvNzZZTl9zZk1WNUdJWUJ3MjVldlFNX3dBd3ZjSzhUM3NqR3k0RzFIU003ekhKQXk3SE9idw?oc=5 | https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
+   "same": false,
+   "at": "2026-12-21T19:32:24+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm0wRVdyWWJrVmdTd1lMaGhSa3VKNGpXaVF4Y1ZpUUdQNVNBdHRVa0hqbmNFVk9QcHNib3NScEM4UGt0V0JKLVJkRWFtaHVTWDMxOGhOUkl4M09RU1J1YnJYdXNEemVYRklJZlM3ZHYybzNjdGo5LU9LUXZRWVBLSTBhWXdQRUprTk8yVW1HdkFkODUtOVE?oc=5 | https://news.google.com/rss/articles/CBMingFBVV95cUxPMHYtY2k0bnRNWFVSMnE3aHE2V2tPMExUU01FclpTdGhKN3BkZ2p6X0hubHJoRGJobG5WcWFFQ3FlQ09ERXRuMElhOUhLbF8xSjIyRXdwTHByazlVeVo5U29FM0JqcDFXWllvNzZZTl9zZk1WNUdJWUJ3MjVldlFNX3dBd3ZjSzhUM3NqR3k0RzFIU003ekhKQXk3SE9idw?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:32:28+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpMGRrMkdabDJxcWJzaHBqaDJtdlJtOEg0bFlWUEVyZUozNU9zXzBGSWg2aEVqNjdtR2N6eG0yNjBnSWNJVjB3Q0VXekVoSjdlUm1NSGtGQzQ0Z2Ftd2FVaEdUTHljZktxUlV1eGozQ3VqU0hXQnIw?oc=5 | https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0Y3MTJQbmVSaERZcU1ET09pbVRUbkRyMVpBS2h1RTdZVFRzYk9nX3Q0bnhaYkdlRGxEYXNidDMyQ09Wc19vdlFrb2tvMmkwMHJwckpqZVhGbzZEakRBT0ZsR0JkY09wUGJvOE5GeXJ2MUkyZlJ0Zi1jeTlBOXIteFB3?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:32:33+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpMGRrMkdabDJxcWJzaHBqaDJtdlJtOEg0bFlWUEVyZUozNU9zXzBGSWg2aEVqNjdtR2N6eG0yNjBnSWNJVjB3Q0VXekVoSjdlUm1NSGtGQzQ0Z2Ftd2FVaEdUTHljZktxUlV1eGozQ3VqU0hXQnIw?oc=5 | https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:32:37+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpMGRrMkdabDJxcWJzaHBqaDJtdlJtOEg0bFlWUEVyZUozNU9zXzBGSWg2aEVqNjdtR2N6eG0yNjBnSWNJVjB3Q0VXekVoSjdlUm1NSGtGQzQ0Z2Ftd2FVaEdUTHljZktxUlV1eGozQ3VqU0hXQnIw?oc=5 | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+   "same": false,
+   "at": "2026-12-21T19:32:42+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpMGRrMkdabDJxcWJzaHBqaDJtdlJtOEg0bFlWUEVyZUozNU9zXzBGSWg2aEVqNjdtR2N6eG0yNjBnSWNJVjB3Q0VXekVoSjdlUm1NSGtGQzQ0Z2Ftd2FVaEdUTHljZktxUlV1eGozQ3VqU0hXQnIw?oc=5 | https://news.google.com/rss/articles/CBMikgFBVV95cUxObHc3eHAxOTBnTHZfQ0VNUWRJWVhxUjFFUF9icGlqbFE1WjRBdk9uVG54RUVCNjZrcUlnZHdRaFdRMElwYVkyODdsZHBaRVBXWm1mQk9jcV9GUTlYYklxSVI2RDF0WHk5M2NFVm9FQThlRWIzREt1dk5fWFViQTVKZm1ibEhURjkxaHNicGxTVlp3Zw?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:32:47+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpMGRrMkdabDJxcWJzaHBqaDJtdlJtOEg0bFlWUEVyZUozNU9zXzBGSWg2aEVqNjdtR2N6eG0yNjBnSWNJVjB3Q0VXekVoSjdlUm1NSGtGQzQ0Z2Ftd2FVaEdUTHljZktxUlV1eGozQ3VqU0hXQnIw?oc=5 | https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:32:51+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpMGRrMkdabDJxcWJzaHBqaDJtdlJtOEg0bFlWUEVyZUozNU9zXzBGSWg2aEVqNjdtR2N6eG0yNjBnSWNJVjB3Q0VXekVoSjdlUm1NSGtGQzQ0Z2Ftd2FVaEdUTHljZktxUlV1eGozQ3VqU0hXQnIw?oc=5 | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
+   "same": false,
+   "at": "2026-12-21T19:32:56+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5 | https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:33:00+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5 | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+   "same": false,
+   "at": "2026-12-21T19:33:05+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5 | https://news.google.com/rss/articles/CBMikgFBVV95cUxObHc3eHAxOTBnTHZfQ0VNUWRJWVhxUjFFUF9icGlqbFE1WjRBdk9uVG54RUVCNjZrcUlnZHdRaFdRMElwYVkyODdsZHBaRVBXWm1mQk9jcV9GUTlYYklxSVI2RDF0WHk5M2NFVm9FQThlRWIzREt1dk5fWFViQTVKZm1ibEhURjkxaHNicGxTVlp3Zw?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:33:09+00:00"
+  },
+  "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/ | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T19:33:16+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5 | https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+   "same": false,
+   "at": "2026-12-21T19:33:21+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/ | https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+   "same": false,
+   "at": "2026-12-21T19:33:27+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm0wRVdyWWJrVmdTd1lMaGhSa3VKNGpXaVF4Y1ZpUUdQNVNBdHRVa0hqbmNFVk9QcHNib3NScEM4UGt0V0JKLVJkRWFtaHVTWDMxOGhOUkl4M09RU1J1YnJYdXNEemVYRklJZlM3ZHYybzNjdGo5LU9LUXZRWVBLSTBhWXdQRUprTk8yVW1HdkFkODUtOVE?oc=5 | https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+   "same": false,
+   "at": "2026-12-21T19:33:32+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/ | https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+   "same": false,
+   "at": "2026-12-21T19:33:39+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHYtY2k0bnRNWFVSMnE3aHE2V2tPMExUU01FclpTdGhKN3BkZ2p6X0hubHJoRGJobG5WcWFFQ3FlQ09ERXRuMElhOUhLbF8xSjIyRXdwTHByazlVeVo5U29FM0JqcDFXWllvNzZZTl9zZk1WNUdJWUJ3MjVldlFNX3dBd3ZjSzhUM3NqR3k0RzFIU003ekhKQXk3SE9idw?oc=5 | https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+   "same": false,
+   "at": "2026-12-21T19:33:44+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0Y3MTJQbmVSaERZcU1ET09pbVRUbkRyMVpBS2h1RTdZVFRzYk9nX3Q0bnhaYkdlRGxEYXNidDMyQ09Wc19vdlFrb2tvMmkwMHJwckpqZVhGbzZEakRBT0ZsR0JkY09wUGJvOE5GeXJ2MUkyZlJ0Zi1jeTlBOXIteFB3?oc=5 | https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUlPeHBucmtlSGl6UGtwZFhSVld3clJlUU5yeGVXLVRZRGYtUDhzc1YxOG9wcnNpNTFhajljYXplWVlnMGRCbjNaV19zWmpMdjZ0OWVaRmt0Y0dCZUdyTl9LRzNWVjNKRWN4d1poMmdXaU96dXhtV2ZZZ0wyMUtIaF9EOW4zdE1wX3lzRFZNY3duQWk1ZEhrcGpqeHVfMzZBei1fSkgyUTl2ODVwVWpvcUR3MXZHQQ?oc=5": {
+   "same": false,
+   "at": "2026-12-21T19:33:49+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5 | https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUlPeHBucmtlSGl6UGtwZFhSVld3clJlUU5yeGVXLVRZRGYtUDhzc1YxOG9wcnNpNTFhajljYXplWVlnMGRCbjNaV19zWmpMdjZ0OWVaRmt0Y0dCZUdyTl9LRzNWVjNKRWN4d1poMmdXaU96dXhtV2ZZZ0wyMUtIaF9EOW4zdE1wX3lzRFZNY3duQWk1ZEhrcGpqeHVfMzZBei1fSkgyUTl2ODVwVWpvcUR3MXZHQQ?oc=5": {
+   "same": true,
+   "at": "2026-12-21T19:33:54+00:00"
+  },
+  "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/ | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T19:34:00+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5 | https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/": {
+   "same": false,
+   "at": "2026-12-21T19:34:06+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/ | https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/": {
+   "same": true,
+   "at": "2026-12-21T19:34:12+00:00"
+  },
+  "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/ | https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/": {
+   "same": false,
+   "at": "2026-12-21T19:34:18+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5 | https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/": {
+   "same": false,
+   "at": "2026-12-21T19:34:23+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/ | https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/": {
+   "same": false,
+   "at": "2026-12-21T19:34:29+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm0wRVdyWWJrVmdTd1lMaGhSa3VKNGpXaVF4Y1ZpUUdQNVNBdHRVa0hqbmNFVk9QcHNib3NScEM4UGt0V0JKLVJkRWFtaHVTWDMxOGhOUkl4M09RU1J1YnJYdXNEemVYRklJZlM3ZHYybzNjdGo5LU9LUXZRWVBLSTBhWXdQRUprTk8yVW1HdkFkODUtOVE?oc=5 | https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/": {
+   "same": false,
+   "at": "2026-12-21T19:34:34+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/ | https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/": {
+   "same": false,
+   "at": "2026-12-21T19:34:40+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHYtY2k0bnRNWFVSMnE3aHE2V2tPMExUU01FclpTdGhKN3BkZ2p6X0hubHJoRGJobG5WcWFFQ3FlQ09ERXRuMElhOUhLbF8xSjIyRXdwTHByazlVeVo5U29FM0JqcDFXWllvNzZZTl9zZk1WNUdJWUJ3MjVldlFNX3dBd3ZjSzhUM3NqR3k0RzFIU003ekhKQXk3SE9idw?oc=5 | https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/": {
+   "same": false,
+   "at": "2026-12-21T19:34:45+00:00"
+  },
+  "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/ | https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/": {
+   "same": false,
+   "at": "2026-12-21T19:34:51+00:00"
   }
  }
 }
