@@ -877,6 +877,72 @@
    "tag": "Research",
    "impact": 1,
    "at": "2026-12-21T19:38:55+00:00"
+  },
+  "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/": {
+   "blurb": "You can now use a better AI model for free in some apps. The new versions are better at coding and understanding designs.",
+   "tag": "Apps",
+   "impact": 3,
+   "at": "2026-12-21T21:46:19+00:00"
+  },
+  "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/": {
+   "blurb": "You might soon be able to wake up your Samsung phone just by saying 'Hey ChatGPT.' This could change how you interact with your phone.",
+   "tag": "Phones",
+   "impact": 4,
+   "at": "2026-12-21T21:46:37+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/": {
+   "blurb": "Your personal AI agent can now talk to your friends' AI agents to help you coordinate plans, like finding a free night for dinner.",
+   "tag": "Apps",
+   "impact": 3,
+   "at": "2026-12-21T21:46:54+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": {
+   "blurb": "AI is now generating hundreds of unproven scientific ideas based on existing data. This shows how AI is being used to explore complex biological questions.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-21T21:47:13+00:00"
+  },
+  "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": {
+   "blurb": "You won't see this new AI model in your everyday apps yet. It is being kept private for specific partners to test its advanced capabilities.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-21T21:47:33+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUFPZkpOdnViWFZibXVoMlUycWQtRHF1TUdiN1ZibUZkMWE0T3F5djVzWlA4Sl9LSWtwbDNwUWZRbVpmaTZSbHRvTEhoa1dEU2NwM05LampvcnNwMTd2a3RubElBR1ZEYktPb1FrdFR2bnd6VjlJdHViVEd4Yy0zRUExY19JQ0IySkk0Y1lFbllHVEI0YVE?oc=5": {
+   "blurb": "You should be cautious about what you share with AI tools, as they can reveal personal details about you.",
+   "tag": "Privacy",
+   "impact": 2,
+   "at": "2026-12-21T21:47:50+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+   "blurb": "Google removed a blog post about AI search because it was too broad and didn't match official guidance. You should watch for how Google communicates its AI search plans going forward.",
+   "tag": "Search",
+   "impact": 1,
+   "at": "2026-12-21T21:48:09+00:00"
+  },
+  "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/": {
+   "blurb": "A philosopher is offering a different way to think about ethics as AI gets smarter. This is a discussion about human value, not a change to your daily tools.",
+   "tag": "Rules",
+   "impact": 1,
+   "at": "2026-12-21T21:48:27+00:00"
+  },
+  "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss": {
+   "blurb": "The head of Microsoft is criticizing big AI companies for causing more security issues than they are solving. Watch for how these companies handle online safety.",
+   "tag": "Safety",
+   "impact": 1,
+   "at": "2026-12-21T21:48:44+00:00"
+  },
+  "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/": {
+   "blurb": "If you run a small or medium business, using AI agents helps your team save time and is linked to higher growth forecasts.",
+   "tag": "Work",
+   "impact": 3,
+   "at": "2026-12-21T21:49:02+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZE1nWFBhOGlHNW11aXkzWkptb2c4SjlkZ1g0cEl1TFJWM2FlZC1OTHZrX3VDalVNXzQ5SVR0aUZ4bVNzWnhzX2VudlBvTmp5TC14MHlyYUlrWUhsRU83MXoyZElrY3F2VVZJVWxCeVczbTNwZHZXdW5Rd0FwRXRqbEtiZ2x0WHdqdkc5VDNJMjZEdkVr?oc=5": {
+   "blurb": "The headline raises questions about AI's potential dangers, but no details are provided on what that means for you right now.",
+   "tag": "Safety",
+   "impact": 1,
+   "at": "2026-12-21T21:49:19+00:00"
   }
  },
  "same": {
@@ -2987,6 +3053,186 @@
   "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/ | https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/": {
    "same": false,
    "at": "2026-12-21T19:34:51+00:00"
+  },
+  "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/ | https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/": {
+   "same": false,
+   "at": "2026-12-21T21:42:47+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/ | https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/": {
+   "same": false,
+   "at": "2026-12-21T21:42:52+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/ | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": true,
+   "at": "2026-12-21T21:42:57+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUFPZkpOdnViWFZibXVoMlUycWQtRHF1TUdiN1ZibUZkMWE0T3F5djVzWlA4Sl9LSWtwbDNwUWZRbVpmaTZSbHRvTEhoa1dEU2NwM05LampvcnNwMTd2a3RubElBR1ZEYktPb1FrdFR2bnd6VjlJdHViVEd4Yy0zRUExY19JQ0IySkk0Y1lFbllHVEI0YVE?oc=5 | https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/": {
+   "same": false,
+   "at": "2026-12-21T21:43:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUFPZkpOdnViWFZibXVoMlUycWQtRHF1TUdiN1ZibUZkMWE0T3F5djVzWlA4Sl9LSWtwbDNwUWZRbVpmaTZSbHRvTEhoa1dEU2NwM05LampvcnNwMTd2a3RubElBR1ZEYktPb1FrdFR2bnd6VjlJdHViVEd4Yy0zRUExY19JQ0IySkk0Y1lFbllHVEI0YVE?oc=5 | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T21:43:05+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/how-to-use-claude-to-check-for-redundant-mac-apps-and-login-items/ | https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/": {
+   "same": false,
+   "at": "2026-12-21T21:43:11+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5 | https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/": {
+   "same": false,
+   "at": "2026-12-21T21:43:14+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5 | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T21:43:19+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5 | https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUFPZkpOdnViWFZibXVoMlUycWQtRHF1TUdiN1ZibUZkMWE0T3F5djVzWlA4Sl9LSWtwbDNwUWZRbVpmaTZSbHRvTEhoa1dEU2NwM05LampvcnNwMTd2a3RubElBR1ZEYktPb1FrdFR2bnd6VjlJdHViVEd4Yy0zRUExY19JQ0IySkk0Y1lFbllHVEI0YVE?oc=5": {
+   "same": false,
+   "at": "2026-12-21T21:43:22+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0Y3MTJQbmVSaERZcU1ET09pbVRUbkRyMVpBS2h1RTdZVFRzYk9nX3Q0bnhaYkdlRGxEYXNidDMyQ09Wc19vdlFrb2tvMmkwMHJwckpqZVhGbzZEakRBT0ZsR0JkY09wUGJvOE5GeXJ2MUkyZlJ0Zi1jeTlBOXIteFB3?oc=5 | https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+   "same": false,
+   "at": "2026-12-21T21:43:26+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5 | https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+   "same": false,
+   "at": "2026-12-21T21:43:31+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/ | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+   "same": false,
+   "at": "2026-12-21T21:43:35+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/ | https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/": {
+   "same": false,
+   "at": "2026-12-21T21:43:40+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/ | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T21:43:45+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/ | https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUFPZkpOdnViWFZibXVoMlUycWQtRHF1TUdiN1ZibUZkMWE0T3F5djVzWlA4Sl9LSWtwbDNwUWZRbVpmaTZSbHRvTEhoa1dEU2NwM05LampvcnNwMTd2a3RubElBR1ZEYktPb1FrdFR2bnd6VjlJdHViVEd4Yy0zRUExY19JQ0IySkk0Y1lFbllHVEI0YVE?oc=5": {
+   "same": false,
+   "at": "2026-12-21T21:43:49+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/ | https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5": {
+   "same": false,
+   "at": "2026-12-21T21:43:53+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5 | https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+   "same": false,
+   "at": "2026-12-21T21:43:57+00:00"
+  },
+  "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/ | https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": {
+   "same": false,
+   "at": "2026-12-21T21:44:03+00:00"
+  },
+  "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/ | https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/": {
+   "same": false,
+   "at": "2026-12-21T21:44:08+00:00"
+  },
+  "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/ | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T21:44:13+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUFPZkpOdnViWFZibXVoMlUycWQtRHF1TUdiN1ZibUZkMWE0T3F5djVzWlA4Sl9LSWtwbDNwUWZRbVpmaTZSbHRvTEhoa1dEU2NwM05LampvcnNwMTd2a3RubElBR1ZEYktPb1FrdFR2bnd6VjlJdHViVEd4Yy0zRUExY19JQ0IySkk0Y1lFbllHVEI0YVE?oc=5 | https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": {
+   "same": false,
+   "at": "2026-12-21T21:44:17+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5 | https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": {
+   "same": false,
+   "at": "2026-12-21T21:44:22+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/ | https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": {
+   "same": false,
+   "at": "2026-12-21T21:44:27+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5 | https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/": {
+   "same": false,
+   "at": "2026-12-21T21:44:30+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUFPZkpOdnViWFZibXVoMlUycWQtRHF1TUdiN1ZibUZkMWE0T3F5djVzWlA4Sl9LSWtwbDNwUWZRbVpmaTZSbHRvTEhoa1dEU2NwM05LampvcnNwMTd2a3RubElBR1ZEYktPb1FrdFR2bnd6VjlJdHViVEd4Yy0zRUExY19JQ0IySkk0Y1lFbllHVEI0YVE?oc=5 | https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5": {
+   "same": false,
+   "at": "2026-12-21T21:44:34+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5 | https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5": {
+   "same": false,
+   "at": "2026-12-21T21:44:38+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/ | https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5": {
+   "same": false,
+   "at": "2026-12-21T21:44:42+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5 | https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": {
+   "same": false,
+   "at": "2026-12-21T21:44:46+00:00"
+  },
+  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/ | https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+   "same": false,
+   "at": "2026-12-21T21:44:51+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5 | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
+   "same": false,
+   "at": "2026-12-21T21:44:55+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpMGRrMkdabDJxcWJzaHBqaDJtdlJtOEg0bFlWUEVyZUozNU9zXzBGSWg2aEVqNjdtR2N6eG0yNjBnSWNJVjB3Q0VXekVoSjdlUm1NSGtGQzQ0Z2Ftd2FVaEdUTHljZktxUlV1eGozQ3VqU0hXQnIw?oc=5 | https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+   "same": false,
+   "at": "2026-12-21T21:44:59+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpMGRrMkdabDJxcWJzaHBqaDJtdlJtOEg0bFlWUEVyZUozNU9zXzBGSWg2aEVqNjdtR2N6eG0yNjBnSWNJVjB3Q0VXekVoSjdlUm1NSGtGQzQ0Z2Ftd2FVaEdUTHljZktxUlV1eGozQ3VqU0hXQnIw?oc=5 | https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5": {
+   "same": true,
+   "at": "2026-12-21T21:45:03+00:00"
+  },
+  "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/ | https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+   "same": false,
+   "at": "2026-12-21T21:45:09+00:00"
+  },
+  "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/ | https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/": {
+   "same": false,
+   "at": "2026-12-21T21:45:13+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUFPZkpOdnViWFZibXVoMlUycWQtRHF1TUdiN1ZibUZkMWE0T3F5djVzWlA4Sl9LSWtwbDNwUWZRbVpmaTZSbHRvTEhoa1dEU2NwM05LampvcnNwMTd2a3RubElBR1ZEYktPb1FrdFR2bnd6VjlJdHViVEd4Yy0zRUExY19JQ0IySkk0Y1lFbllHVEI0YVE?oc=5 | https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+   "same": false,
+   "at": "2026-12-21T21:45:18+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5 | https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+   "same": false,
+   "at": "2026-12-21T21:45:22+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/ | https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+   "same": false,
+   "at": "2026-12-21T21:45:27+00:00"
+  },
+  "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/ | https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": {
+   "same": true,
+   "at": "2026-12-21T21:45:33+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFFieWNDM0pHODVmYjRvOXVhVmZRV0YwUGx3NE84NDM3bUpMZHpnMEVGWlh1OW9qZlItSkdjWUxuQWxIQ1NHZzV5ZF83TjlvbnpDdmRlckJyZV9UamZUOFE3Z2gwRHpsYlduQlRlM0JVOUtnMVd0WFVFUXlpSzNOMzJtTW56NTRKTW5xQm96eEdMSGhUcDQ5RmJKcWNKWGdmRnpWMzNDakctQlBnSmV5SE13?oc=5 | https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/": {
+   "same": false,
+   "at": "2026-12-21T21:45:36+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFFieWNDM0pHODVmYjRvOXVhVmZRV0YwUGx3NE84NDM3bUpMZHpnMEVGWlh1OW9qZlItSkdjWUxuQWxIQ1NHZzV5ZF83TjlvbnpDdmRlckJyZV9UamZUOFE3Z2gwRHpsYlduQlRlM0JVOUtnMVd0WFVFUXlpSzNOMzJtTW56NTRKTW5xQm96eEdMSGhUcDQ5RmJKcWNKWGdmRnpWMzNDakctQlBnSmV5SE13?oc=5 | https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/": {
+   "same": false,
+   "at": "2026-12-21T21:45:40+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUFPZkpOdnViWFZibXVoMlUycWQtRHF1TUdiN1ZibUZkMWE0T3F5djVzWlA4Sl9LSWtwbDNwUWZRbVpmaTZSbHRvTEhoa1dEU2NwM05LampvcnNwMTd2a3RubElBR1ZEYktPb1FrdFR2bnd6VjlJdHViVEd4Yy0zRUExY19JQ0IySkk0Y1lFbllHVEI0YVE?oc=5 | https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFFieWNDM0pHODVmYjRvOXVhVmZRV0YwUGx3NE84NDM3bUpMZHpnMEVGWlh1OW9qZlItSkdjWUxuQWxIQ1NHZzV5ZF83TjlvbnpDdmRlckJyZV9UamZUOFE3Z2gwRHpsYlduQlRlM0JVOUtnMVd0WFVFUXlpSzNOMzJtTW56NTRKTW5xQm96eEdMSGhUcDQ5RmJKcWNKWGdmRnpWMzNDakctQlBnSmV5SE13?oc=5": {
+   "same": false,
+   "at": "2026-12-21T21:45:44+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5 | https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFFieWNDM0pHODVmYjRvOXVhVmZRV0YwUGx3NE84NDM3bUpMZHpnMEVGWlh1OW9qZlItSkdjWUxuQWxIQ1NHZzV5ZF83TjlvbnpDdmRlckJyZV9UamZUOFE3Z2gwRHpsYlduQlRlM0JVOUtnMVd0WFVFUXlpSzNOMzJtTW56NTRKTW5xQm96eEdMSGhUcDQ5RmJKcWNKWGdmRnpWMzNDakctQlBnSmV5SE13?oc=5": {
+   "same": false,
+   "at": "2026-12-21T21:45:47+00:00"
+  },
+  "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/ | https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFFieWNDM0pHODVmYjRvOXVhVmZRV0YwUGx3NE84NDM3bUpMZHpnMEVGWlh1OW9qZlItSkdjWUxuQWxIQ1NHZzV5ZF83TjlvbnpDdmRlckJyZV9UamZUOFE3Z2gwRHpsYlduQlRlM0JVOUtnMVd0WFVFUXlpSzNOMzJtTW56NTRKTW5xQm96eEdMSGhUcDQ5RmJKcWNKWGdmRnpWMzNDakctQlBnSmV5SE13?oc=5": {
+   "same": false,
+   "at": "2026-12-21T21:45:52+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFFieWNDM0pHODVmYjRvOXVhVmZRV0YwUGx3NE84NDM3bUpMZHpnMEVGWlh1OW9qZlItSkdjWUxuQWxIQ1NHZzV5ZF83TjlvbnpDdmRlckJyZV9UamZUOFE3Z2gwRHpsYlduQlRlM0JVOUtnMVd0WFVFUXlpSzNOMzJtTW56NTRKTW5xQm96eEdMSGhUcDQ5RmJKcWNKWGdmRnpWMzNDakctQlBnSmV5SE13?oc=5 | https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": {
+   "same": false,
+   "at": "2026-12-21T21:45:56+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5 | https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFFieWNDM0pHODVmYjRvOXVhVmZRV0YwUGx3NE84NDM3bUpMZHpnMEVGWlh1OW9qZlItSkdjWUxuQWxIQ1NHZzV5ZF83TjlvbnpDdmRlckJyZV9UamZUOFE3Z2gwRHpsYlduQlRlM0JVOUtnMVd0WFVFUXlpSzNOMzJtTW56NTRKTW5xQm96eEdMSGhUcDQ5RmJKcWNKWGdmRnpWMzNDakctQlBnSmV5SE13?oc=5": {
+   "same": false,
+   "at": "2026-12-21T21:45:59+00:00"
   }
  }
 }

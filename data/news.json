@@ -1,8 +1,35 @@
 {
-  "updated": "2026-12-21T19:38:55+00:00",
-  "next_update": "2026-12-21T20:17:00+00:00",
+  "updated": "2026-12-21T21:49:19+00:00",
+  "next_update": "2026-12-21T22:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "blurb": "You can now use a better AI model for free in some apps. The new versions are better at coding and understanding designs.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "published": "2026-12-21T21:06:47+00:00"
+    },
+    {
+      "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
+      "blurb": "You might soon be able to wake up your Samsung phone just by saying 'Hey ChatGPT.' This could change how you interact with your phone.",
+      "tag": "Phones",
+      "impact": 4,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+      "published": "2026-12-21T20:01:35+00:00"
+    },
+    {
+      "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
+      "blurb": "Your personal AI agent can now talk to your friends' AI agents to help you coordinate plans, like finding a free night for dinner.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+      "published": "2026-12-21T20:27:18+00:00"
+    },
     {
       "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
       "blurb": "You might not know it, but major AI chatbot companies are making it hard for outside groups to test if their apps are safe for your mental health.",
@@ -40,15 +67,6 @@
       "published": "2026-12-21T17:04:07+00:00"
     },
     {
-      "title": "The biggest upgrade to Gemini Live yet",
-      "blurb": "Google is releasing a major update to Gemini Live. You should watch for how this new feature changes your experience with the AI.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "blog.google",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-      "published": "2026-12-21T18:29:39+00:00"
-    },
-    {
       "title": "Amazon shopping comes to Apple’s iMessage",
       "blurb": "You can now get Amazon product recommendations directly inside iMessage using an AI assistant. You do not need to link your Amazon account to use this feature.",
       "tag": "Apps",
@@ -58,22 +76,31 @@
       "published": "2026-12-21T14:29:21+00:00"
     },
     {
-      "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats",
-      "blurb": "Google is making it easier to move your old conversations from ChatGPT into its own AI, Gemini.",
-      "tag": "Apps",
+      "title": "94% of SMB leaders using AI say it saves their teams ‘meaningful’ time",
+      "blurb": "If you run a small or medium business, using AI agents helps your team save time and is linked to higher growth forecasts.",
+      "tag": "Work",
       "impact": 3,
-      "source": "Digital Trends",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVNPRFFmbGg0ZExDakNkVjBoUnVtOXFMSGtsM2VmZlp3YVJJRXNQd094cTQtak92c2hGX3dNMDRCOU5DWmdXSUd4bjBPN21sZURyUktFa0lnaDNTTTFVUDhFNFdnNkFtUVdmVHJ4ZWZSMkxxVzNZNmJaMFVfRFFQdlBMT0hjWjNQc0JuSWNSVTJMQU9wcGlyejJxeERoblctSmc?oc=5",
-      "published": "2026-12-21T18:20:17+00:00"
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
+      "published": "2026-12-21T19:47:31+00:00"
     },
     {
-      "title": "New York requires AI developers to disclose what data they train their models on",
-      "blurb": "You can expect AI developers to share summaries of the data they use to train their models in New York. This is a new requirement for AI companies operating there.",
-      "tag": "Rules",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "blurb": "Google is releasing a new AI agent called Gemini. You should watch for what new features this brings to your daily use of Google products.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
-      "published": "2026-12-21T17:44:41+00:00"
+      "source": "blog.google",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+      "published": "2026-12-21T19:40:02+00:00"
+    },
+    {
+      "title": "ChatGPT tells woman it has her name, age and job before quickly backtracking on 'error'",
+      "blurb": "You should be cautious about what you share with AI tools, as they can reveal personal details about you.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "LADbible",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUFPZkpOdnViWFZibXVoMlUycWQtRHF1TUdiN1ZibUZkMWE0T3F5djVzWlA4Sl9LSWtwbDNwUWZRbVpmaTZSbHRvTEhoa1dEU2NwM05LampvcnNwMTd2a3RubElBR1ZEYktPb1FrdFR2bnd6VjlJdHViVEd4Yy0zRUExY19JQ0IySkk0Y1lFbllHVEI0YVE?oc=5",
+      "published": "2026-12-21T14:55:24+00:00"
     },
     {
       "title": "How to use Claude to check for redundant Mac apps and login items",
@@ -85,13 +112,13 @@
       "published": "2026-12-21T14:22:52+00:00"
     },
     {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "blurb": "You can now get product recommendations directly from Amazon through the Instinct AI assistant. This is a new way to shop using your personal AI.",
-      "tag": "Apps",
+      "title": "New York requires AI developers to disclose what data they train their models on",
+      "blurb": "You can expect AI developers to share summaries of the data they use to train their models in New York. This is a new requirement for AI companies operating there.",
+      "tag": "Rules",
       "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "published": "2026-12-21T14:00:00+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "published": "2026-12-21T17:44:41+00:00"
     },
     {
       "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
@@ -103,6 +130,15 @@
       "published": "2026-12-21T16:09:51+00:00"
     },
     {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "blurb": "You can now get product recommendations directly from Amazon through the Instinct AI assistant. This is a new way to shop using your personal AI.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "published": "2026-12-21T14:00:00+00:00"
+    },
+    {
       "title": "Google To Launch Gemini Helium, Replacing Gemini 4 Hydrogen",
       "blurb": "Google is updating its AI models, Gemini Helium, to replace the older Gemini 4 Hydrogen.",
       "tag": "Apps",
@@ -112,76 +148,40 @@
       "published": "2026-12-21T19:07:00+00:00"
     },
     {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "blurb": "You won't see changes yet because OpenAI is looking for partners to test a new, powerful AI model called GPT-Ada.",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "blurb": "AI is now generating hundreds of unproven scientific ideas based on existing data. This shows how AI is being used to explore complex biological questions.",
       "tag": "Research",
       "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "published": "2026-12-21T18:05:35+00:00"
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "published": "2026-12-21T19:26:41+00:00"
     },
     {
-      "title": "Waiting for Quantum’s ChatGPT moment is a mistake",
-      "blurb": "This headline suggests you should not wait for a specific AI breakthrough to happen. It implies current AI tools are relevant now.",
+      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "blurb": "You won't see this new AI model in your everyday apps yet. It is being kept private for specific partners to test its advanced capabilities.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+      "published": "2026-12-21T17:38:31+00:00"
+    },
+    {
+      "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
+      "blurb": "You are checking if the ChatGPT service is currently working. This is just a status update on the tool you use.",
       "tag": "Apps",
       "impact": 1,
-      "source": "Fortune",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm0wRVdyWWJrVmdTd1lMaGhSa3VKNGpXaVF4Y1ZpUUdQNVNBdHRVa0hqbmNFVk9QcHNib3NScEM4UGt0V0JKLVJkRWFtaHVTWDMxOGhOUkl4M09RU1J1YnJYdXNEemVYRklJZlM3ZHYybzNjdGo5LU9LUXZRWVBLSTBhWXdQRUprTk8yVW1HdkFkODUtOVE?oc=5",
-      "published": "2026-12-21T18:46:00+00:00"
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5",
+      "published": "2026-12-21T20:42:32+00:00"
     },
     {
-      "title": "Gemini Gems have disappeared for good; skills already made me forget them",
-      "blurb": "The Gemini Gems feature is gone. You won't be able to use them anymore.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHc3eHAxOTBnTHZfQ0VNUWRJWVhxUjFFUF9icGlqbFE1WjRBdk9uVG54RUVCNjZrcUlnZHdRaFdRMElwYVkyODdsZHBaRVBXWm1mQk9jcV9GUTlYYklxSVI2RDF0WHk5M2NFVm9FQThlRWIzREt1dk5fWFViQTVKZm1ibEhURjkxaHNicGxTVlp3Zw?oc=5",
-      "published": "2026-12-21T18:45:10+00:00"
-    },
-    {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-      "blurb": "A new way to measure how smart AI is could help set limits on its power, though researchers note some areas are still unclear.",
-      "tag": "Rules",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "blurb": "Google removed a blog post about AI search because it was too broad and didn't match official guidance. You should watch for how Google communicates its AI search plans going forward.",
+      "tag": "Search",
       "impact": 1,
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "published": "2026-12-21T14:34:10+00:00"
-    },
-    {
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "blurb": "The decision against data centers raises big questions about the future of AI in the US. You should watch for how this affects AI development.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "published": "2026-12-21T12:00:51+00:00"
-    },
-    {
-      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
-      "blurb": "You may see changes in the availability or cost of certain technology components due to new export rules.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
-      "published": "2026-12-21T12:34:08+00:00"
-    },
-    {
-      "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
-      "blurb": "This story is about the financial performance of an AI company. It mainly matters to investors watching the stock.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRlJiUTlYZ1dvTklWUUJqS0NQWFFqUk1Bd1hTLUVDZzNxQnNzX1VaZ3ZXNVM2UmUxOWNxdXpCemtyM29XdVdfQUZ5a1hGSTZzaTZyWjNyY082bWg1UnhwcE5IZmczZ0dSUUpYVVZLUlZMZlQtb3RWU3pjMnZGTG5TMzNySFJrdks2Rmhfc24tWUJQV3RCWU9rME5mbGt6bmd1NWRpYlVOUklOSWpYaXh4WFBTRGtJaE90OC00VVQ3N0RwSzNuWEE?oc=5",
-      "published": "2026-12-21T18:10:02+00:00"
-    },
-    {
-      "title": "How should NYC prep for an artificial intelligence boom or bust?",
-      "blurb": "You should watch how New York City plans to handle the coming changes from artificial intelligence.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Gothamist",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk1qVE10TWg2bVNUWEZNRE14c2Vtd1FJbGNiNnNxVnBpR1pGamdBaVFKZkVTQ1ppSWg5eE5CdldCaVAzaXR2OWdHdzZIS2NUaUFmT3VtakNiblQ4UnhSdEJNSUlCU3k4ZlVhV0RLMTM2OU1DM0I1ZnRjS0ZDdk5KWTdZcXZPckFxMHkxeGJKQzdYLWVX?oc=5",
-      "published": "2026-12-21T18:08:00+00:00"
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "published": "2026-12-21T20:14:47+00:00"
     }
   ]
 }
