@@ -1,43 +1,25 @@
 {
-  "updated": "2026-12-21T05:11:49+00:00",
-  "next_update": "2026-12-21T06:17:00+00:00",
+  "updated": "2026-12-21T07:45:34+00:00",
+  "next_update": "2026-12-21T08:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Samsung Galaxy phones could soon get a 'Hey ChatGPT' wake word",
-      "blurb": "You might be able to start using ChatGPT on your Samsung phone just by saying a wake word.",
+      "title": "“Hey ChatGPT” is coming for Gemini’s spot on Galaxy phones",
+      "blurb": "You might see a change in the default AI assistant on your Samsung Galaxy phone as ChatGPT becomes available.",
       "tag": "Phones",
       "impact": 3,
+      "source": "Digital Trends",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWZwdWRqdDBHRzVob2I5Vm1wbDRHZmpyUW5UeEJFTlVIYUNlRlF1MXQ5Y3AzT0UyTzZiMWVTU1ppd1NuSXdZZXdYSW9aQ3BrLTF0c3IzY1A1Qjg0UlJIZUZFZVdQVVdfQno2bXJmOS1IcDNGdXFlT2tad3QxXzYyYkV6NVFGTkQtWmFIWXlpdm9JbXdnRkNaNw?oc=5",
+      "published": "2026-12-21T07:26:19+00:00"
+    },
+    {
+      "title": "Gemini’s floating overlay on Android could soon feel more like a proper chat",
+      "blurb": "You might get a more integrated and conversational AI experience on your Android phone soon.",
+      "tag": "Phones",
+      "impact": 2,
       "source": "Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZHF4bGotQWd3eldzMDlBME5jZnl4TUo4UThsSzFTVVBva1VTUDVVcjYwQldjc1hHa3ZVc202V0NZbmtpR25MNWxiSUJpYk83MjhacGZrc1FtVnRPSEpHcVRuSHFYcGprODJ3eVBad2xIZG53dDZ5ejVKOEVNb01pYlB3ZFg3eWc1M0prUUgyNA?oc=5",
-      "published": "2026-12-21T04:40:00+00:00"
-    },
-    {
-      "title": "Sam Altman Unveils Major Christmas Update: ChatGPT Now Natively Integrated for Windows PCs, Full Codex API Quota Restoration Confirmed",
-      "blurb": "You can now use ChatGPT directly within Windows PCs. Access to the full Codex API has also been restored.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UWlMtZFdXcmJfdTBTYWM0RU5qWjVLNm1PRVljVnRkc2ljSEtSMVRlZkJFNjZfdkVtNV9ub1ZZRGx0OER2OUVNSjhQNHo4Z0lfR2d3?oc=5",
-      "published": "2026-12-21T03:41:39+00:00"
-    },
-    {
-      "title": "AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure",
-      "blurb": "You can now get AI health advice before seeing a doctor, which is causing discussion about what doctors will have to do differently.",
-      "tag": "Health",
-      "impact": 3,
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQ3N2ODV5OHNlN3BHMTNuVzdxVkpvNDZyS3lsVmJaU09SanVjNW15WjN0X2FlakdUUEJsZlhOWmFTSnhpNW84V1JabXlQQ2lpZHlZ?oc=5",
-      "published": "2026-12-21T00:12:59+00:00"
-    },
-    {
-      "title": "The biggest upgrade to Gemini Live yet",
-      "blurb": "Google is releasing a major update to Gemini Live. You should watch for how this new feature changes your experience with the AI.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "blog.google",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-      "published": "2026-12-21T04:16:23+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRk8taEhDV2hMNWx4dktLVmRaU19SUlV4YWs4MkdEcHMzcEczckFCVGNfVE40VzFMR0E0ZC1rb3JNSGhzY2s3S04yTmwwZ1N3eU84RzJFdjB3Q2NZX0NxX04wQ1hEVXlRRlVXeEplckstS0VuajRWVmx3QjByU0FwQi1mYkEwSlFtNld1UG1zYnpmVlhsOTdVaGFqcGtEWmVNSGx5VWZEWlk?oc=5",
+      "published": "2026-12-21T05:37:00+00:00"
     },
     {
       "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
@@ -58,15 +40,6 @@
       "published": "2026-12-21T01:30:00+00:00"
     },
     {
-      "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
-      "blurb": "You can now make your Google Antigravity interface look the way you want with custom themes. Free users also get access to Remote Agents.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
-      "published": "2026-12-20T21:28:48+00:00"
-    },
-    {
       "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
       "blurb": "You should watch for increased cyber threats as AI tools become easier for hackers to use. Tech leaders are pushing AI developers to build better defenses.",
       "tag": "Safety",
@@ -74,15 +47,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
       "published": "2026-12-20T16:38:16+00:00"
-    },
-    {
-      "title": "Rihanna shooting: Suspect allegedly used ChatGPT to plan attack, asked AI for singer’s address",
-      "blurb": "You should be aware that AI tools like ChatGPT have been used in planning real-world threats. This shows a new way people are using these technologies.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOUhEeFdXQk5SN2xBSXhVOFpfeldGcjRFV2ZzWlBmOHp6SnRuVFBSMEJqLTBmWWxCZUdnV29JNWJMTFlFcjJyanhGY2Nxa0kySG9XUmJYVFZLT1U2TzM2WUN0cFdGNkFfZ1E1Y2FVMkI2dkkyVUdYWlA4ODBfaGQxS3FYclg0VTRsVDViTEg2TXdvMzlIVkh2VlhPSXBWcWdBbXE0cjY4bldfTUlRZ25DVUdXNVpLcUNCcThFajF6bjJGZjdxcllKMkF3SWt6eHBPbXc?oc=5",
-      "published": "2026-12-21T04:03:26+00:00"
     },
     {
       "title": "Maybe your AI setup doesn't need a whole team of agents after all",
@@ -112,15 +76,6 @@
       "published": "2026-12-20T19:30:00+00:00"
     },
     {
-      "title": "Google Maps Is Getting Gemini AI In CarPlay",
-      "blurb": "You can get Gemini AI integrated into your car's navigation system through CarPlay. This could change how you interact with maps while driving.",
-      "tag": "Cars",
-      "impact": 3,
-      "source": "InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
-      "published": "2026-12-20T08:58:50+00:00"
-    },
-    {
       "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
       "blurb": "Apple's AI photo tools might be adding a hidden mark to your pictures after you edit them. You can learn how to find this mark.",
       "tag": "Phones",
@@ -130,49 +85,31 @@
       "published": "2026-12-20T22:00:00+00:00"
     },
     {
-      "title": "I let Google’s new free Gemini agent make calls for me – and it actually worked",
-      "blurb": "You can now use Google's free AI agent to make phone calls for you. This tests the capability of AI to handle real-world tasks.",
+      "title": "Supermetrics joins ChatGPT for Marketing as launch partner",
+      "blurb": "You will likely see marketing tools integrate with ChatGPT's capabilities. This partnership focuses on marketing applications.",
       "tag": "Apps",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44OFFGVWpMQnM2TmpnZUZ4V1oyUWdiREFQb2kxenM0VWVtT3FkV2lpUVE5Y3ZEZGFmNHVaaWYwZXpleWNQV21nc3ZmNlpIa2RyaGR6Q2lHa0ZFTnVZZnhnd09NaXhzUjhDdmw4UHBBZV9NczhH?oc=5",
-      "published": "2026-12-20T12:04:00+00:00"
+      "impact": 1,
+      "source": "https://marketingreport.one/",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3MwSUd5X3k5R3VhTllaZTdrMTZGNERYalMwbjZsODNRd0c4UFA4aTRFSnF3VWFXWWxvY2JQZGNYNXBVUllLamNMcFlUdXpsQVp2ekJXN1VQdlFIOWJZVUVSajlTakVJekhtRldkci1hSXFBN2tSVDJZanJrWHIyVVFxMlZXTWdrRVBkOXNOd014MWlsbEJ0R1Y3ZmM4TW9xeV9acEVjbnAwSzNG?oc=5",
+      "published": "2026-12-21T07:03:42+00:00"
     },
     {
-      "title": "Tech companies are using terms of service to block independent AI tests",
-      "blurb": "You might find it harder for outside experts to test and check the safety of AI systems because tech companies are increasingly using their rules to block independent testing.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-      "published": "2026-12-20T15:54:23+00:00"
+      "title": "Rihanna shooting: Suspect allegedly used ChatGPT to plan attack, asked AI for singer’s address",
+      "blurb": "You should be aware that AI tools like ChatGPT have been used in real-world criminal planning.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOUhEeFdXQk5SN2xBSXhVOFpfeldGcjRFV2ZzWlBmOHp6SnRuVFBSMEJqLTBmWWxCZUdnV29JNWJMTFlFcjJyanhGY2Nxa0kySG9XUmJYVFZLT1U2TzM2WUN0cFdGNkFfZ1E1Y2FVMkI2dkkyVUdYWlA4ODBfaGQxS3FYclg0VTRsVDViTEg2TXdvMzlIVkh2VlhPSXBWcWdBbXE0cjY4bldfTUlRZ25DVUdXNVpLcUNCcThFajF6bjJGZjdxcllKMkF3SWt6eHBPbXfSAdcBQVVfeXFMTlQ0SmNvZFZnNUZ1OG1pdC1TNy03a1FwcGxBUi1fWlFZRF9mc25hOWNSZkp2SklmZ0JMTnZPX2s1ZGMzZUg1ZFFOS05iNllXbnN5LVppYXllSkpHenUxT2lHeWZhXzZLMUhSZU5wQWNtSllMd056V19XeENQRzd1X2YwbnlJVVVsbWdESWRmSUhhemZodHJRNWdxV2tkellfZHo3SGx1R0VhYTA3UTJJZlljMGJMTVRpZ0xJSS1VeFJmYW5qaTVRZklXaGhwbTY1R0JoWlAxYms?oc=5",
+      "published": "2026-12-21T04:03:26+00:00"
     },
     {
-      "title": "Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it",
-      "blurb": "You can get the Fitbit Air fitness tracker for a lower price during Amazon's Super Sunday sale.",
-      "tag": "Health",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal/",
-      "published": "2026-12-20T14:41:34+00:00"
-    },
-    {
-      "title": "I stopped treating Gemini like ChatGPT; it became infinitely more useful",
-      "blurb": "You might find that the AI tool Gemini is becoming much better at helping you with tasks compared to other AI tools.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDhicjB2b2g3TlJOODJqUWxkVkxsTVZ5ZFUtU3EzTFl4eVdWUWJoMFRCa3Myb0U3QVlBeFB1UFZwekM4NXp4cXdxMG5pbGxOVDQta3k3cC0tR3JaekZEcVltTmlXcmtsUDhuUVhESWpZam4ydUFXMU5WZm1Tel9NQXZjZ2UwQjhvRkJ2RlFRT2ozVTRqN0thUkJMRVFiTnY0MWc?oc=5",
-      "published": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "title": "Artificial intelligence and the future",
-      "blurb": "The headline is too general to tell you what specific changes are coming to your daily life.",
+      "title": "Google DeepMind Details How Gemini 4 Speeds Up Science",
+      "blurb": "Google DeepMind is showing how its Gemini 4 AI can make scientific discovery faster for researchers.",
       "tag": "Research",
       "impact": 1,
-      "source": "Fairbanks Daily News-Miner",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGp0YmtQM1dGVnFTci1GUmVFczZMUVF0OUxzQWd0NTRYcU40em12OFA0dUJDU29TV0VucnVQeXR4NkxxNFpnVDJBSUFiSm1RWGFoQUhJTHRwSWFRTElvQk1jaERhb0pfdXhfTk1Ua0U4OFlLOXktYnhkWDhIU1ZoQnYxYl9ybktxanNrci1MOXBXaEtJVnFVSnd6cDdxdFRqQ1U1eWRNeFI3MG43XzNwZ0xB?oc=5",
-      "published": "2026-12-21T04:54:21+00:00"
+      "source": "Emergent",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Mei04Y3A0WlBESGZqNjZ2UDZ3aHYzWWZLUGpuTXZtTGY2V1hoQS14bDhEQWVMeUJmQTZMLXMtX1dRa181Nmd4SFJ5TklmSi1DRGo2bkltTkFLc0tsb29OS0l5ZEt0dHlvbjBGZk5USGd3Vm1oM0E?oc=5",
+      "published": "2026-12-21T04:22:22+00:00"
     },
     {
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -182,6 +119,69 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "published": "2026-12-21T02:03:04+00:00"
+    },
+    {
+      "title": "Gemini Helium Elevates Developer Coding Tasks & Cuts Reversals",
+      "blurb": "This news is about tools for people who write computer code. It won't directly change your daily use of apps or phones.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "DevOps.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUXJrbXAyaGVyOTN4R1o4eTRQWExHdHhDUjcyMmJYY01kU0F5eHJQa1FjZV9Rcm8wNU5pMmZFRm9aa0NodEpNNmw2T1l3d1pDekFXQ25qZ1BVQW9tV1o3dzBFTUtBZDNweno4bVpPd3QtZm9EQU1qZnFjNTFuendieW12aUdPQQ?oc=5",
+      "published": "2026-12-21T06:08:26+00:00"
+    },
+    {
+      "title": "Gemini Helium Debuts at Gemini Hydrogen's Token Price: 37% Savings Come From Lower Thinking Level",
+      "blurb": "You can get a 37% discount on Gemini Helium by using Gemini Hydrogen's token price. This relates to how you buy or use the service.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONFZnZWRKdVBfQnhEX3k1X2d2Z1NrRXlKTDlCQlVNbTRHMlNHZk9Bck54S3hYQmo5NTNyaGI1YXplN3prQ2g4UjhqTlVjTlBmb3ZrYmZnakdlbFdVcHdpc1F2QzRkMnltSWU2Nmx5a01RZW1TWTlxaEZxSC1HNm4zQXRQLVZQalZMek1ta2hrSjZIdjVPSHc0NWs5SjZFZ2VXS0dkVWxlWW11RHFFZ2RlWmhKNTR6ZWJncm1jN1JiOEZHRTFsUjdVVlZCVWd5YWtobHlqU0RnY20?oc=5",
+      "published": "2026-12-21T05:56:01+00:00"
+    },
+    {
+      "title": "Claude Sonnet 5 vs Gemini 3.1 Pro: Which Is Better?",
+      "blurb": "You are seeing comparisons between different AI models. This tells you about the current competition in the AI space.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Emergent",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VS0VfMThJRDA3aVNFcUFsVTY4SHFfSmhlenI1V3pScDRzNjFRRE9oOFJZalVkWG9wVEFOR1JqNFFlRUdocXJhMHVWekF3Q3YtYVNsVjdOUFFsUHlIRkc2R2VpeVU4cmhTdEFJ?oc=5",
+      "published": "2026-12-21T05:12:26+00:00"
+    },
+    {
+      "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
+      "blurb": "You are checking if the ChatGPT service is currently working. This is just a status update on the tool you use.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5",
+      "published": "2026-12-21T04:44:45+00:00"
+    },
+    {
+      "title": "I asked Google Gemini to find a clutter-free Christmas gift for a friend who has everything — and one prompt beat every gift guide",
+      "blurb": "You can use AI to find gift ideas for people who have everything. See how well it performs compared to traditional gift guides.",
+      "tag": "Search",
+      "impact": 1,
+      "source": "Tom's Guide",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNjlTVm4xOUtpVER5d0ViaVo5M3FFREtxcWxGZzFiNFhDSFN3XzZNYXF4dU5lb1FyZUNaWTBMTlBZV1dmRFNPZy0xbVlsNnpMS1loZ3dPODZ6NlZsbzM5RG1lYWJTMnpYMnBWRVpOWU5iWDNGVWh1T215c21tNGxnaFRxdGp1ZnRfN2FPVU9SczJSdHdlVmpOUzQ4a3hsOXR2V0Q4UmI3Q0ZLeFN5V1J5SHFzeFFyX3JIUXlMWm1ZOWFEN1NDYU0zS2JpS1NIMXllVnNPRDlXQWFnb3pMekRmZ285cko5TU81R09Vdmp4bm1PWjBXMXN6REI5RHE?oc=5",
+      "published": "2026-12-21T07:26:25+00:00"
+    },
+    {
+      "title": "The Artificial Intelligence (AI) Revolution Is Entering Year 4. Here's What Past Tech Cycles Say Happens Next.",
+      "blurb": "This article discusses what historical tech cycles suggest might happen next in the ongoing AI revolution.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa0JFQnMtSGNZVnI4VVcwOE1Hd0JzZDgwcHRDTE91aDNqZi1kb3BaWnpwZ3YtWGxEU3hxRTFPcUhnS1VvbWlySDhVMGp1MVljcUhIWllLTUJDUDNWUWd6SU5za1NqdnJBbGVQWVZPTERicHA3TUpSTFFIVVdaQ2dHcjI4bjBTYTUwV241dm1Xa2RUMGZoTG5mamVWdUJvQXduV3BZa1VDNGFYSkN3OVA4VklBV1dWWEV0?oc=5",
+      "published": "2026-12-21T01:20:00+00:00"
+    },
+    {
+      "title": "Asian Equities Rise Amid Improved AI Sentiment",
+      "blurb": "This news is about stock market trends, not changes to your daily life.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVFNU2Y1QWdCS0M1SVd0emgzd05kTDBjbkN4YnZpMzdkbUhtcWdvOE85aXp6MFRtZ3BSOWk2M0d0NkFBdi1DR0pCbDItektLYjNGckFFcWZGNjZBYVNtMXhBMmk4Y0dERXdTTEpTYjQyVVlRY3Q0NzRGcXBrdE9pUmVCS2J2WUt0Wkttd3Jkb3kxUWR0T1cyclM2V2dHQ294QmRGUkxvNXpKT1ZjUks1b25aQWpLNWU4b3c?oc=5",
+      "published": "2026-12-21T04:45:00+00:00"
     }
   ]
 }
