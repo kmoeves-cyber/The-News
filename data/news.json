@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-20T23:40:32+00:00",
-  "next_update": "2026-12-21T00:17:00+00:00",
+  "updated": "2026-12-21T01:45:35+00:00",
+  "next_update": "2026-12-21T02:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure",
+      "blurb": "You can now get AI health advice before seeing a doctor, which is causing discussion about what doctors will have to do differently.",
+      "tag": "Health",
+      "impact": 3,
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQ3N2ODV5OHNlN3BHMTNuVzdxVkpvNDZyS3lsVmJaU09SanVjNW15WjN0X2FlakdUUEJsZlhOWmFTSnhpNW84V1JabXlQQ2lpZHlZ?oc=5",
+      "published": "2026-12-21T00:12:59+00:00"
+    },
     {
       "title": "Google Gemini explained: New features, pricing and how to use it",
       "blurb": "You can learn about the new features and pricing for Google Gemini. Check out how these updates might affect your use of the service.",
@@ -13,31 +22,31 @@
       "published": "2026-12-20T19:31:43+00:00"
     },
     {
-      "title": "Dutch watchdog sets nine conditions before a school can switch on Gemini",
-      "blurb": "You need to know that a Dutch watchdog is setting rules before schools can start using Gemini.",
-      "tag": "School",
-      "impact": 2,
-      "source": "PPC Land",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOakphUkNTVzl2bENzS2dzWjdzdG1ubXVCZ3hqSWxaTzJ0UW9URGRPV1NDQnFHR1hKYVE1MldRWVFIN3Z5anBWOTRNNDFpYzZaS043cW5Rakl1Z1dhZVlrX2JaRGc3UXVfZG4xQnNqejRTcUZ4Vm9lVVIwLUJFMXUxRUx5RVMxeDJ5djdSeWRTcWpBVVFQ?oc=5",
-      "published": "2026-12-20T22:06:25+00:00"
+      "title": "5 important Microsoft 365 security settings you should set up",
+      "blurb": "You can protect your cloud data from AI-powered phishing by setting up five specific security settings in Microsoft 365.",
+      "tag": "Safety",
+      "impact": 3,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
+      "published": "2026-12-21T01:30:00+00:00"
     },
     {
-      "title": "Is OpenAI Skydive on Windows? Yes, and ChatGPT Plus users can try it free until January 2",
-      "blurb": "You can now try OpenAI's Skydive feature on Windows. ChatGPT Plus users get free access until January 2.",
-      "tag": "Apps",
+      "title": "ChatGPT Connects with Two Major US Lab Companies for Health Data Integration, AI Medical Use Moves into Full Swing",
+      "blurb": "AI is starting to connect with major health data labs. This means AI medical tools are moving into a more active phase.",
+      "tag": "Health",
       "impact": 2,
-      "source": "Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXBQZERBVHVQZFJDa2FyelZIUm1RY1lWY3IyV0pDT0xxTUpORGZIWGgxSXg1NEtKOHFhNmQ2WXgxc3hwTWRBRThKbHVfMEVlNmUyS3hwSUJVcC1QUGg5ZktCLUpia2MwQXZ2ZzFDbjVub2pheW9BZHlGakhuak5LekdBOTF6TWtFVktHZlB0S3NlODE3MFdpc1dYcmwzRUJQaVE?oc=5",
-      "published": "2026-12-20T17:54:59+00:00"
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aYk5nRXZFWFlnTW52YkdZVXJSUkJ4YVBmSERHRlFoeFBmNEZCT2YtN2tlV0hvU2Nrc3NvZDlTSGZOdG00SHJlS1NWYmJoUE5aVE1VdmJpYVhhQ19EcHQzLVZUNE1CdXBQY25yTEJEYTVETVh5SHc?oc=5",
+      "published": "2026-12-21T00:35:00+00:00"
     },
     {
-      "title": "OpenAI is reportedly developing a loyalty program for ChatGPT Plus and Pro users",
-      "blurb": "You might get rewards or perks for sticking with ChatGPT Plus and Pro. Watch for details on how this program works.",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "blurb": "You are seeing more interest in astrology apps than dating apps in India, driven by AI.",
       "tag": "Apps",
       "impact": 2,
-      "source": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ldHFGSVdvN0ZmODdDMTRWc2NvdHpqYzEtb05uR09sNW53SWl1MUx5NjNLa3lCdy03djFVNUR5TU9SekFVU2J1YzE1Z2tRYUItcVl1dDB0UnE4WE9nMmNqbHJTblh0TnVlbkxQSkVYS3FOOUd3N2c?oc=5",
-      "published": "2026-12-20T22:37:55+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "published": "2026-12-21T01:00:00+00:00"
     },
     {
       "title": "3 cool AI features you can try on your Apple Watch",
@@ -58,22 +67,13 @@
       "published": "2026-12-20T22:00:00+00:00"
     },
     {
-      "title": "FAA Explores Using Artificial Intelligence to Take Over Some Air Traffic Control Duties",
-      "blurb": "The government is looking into using AI to help manage air traffic. This could change how planes are controlled in the future.",
-      "tag": "Safety",
+      "title": "Is OpenAI Skydive on Windows? Yes, and ChatGPT Plus users can try it free until January 2",
+      "blurb": "You can now try OpenAI's Skydive feature on Windows. ChatGPT Plus users get free access until January 2.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "NBC Palm Springs",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMDhqU3pIYkx5a29UM3kyd0FVYTQ1WHo5RWljWXVCdzF0ajMzekRWVmZQOVZYWkJfblNKNDF3MGxGZUZQWnYwWEwxNVdJXzg1NzlndDVQbFZLbm9FekpNZjdyMHdnWXZDVFRlTURzZEY2bllzV2pVX0ZxcHQwSDZETUdTTTl1cm9wWllMbVJtLWJoR2tySnNXVlo3SUJ4QjBFdDh0X3FoWGFlVDVGV2ItRlRtOVdRZGtERHpXZ2d5WEpjcVBYcndUOEpZTUhaTGEtUUZwdzd0Z0k?oc=5",
-      "published": "2026-12-20T19:21:56+00:00"
-    },
-    {
-      "title": "Is Google Gemini safe for children? What parents should know",
-      "blurb": "You should look into what Google Gemini can do for kids before using it. This is about understanding the safety features for children.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "Latest news from Azerbaijan",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWktSmpadXBFaUVoOG9lbXhENGdxSHBZQkFxeE9ZUmkzLS1WQkNnVUJHbUhmeEdST1d6dzlFeVBTS1ROSXBJc293ZkNJWjFmdFkyYUhBQ0tkVVRnZjVrTHprLVRRaGZ3bGtDNGk5R2w2RDFIQnkydEhSZWxRVmxuX1g5TWdjU2c?oc=5",
-      "published": "2026-12-20T18:38:05+00:00"
+      "source": "Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXBQZERBVHVQZFJDa2FyelZIUm1RY1lWY3IyV0pDT0xxTUpORGZIWGgxSXg1NEtKOHFhNmQ2WXgxc3hwTWRBRThKbHVfMEVlNmUyS3hwSUJVcC1QUGg5ZktCLUpia2MwQXZ2ZzFDbjVub2pheW9BZHlGakhuak5LekdBOTF6TWtFVktHZlB0S3NlODE3MFdpc1dYcmwzRUJQaVE?oc=5",
+      "published": "2026-12-20T17:54:59+00:00"
     }
   ]
 }
