@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T12:16:40+00:00",
-  "next_update": "2026-12-22T12:17:00+00:00",
+  "updated": "2026-12-22T14:26:05+00:00",
+  "next_update": "2026-12-22T16:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,6 +13,15 @@
       "published": "2026-12-22T08:25:09+00:00"
     },
     {
+      "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
+      "blurb": "You might soon be able to wake up your Samsung phone just by saying 'Hey ChatGPT.' This could change how you interact with your phone.",
+      "tag": "Phones",
+      "impact": 4,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+      "published": "2026-12-21T20:01:35+00:00"
+    },
+    {
       "title": "Gemini on Android could soon let you search within chats and collapse long responses",
       "blurb": "You may soon be able to search inside your conversations and make long AI answers shorter right on your Android phone.",
       "tag": "Phones",
@@ -22,6 +31,24 @@
       "published": "2026-12-22T10:27:00+00:00"
     },
     {
+      "title": "Amazon opens its product catalog to AI assistant Instinct",
+      "blurb": "You can now get product recommendations from Amazon inside iMessage and RCS chats. These suggestions use your past conversation details and may include ads.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "published": "2026-12-22T14:16:48+00:00"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "blurb": "Google admits its new AI search features are causing fewer people to visit the websites that provide the information. This affects how content creators make money online.",
+      "tag": "Money",
+      "impact": 3,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published": "2026-12-22T13:27:18+00:00"
+    },
+    {
       "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
       "blurb": "You can now use a better AI model for free in some apps. The new versions are better at coding and understanding designs.",
       "tag": "Apps",
@@ -29,6 +56,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
       "published": "2026-12-21T21:06:47+00:00"
+    },
+    {
+      "title": "As Google relents, Berkeley Unified disables AI feature in search on school-issued laptops",
+      "blurb": "If you use a school-issued laptop, the AI feature in Google Search might be turned off by your school.",
+      "tag": "School",
+      "impact": 2,
+      "source": "Berkeleyside",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQWlmR0Q1UTlfLTZyS2xydHZzZzVKZk5KWEZBQmJYNXJPdUtmbHd3Q2JNYlVyNXJGZ1h0ZE9vZ0xDeEZiUm94bHVxNk9sSzJCbUZ2SjBwU0lnZFFyVFhHYVVGUFdpb05lWkJUSHNlQUNyOHdQT2JJelo2VElvRW9fUk5mT0p0VlZqS05yWXZqcl90WkwtWkN6QjlRdnkwMXBlN3R2b1VWSEdXdVZSWFJRRnhwLWJVT3NjVnZjTjhfQVNZWWRzOVVXNw?oc=5",
+      "published": "2026-12-22T14:00:00+00:00"
     },
     {
       "title": "Google Begins Rolling Out Gemini Helium Across Workspace",
@@ -49,33 +85,6 @@
       "published": "2026-12-22T08:32:23+00:00"
     },
     {
-      "title": "Morphe brings Gemini voice commands to YouTube Music on Android Auto",
-      "blurb": "You can now use Gemini voice commands directly within YouTube Music when using Android Auto. This lets you control music hands-free while driving.",
-      "tag": "Cars",
-      "impact": 2,
-      "source": "Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMFlNZFhXRHB1VFg1QmtJTU9JdUhQdXhIN0RQbjgwSEQ0bzdsU0lxTEFCSXp6a3ZTQ3htaWhmLTVSTFRRUWtYZkY2cFZVcE16dWhTRWRkT2tLZVdHYWxRM2ZBclphNHJsMzJVTnVSNjYzcjBaSERxS2ViOUdyUTJCWFloeE41aTJiY0IwRkg2aUFUeHlYTWo2Z1UybmpKcWJ3eFJMMWJB?oc=5",
-      "published": "2026-12-22T08:25:00+00:00"
-    },
-    {
-      "title": "ChatGPT stores intimate information about its users",
-      "blurb": "The company that runs ChatGPT is keeping personal details you share with it. You should be aware of how your private conversations are being saved.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "Max-Planck-Gesellschaft",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0ZHTG5HSEZORFAzUXp3cmoxVm5ySl9kOUF5R0FNZmxSWTdiV21lMzhvVl81UGRhX0R2WXRqeGdtUlhvQ2xlZVJIMExWa2wxekRfOUJqcmNIRHp5eXZxZW1oZDJTb2hVWjlsOVNnM3c0MzhhLWlQdkVQVFFWdmpkWU9oUEdSWEJySHlGWjNsUFo?oc=5",
-      "published": "2026-12-22T10:13:33+00:00"
-    },
-    {
-      "title": "From Google Gemini To Claude: 5 Best Free ChatGPT Alternatives In 2027",
-      "blurb": "You can check out several free AI options besides ChatGPT. This gives you more choices for using AI tools.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Mashable India",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDdoYWlwekg2OHpIcU4wWm1ubDZOX25fUDBrdVNlX0tJOFhCNDNHakV1N1NleV85ZV9XRmV3LTZzNGExaTBnYlhRMndrOFFrSU9NLW51VVlkV3I3T1JxbEFYZmZXMTZkNXVvemtmcHlxTVB1a3VQWFhQWXFObUVacmlvS29wMWxXYTFvZkF1YkpZYm04ZlNfLXduaWotbmFhaHZQTFp2MVk?oc=5",
-      "published": "2026-12-22T09:59:38+00:00"
-    },
-    {
       "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
       "blurb": "You might not know it, but major AI chatbot companies are making it hard for outside groups to test if their apps are safe for your mental health.",
       "tag": "Safety",
@@ -83,15 +92,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
       "published": "2026-12-21T17:47:33+00:00"
-    },
-    {
-      "title": "Paubox launches encrypted email plugin in ChatGPT",
-      "blurb": "You can now use an encrypted email plugin inside ChatGPT. This lets you handle private messages within the AI tool.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "https://marketingreport.one/",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX2xQbEYwcHVmbWtPLUNJdUlmd1lsVkE5d09pRjhkNnAzOFVsT0d4TXp4Q1BkNWhCaFB2ekJJTFdRbVRQQWF0aWM2aFZ5a09TeXI3TncwVWNaY3pLUzU4RkVzOVNhUFVHUFJjdzV6REpqWkRCMlI1RlduRHBNQi1CUlB5Q3BuSXVsUFlxSlpGRUo?oc=5",
-      "published": "2026-12-22T10:57:18+00:00"
     },
     {
       "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
@@ -103,22 +103,58 @@
       "published": "2026-12-22T09:40:04+00:00"
     },
     {
-      "title": "ChatGPT’s Skydive Offers a Futuristic Way of Computing, With Trade-Offs",
-      "blurb": "You can try a new way of using ChatGPT for free right now, but this limited access will end soon.",
+      "title": "Amazon shopping comes to Apple’s iMessage",
+      "blurb": "You can now get Amazon product recommendations directly inside iMessage using an AI assistant. You do not need to link your Amazon account to use this feature.",
       "tag": "Apps",
-      "impact": 2,
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3ZjODRkUktyVUxBaDJ1NGhfenlHNTVha1U0a054Y2dYZi0zS3V0QW5GSkJpMUlseENUYnBSQlQ5MzVzR1F3QnpCTHFmcXRWNDVsUDJmMXBOTGZFSURvT2ZCNnBxc1JTUVV4b0RXRXduanQwMEFZbWdGa2pSS2lFQ29qMFE2RENxOGJMV2JTZ3ZSYzVDSC1aU0t0WHNHQnhnZ3JSbnJMaHBkT2JMbWpQYTRZa0hZekxZcjI0TA?oc=5",
-      "published": "2026-12-22T11:00:18+00:00"
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct/",
+      "published": "2026-12-21T14:29:21+00:00"
     },
     {
-      "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
-      "blurb": "Google admitted its old rules for websites are changing because of its new AI search focus. You should watch for how this affects how websites show up.",
-      "tag": "Search",
-      "impact": 3,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
-      "published": "2026-12-22T07:45:00+00:00"
+      "title": "This Lifetime AI Toolkit Includes ChatGPT, Claude and More for Only $64.97",
+      "blurb": "You can get access to several AI tools like ChatGPT and Claude for a set price. This is a new way to bundle different AI services.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlhrdjNhR1NOQm8xX1p4ZE95R1c3eUtIRzBoMmd6NFVjMDFTZUFjaFpFb2llaWdZRTdtUGItYzFKajlkWGdoZUJJRmhKU3Vvb29QVjdJMTNHMFBfelRDUkY5WmZFc084ZzRkZG8ydTNLYTVLS2F2WVlBOEZwMUlEZzVsVzh5SzkxbFBKaURKc1ptaEZac2kyZzYzN1daV2NjLUV2cDZGUGRJbnJDOVVMc3BfcUxmLWgyY3hlTg?oc=5",
+      "published": "2026-12-22T14:00:00+00:00"
+    },
+    {
+      "title": "Learn ChatGPT, Claude, and AI agents in 25 courses for $15",
+      "blurb": "You can learn about ChatGPT, Claude, and AI agents by taking a set of 25 courses for a low price.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdTkySGJwX1FUQ3h5Nkx4ZzJtZjRZdkpTMVUyZzRMcUI0Y0dfajV6YU1FUE5TeWhiNnJHdGVsYzdUd09sZDIzQ1ByVUZKdjJzem41SGRkdFpaVElfOGpuMlFDQTN4T2VqdkdiS0poOHJ1RmRZZXRaYU5CUHh2czdpNUlaUV9GbkhBTmJTLW8xdldpZExla0Z1UVpzWUpSTGozTDVR0gGoAUFVX3lxTFBKOVprNDQwM2NMdjUzejdaN1A1Sk5nTU9jUVpNQm1EOE9NQXpCRjFmYXFwM3U0bTVueGg5N3VBaDNWaHEtU0dRODc5N3RqVHl0MEJfNXB6dTN2bEY3cC02OEN1Zm5HMkpKdlYwelVLUkhKVXhwRlNBM1dLX25GdEZwQkdTb1NTeV9iMWtqU1l0ZnJYX1NsbDI2cFpNR0gtSjVsQTJwS3hDTQ?oc=5",
+      "published": "2026-12-22T12:07:14+00:00"
+    },
+    {
+      "title": "Gemini Usage Limits and Xbox Cloud Caps Face First Test of Italy’s Free-Exit Rule",
+      "blurb": "You should watch how Italy's new rules affect how you use AI tools like Gemini and cloud gaming services.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX1JTclhDaTBlcndwVnFvVGFWb1VDSHRiRG9tS2M2eW1sbUtEV1lWTHR5Qjlib0wyeUMta3RKOC1BV242UkNBQzdreHJTdF84djVKVjYzbnM3LTFOUHI5NmNmRlJpUUd4c2pDSXhrTmJSZmFlbUdRNmxReVFTSkdURTg4RktvVmY1RnJETXZxaTRzdXB1SkNQX1k0c2psVDBrY3VmcEZjdmpkdEhENDlJZmFoMzBnVUVnOHJwZlZ2V0hPT3I4TWxF?oc=5",
+      "published": "2026-12-22T13:41:24+00:00"
+    },
+    {
+      "title": "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027.",
+      "blurb": "A well-known investor is suggesting you look into specific AI stocks before 2027. This is financial advice regarding investments.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjNsT1c3SERqejlPNU96dGVHaVB0MW9NRkxwWXV0ejNOb2doZG9DVzZud2FGb2lDejhIR2ZFWDF1SHdEVDhmYXN5cllOV19qdXVPaXFLVVB3VTRyb0M3MWl0UEdhN3cyQURCTld5OTJQMkxyZVM2SXRRXzFIaWtCTHBVdDVYeW9JYmhMdXJaRndOXzNOanFhZE8xVE00UzgxdU5SWVVqNDFhdTQzOVFGU2tBN0VvSEZuSFU1ZGhSMmh1R3VuRC1SM1pjWURnaDl5eG5ZalExM3hDbHdpMjBRUTZXdEgzd1hFWVJqRmhuaW5PYWZJeWdzYQ?oc=5",
+      "published": "2026-12-22T14:00:02+00:00"
+    },
+    {
+      "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
+      "blurb": "AI coding tools are making big leaps, allowing you to run Apple's iOS on a Samsung phone without special software.",
+      "tag": "Phones",
+      "impact": 1,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/",
+      "published": "2026-12-22T12:44:16+00:00"
     },
     {
       "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
@@ -139,49 +175,13 @@
       "published": "2026-12-22T10:24:30+00:00"
     },
     {
-      "title": "AI in science: 5 existential questions, answered",
-      "blurb": "A robot named Adam can now conduct scientific research independently. This shows AI is becoming capable of complex, self-directed scientific work.",
-      "tag": "Research",
+      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+      "blurb": "This story is about a personal tragedy involving AI, so it doesn't describe a change you will see in your daily life.",
+      "tag": "Safety",
       "impact": 1,
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "published": "2026-12-22T10:00:00+00:00"
-    },
-    {
-      "title": "Claude Opus 5.6 vs Gemini 4 Neon: Benchmarks & Cost",
-      "blurb": "You are seeing comparisons between two advanced AI models, Claude Opus 5.6 and Gemini 4 Neon, regarding their performance and cost.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Emergent",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZWWRlblItamtzcHMtYlB1MndSOEVNRm1xN2p5eGJIek1tRzJQMGtuZzdvWEdhTVlhZk8xdFpoU3pjMl9MS3d3RGRnSnBFN3lPU1dRUDlnYXRyR0xKQmRfMzZnSHRFNkJIWkE?oc=5",
-      "published": "2026-12-22T11:00:46+00:00"
-    },
-    {
-      "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now",
-      "blurb": "This story is about which companies might grow big in the future, but it doesn't tell you how it affects your daily life right now.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPalowZXdvVEE1NHIyLUdmdDdwM3d2NWtpMjhFMmowU01Mam5va3BWa3ByMDc3a2NVWXQ3Y3pIdTNXMFVsbmJ3OUhhUkNMNk1CVW1qd20wZ243aGRQaG8ycEpYZ1VSazZnZVRjS2tmdDBhQW5wNmJyQ2RwbGtLb29xWGw0R01yYlJ2ZE1OQWFyd0U3NXAxRkphd094dk1QTlludTVRcXhkLUd5WFk?oc=5",
-      "published": "2026-12-22T10:11:00+00:00"
-    },
-    {
-      "title": "See how ChatGPT, Claude, and Gemini answer the same prompt for a one-time $54.97",
-      "blurb": "You can test how different AI tools like ChatGPT, Claude, and Gemini respond to the same request for a set price.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Macworld",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUw2TjFnQmlKa0MtRC1PRnh4UjJYbEZGQzR3bW1DaGhjOEphaTBVQ2lzaEVac1R5WGNIUVNlMHREc1dqWTRsbVp3eDJ4RFhSTWZxVTM0dDUtOU1jS0NrMnNPcmt6TzBYTWpBclV1Ynl6alVHNHBSNTRHNEhGMkpwZERBQThNZHhXbnBRbjFmcUFpWFNBNnB1Y19tcllVX0Zsd25jV1VkLUxLdGJocDZKTXpYenBITG9fb1RnX1ZCeWI?oc=5",
-      "published": "2026-12-22T08:09:18+00:00"
-    },
-    {
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "blurb": "You should watch how big movies are performing compared to AI content online. Filmmakers are being told to pay attention to what audiences actually want to see.",
-      "tag": "Creative",
-      "impact": 1,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "published": "2026-12-22T11:00:00+00:00"
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5",
+      "published": "2026-12-22T14:02:00+00:00"
     }
   ]
 }
