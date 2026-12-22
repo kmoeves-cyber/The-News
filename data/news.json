@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T03:32:05+00:00",
-  "next_update": "2026-12-22T04:17:00+00:00",
+  "updated": "2026-12-22T05:48:12+00:00",
+  "next_update": "2026-12-22T06:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -22,22 +22,13 @@
       "published": "2026-12-21T20:01:35+00:00"
     },
     {
-      "title": "ChatGPT Skydive lands on Windows, and ChatGPT Plus users also get a brief taste for free",
-      "blurb": "You can try the new Skydive feature in ChatGPT for free, but this limited trial ends in early January.",
+      "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+      "blurb": "You can try a new AI agent called Skydive for free through ChatGPT Plus or Business, but this free access is temporary.",
       "tag": "Apps",
-      "impact": 3,
-      "source": "Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX29ucWlCZFo0QVU4RlBlMmZ2aTFPbzBuVHBoVndfVUpiUFVBZUZ1elJVaGtoc0ZmZUtUYlhHN3ZZY25wekN4blhOcGwxa1FRNEktd2RQd0hZYkZTRExHbnNOeXZmLXRYQlpYMVhNdXFSWU1HT0J3QTM2alNlVEdrQnFlcVVMck1HNGpxU1BtbjVOVXEyT3NkTDh2MA?oc=5",
-      "published": "2026-12-21T23:58:29+00:00"
-    },
-    {
-      "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
-      "blurb": "Your personal AI agent can now talk to your friends' AI agents to help you coordinate plans, like finding a free night for dinner.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
-      "published": "2026-12-21T20:27:18+00:00"
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+      "published": "2026-12-21T17:04:07+00:00"
     },
     {
       "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
@@ -49,6 +40,42 @@
       "published": "2026-12-21T17:47:33+00:00"
     },
     {
+      "title": "The biggest upgrade to Gemini Live yet",
+      "blurb": "Google is releasing a major update to Gemini Live. You should watch for how this new feature changes your experience with the AI.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "blog.google",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
+      "published": "2026-12-22T00:47:32+00:00"
+    },
+    {
+      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "blurb": "Your personal AI agents can now team up to help you make plans instead of relying on your friends. Watch how this changes how you organize your social life.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+      "published": "2026-12-21T23:50:55+00:00"
+    },
+    {
+      "title": "What is Gemini 4 Neon? Google's middle AI model, and you need AI Pro or Ultra to use it in the Gemini app",
+      "blurb": "You need to use the paid AI tiers, Pro or Ultra, to access the new Gemini 4 Neon model in the Gemini app.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOExnUG9yOF9qcmZxVVdVSzJoMVdlTzEydGJxZGlManZnTlYyeVk2elU5RzNpOC1XT1JDNmRGcGRpV0pqNTZRbHBkYXhKcEd4OGpHR3piRDdmTkFadDVPTlZmakVnbktCSENpQWJKNlI5VE5odGJ3SkE5Y1JTYnhLNDNGamd3VVBEaFJFVDYxWTVkVWJnUE1qWEQ2RnN0aGoxTUF3?oc=5",
+      "published": "2026-12-22T05:33:28+00:00"
+    },
+    {
+      "title": "Here's How Google Gemini's New Chat History Transfer Feature Works For ChatGPT And Claude Users",
+      "blurb": "You can now move your chat history from ChatGPT and Claude into Google Gemini. This lets you use your past conversations across different AI tools.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Mashable India",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSzBaQjRZN2JsMEVpS1dvNHF6Q2laYTBwMEpaWlpDdmpCZDREZGY4SFBEUGxJaUdsUkJoV3J1bWdhOUZVaHZzcjBuMVFLNFdHcHg1dEpvM3p5VG9sOE0wbmEwVTJyMGxIeTY1Wko1c25tZWh4cEtnZFBieEMteEt4SXp3Zy1Vc2hzUVAzVkZFU0Nhdl9IaGtseWRDeXNFWmEyMnJuTTc1Q0swcTNqN1VJWDA5V2pmWlE3VzZaSnpnbFdXTmgwMmtIaA?oc=5",
+      "published": "2026-12-22T04:32:31+00:00"
+    },
+    {
       "title": "Proton takes on Google Translate with a privacy-focused translation service",
       "blurb": "You can use this translation service knowing your conversations and documents won't be saved or used to train AI. It offers privacy while translating text, images, and documents.",
       "tag": "Privacy",
@@ -58,15 +85,6 @@
       "published": "2026-12-21T17:42:29+00:00"
     },
     {
-      "title": "ChatGPT can now see what you see while talking to you, and that changes everything",
-      "blurb": "The AI can now see what is on your screen while you talk to it. This changes how you interact with the technology.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQjY5OHF3TnF6U1RkT1A5c0JtMHBFMXFsQU1CMUkxUGlmRVBuV3JDdFROeDhCVEY5RkloakNicjlVNjcxVDhVS2lSd2FYd2RBeU9XYm04UkpFWnhhcXRkSnpyV0xMMlE2cnNSMXZILXgyUTBRcDZrXzI5NWlkU2R1RmdTdmVodGFYbm93?oc=5",
-      "published": "2026-12-22T00:07:00+00:00"
-    },
-    {
       "title": "Amazon shopping comes to Apple’s iMessage",
       "blurb": "You can now get Amazon product recommendations directly inside iMessage using an AI assistant. You do not need to link your Amazon account to use this feature.",
       "tag": "Apps",
@@ -74,24 +92,6 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct/",
       "published": "2026-12-21T14:29:21+00:00"
-    },
-    {
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "blurb": "Google is releasing a new AI agent called Gemini. You should watch for what new features this brings to your daily use of Google products.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "blog.google",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "published": "2026-12-22T02:33:23+00:00"
-    },
-    {
-      "title": "94% of SMB leaders using AI say it saves their teams ‘meaningful’ time",
-      "blurb": "If you run a small or medium business, using AI agents helps your team save time and is linked to higher growth forecasts.",
-      "tag": "Work",
-      "impact": 3,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
-      "published": "2026-12-21T19:47:31+00:00"
     },
     {
       "title": "How to use Claude to check for redundant Mac apps and login items",
@@ -130,31 +130,31 @@
       "published": "2026-12-21T21:44:38+00:00"
     },
     {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "blurb": "You can now get product recommendations directly from Amazon through the Instinct AI assistant. This is a new way to shop using your personal AI.",
-      "tag": "Apps",
+      "title": "Gemini for Home is Updated for the Holidays",
+      "blurb": "Google is updating its Gemini features for use around the holidays. You should watch for new ways the AI can help you at home.",
+      "tag": "Home",
       "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "published": "2026-12-21T14:00:00+00:00"
+      "source": "Thurrott.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdy1KQXhWajBocFJyWjFhS2pBNFVldFloZ2o2UXE1ZFVJaVJfbVktaUtwd2JqRkxPcHZ4bmg0WjVKMmVFUnhFbTFlRmpoVWRHNzJLZ3BmQ2NJaXRKS2NfNGlhZU9BQWRlSjlxdHR4OVJ1UmJDSVNIYmNwWUtRNVY3blY4UF8xc0tTVFB1ZGpfZi1MaTNZNld2V2VFYTB0emZjU1dpeENNeDA4WnMxQnc?oc=5",
+      "published": "2026-12-22T02:09:12+00:00"
     },
     {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "blurb": "You won't see changes yet because OpenAI is looking for partners to test a new, powerful AI model called GPT-Ada.",
+      "title": "Does a First-Page Google Search Ranking Guarantee a ChatGPT Citation? Study Finds Only 23% of ChatGPT's Sources Also Appear in Google's Top 10 for the Same Searches",
+      "blurb": "You might find that what shows up first on Google doesn't always show up in ChatGPT's answers. The study suggests a direct link between the two is not guaranteed.",
+      "tag": "Search",
+      "impact": 1,
+      "source": "Digital Information World",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeGk2R3BaN3RJN0U3R2NBcnVDWUt2RUpQOFZfS0Nhb0ZUV1pMQmY3ZDRGTkRDLUZIdkN6S2tqcFNxVlNUNmpmR04xMTdTMFVjczBEb2dXbVRkWDZHZ25PWTZEMVc2V1VVRzNuWnpQX01YT05IUDN1X1Z3MTlhcFNwRkdZVEdGQ01mLWNlVHpaaw?oc=5",
+      "published": "2026-12-22T04:19:00+00:00"
+    },
+    {
+      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "blurb": "You won't see this new AI model in your everyday apps yet. It is being kept private for specific partners to test its advanced capabilities.",
       "tag": "Research",
       "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "published": "2026-12-21T18:05:35+00:00"
-    },
-    {
-      "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
-      "blurb": "This story is about whether Google's AI is a good investment compared to competitors. It mainly matters to investors watching the stock market.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZE1xLThVNWlLdHF2Sk04OTNRYWdQbHRJaXYxU1RNMjFrM0dQY1I5OFllOTgxSHNxVGNKSjYxMzVkeHlnRHR5MF9LOTF1YWF4YnRZTUI2WWhLaE1IQ2N1Ukhid0lwRk56cTRacHFNVGlRc29TVktVTmNMTDlTcW9IV0hxNXVycGlLTk9wc1BOSDJyaEFuWGFEN2UxN1NReTR2MDc3RzR2ZEh4SVFPMTdzTEg0bw?oc=5",
-      "published": "2026-12-22T01:43:00+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+      "published": "2026-12-21T17:38:31+00:00"
     },
     {
       "title": "Why biologists sense an AI reckoning ahead",
@@ -166,22 +166,22 @@
       "published": "2026-12-21T19:26:41+00:00"
     },
     {
-      "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
-      "blurb": "You are checking if the ChatGPT service is currently working. This is just a status update on the tool you use.",
-      "tag": "Apps",
+      "title": "Teen asked ChatGPT where to buy knife before deadly Fairfax County stabbing",
+      "blurb": "You should be aware that AI tools like ChatGPT have been used in dangerous situations. This shows a potential misuse of the technology.",
+      "tag": "Safety",
       "impact": 1,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5",
-      "published": "2026-12-21T20:42:32+00:00"
+      "source": "WUSA9",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQWd5aFItRldnNmhneG1GV0NtR0poTDhqZzFBbzVBbDVjaFE0a1FzWjZoSGUwdGg1Vm1DNk1kMF9oNlhpbGFuc3FDM3hjRDBaeVVpRzZrRld4TnNtb2V0QUZScGx6N1lOMlRFZUVLNkdmWU5idXl2amNJUU9HMkJjdTJXQTFLX2I4Mk9TRUZIczh2amJCcHEzcjU4R3NTdDJLMzdGbS1taU9id29Uc055d3gzNTdsc3ppekFTVEJPQkZkazRJeC05MlZMSy1QLWV3VUFCWmNfT0o4cDV0cVc4MVJkRHphWmctZ01HblA1S0Vsb0ZPSS1wR1lTRDZKM053S0c3LWlHbw?oc=5",
+      "published": "2026-12-21T22:55:00+00:00"
     },
     {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "blurb": "Google removed a blog post about AI search because it was too broad and didn't match official guidance. You should watch for how Google communicates its AI search plans going forward.",
-      "tag": "Search",
+      "title": "Epic Games bans the use of its game code and content for AI training",
+      "blurb": "You can't use Epic Games' game code or content to train other AI. However, the company is still using AI to create its own games.",
+      "tag": "Rules",
       "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "published": "2026-12-21T20:14:47+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+      "published": "2026-12-21T21:33:20+00:00"
     }
   ]
 }
