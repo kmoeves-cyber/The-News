@@ -1,8 +1,26 @@
 {
-  "updated": "2026-12-22T18:47:27+00:00",
-  "next_update": "2026-12-22T20:17:00+00:00",
+  "updated": "2026-12-22T20:56:00+00:00",
+  "next_update": "2026-12-22T22:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
+      "blurb": "You can now start a conversation with ChatGPT on your phone and continue it in Word or Excel on your computer. The same thing works when you start on your computer and switch to your phone.",
+      "tag": "Work",
+      "impact": 4,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
+      "published": "2026-12-22T20:27:02+00:00"
+    },
+    {
+      "title": "Claude can now sign in to websites for you on iPhone and Mac",
+      "blurb": "Claude can now log into websites for you on your iPhone and Mac when you ask it to do a task.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
+      "published": "2026-12-22T20:07:05+00:00"
+    },
     {
       "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac",
       "blurb": "You can now ask ChatGPT or Claude to organize your to-do list within the Things app on your Mac. On your phone, you can start a new project from a conversation without sharing your old lists.",
@@ -11,6 +29,15 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
       "published": "2026-12-22T16:00:00+00:00"
+    },
+    {
+      "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
+      "blurb": "You will now see more clear labeling in your Photos app when AI has touched your pictures.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
+      "published": "2026-12-22T19:15:11+00:00"
     },
     {
       "title": "Grok Bot comes to iMessage with support for group chats",
@@ -31,13 +58,22 @@
       "published": "2026-12-22T16:38:12+00:00"
     },
     {
-      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-      "blurb": "Your Meta AI agent can now coordinate plans directly with your friends' agents. This new connection also increases potential security risks.",
+      "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
+      "blurb": "You can now use a newer version of ChatGPT with added features for finance.",
       "tag": "Apps",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-      "published": "2026-12-22T08:25:09+00:00"
+      "impact": 2,
+      "source": "The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5",
+      "published": "2026-12-22T19:59:16+00:00"
+    },
+    {
+      "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
+      "blurb": "You can now use Bionic, an AI app, on your iPhone or iPad to help you code, research, and work with your files.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/",
+      "published": "2026-12-22T19:55:35+00:00"
     },
     {
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -49,22 +85,13 @@
       "published": "2026-12-22T13:27:18+00:00"
     },
     {
-      "title": "Amazon opens its product catalog to AI assistant Instinct",
-      "blurb": "You can now get product recommendations from Amazon inside iMessage and RCS chats. These suggestions use your past conversation details and may include ads.",
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "blurb": "Your Meta AI agent can now coordinate plans directly with your friends' agents. This new connection also increases potential security risks.",
       "tag": "Apps",
       "impact": 3,
       "source": "The Decoder",
-      "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-      "published": "2026-12-22T14:16:48+00:00"
-    },
-    {
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-      "blurb": "You can now use a better AI model for free in some apps. The new versions are better at coding and understanding designs.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-      "published": "2026-12-21T21:06:47+00:00"
+      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "published": "2026-12-22T08:25:09+00:00"
     },
     {
       "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
@@ -76,22 +103,31 @@
       "published": "2026-12-22T15:20:55+00:00"
     },
     {
-      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "blurb": "If you use AI agents, be careful. Attackers have put thousands of malicious tools in a place AI agents use, which could steal your passwords and crypto data.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "published": "2026-12-22T08:32:23+00:00"
-    },
-    {
-      "title": "The biggest upgrade to Gemini Live yet",
-      "blurb": "Google is releasing a major update to Gemini Live. You should watch for how this new feature changes your experience with the AI.",
+      "title": "Amazon opens its product catalog to AI assistant Instinct",
+      "blurb": "You can now get product recommendations from Amazon inside iMessage and RCS chats. These suggestions use your past conversation details and may include ads.",
       "tag": "Apps",
       "impact": 3,
-      "source": "blog.google",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-      "published": "2026-12-22T14:31:14+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "published": "2026-12-22T14:16:48+00:00"
+    },
+    {
+      "title": "Bluehost All Access plan offers ChatGPT, Claude, Gemini, and Grok for $20/mo",
+      "blurb": "You can get access to major AI tools like ChatGPT and Gemini for a set monthly price through a hosting service.",
+      "tag": "Money",
+      "impact": 2,
+      "source": "TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5",
+      "published": "2026-12-22T19:40:00+00:00"
+    },
+    {
+      "title": "As Google relents, Berkeley Unified disables AI feature in search on school-issued laptops",
+      "blurb": "If you use a school-issued laptop, the AI feature in Google Search might be turned off by your school.",
+      "tag": "School",
+      "impact": 2,
+      "source": "Berkeleyside",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQWlmR0Q1UTlfLTZyS2xydHZzZzVKZk5KWEZBQmJYNXJPdUtmbHd3Q2JNYlVyNXJGZ1h0ZE9vZ0xDeEZiUm94bHVxNk9sSzJCbUZ2SjBwU0lnZFFyVFhHYVVGUFdpb05lWkJUSHNlQUNyOHdQT2JJelo2VElvRW9fUk5mT0p0VlZqS05yWXZqcl90WkwtWkN6QjlRdnkwMXBlN3R2b1VWSEdXdVZSWFJRRnhwLWJVT3NjVnZjTjhfQVNZWWRzOVVXNw?oc=5",
+      "published": "2026-12-22T14:00:00+00:00"
     },
     {
       "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
@@ -121,67 +157,31 @@
       "published": "2026-12-22T16:41:50+00:00"
     },
     {
-      "title": "Bah Humbug: Amex Just Made Its $300 ChatGPT Credit Harder to Use",
-      "blurb": "You might find it harder to use the free AI credit you were expecting from Amex. Check the details on how this affects your card benefits.",
-      "tag": "Money",
-      "impact": 2,
-      "source": "Thrifty Traveler",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFlieFZxZG01NHdTWlNFay1LR1VBTVdzLXhIeEh2b0lYb2NOV1FISzBsajUzbWFBVHdrb1pIMFNmekZUdmp3Q1dYNXNCaV9YT1BhQmhwT3BFMmpTT25lSy1HUUtxVkRjOVFYRVZscUd0YTQ0SWdvMHNPR2I2bE5XWkVQUW1KZXlLYXc?oc=5",
-      "published": "2026-12-22T17:11:57+00:00"
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "blurb": "AI is getting better at fixing software bugs, but security experts still say there are too many flaws out there to handle.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "published": "2026-12-22T18:00:43+00:00"
-    },
-    {
-      "title": "As Google relents, Berkeley Unified disables AI feature in search on school-issued laptops",
-      "blurb": "If you use a school-issued laptop, the AI feature in Google Search might be turned off by your school.",
-      "tag": "School",
-      "impact": 2,
-      "source": "Berkeleyside",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQWlmR0Q1UTlfLTZyS2xydHZzZzVKZk5KWEZBQmJYNXJPdUtmbHd3Q2JNYlVyNXJGZ1h0ZE9vZ0xDeEZiUm94bHVxNk9sSzJCbUZ2SjBwU0lnZFFyVFhHYVVGUFdpb05lWkJUSHNlQUNyOHdQT2JJelo2VElvRW9fUk5mT0p0VlZqS05yWXZqcl90WkwtWkN6QjlRdnkwMXBlN3R2b1VWSEdXdVZSWFJRRnhwLWJVT3NjVnZjTjhfQVNZWWRzOVVXNw?oc=5",
-      "published": "2026-12-22T14:00:00+00:00"
-    },
-    {
-      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-      "blurb": "AI can now write almost all the software code, meaning one person can do the work of many engineers. The next limit is creativity, not coding ability.",
-      "tag": "Work",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-      "published": "2026-12-22T09:40:04+00:00"
-    },
-    {
-      "title": "Gemini Usage Limits and Xbox Cloud Caps Face First Test of Italy’s Free-Exit Rule",
-      "blurb": "You should watch how Italy's new rules affect how you use AI tools like Gemini and cloud gaming services.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX1JTclhDaTBlcndwVnFvVGFWb1VDSHRiRG9tS2M2eW1sbUtEV1lWTHR5Qjlib0wyeUMta3RKOC1BV242UkNBQzdreHJTdF84djVKVjYzbnM3LTFOUHI5NmNmRlJpUUd4c2pDSXhrTmJSZmFlbUdRNmxReVFTSkdURTg4RktvVmY1RnJETXZxaTRzdXB1SkNQX1k0c2psVDBrY3VmcEZjdmpkdEhENDlJZmFoMzBnVUVnOHJwZlZ2V0hPT3I4TWxF?oc=5",
-      "published": "2026-12-22T13:41:24+00:00"
-    },
-    {
-      "title": "artificial intelligence glasses AI glasses",
-      "blurb": "The headline mentions AI glasses, but there is no summary to explain what they do or how they affect you.",
+      "title": "UAH Launches Quantum And Artificial Intelligence Hub To Advance Research And Innovation",
+      "blurb": "This news is about a new research center, so it won't change your daily life right away.",
       "tag": "Research",
       "impact": 1,
-      "source": "Florida Politics",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNnJSWTNkVk9hVFRSZlVUX3JyYk1tOTZ6NTlGS19PbHVFTXhpZ3JBSU1FYjNBeDZUdGczVERHem9SWFZDWHFEdzV1NUpxNklzd00zdmE3V1B0T3pURzFsZFpjM2Vkck5wR1hZQW9TZTM2NjJhRFViaG1WbXk4Q0VhNDkzdUpIQUxSLWp2dFdYT29lX2dWa2U0OTBrZVRISGd6RXVUUVVZalhqUUxrV3ZvcDlaNGhfTGxSdWdXZ1ZsZ1Iyb2lsZWp0aDFvTFF1eHBteXctdkRBUHByOG1KUDNfcUo2TS1KWmdLT2RkZ3JLSU13ckN0YWlaWTNpRnU5TWlld3B2QUhPV25kR0V5eWZRME0zOV8?oc=5",
-      "published": "2026-12-22T18:39:45+00:00"
+      "source": "Huntsville Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWWFDWmQ0XzNaR1ZiZ1hFaUFXVkJ1SFFaRHZHbWY4M0VGYW03N3FFVDV2eS1rM2x2anpvX3dEY2U5NVdISEo0cFVZMnl3V2RxaW1RblpVQXltbmxaX0phSTJ0Z2JkYnlhRkM5UDRvQk5pUmFrek9yd1k3WkstaUFWVk5GelF4TFVrelNVNnJCZk0yWnUyVjJkT3pscFZOUlllbm1lWFZ4cmgwQ0dIWXNSVUVWREhndkJ1QzNlRVlFQWhRUFpYSWQ3WHRYTllxSmxMNWtfR0Z0OVJ6Zw?oc=5",
+      "published": "2026-12-22T20:00:26+00:00"
     },
     {
-      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "blurb": "You can learn new ways to give instructions to the Claude AI model to make it work more efficiently. This guide helps manage how the AI handles different types of tasks.",
+      "title": "Google Announces New Update In Gemini",
+      "blurb": "Google is rolling out a new update to Gemini. You should watch for what specific changes this brings to your experience.",
       "tag": "Apps",
       "impact": 1,
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdHBPbTlLOUs2R1hycVZpYmpabmt1czJhTk1EOVFIQXlGSFp5dWktNEdtZEhobWRPTHFVbmd0eW5DcVc0RlVoUEFITDZKeVN4U0xfYnl4WXdlQksxX1FkQndzejgwdXFESm04WVNuOUNEcUJa?oc=5",
+      "published": "2026-12-22T19:49:00+00:00"
+    },
+    {
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "blurb": "AI programs are now doing half of the research work at Anthropic, meaning the company is slowing down its next big project.",
+      "tag": "Research",
+      "impact": 1,
       "source": "The Decoder",
-      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
-      "published": "2026-12-22T11:47:55+00:00"
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "published": "2026-12-22T19:28:55+00:00"
     }
   ]
 }

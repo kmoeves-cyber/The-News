@@ -1441,6 +1441,78 @@
    "tag": "Safety",
    "impact": 2,
    "at": "2026-12-22T18:47:27+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/": {
+   "blurb": "Claude can now log into websites for you on your iPhone and Mac when you ask it to do a task.",
+   "tag": "Apps",
+   "impact": 3,
+   "at": "2026-12-22T20:53:47+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWWFDWmQ0XzNaR1ZiZ1hFaUFXVkJ1SFFaRHZHbWY4M0VGYW03N3FFVDV2eS1rM2x2anpvX3dEY2U5NVdISEo0cFVZMnl3V2RxaW1RblpVQXltbmxaX0phSTJ0Z2JkYnlhRkM5UDRvQk5pUmFrek9yd1k3WkstaUFWVk5GelF4TFVrelNVNnJCZk0yWnUyVjJkT3pscFZOUlllbm1lWFZ4cmgwQ0dIWXNSVUVWREhndkJ1QzNlRVlFQWhRUFpYSWQ3WHRYTllxSmxMNWtfR0Z0OVJ6Zw?oc=5": {
+   "blurb": "This news is about a new research center, so it won't change your daily life right away.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-22T20:53:58+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/": {
+   "blurb": "You can now start a conversation with ChatGPT on your phone and continue it in Word or Excel on your computer. The same thing works when you start on your computer and switch to your phone.",
+   "tag": "Work",
+   "impact": 4,
+   "at": "2026-12-22T20:54:12+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5": {
+   "blurb": "You can now use a newer version of ChatGPT with added features for finance.",
+   "tag": "Apps",
+   "impact": 2,
+   "at": "2026-12-22T20:54:22+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/": {
+   "blurb": "You can now use Bionic, an AI app, on your iPhone or iPad to help you code, research, and work with your files.",
+   "tag": "Apps",
+   "impact": 2,
+   "at": "2026-12-22T20:54:35+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdHBPbTlLOUs2R1hycVZpYmpabmt1czJhTk1EOVFIQXlGSFp5dWktNEdtZEhobWRPTHFVbmd0eW5DcVc0RlVoUEFITDZKeVN4U0xfYnl4WXdlQksxX1FkQndzejgwdXFESm04WVNuOUNEcUJa?oc=5": {
+   "blurb": "Google is rolling out a new update to Gemini. You should watch for what specific changes this brings to your experience.",
+   "tag": "Apps",
+   "impact": 1,
+   "at": "2026-12-22T20:54:47+00:00"
+  },
+  "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": {
+   "blurb": "AI programs are now doing half of the research work at Anthropic, meaning the company is slowing down its next big project.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-22T20:55:00+00:00"
+  },
+  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "blurb": "This new AI can find and fix security holes in device software without much help. It currently only matters to select companies using OpenAI's security program.",
+   "tag": "Safety",
+   "impact": 1,
+   "at": "2026-12-22T20:55:15+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5": {
+   "blurb": "You can get access to major AI tools like ChatGPT and Gemini for a set monthly price through a hosting service.",
+   "tag": "Money",
+   "impact": 2,
+   "at": "2026-12-22T20:55:26+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/": {
+   "blurb": "You will now see more clear labeling in your Photos app when AI has touched your pictures.",
+   "tag": "Apps",
+   "impact": 3,
+   "at": "2026-12-22T20:55:38+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNW5KWmNPUzNSeXUtX3hiS2ZKb01ZWWU5cnB4R0tTQ3VkdEJZQUJLSkFVazAzamtra3NYSENZNlJiM0xabFRjenNEQWtVblpLMnZkVDQ5Rldna0xCUHYtak1MZUNKQUhfT2hhNGVYUGZ4WlZ0OEZJbklRVWd5MFZ6eXV5NGZwVEFVTjBXZEdQYXVaSHp1WXRraUtuR0I2d1lKcWVmeHp5eUZBZ2dLLU5SUnptUGFadzFKNEp4ZHROaTB0LVYtMWJKMGliMTZKRVFWelBYYXFEak8?oc=5": {
+   "blurb": "This news is about a local business discussion and doesn't affect your daily life right now.",
+   "tag": "Rules",
+   "impact": 1,
+   "at": "2026-12-22T20:55:50+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzdVk2VG01SGQxeWxia0pWbXVrQlJrUXQwWl9WTFZzNnBGQUN3MjhLWi05Q0NSLWpqbmZCbUpWUTBDb0d5UlFnVkxNS0tYZEpTT2pRVW5BLU56SXE5YkpkU29FM2lqbXRnTFRseQ?oc=5": {
+   "blurb": "You are seeing comparisons between two different AI models regarding their performance and cost.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-22T20:56:00+00:00"
   }
  },
  "same": {
@@ -5043,6 +5115,210 @@
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5 | https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/": {
    "same": false,
    "at": "2026-12-22T18:44:33+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/ | https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/": {
+   "same": false,
+   "at": "2026-12-22T20:50:56+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/": {
+   "same": false,
+   "at": "2026-12-22T20:51:00+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:51:03+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/ | https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:51:06+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/ | https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": {
+   "same": false,
+   "at": "2026-12-22T20:51:10+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-22T20:51:14+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/ | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-22T20:51:18+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5 | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-22T20:51:21+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/ | https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/": {
+   "same": false,
+   "at": "2026-12-22T20:51:25+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:51:28+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/ | https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:51:31+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5 | https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:51:34+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5 | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-22T20:51:37+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/ | https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/": {
+   "same": false,
+   "at": "2026-12-22T20:51:41+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/ | https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/": {
+   "same": false,
+   "at": "2026-12-22T20:51:45+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/ | https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/": {
+   "same": false,
+   "at": "2026-12-22T20:51:49+00:00"
+  },
+  "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/ | https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": {
+   "same": false,
+   "at": "2026-12-22T20:51:53+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEY5Y05aQUQtVmVvZzQzbjAteWtmMUJBZVpXM1F6WHcwTUlHVzJ3TjNqMWFhVVNFR1ItVG5PUi1VbXl1RW1NeFJuUXhueDVfVmtzQjhLNkxaOXpOOGNDeHlZNFJWY2VSZEVLaE5RVFVZMFliRWFNSzUyc2tGbDk1ZV9LaVFxSHBkaldrYUhtb2VLelk?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:51:56+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5 | https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEY5Y05aQUQtVmVvZzQzbjAteWtmMUJBZVpXM1F6WHcwTUlHVzJ3TjNqMWFhVVNFR1ItVG5PUi1VbXl1RW1NeFJuUXhueDVfVmtzQjhLNkxaOXpOOGNDeHlZNFJWY2VSZEVLaE5RVFVZMFliRWFNSzUyc2tGbDk1ZV9LaVFxSHBkaldrYUhtb2VLelk?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:51:58+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEY5Y05aQUQtVmVvZzQzbjAteWtmMUJBZVpXM1F6WHcwTUlHVzJ3TjNqMWFhVVNFR1ItVG5PUi1VbXl1RW1NeFJuUXhueDVfVmtzQjhLNkxaOXpOOGNDeHlZNFJWY2VSZEVLaE5RVFVZMFliRWFNSzUyc2tGbDk1ZV9LaVFxSHBkaldrYUhtb2VLelk?oc=5 | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-22T20:52:02+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5 | https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEY5Y05aQUQtVmVvZzQzbjAteWtmMUJBZVpXM1F6WHcwTUlHVzJ3TjNqMWFhVVNFR1ItVG5PUi1VbXl1RW1NeFJuUXhueDVfVmtzQjhLNkxaOXpOOGNDeHlZNFJWY2VSZEVLaE5RVFVZMFliRWFNSzUyc2tGbDk1ZV9LaVFxSHBkaldrYUhtb2VLelk?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:52:04+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-22T20:52:08+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/ | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-22T20:52:11+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-22T20:52:14+00:00"
+  },
+  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/ | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-22T20:52:18+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-22T20:52:21+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEY5Y05aQUQtVmVvZzQzbjAteWtmMUJBZVpXM1F6WHcwTUlHVzJ3TjNqMWFhVVNFR1ItVG5PUi1VbXl1RW1NeFJuUXhueDVfVmtzQjhLNkxaOXpOOGNDeHlZNFJWY2VSZEVLaE5RVFVZMFliRWFNSzUyc2tGbDk1ZV9LaVFxSHBkaldrYUhtb2VLelk?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-22T20:52:24+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdHBPbTlLOUs2R1hycVZpYmpabmt1czJhTk1EOVFIQXlGSFp5dWktNEdtZEhobWRPTHFVbmd0eW5DcVc0RlVoUEFITDZKeVN4U0xfYnl4WXdlQksxX1FkQndzejgwdXFESm04WVNuOUNEcUJa?oc=5 | https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+   "same": false,
+   "at": "2026-12-22T20:52:27+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNW5KWmNPUzNSeXUtX3hiS2ZKb01ZWWU5cnB4R0tTQ3VkdEJZQUJLSkFVazAzamtra3NYSENZNlJiM0xabFRjenNEQWtVblpLMnZkVDQ5Rldna0xCUHYtak1MZUNKQUhfT2hhNGVYUGZ4WlZ0OEZJbklRVWd5MFZ6eXV5NGZwVEFVTjBXZEdQYXVaSHp1WXRraUtuR0I2d1lKcWVmeHp5eUZBZ2dLLU5SUnptUGFadzFKNEp4ZHROaTB0LVYtMWJKMGliMTZKRVFWelBYYXFEak8?oc=5 | https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdHBPbTlLOUs2R1hycVZpYmpabmt1czJhTk1EOVFIQXlGSFp5dWktNEdtZEhobWRPTHFVbmd0eW5DcVc0RlVoUEFITDZKeVN4U0xfYnl4WXdlQksxX1FkQndzejgwdXFESm04WVNuOUNEcUJa?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:52:29+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNW5KWmNPUzNSeXUtX3hiS2ZKb01ZWWU5cnB4R0tTQ3VkdEJZQUJLSkFVazAzamtra3NYSENZNlJiM0xabFRjenNEQWtVblpLMnZkVDQ5Rldna0xCUHYtak1MZUNKQUhfT2hhNGVYUGZ4WlZ0OEZJbklRVWd5MFZ6eXV5NGZwVEFVTjBXZEdQYXVaSHp1WXRraUtuR0I2d1lKcWVmeHp5eUZBZ2dLLU5SUnptUGFadzFKNEp4ZHROaTB0LVYtMWJKMGliMTZKRVFWelBYYXFEak8?oc=5 | https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+   "same": false,
+   "at": "2026-12-22T20:52:32+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://news.google.com/rss/articles/CBMiekFVX3lxTFBZZ1JzWnhJbVhxc2Y1eVJ2b3RyVFpCQndRQXB3ZlNmSGdaa054dzl2bmoxcy10cjRhVUtaeV80UURYSVZrYm9ieHRuQ2o3cTlGd2FSdUNEN1NhYWlBa0ZkcnE5WnZkWG1kRGc0LWNWQnNGOWJCTDVfRkln?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:52:35+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZZ1JzWnhJbVhxc2Y1eVJ2b3RyVFpCQndRQXB3ZlNmSGdaa054dzl2bmoxcy10cjRhVUtaeV80UURYSVZrYm9ieHRuQ2o3cTlGd2FSdUNEN1NhYWlBa0ZkcnE5WnZkWG1kRGc0LWNWQnNGOWJCTDVfRkln?oc=5 | https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:52:38+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZZ1JzWnhJbVhxc2Y1eVJ2b3RyVFpCQndRQXB3ZlNmSGdaa054dzl2bmoxcy10cjRhVUtaeV80UURYSVZrYm9ieHRuQ2o3cTlGd2FSdUNEN1NhYWlBa0ZkcnE5WnZkWG1kRGc0LWNWQnNGOWJCTDVfRkln?oc=5 | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-22T20:52:41+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5 | https://news.google.com/rss/articles/CBMiekFVX3lxTFBZZ1JzWnhJbVhxc2Y1eVJ2b3RyVFpCQndRQXB3ZlNmSGdaa054dzl2bmoxcy10cjRhVUtaeV80UURYSVZrYm9ieHRuQ2o3cTlGd2FSdUNEN1NhYWlBa0ZkcnE5WnZkWG1kRGc0LWNWQnNGOWJCTDVfRkln?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:52:43+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZZ1JzWnhJbVhxc2Y1eVJ2b3RyVFpCQndRQXB3ZlNmSGdaa054dzl2bmoxcy10cjRhVUtaeV80UURYSVZrYm9ieHRuQ2o3cTlGd2FSdUNEN1NhYWlBa0ZkcnE5WnZkWG1kRGc0LWNWQnNGOWJCTDVfRkln?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-22T20:52:46+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdHBPbTlLOUs2R1hycVZpYmpabmt1czJhTk1EOVFIQXlGSFp5dWktNEdtZEhobWRPTHFVbmd0eW5DcVc0RlVoUEFITDZKeVN4U0xfYnl4WXdlQksxX1FkQndzejgwdXFESm04WVNuOUNEcUJa?oc=5 | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQWlmR0Q1UTlfLTZyS2xydHZzZzVKZk5KWEZBQmJYNXJPdUtmbHd3Q2JNYlVyNXJGZ1h0ZE9vZ0xDeEZiUm94bHVxNk9sSzJCbUZ2SjBwU0lnZFFyVFhHYVVGUFdpb05lWkJUSHNlQUNyOHdQT2JJelo2VElvRW9fUk5mT0p0VlZqS05yWXZqcl90WkwtWkN6QjlRdnkwMXBlN3R2b1VWSEdXdVZSWFJRRnhwLWJVT3NjVnZjTjhfQVNZWWRzOVVXNw?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:52:49+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNW5KWmNPUzNSeXUtX3hiS2ZKb01ZWWU5cnB4R0tTQ3VkdEJZQUJLSkFVazAzamtra3NYSENZNlJiM0xabFRjenNEQWtVblpLMnZkVDQ5Rldna0xCUHYtak1MZUNKQUhfT2hhNGVYUGZ4WlZ0OEZJbklRVWd5MFZ6eXV5NGZwVEFVTjBXZEdQYXVaSHp1WXRraUtuR0I2d1lKcWVmeHp5eUZBZ2dLLU5SUnptUGFadzFKNEp4ZHROaTB0LVYtMWJKMGliMTZKRVFWelBYYXFEak8?oc=5 | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQWlmR0Q1UTlfLTZyS2xydHZzZzVKZk5KWEZBQmJYNXJPdUtmbHd3Q2JNYlVyNXJGZ1h0ZE9vZ0xDeEZiUm94bHVxNk9sSzJCbUZ2SjBwU0lnZFFyVFhHYVVGUFdpb05lWkJUSHNlQUNyOHdQT2JJelo2VElvRW9fUk5mT0p0VlZqS05yWXZqcl90WkwtWkN6QjlRdnkwMXBlN3R2b1VWSEdXdVZSWFJRRnhwLWJVT3NjVnZjTjhfQVNZWWRzOVVXNw?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:52:51+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdHBPbTlLOUs2R1hycVZpYmpabmt1czJhTk1EOVFIQXlGSFp5dWktNEdtZEhobWRPTHFVbmd0eW5DcVc0RlVoUEFITDZKeVN4U0xfYnl4WXdlQksxX1FkQndzejgwdXFESm04WVNuOUNEcUJa?oc=5 | https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/": {
+   "same": false,
+   "at": "2026-12-22T20:52:54+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNW5KWmNPUzNSeXUtX3hiS2ZKb01ZWWU5cnB4R0tTQ3VkdEJZQUJLSkFVazAzamtra3NYSENZNlJiM0xabFRjenNEQWtVblpLMnZkVDQ5Rldna0xCUHYtak1MZUNKQUhfT2hhNGVYUGZ4WlZ0OEZJbklRVWd5MFZ6eXV5NGZwVEFVTjBXZEdQYXVaSHp1WXRraUtuR0I2d1lKcWVmeHp5eUZBZ2dLLU5SUnptUGFadzFKNEp4ZHROaTB0LVYtMWJKMGliMTZKRVFWelBYYXFEak8?oc=5 | https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/": {
+   "same": false,
+   "at": "2026-12-22T20:52:57+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/ | https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": {
+   "same": false,
+   "at": "2026-12-22T20:53:01+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/ | https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": {
+   "same": false,
+   "at": "2026-12-22T20:53:05+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGdVWG1WUkZSeXA4bHFpdG9EWlNOQllXV2hWTW1tVnM4MWRIZGUzYkJyVWdObzhUVE5ibkFTRGZsUnFWZk5uck9YZW1wTldtX0JGOGlMVmIxMnpSUEtfcDdadmVrR1daWXltd2h1UnBNQlg1dk1sZVhYdWJEai02NGRBZWFCa3ZFbWM1TWVGWk1Cc0RoaHR3a2p3bTVFOEJ4Mmhxc0ZwZlJJYjg?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:53:08+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/ | https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGdVWG1WUkZSeXA4bHFpdG9EWlNOQllXV2hWTW1tVnM4MWRIZGUzYkJyVWdObzhUVE5ibkFTRGZsUnFWZk5uck9YZW1wTldtX0JGOGlMVmIxMnpSUEtfcDdadmVrR1daWXltd2h1UnBNQlg1dk1sZVhYdWJEai02NGRBZWFCa3ZFbWM1TWVGWk1Cc0RoaHR3a2p3bTVFOEJ4Mmhxc0ZwZlJJYjg?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:53:11+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5 | https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGdVWG1WUkZSeXA4bHFpdG9EWlNOQllXV2hWTW1tVnM4MWRIZGUzYkJyVWdObzhUVE5ibkFTRGZsUnFWZk5uck9YZW1wTldtX0JGOGlMVmIxMnpSUEtfcDdadmVrR1daWXltd2h1UnBNQlg1dk1sZVhYdWJEai02NGRBZWFCa3ZFbWM1TWVGWk1Cc0RoaHR3a2p3bTVFOEJ4Mmhxc0ZwZlJJYjg?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:53:13+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGdVWG1WUkZSeXA4bHFpdG9EWlNOQllXV2hWTW1tVnM4MWRIZGUzYkJyVWdObzhUVE5ibkFTRGZsUnFWZk5uck9YZW1wTldtX0JGOGlMVmIxMnpSUEtfcDdadmVrR1daWXltd2h1UnBNQlg1dk1sZVhYdWJEai02NGRBZWFCa3ZFbWM1TWVGWk1Cc0RoaHR3a2p3bTVFOEJ4Mmhxc0ZwZlJJYjg?oc=5 | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-22T20:53:16+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5 | https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGdVWG1WUkZSeXA4bHFpdG9EWlNOQllXV2hWTW1tVnM4MWRIZGUzYkJyVWdObzhUVE5ibkFTRGZsUnFWZk5uck9YZW1wTldtX0JGOGlMVmIxMnpSUEtfcDdadmVrR1daWXltd2h1UnBNQlg1dk1sZVhYdWJEai02NGRBZWFCa3ZFbWM1TWVGWk1Cc0RoaHR3a2p3bTVFOEJ4Mmhxc0ZwZlJJYjg?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:53:19+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEY5Y05aQUQtVmVvZzQzbjAteWtmMUJBZVpXM1F6WHcwTUlHVzJ3TjNqMWFhVVNFR1ItVG5PUi1VbXl1RW1NeFJuUXhueDVfVmtzQjhLNkxaOXpOOGNDeHlZNFJWY2VSZEVLaE5RVFVZMFliRWFNSzUyc2tGbDk1ZV9LaVFxSHBkaldrYUhtb2VLelk?oc=5 | https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGdVWG1WUkZSeXA4bHFpdG9EWlNOQllXV2hWTW1tVnM4MWRIZGUzYkJyVWdObzhUVE5ibkFTRGZsUnFWZk5uck9YZW1wTldtX0JGOGlMVmIxMnpSUEtfcDdadmVrR1daWXltd2h1UnBNQlg1dk1sZVhYdWJEai02NGRBZWFCa3ZFbWM1TWVGWk1Cc0RoaHR3a2p3bTVFOEJ4Mmhxc0ZwZlJJYjg?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:53:21+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGdVWG1WUkZSeXA4bHFpdG9EWlNOQllXV2hWTW1tVnM4MWRIZGUzYkJyVWdObzhUVE5ibkFTRGZsUnFWZk5uck9YZW1wTldtX0JGOGlMVmIxMnpSUEtfcDdadmVrR1daWXltd2h1UnBNQlg1dk1sZVhYdWJEai02NGRBZWFCa3ZFbWM1TWVGWk1Cc0RoaHR3a2p3bTVFOEJ4Mmhxc0ZwZlJJYjg?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-22T20:53:24+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZZ1JzWnhJbVhxc2Y1eVJ2b3RyVFpCQndRQXB3ZlNmSGdaa054dzl2bmoxcy10cjRhVUtaeV80UURYSVZrYm9ieHRuQ2o3cTlGd2FSdUNEN1NhYWlBa0ZkcnE5WnZkWG1kRGc0LWNWQnNGOWJCTDVfRkln?oc=5 | https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGdVWG1WUkZSeXA4bHFpdG9EWlNOQllXV2hWTW1tVnM4MWRIZGUzYkJyVWdObzhUVE5ibkFTRGZsUnFWZk5uck9YZW1wTldtX0JGOGlMVmIxMnpSUEtfcDdadmVrR1daWXltd2h1UnBNQlg1dk1sZVhYdWJEai02NGRBZWFCa3ZFbWM1TWVGWk1Cc0RoaHR3a2p3bTVFOEJ4Mmhxc0ZwZlJJYjg?oc=5": {
+   "same": false,
+   "at": "2026-12-22T20:53:27+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/happy-hour-622/ | https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/": {
+   "same": false,
+   "at": "2026-12-22T20:53:30+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/happy-hour-622/ | https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/": {
+   "same": false,
+   "at": "2026-12-22T20:53:34+00:00"
   }
  }
 }
