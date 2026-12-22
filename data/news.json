@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T16:32:58+00:00",
-  "next_update": "2026-12-22T18:17:00+00:00",
+  "updated": "2026-12-22T18:47:27+00:00",
+  "next_update": "2026-12-22T20:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,40 +13,31 @@
       "published": "2026-12-22T16:00:00+00:00"
     },
     {
-      "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
-      "blurb": "Install the latest update on your Apple device right away to fix a serious security hole that attackers could use against you.",
-      "tag": "Safety",
-      "impact": 5,
+      "title": "Grok Bot comes to iMessage with support for group chats",
+      "blurb": "You can now use Grok Bot directly within your iMessage conversations, even in group chats with friends.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
+      "published": "2026-12-22T18:19:54+00:00"
+    },
+    {
+      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
+      "blurb": "You need to sign in to the Copilot app by December 31st, or you will lose your progress and have to start over.",
+      "tag": "Apps",
+      "impact": 3,
       "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
-      "published": "2026-12-22T14:59:22+00:00"
+      "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+      "published": "2026-12-22T16:38:12+00:00"
     },
     {
-      "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
-      "blurb": "Your personal AI agent can now talk to your friends' AI agents to help you coordinate plans, like finding a free night for dinner.",
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "blurb": "Your Meta AI agent can now coordinate plans directly with your friends' agents. This new connection also increases potential security risks.",
       "tag": "Apps",
       "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
-      "published": "2026-12-21T20:27:18+00:00"
-    },
-    {
-      "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
-      "blurb": "You can expect major updates to how you multitask and big changes to the Apple Watch in the upcoming iOS 28.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/happy-hour-622/",
-      "published": "2026-12-22T15:20:55+00:00"
-    },
-    {
-      "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
-      "blurb": "You get a more capable free AI experience with the new Sonnet 5.6 model, which is better at coding than the old top model.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
-      "published": "2026-12-21T19:43:59+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "published": "2026-12-22T08:25:09+00:00"
     },
     {
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -58,6 +49,96 @@
       "published": "2026-12-22T13:27:18+00:00"
     },
     {
+      "title": "Amazon opens its product catalog to AI assistant Instinct",
+      "blurb": "You can now get product recommendations from Amazon inside iMessage and RCS chats. These suggestions use your past conversation details and may include ads.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "published": "2026-12-22T14:16:48+00:00"
+    },
+    {
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "blurb": "You can now use a better AI model for free in some apps. The new versions are better at coding and understanding designs.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "published": "2026-12-21T21:06:47+00:00"
+    },
+    {
+      "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
+      "blurb": "You can expect major updates to how you multitask and big changes to the Apple Watch in the upcoming iOS 28.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/happy-hour-622/",
+      "published": "2026-12-22T15:20:55+00:00"
+    },
+    {
+      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "blurb": "If you use AI agents, be careful. Attackers have put thousands of malicious tools in a place AI agents use, which could steal your passwords and crypto data.",
+      "tag": "Safety",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "published": "2026-12-22T08:32:23+00:00"
+    },
+    {
+      "title": "The biggest upgrade to Gemini Live yet",
+      "blurb": "Google is releasing a major update to Gemini Live. You should watch for how this new feature changes your experience with the AI.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "blog.google",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
+      "published": "2026-12-22T14:31:14+00:00"
+    },
+    {
+      "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
+      "blurb": "You can use a new browser extension to stop AI-generated summaries from showing up in Google and Bing search results. This gives you more control over what you see when you search.",
+      "tag": "Search",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
+      "published": "2026-12-22T17:42:10+00:00"
+    },
+    {
+      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
+      "blurb": "You can expect a new wearable AI device from Motorola soon. This device includes a physical cover to block its camera.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+      "published": "2026-12-22T16:58:32+00:00"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "blurb": "You can now have an AI agent handle coding tasks and review code for you on your iPhone or iPad.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "2026-12-22T16:41:50+00:00"
+    },
+    {
+      "title": "Bah Humbug: Amex Just Made Its $300 ChatGPT Credit Harder to Use",
+      "blurb": "You might find it harder to use the free AI credit you were expecting from Amex. Check the details on how this affects your card benefits.",
+      "tag": "Money",
+      "impact": 2,
+      "source": "Thrifty Traveler",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFlieFZxZG01NHdTWlNFay1LR1VBTVdzLXhIeEh2b0lYb2NOV1FISzBsajUzbWFBVHdrb1pIMFNmekZUdmp3Q1dYNXNCaV9YT1BhQmhwT3BFMmpTT25lSy1HUUtxVkRjOVFYRVZscUd0YTQ0SWdvMHNPR2I2bE5XWkVQUW1KZXlLYXc?oc=5",
+      "published": "2026-12-22T17:11:57+00:00"
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "blurb": "AI is getting better at fixing software bugs, but security experts still say there are too many flaws out there to handle.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "published": "2026-12-22T18:00:43+00:00"
+    },
+    {
       "title": "As Google relents, Berkeley Unified disables AI feature in search on school-issued laptops",
       "blurb": "If you use a school-issued laptop, the AI feature in Google Search might be turned off by your school.",
       "tag": "School",
@@ -67,49 +148,13 @@
       "published": "2026-12-22T14:00:00+00:00"
     },
     {
-      "title": "Adobe Puts Photoshop and Firefly to Work in ChatGPT for Marketing — LBB",
-      "blurb": "You might see Adobe's creative tools integrated into ChatGPT for marketing tasks. Watch for how this changes how businesses create content.",
-      "tag": "Creative",
+      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+      "blurb": "AI can now write almost all the software code, meaning one person can do the work of many engineers. The next limit is creativity, not coding ability.",
+      "tag": "Work",
       "impact": 2,
-      "source": "LBB - Little Black Book",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmtpaEd0cHpaSGVMbFZtZDdjMFdhSkd5QVpxTmVvU1FySnVlbkMwcU00TzFzYXQ0TVB1Nm5UcE1xSXlpNmdTeldfTUJOTTB1aDVqU3h0TUxOY3FVdm5LbVFzWFJncTctcEdxRXg2bzB2VVMwTjFUMzZvVmdHZkItZG9RT2Nad1liTTR2Y2N5QndEeFBUQlRZ?oc=5",
-      "published": "2026-12-22T13:25:08+00:00"
-    },
-    {
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "blurb": "Google is releasing a new AI agent called Gemini. You should watch for what new features this brings to your daily use of Google products.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "blog.google",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "published": "2026-12-22T15:14:09+00:00"
-    },
-    {
-      "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
-      "blurb": "Google admitted its old rules for websites are changing because of its new AI search focus. You should watch for how this affects how websites show up.",
-      "tag": "Search",
-      "impact": 3,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
-      "published": "2026-12-22T07:45:00+00:00"
-    },
-    {
-      "title": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
-      "blurb": "Samsung is planning to bring more advanced AI to your TVs and home appliances soon. Watch for updates on how these devices will start acting more independently.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/",
-      "published": "2026-12-22T15:25:36+00:00"
-    },
-    {
-      "title": "Meta Muses can now talk to each other",
-      "blurb": "Your Meta AI assistants can now talk to each other across different people's accounts. This lets them coordinate and share information in the background.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "published": "2026-12-22T10:41:22+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "published": "2026-12-22T09:40:04+00:00"
     },
     {
       "title": "Gemini Usage Limits and Xbox Cloud Caps Face First Test of Italy’s Free-Exit Rule",
@@ -121,67 +166,22 @@
       "published": "2026-12-22T13:41:24+00:00"
     },
     {
-      "title": "Driver Poll: Have you used an AI tool like ChatGPT in your job search?",
-      "blurb": "You are being asked if you have used AI tools like ChatGPT while looking for a job. This suggests AI is becoming part of the job search process.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "Truckers News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEZleFZNTzZkWUxBNHYyZ2lZdy14M042dWh2Z0FqUkczUi1TUTZkbDdiY1lzblRoYzRNWm1vcnlHLWFrQ2FSa1o2eF9zamlfcVIxZF9fNDhvSlZuTVJMME9lMk9NSmdoSUxxeTNfYkNHOGg3V3NXZUQ5MV9KWVYwRVN0YndPOHI4SmdKbExYZHhvSG9tWnRjREgyMlNTSV94ZUF0NERocHowUFNtWjRCeHB6TTZXM2Y2aHpv?oc=5",
-      "published": "2026-12-22T15:21:05+00:00"
-    },
-    {
-      "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
-      "blurb": "AI coding tools are making big leaps, allowing you to run Apple's iOS on a Samsung phone without special software.",
-      "tag": "Phones",
-      "impact": 1,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/",
-      "published": "2026-12-22T12:44:16+00:00"
-    },
-    {
-      "title": "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027.",
-      "blurb": "A major investor is suggesting that certain AI stocks are undervalued and recommends buying them before 2027.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPczU0d0lYT1RzazBQSFFwMVZOR3ozb0E3ZVRYMjMxNTh5S3dwa2wwNDR0VWVTUVAxYklGRTRhZUhtZ0hSWlBya1ZjUVJzZk9yVnR4dGtZdTZLT0JTR3E4UjBwVnAxY3JmYkdpZ2ZsTTNjci1VZ1RxdUJQODh4OFVfQy1kVkFteGlMQzdmUHpJLWJsTk5qbk5sQlhFSFd0MWJ3ejlLeWZLaG0xVC1qVkdPOVplMF9vMXF4bThSUQ?oc=5",
-      "published": "2026-12-22T14:20:00+00:00"
-    },
-    {
-      "title": "OpenAI prepares ChatGPT Business credits for data sharing",
-      "blurb": "OpenAI is getting ready to offer business credits for sharing data with ChatGPT. This is mainly for companies to use the tool.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "TestingCatalog AI News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEY5Y05aQUQtVmVvZzQzbjAteWtmMUJBZVpXM1F6WHcwTUlHVzJ3TjNqMWFhVVNFR1ItVG5PUi1VbXl1RW1NeFJuUXhueDVfVmtzQjhLNkxaOXpOOGNDeHlZNFJWY2VSZEVLaE5RVFVZMFliRWFNSzUyc2tGbDk1ZV9LaVFxSHBkaldrYUhtb2VLelk?oc=5",
-      "published": "2026-12-22T15:49:36+00:00"
-    },
-    {
-      "title": "OpenAI launches ChatGPT for Marketing",
-      "blurb": "OpenAI is now using ChatGPT specifically for marketing efforts. This means you might see AI used in how companies advertise to you.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Medical Marketing and Media",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZZ1JzWnhJbVhxc2Y1eVJ2b3RyVFpCQndRQXB3ZlNmSGdaa054dzl2bmoxcy10cjRhVUtaeV80UURYSVZrYm9ieHRuQ2o3cTlGd2FSdUNEN1NhYWlBa0ZkcnE5WnZkWG1kRGc0LWNWQnNGOWJCTDVfRkln?oc=5",
-      "published": "2026-12-22T15:01:04+00:00"
-    },
-    {
-      "title": "AI in science: 5 existential questions, answered",
-      "blurb": "A robot named Adam can now conduct scientific research independently. This shows AI is becoming capable of complex, self-directed scientific work.",
+      "title": "artificial intelligence glasses AI glasses",
+      "blurb": "The headline mentions AI glasses, but there is no summary to explain what they do or how they affect you.",
       "tag": "Research",
       "impact": 1,
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "published": "2026-12-22T10:00:00+00:00"
+      "source": "Florida Politics",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNnJSWTNkVk9hVFRSZlVUX3JyYk1tOTZ6NTlGS19PbHVFTXhpZ3JBSU1FYjNBeDZUdGczVERHem9SWFZDWHFEdzV1NUpxNklzd00zdmE3V1B0T3pURzFsZFpjM2Vkck5wR1hZQW9TZTM2NjJhRFViaG1WbXk4Q0VhNDkzdUpIQUxSLWp2dFdYT29lX2dWa2U0OTBrZVRISGd6RXVUUVVZalhqUUxrV3ZvcDlaNGhfTGxSdWdXZ1ZsZ1Iyb2lsZWp0aDFvTFF1eHBteXctdkRBUHByOG1KUDNfcUo2TS1KWmdLT2RkZ3JLSU13ckN0YWlaWTNpRnU5TWlld3B2QUhPV25kR0V5eWZRME0zOV8?oc=5",
+      "published": "2026-12-22T18:39:45+00:00"
     },
     {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "blurb": "You should watch how this competition case plays out in India regarding AI assistants on WhatsApp.",
-      "tag": "Rules",
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "blurb": "You can learn new ways to give instructions to the Claude AI model to make it work more efficiently. This guide helps manage how the AI handles different types of tasks.",
+      "tag": "Apps",
       "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "published": "2026-12-22T13:33:18+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "published": "2026-12-22T11:47:55+00:00"
     }
   ]
 }
