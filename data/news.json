@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T23:40:26+00:00",
-  "next_update": "2026-12-23T00:17:00+00:00",
+  "updated": "2026-12-23T01:49:01+00:00",
+  "next_update": "2026-12-23T02:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -40,13 +40,67 @@
       "published": "2026-12-22T20:07:05+00:00"
     },
     {
-      "title": "Google and GM launch a new Gemini-powered in-car assistant with offline support",
-      "blurb": "You can now use a new AI assistant in your car that works even when you lose cell service.",
-      "tag": "Cars",
+      "title": "OpenAI Brings GPT-6.3 Astra and Financial Search to ChatGPT",
+      "blurb": "You get access to a new, more advanced version of ChatGPT with new features for searching financial information.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5",
+      "published": "2026-12-22T19:29:04+00:00"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "blurb": "Google admits its new AI search features are causing fewer people to visit the websites that provide the information. This affects how content creators make money online.",
+      "tag": "Money",
+      "impact": 3,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published": "2026-12-22T13:27:18+00:00"
+    },
+    {
+      "title": "Grok Bot comes to iMessage with support for group chats",
+      "blurb": "You can now use Grok Bot directly within your iMessage conversations, even in group chats with friends.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
+      "published": "2026-12-22T18:19:54+00:00"
+    },
+    {
+      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
+      "blurb": "You need to sign in to the Copilot app by December 31st, or you will lose your progress and have to start over.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+      "published": "2026-12-22T16:38:12+00:00"
+    },
+    {
+      "title": "One UI 9's best privacy feature is buried where almost no one will find it",
+      "blurb": "You can completely block apps from accessing the internet using a hidden feature in One UI 9. This gives you direct control over app connectivity.",
+      "tag": "Privacy",
       "impact": 2,
-      "source": "Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTGdNQWR5Z20tNkR5ODJ6OUhPOENNRDZ1RVNTd2lqZkJiLU8tVUMwUGVwalhzZjcxUjgtajMzV0tZbVpxaXNqZHYzZEJ4Z3ZwdmpkQ0ZULWttR1ZWdV90UEVwVTZ5emFaSnhWSHBuQmxhQk55WF85TmFEd2dVXzNFOGJpQnQ?oc=5",
-      "published": "2026-12-22T21:06:00+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+      "published": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
+      "blurb": "You can expect major updates to how you multitask and big changes to the Apple Watch in the upcoming iOS 28.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/happy-hour-622/",
+      "published": "2026-12-22T15:20:55+00:00"
+    },
+    {
+      "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
+      "blurb": "You will now see more clear labeling in your Photos app when AI has touched your pictures.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
+      "published": "2026-12-22T19:15:11+00:00"
     },
     {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -67,13 +121,22 @@
       "published": "2026-12-22T22:37:00+00:00"
     },
     {
-      "title": "Grok Bot comes to iMessage with support for group chats",
-      "blurb": "You can now use Grok Bot directly within your iMessage conversations, even in group chats with friends.",
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "blurb": "Your Meta AI agent can now coordinate plans directly with your friends' agents. This new connection also increases potential security risks.",
       "tag": "Apps",
       "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
-      "published": "2026-12-22T18:19:54+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "published": "2026-12-22T08:25:09+00:00"
+    },
+    {
+      "title": "Amazon opens its product catalog to AI assistant Instinct",
+      "blurb": "You can now get product recommendations from Amazon inside iMessage and RCS chats. These suggestions use your past conversation details and may include ads.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "published": "2026-12-22T14:16:48+00:00"
     },
     {
       "title": "I tried Google Home’s big December update – now Santa is a command away",
@@ -94,33 +157,6 @@
       "published": "2026-12-22T21:21:35+00:00"
     },
     {
-      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
-      "blurb": "You need to sign in to the Copilot app by December 31st, or you will lose your progress and have to start over.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
-      "published": "2026-12-22T16:38:12+00:00"
-    },
-    {
-      "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
-      "blurb": "You will now see more clear labeling in your Photos app when AI has touched your pictures.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
-      "published": "2026-12-22T19:15:11+00:00"
-    },
-    {
-      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-      "blurb": "Your Meta AI agent can now coordinate plans directly with your friends' agents. This new connection also increases potential security risks.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-      "published": "2026-12-22T08:25:09+00:00"
-    },
-    {
       "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
       "blurb": "You can now use Bionic, an AI app, on your iPhone or iPad to help you code, research, and work with your files.",
       "tag": "Apps",
@@ -139,24 +175,6 @@
       "published": "2026-12-22T21:13:30+00:00"
     },
     {
-      "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
-      "blurb": "You can now use a newer version of ChatGPT with added features for finance.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "The Next Web",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5",
-      "published": "2026-12-22T19:59:16+00:00"
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "blurb": "AI is getting better at fixing software bugs, but security experts still say there are too many flaws out there to handle.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "published": "2026-12-22T18:00:43+00:00"
-    },
-    {
       "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
       "blurb": "You can use a new browser extension to stop AI-generated summaries from showing up in Google and Bing search results. This gives you more control over what you see when you search.",
       "tag": "Search",
@@ -164,24 +182,6 @@
       "source": "ZDNET",
       "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
       "published": "2026-12-22T17:42:10+00:00"
-    },
-    {
-      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
-      "blurb": "You can expect a new wearable AI device from Motorola soon. This device includes a physical cover to block its camera.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
-      "published": "2026-12-22T16:58:32+00:00"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "blurb": "You can now have an AI agent handle coding tasks and review code for you on your iPhone or iPad.",
-      "tag": "Work",
-      "impact": 2,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "published": "2026-12-22T16:41:50+00:00"
     }
   ]
 }

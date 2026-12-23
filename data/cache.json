@@ -1561,6 +1561,24 @@
    "tag": "Home",
    "impact": 3,
    "at": "2026-12-22T23:40:26+00:00"
+  },
+  "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/": {
+   "blurb": "You can completely block apps from accessing the internet using a hidden feature in One UI 9. This gives you direct control over app connectivity.",
+   "tag": "Privacy",
+   "impact": 2,
+   "at": "2026-12-23T01:48:25+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5": {
+   "blurb": "You get access to a new, more advanced version of ChatGPT with new features for searching financial information.",
+   "tag": "Apps",
+   "impact": 3,
+   "at": "2026-12-23T01:48:42+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/": {
+   "blurb": "You can now add a fun, decorative Christmas lights Easter egg to the ChatGPT Skydive interface on your Mac.",
+   "tag": "Apps",
+   "impact": 1,
+   "at": "2026-12-23T01:49:01+00:00"
   }
  },
  "same": {
@@ -5519,6 +5537,166 @@
   "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5": {
    "same": false,
    "at": "2026-12-22T23:39:25+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:44:46+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/ | https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:44:51+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/": {
+   "same": false,
+   "at": "2026-12-23T01:44:57+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/ | https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/": {
+   "same": false,
+   "at": "2026-12-23T01:45:04+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/ | https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:45:09+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5 | https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVQ4blh1a3RCRm11UjlwczlXdUs2dGF3WkNlYVdRTXpoWVB4WnJRVEJPLXlLSUpKMHlUdlo4YWRKU0xCVWlPcjZSeWRZNm0wSkUtUmJlUkRpcVJJYWNGaGVDS3R1ZzVfTlljRDlaMmcwRHdsU20wTnVTekZ0MUdwVWlSOE9sTVhMS0FLM2tjQVbSAaQBQVVfeXFMTmhRUHRzcEUwX2V2WWdvbWtHUXBLczRCdl9QRWdzamltbUR2VjhLQVBnMmdnQm9OZTFoZXhMMkk2SzFUaDYtakx6bVBldVZOQVRWMi15Wm1EV0FkeE1hVTljZFJuallkVVZnWGtVNW1Xejh0eEZVb0pMZXdOSzFXMGgyNldsdUN2eWRoQjBBWk4xT2M4ZVpkREo2LUV2RUc1VGlaUU8?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:45:13+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/ | https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVQ4blh1a3RCRm11UjlwczlXdUs2dGF3WkNlYVdRTXpoWVB4WnJRVEJPLXlLSUpKMHlUdlo4YWRKU0xCVWlPcjZSeWRZNm0wSkUtUmJlUkRpcVJJYWNGaGVDS3R1ZzVfTlljRDlaMmcwRHdsU20wTnVTekZ0MUdwVWlSOE9sTVhMS0FLM2tjQVbSAaQBQVVfeXFMTmhRUHRzcEUwX2V2WWdvbWtHUXBLczRCdl9QRWdzamltbUR2VjhLQVBnMmdnQm9OZTFoZXhMMkk2SzFUaDYtakx6bVBldVZOQVRWMi15Wm1EV0FkeE1hVTljZFJuallkVVZnWGtVNW1Xejh0eEZVb0pMZXdOSzFXMGgyNldsdUN2eWRoQjBBWk4xT2M4ZVpkREo2LUV2RUc1VGlaUU8?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:45:18+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5 | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-23T01:45:24+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/ | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-23T01:45:30+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://news.google.com/rss/articles/CBMickFVX3lxTE1pNEt4amlxRVN5TE1MREJWUmZqU0p5NFVSbS1fVVZ0cVZEVXN3YnBlY1pfZDlpM3BMVzVkME8yclBVNWRHRXZRLUczd3BYa2Y0d1BrQzlaZ01mSm1UbVRDVjc4RlB0U24tX1pUWXpCUjNOQdIBggFBVV95cUxNZnBYZEhKNDE3TEdNMmtSU3lzXzV3cDBybEFUT3ZqZzdMcGc0R0REZG1mQlE4aVk3TXB0MklFSEtobW9RbmQ4QmtIdnd2MGhIT0kxMzZHUkpiRFRzb2VfeDdZanEzbjVGV19zUzc0a183U2h2ZlRDZ2NaazZSeWZTLWpR?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:45:36+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/ | https://news.google.com/rss/articles/CBMickFVX3lxTE1pNEt4amlxRVN5TE1MREJWUmZqU0p5NFVSbS1fVVZ0cVZEVXN3YnBlY1pfZDlpM3BMVzVkME8yclBVNWRHRXZRLUczd3BYa2Y0d1BrQzlaZ01mSm1UbVRDVjc4RlB0U24tX1pUWXpCUjNOQdIBggFBVV95cUxNZnBYZEhKNDE3TEdNMmtSU3lzXzV3cDBybEFUT3ZqZzdMcGc0R0REZG1mQlE4aVk3TXB0MklFSEtobW9RbmQ4QmtIdnd2MGhIT0kxMzZHUkpiRFRzb2VfeDdZanEzbjVGV19zUzc0a183U2h2ZlRDZ2NaazZSeWZTLWpR?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:45:41+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE1pNEt4amlxRVN5TE1MREJWUmZqU0p5NFVSbS1fVVZ0cVZEVXN3YnBlY1pfZDlpM3BMVzVkME8yclBVNWRHRXZRLUczd3BYa2Y0d1BrQzlaZ01mSm1UbVRDVjc4RlB0U24tX1pUWXpCUjNOQdIBggFBVV95cUxNZnBYZEhKNDE3TEdNMmtSU3lzXzV3cDBybEFUT3ZqZzdMcGc0R0REZG1mQlE4aVk3TXB0MklFSEtobW9RbmQ4QmtIdnd2MGhIT0kxMzZHUkpiRFRzb2VfeDdZanEzbjVGV19zUzc0a183U2h2ZlRDZ2NaazZSeWZTLWpR?oc=5 | https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:45:45+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/ | https://news.google.com/rss/articles/CBMickFVX3lxTE1pNEt4amlxRVN5TE1MREJWUmZqU0p5NFVSbS1fVVZ0cVZEVXN3YnBlY1pfZDlpM3BMVzVkME8yclBVNWRHRXZRLUczd3BYa2Y0d1BrQzlaZ01mSm1UbVRDVjc4RlB0U24tX1pUWXpCUjNOQdIBggFBVV95cUxNZnBYZEhKNDE3TEdNMmtSU3lzXzV3cDBybEFUT3ZqZzdMcGc0R0REZG1mQlE4aVk3TXB0MklFSEtobW9RbmQ4QmtIdnd2MGhIT0kxMzZHUkpiRFRzb2VfeDdZanEzbjVGV19zUzc0a183U2h2ZlRDZ2NaazZSeWZTLWpR?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:45:51+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE1pNEt4amlxRVN5TE1MREJWUmZqU0p5NFVSbS1fVVZ0cVZEVXN3YnBlY1pfZDlpM3BMVzVkME8yclBVNWRHRXZRLUczd3BYa2Y0d1BrQzlaZ01mSm1UbVRDVjc4RlB0U24tX1pUWXpCUjNOQdIBggFBVV95cUxNZnBYZEhKNDE3TEdNMmtSU3lzXzV3cDBybEFUT3ZqZzdMcGc0R0REZG1mQlE4aVk3TXB0MklFSEtobW9RbmQ4QmtIdnd2MGhIT0kxMzZHUkpiRFRzb2VfeDdZanEzbjVGV19zUzc0a183U2h2ZlRDZ2NaazZSeWZTLWpR?oc=5 | https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVQ4blh1a3RCRm11UjlwczlXdUs2dGF3WkNlYVdRTXpoWVB4WnJRVEJPLXlLSUpKMHlUdlo4YWRKU0xCVWlPcjZSeWRZNm0wSkUtUmJlUkRpcVJJYWNGaGVDS3R1ZzVfTlljRDlaMmcwRHdsU20wTnVTekZ0MUdwVWlSOE9sTVhMS0FLM2tjQVbSAaQBQVVfeXFMTmhRUHRzcEUwX2V2WWdvbWtHUXBLczRCdl9QRWdzamltbUR2VjhLQVBnMmdnQm9OZTFoZXhMMkk2SzFUaDYtakx6bVBldVZOQVRWMi15Wm1EV0FkeE1hVTljZFJuallkVVZnWGtVNW1Xejh0eEZVb0pMZXdOSzFXMGgyNldsdUN2eWRoQjBBWk4xT2M4ZVpkREo2LUV2RUc1VGlaUU8?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:45:55+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE1pNEt4amlxRVN5TE1MREJWUmZqU0p5NFVSbS1fVVZ0cVZEVXN3YnBlY1pfZDlpM3BMVzVkME8yclBVNWRHRXZRLUczd3BYa2Y0d1BrQzlaZ01mSm1UbVRDVjc4RlB0U24tX1pUWXpCUjNOQdIBggFBVV95cUxNZnBYZEhKNDE3TEdNMmtSU3lzXzV3cDBybEFUT3ZqZzdMcGc0R0REZG1mQlE4aVk3TXB0MklFSEtobW9RbmQ4QmtIdnd2MGhIT0kxMzZHUkpiRFRzb2VfeDdZanEzbjVGV19zUzc0a183U2h2ZlRDZ2NaazZSeWZTLWpR?oc=5 | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-23T01:46:01+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU5PZl9yUjBmYm5vZWhHWHBiQWh2SjhzZlp1Y2U0ZktvMVVCNGhUVFVlT094MDVyRmZFbFJCMkVtUGV0b1M3eVk1aDVJdjZ5b0pERWpXb3RwOUtYSlRtUjRtaE5ZRC1PU0IwT3lpbXBkYkxhMkNuMlBYOFZHRFNDTXNCZnRKbUl5VjZzN1FBdHVHeVphX29qbnpRaS1pODJGQTFydlRuT0tTX1hhWlV6N9IBuAFBVV95cUxQZ0JfOVNuUUJURDJJMWd6VFpUOVMyRVJVU3JkckJZcTJadFdWNGZkMHUxVVVMN20yVkZmcFd6M05vUU5DekM0NlhpZVpWOVI5OGRpSExKSkRRbE1Cd3JYRWJ2dDktZzRteGF6aFNBUW8xT21TSHBVYTE4RHNWTkIwR1dPWHpvdDl5QXdSRWNUOUFfRUJFZ1Jya2FQS1Q3dTBsVXFtc1d4WmdVN3FCOGdGZVVyWXdOZThS?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:46:06+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/ | https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU5PZl9yUjBmYm5vZWhHWHBiQWh2SjhzZlp1Y2U0ZktvMVVCNGhUVFVlT094MDVyRmZFbFJCMkVtUGV0b1M3eVk1aDVJdjZ5b0pERWpXb3RwOUtYSlRtUjRtaE5ZRC1PU0IwT3lpbXBkYkxhMkNuMlBYOFZHRFNDTXNCZnRKbUl5VjZzN1FBdHVHeVphX29qbnpRaS1pODJGQTFydlRuT0tTX1hhWlV6N9IBuAFBVV95cUxQZ0JfOVNuUUJURDJJMWd6VFpUOVMyRVJVU3JkckJZcTJadFdWNGZkMHUxVVVMN20yVkZmcFd6M05vUU5DekM0NlhpZVpWOVI5OGRpSExKSkRRbE1Cd3JYRWJ2dDktZzRteGF6aFNBUW8xT21TSHBVYTE4RHNWTkIwR1dPWHpvdDl5QXdSRWNUOUFfRUJFZ1Jya2FQS1Q3dTBsVXFtc1d4WmdVN3FCOGdGZVVyWXdOZThS?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:46:11+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5 | https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU5PZl9yUjBmYm5vZWhHWHBiQWh2SjhzZlp1Y2U0ZktvMVVCNGhUVFVlT094MDVyRmZFbFJCMkVtUGV0b1M3eVk1aDVJdjZ5b0pERWpXb3RwOUtYSlRtUjRtaE5ZRC1PU0IwT3lpbXBkYkxhMkNuMlBYOFZHRFNDTXNCZnRKbUl5VjZzN1FBdHVHeVphX29qbnpRaS1pODJGQTFydlRuT0tTX1hhWlV6N9IBuAFBVV95cUxQZ0JfOVNuUUJURDJJMWd6VFpUOVMyRVJVU3JkckJZcTJadFdWNGZkMHUxVVVMN20yVkZmcFd6M05vUU5DekM0NlhpZVpWOVI5OGRpSExKSkRRbE1Cd3JYRWJ2dDktZzRteGF6aFNBUW8xT21TSHBVYTE4RHNWTkIwR1dPWHpvdDl5QXdSRWNUOUFfRUJFZ1Jya2FQS1Q3dTBsVXFtc1d4WmdVN3FCOGdGZVVyWXdOZThS?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:46:16+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/ | https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU5PZl9yUjBmYm5vZWhHWHBiQWh2SjhzZlp1Y2U0ZktvMVVCNGhUVFVlT094MDVyRmZFbFJCMkVtUGV0b1M3eVk1aDVJdjZ5b0pERWpXb3RwOUtYSlRtUjRtaE5ZRC1PU0IwT3lpbXBkYkxhMkNuMlBYOFZHRFNDTXNCZnRKbUl5VjZzN1FBdHVHeVphX29qbnpRaS1pODJGQTFydlRuT0tTX1hhWlV6N9IBuAFBVV95cUxQZ0JfOVNuUUJURDJJMWd6VFpUOVMyRVJVU3JkckJZcTJadFdWNGZkMHUxVVVMN20yVkZmcFd6M05vUU5DekM0NlhpZVpWOVI5OGRpSExKSkRRbE1Cd3JYRWJ2dDktZzRteGF6aFNBUW8xT21TSHBVYTE4RHNWTkIwR1dPWHpvdDl5QXdSRWNUOUFfRUJFZ1Jya2FQS1Q3dTBsVXFtc1d4WmdVN3FCOGdGZVVyWXdOZThS?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:46:21+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVQ4blh1a3RCRm11UjlwczlXdUs2dGF3WkNlYVdRTXpoWVB4WnJRVEJPLXlLSUpKMHlUdlo4YWRKU0xCVWlPcjZSeWRZNm0wSkUtUmJlUkRpcVJJYWNGaGVDS3R1ZzVfTlljRDlaMmcwRHdsU20wTnVTekZ0MUdwVWlSOE9sTVhMS0FLM2tjQVbSAaQBQVVfeXFMTmhRUHRzcEUwX2V2WWdvbWtHUXBLczRCdl9QRWdzamltbUR2VjhLQVBnMmdnQm9OZTFoZXhMMkk2SzFUaDYtakx6bVBldVZOQVRWMi15Wm1EV0FkeE1hVTljZFJuallkVVZnWGtVNW1Xejh0eEZVb0pMZXdOSzFXMGgyNldsdUN2eWRoQjBBWk4xT2M4ZVpkREo2LUV2RUc1VGlaUU8?oc=5 | https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU5PZl9yUjBmYm5vZWhHWHBiQWh2SjhzZlp1Y2U0ZktvMVVCNGhUVFVlT094MDVyRmZFbFJCMkVtUGV0b1M3eVk1aDVJdjZ5b0pERWpXb3RwOUtYSlRtUjRtaE5ZRC1PU0IwT3lpbXBkYkxhMkNuMlBYOFZHRFNDTXNCZnRKbUl5VjZzN1FBdHVHeVphX29qbnpRaS1pODJGQTFydlRuT0tTX1hhWlV6N9IBuAFBVV95cUxQZ0JfOVNuUUJURDJJMWd6VFpUOVMyRVJVU3JkckJZcTJadFdWNGZkMHUxVVVMN20yVkZmcFd6M05vUU5DekM0NlhpZVpWOVI5OGRpSExKSkRRbE1Cd3JYRWJ2dDktZzRteGF6aFNBUW8xT21TSHBVYTE4RHNWTkIwR1dPWHpvdDl5QXdSRWNUOUFfRUJFZ1Jya2FQS1Q3dTBsVXFtc1d4WmdVN3FCOGdGZVVyWXdOZThS?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:46:25+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU5PZl9yUjBmYm5vZWhHWHBiQWh2SjhzZlp1Y2U0ZktvMVVCNGhUVFVlT094MDVyRmZFbFJCMkVtUGV0b1M3eVk1aDVJdjZ5b0pERWpXb3RwOUtYSlRtUjRtaE5ZRC1PU0IwT3lpbXBkYkxhMkNuMlBYOFZHRFNDTXNCZnRKbUl5VjZzN1FBdHVHeVphX29qbnpRaS1pODJGQTFydlRuT0tTX1hhWlV6N9IBuAFBVV95cUxQZ0JfOVNuUUJURDJJMWd6VFpUOVMyRVJVU3JkckJZcTJadFdWNGZkMHUxVVVMN20yVkZmcFd6M05vUU5DekM0NlhpZVpWOVI5OGRpSExKSkRRbE1Cd3JYRWJ2dDktZzRteGF6aFNBUW8xT21TSHBVYTE4RHNWTkIwR1dPWHpvdDl5QXdSRWNUOUFfRUJFZ1Jya2FQS1Q3dTBsVXFtc1d4WmdVN3FCOGdGZVVyWXdOZThS?oc=5 | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-23T01:46:31+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE1pNEt4amlxRVN5TE1MREJWUmZqU0p5NFVSbS1fVVZ0cVZEVXN3YnBlY1pfZDlpM3BMVzVkME8yclBVNWRHRXZRLUczd3BYa2Y0d1BrQzlaZ01mSm1UbVRDVjc4RlB0U24tX1pUWXpCUjNOQdIBggFBVV95cUxNZnBYZEhKNDE3TEdNMmtSU3lzXzV3cDBybEFUT3ZqZzdMcGc0R0REZG1mQlE4aVk3TXB0MklFSEtobW9RbmQ4QmtIdnd2MGhIT0kxMzZHUkpiRFRzb2VfeDdZanEzbjVGV19zUzc0a183U2h2ZlRDZ2NaazZSeWZTLWpR?oc=5 | https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU5PZl9yUjBmYm5vZWhHWHBiQWh2SjhzZlp1Y2U0ZktvMVVCNGhUVFVlT094MDVyRmZFbFJCMkVtUGV0b1M3eVk1aDVJdjZ5b0pERWpXb3RwOUtYSlRtUjRtaE5ZRC1PU0IwT3lpbXBkYkxhMkNuMlBYOFZHRFNDTXNCZnRKbUl5VjZzN1FBdHVHeVphX29qbnpRaS1pODJGQTFydlRuT0tTX1hhWlV6N9IBuAFBVV95cUxQZ0JfOVNuUUJURDJJMWd6VFpUOVMyRVJVU3JkckJZcTJadFdWNGZkMHUxVVVMN20yVkZmcFd6M05vUU5DekM0NlhpZVpWOVI5OGRpSExKSkRRbE1Cd3JYRWJ2dDktZzRteGF6aFNBUW8xT21TSHBVYTE4RHNWTkIwR1dPWHpvdDl5QXdSRWNUOUFfRUJFZ1Jya2FQS1Q3dTBsVXFtc1d4WmdVN3FCOGdGZVVyWXdOZThS?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:46:35+00:00"
+  },
+  "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android/ | https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+   "same": false,
+   "at": "2026-12-23T01:46:41+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/ | https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEFlX29GSm50OS1PT3Y5YVlNTHBSdmsyUWJNVHNtNklIY09qM3hpbjJXdU5Zenk0RUdSWFZlX05BSEtvTlNXQ2h5c29Oa3hEaDJ2dGJiVmhSUzlrLXpYUVF0eFRBbnFFMENieUFFaXpyZVRWSjNocmgxWmdiMjVCeTlUa1Nwb1lrcWk3a1pYRGd0akZEakZWczI4dU9CZXY5TXJxWGZuanZtLVZzeVFkVg?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:46:46+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/ | https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEFlX29GSm50OS1PT3Y5YVlNTHBSdmsyUWJNVHNtNklIY09qM3hpbjJXdU5Zenk0RUdSWFZlX05BSEtvTlNXQ2h5c29Oa3hEaDJ2dGJiVmhSUzlrLXpYUVF0eFRBbnFFMENieUFFaXpyZVRWSjNocmgxWmdiMjVCeTlUa1Nwb1lrcWk3a1pYRGd0akZEakZWczI4dU9CZXY5TXJxWGZuanZtLVZzeVFkVg?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:46:52+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5 | https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEFlX29GSm50OS1PT3Y5YVlNTHBSdmsyUWJNVHNtNklIY09qM3hpbjJXdU5Zenk0RUdSWFZlX05BSEtvTlNXQ2h5c29Oa3hEaDJ2dGJiVmhSUzlrLXpYUVF0eFRBbnFFMENieUFFaXpyZVRWSjNocmgxWmdiMjVCeTlUa1Nwb1lrcWk3a1pYRGd0akZEakZWczI4dU9CZXY5TXJxWGZuanZtLVZzeVFkVg?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:46:56+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/ | https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEFlX29GSm50OS1PT3Y5YVlNTHBSdmsyUWJNVHNtNklIY09qM3hpbjJXdU5Zenk0RUdSWFZlX05BSEtvTlNXQ2h5c29Oa3hEaDJ2dGJiVmhSUzlrLXpYUVF0eFRBbnFFMENieUFFaXpyZVRWSjNocmgxWmdiMjVCeTlUa1Nwb1lrcWk3a1pYRGd0akZEakZWczI4dU9CZXY5TXJxWGZuanZtLVZzeVFkVg?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:47:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVQ4blh1a3RCRm11UjlwczlXdUs2dGF3WkNlYVdRTXpoWVB4WnJRVEJPLXlLSUpKMHlUdlo4YWRKU0xCVWlPcjZSeWRZNm0wSkUtUmJlUkRpcVJJYWNGaGVDS3R1ZzVfTlljRDlaMmcwRHdsU20wTnVTekZ0MUdwVWlSOE9sTVhMS0FLM2tjQVbSAaQBQVVfeXFMTmhRUHRzcEUwX2V2WWdvbWtHUXBLczRCdl9QRWdzamltbUR2VjhLQVBnMmdnQm9OZTFoZXhMMkk2SzFUaDYtakx6bVBldVZOQVRWMi15Wm1EV0FkeE1hVTljZFJuallkVVZnWGtVNW1Xejh0eEZVb0pMZXdOSzFXMGgyNldsdUN2eWRoQjBBWk4xT2M4ZVpkREo2LUV2RUc1VGlaUU8?oc=5 | https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEFlX29GSm50OS1PT3Y5YVlNTHBSdmsyUWJNVHNtNklIY09qM3hpbjJXdU5Zenk0RUdSWFZlX05BSEtvTlNXQ2h5c29Oa3hEaDJ2dGJiVmhSUzlrLXpYUVF0eFRBbnFFMENieUFFaXpyZVRWSjNocmgxWmdiMjVCeTlUa1Nwb1lrcWk3a1pYRGd0akZEakZWczI4dU9CZXY5TXJxWGZuanZtLVZzeVFkVg?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:47:05+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEFlX29GSm50OS1PT3Y5YVlNTHBSdmsyUWJNVHNtNklIY09qM3hpbjJXdU5Zenk0RUdSWFZlX05BSEtvTlNXQ2h5c29Oa3hEaDJ2dGJiVmhSUzlrLXpYUVF0eFRBbnFFMENieUFFaXpyZVRWSjNocmgxWmdiMjVCeTlUa1Nwb1lrcWk3a1pYRGd0akZEakZWczI4dU9CZXY5TXJxWGZuanZtLVZzeVFkVg?oc=5 | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-23T01:47:10+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE1pNEt4amlxRVN5TE1MREJWUmZqU0p5NFVSbS1fVVZ0cVZEVXN3YnBlY1pfZDlpM3BMVzVkME8yclBVNWRHRXZRLUczd3BYa2Y0d1BrQzlaZ01mSm1UbVRDVjc4RlB0U24tX1pUWXpCUjNOQdIBggFBVV95cUxNZnBYZEhKNDE3TEdNMmtSU3lzXzV3cDBybEFUT3ZqZzdMcGc0R0REZG1mQlE4aVk3TXB0MklFSEtobW9RbmQ4QmtIdnd2MGhIT0kxMzZHUkpiRFRzb2VfeDdZanEzbjVGV19zUzc0a183U2h2ZlRDZ2NaazZSeWZTLWpR?oc=5 | https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEFlX29GSm50OS1PT3Y5YVlNTHBSdmsyUWJNVHNtNklIY09qM3hpbjJXdU5Zenk0RUdSWFZlX05BSEtvTlNXQ2h5c29Oa3hEaDJ2dGJiVmhSUzlrLXpYUVF0eFRBbnFFMENieUFFaXpyZVRWSjNocmgxWmdiMjVCeTlUa1Nwb1lrcWk3a1pYRGd0akZEakZWczI4dU9CZXY5TXJxWGZuanZtLVZzeVFkVg?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:47:15+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU5PZl9yUjBmYm5vZWhHWHBiQWh2SjhzZlp1Y2U0ZktvMVVCNGhUVFVlT094MDVyRmZFbFJCMkVtUGV0b1M3eVk1aDVJdjZ5b0pERWpXb3RwOUtYSlRtUjRtaE5ZRC1PU0IwT3lpbXBkYkxhMkNuMlBYOFZHRFNDTXNCZnRKbUl5VjZzN1FBdHVHeVphX29qbnpRaS1pODJGQTFydlRuT0tTX1hhWlV6N9IBuAFBVV95cUxQZ0JfOVNuUUJURDJJMWd6VFpUOVMyRVJVU3JkckJZcTJadFdWNGZkMHUxVVVMN20yVkZmcFd6M05vUU5DekM0NlhpZVpWOVI5OGRpSExKSkRRbE1Cd3JYRWJ2dDktZzRteGF6aFNBUW8xT21TSHBVYTE4RHNWTkIwR1dPWHpvdDl5QXdSRWNUOUFfRUJFZ1Jya2FQS1Q3dTBsVXFtc1d4WmdVN3FCOGdGZVVyWXdOZThS?oc=5 | https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEFlX29GSm50OS1PT3Y5YVlNTHBSdmsyUWJNVHNtNklIY09qM3hpbjJXdU5Zenk0RUdSWFZlX05BSEtvTlNXQ2h5c29Oa3hEaDJ2dGJiVmhSUzlrLXpYUVF0eFRBbnFFMENieUFFaXpyZVRWSjNocmgxWmdiMjVCeTlUa1Nwb1lrcWk3a1pYRGd0akZEakZWczI4dU9CZXY5TXJxWGZuanZtLVZzeVFkVg?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:47:19+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5 | https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:47:24+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/ | https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:47:29+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5 | https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+   "same": false,
+   "at": "2026-12-23T01:47:35+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE1pNEt4amlxRVN5TE1MREJWUmZqU0p5NFVSbS1fVVZ0cVZEVXN3YnBlY1pfZDlpM3BMVzVkME8yclBVNWRHRXZRLUczd3BYa2Y0d1BrQzlaZ01mSm1UbVRDVjc4RlB0U24tX1pUWXpCUjNOQdIBggFBVV95cUxNZnBYZEhKNDE3TEdNMmtSU3lzXzV3cDBybEFUT3ZqZzdMcGc0R0REZG1mQlE4aVk3TXB0MklFSEtobW9RbmQ4QmtIdnd2MGhIT0kxMzZHUkpiRFRzb2VfeDdZanEzbjVGV19zUzc0a183U2h2ZlRDZ2NaazZSeWZTLWpR?oc=5 | https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5": {
+   "same": false,
+   "at": "2026-12-23T01:47:40+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5 | https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU5PZl9yUjBmYm5vZWhHWHBiQWh2SjhzZlp1Y2U0ZktvMVVCNGhUVFVlT094MDVyRmZFbFJCMkVtUGV0b1M3eVk1aDVJdjZ5b0pERWpXb3RwOUtYSlRtUjRtaE5ZRC1PU0IwT3lpbXBkYkxhMkNuMlBYOFZHRFNDTXNCZnRKbUl5VjZzN1FBdHVHeVphX29qbnpRaS1pODJGQTFydlRuT0tTX1hhWlV6N9IBuAFBVV95cUxQZ0JfOVNuUUJURDJJMWd6VFpUOVMyRVJVU3JkckJZcTJadFdWNGZkMHUxVVVMN20yVkZmcFd6M05vUU5DekM0NlhpZVpWOVI5OGRpSExKSkRRbE1Cd3JYRWJ2dDktZzRteGF6aFNBUW8xT21TSHBVYTE4RHNWTkIwR1dPWHpvdDl5QXdSRWNUOUFfRUJFZ1Jya2FQS1Q3dTBsVXFtc1d4WmdVN3FCOGdGZVVyWXdOZThS?oc=5": {
+   "same": true,
+   "at": "2026-12-23T01:47:44+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-23T01:47:49+00:00"
+  },
+  "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/ | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-23T01:47:55+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE1pNEt4amlxRVN5TE1MREJWUmZqU0p5NFVSbS1fVVZ0cVZEVXN3YnBlY1pfZDlpM3BMVzVkME8yclBVNWRHRXZRLUczd3BYa2Y0d1BrQzlaZ01mSm1UbVRDVjc4RlB0U24tX1pUWXpCUjNOQdIBggFBVV95cUxNZnBYZEhKNDE3TEdNMmtSU3lzXzV3cDBybEFUT3ZqZzdMcGc0R0REZG1mQlE4aVk3TXB0MklFSEtobW9RbmQ4QmtIdnd2MGhIT0kxMzZHUkpiRFRzb2VfeDdZanEzbjVGV19zUzc0a183U2h2ZlRDZ2NaazZSeWZTLWpR?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-23T01:48:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU5PZl9yUjBmYm5vZWhHWHBiQWh2SjhzZlp1Y2U0ZktvMVVCNGhUVFVlT094MDVyRmZFbFJCMkVtUGV0b1M3eVk1aDVJdjZ5b0pERWpXb3RwOUtYSlRtUjRtaE5ZRC1PU0IwT3lpbXBkYkxhMkNuMlBYOFZHRFNDTXNCZnRKbUl5VjZzN1FBdHVHeVphX29qbnpRaS1pODJGQTFydlRuT0tTX1hhWlV6N9IBuAFBVV95cUxQZ0JfOVNuUUJURDJJMWd6VFpUOVMyRVJVU3JkckJZcTJadFdWNGZkMHUxVVVMN20yVkZmcFd6M05vUU5DekM0NlhpZVpWOVI5OGRpSExKSkRRbE1Cd3JYRWJ2dDktZzRteGF6aFNBUW8xT21TSHBVYTE4RHNWTkIwR1dPWHpvdDl5QXdSRWNUOUFfRUJFZ1Jya2FQS1Q3dTBsVXFtc1d4WmdVN3FCOGdGZVVyWXdOZThS?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "same": false,
+   "at": "2026-12-23T01:48:06+00:00"
   }
  }
 }
