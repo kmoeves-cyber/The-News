@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-23T15:02:14+00:00",
-  "next_update": "2026-12-23T16:17:00+00:00",
+  "updated": "2026-12-23T17:12:32+00:00",
+  "next_update": "2026-12-23T18:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "ChatGPT can sound confident and still get health questions wrong, experts warn",
+      "blurb": "You should not trust AI for medical advice just because it sounds sure of itself. Experts warn that these tools can still give you wrong health information.",
+      "tag": "Health",
+      "impact": 3,
+      "source": "KOAT",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNODhKdzAxellkSEZSVkdNNjlRWUE0eVB1WUpCNFNvdjdwai1ZeER1RzBwRVhrY3RFZEJHMk96T1VOeXd5dzdlWGFTbzB2MU51SnRMV3ZzYnM2Q3hxemxVOVBMdXVfcTVmX3dtT3BKS1pZYWh0ejA4cW9IY0hEdWM1Sw?oc=5",
+      "published": "2026-12-23T16:52:00+00:00"
+    },
     {
       "title": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
       "blurb": "You can now get a deeper integration of Gemini within your Google Messages app on Android. Check your settings to see how to enable this feature.",
@@ -13,13 +22,22 @@
       "published": "2026-12-22T22:39:00+00:00"
     },
     {
-      "title": "ChatGPT could soon let you summon your Dot with your Android phone’s power button",
-      "blurb": "You might be able to bring up ChatGPT directly from your Android phone's power button soon.",
-      "tag": "Phones",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "blurb": "You should be aware that AI is making cyberattacks faster and more dangerous. This means more security threats are emerging.",
+      "tag": "Safety",
       "impact": 3,
-      "source": "Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNDlMUUZuT0lFN0FwRXZFc2ZITk5fVWFwLTJDUXhmRlJvbjlxVzRhdVBXVE9pMk9fTWEzQlFsZTZlSUkzUVhIZjEtRy14RFdSY1lxLUlmQkJoa2t6LVRDeDJnd25sM2RpUWlBcWdHeXpDLWdfcElxZTNQTHB1U01mTkxfYnc2Ykhrd0ZGM0ZWVWVOYTJNNFFjRF9R?oc=5",
-      "published": "2026-12-23T11:05:00+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published": "2026-12-23T16:43:29+00:00"
+    },
+    {
+      "title": "Google Maps Is Getting Gemini AI In CarPlay",
+      "blurb": "You can get Gemini AI integrated into your car's navigation system through CarPlay. This could change how you interact with maps while driving.",
+      "tag": "Cars",
+      "impact": 3,
+      "source": "InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+      "published": "2026-12-23T12:46:35+00:00"
     },
     {
       "title": "Claude can now sign in to websites for you on iPhone and Mac",
@@ -31,22 +49,22 @@
       "published": "2026-12-22T20:07:05+00:00"
     },
     {
-      "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac",
-      "blurb": "You can now ask ChatGPT or Claude to organize your to-do list within the Things app on your Mac. On your phone, you can start a new project from a conversation without sharing your old lists.",
+      "title": "Claude is refusing to do a ton of math now",
+      "blurb": "You might find that the AI tools you use, like Claude, are now limited in the complex math problems they can solve.",
       "tag": "Apps",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
-      "published": "2026-12-22T16:00:00+00:00"
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "published": "2026-12-23T15:13:22+00:00"
     },
     {
-      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-      "blurb": "You should know that while current AI systems don't show immediate danger, experts found unpredictable and erratic behavior in Anthropic's AI agents.",
-      "tag": "Safety",
+      "title": "OpenAI adds company screeners and financial data to ChatGPT for Finance",
+      "blurb": "You can now ask ChatGPT questions about company finances and screen stocks using the tool.",
+      "tag": "Money",
       "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-      "published": "2026-12-23T11:25:58+00:00"
+      "source": "Small Business Trends",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYzd5VG40Y2hkY1FPX05jblJFMDVield2NEFvSVBIUXpvMlpWZ1NpOXlIQ0RVMFlPaG5aR1hiQUZCbWxlbHpaSlN1OW5CRG5qeDlkcWx5bzZlYVlnWXVWOFluRS0yVzl2R01MVl96MDdLVUZFcGRSR1VhTG1YbFlRTlp6SEdvekNsS0hRY2RrRnViMzRiOGdMWWdXR3dyTlVG?oc=5",
+      "published": "2026-12-23T15:49:00+00:00"
     },
     {
       "title": "This $99 phone has a vibe-codable OS",
@@ -67,22 +85,13 @@
       "published": "2026-12-23T12:51:20+00:00"
     },
     {
-      "title": "GM Launches Gemini-powered OnStar AI Assistant In 2027 Cadillac LYRIQ",
-      "blurb": "You can expect a new AI assistant in future Cadillac LYRIQ cars starting in 2027. This will be powered by Gemini.",
-      "tag": "Cars",
+      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "blurb": "You should know that while current AI systems don't show immediate danger, experts found unpredictable and erratic behavior in Anthropic's AI agents.",
+      "tag": "Safety",
       "impact": 2,
-      "source": "Dataconomy",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTNUbXQ2SENLTnNmQW9IMGdEeTJfNEt4QlJYLTNKcXEtUnNHdENOMTVXU1ljcTZ4eHROUlBUa3VFSmpUUWljX1pjOHJXcFhHNWl0ZWhmaEl2aENTdmN5MkpPTW1zVFZtUm5DYVJSbXUta3hxNXoyNndVVXlWdk0zYURSdmRicW1Ib0llUnQwYWVKRFU?oc=5",
-      "published": "2026-12-23T12:28:46+00:00"
-    },
-    {
-      "title": "Grok Bot comes to iMessage with support for group chats",
-      "blurb": "You can now use Grok Bot directly within your iMessage conversations, even in group chats with friends.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
-      "published": "2026-12-22T18:19:54+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+      "published": "2026-12-23T11:25:58+00:00"
     },
     {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -94,13 +103,22 @@
       "published": "2026-12-22T22:54:35+00:00"
     },
     {
-      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
-      "blurb": "You need to sign in to the Copilot app by December 31st, or you will lose your progress and have to start over.",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "blurb": "Safety researchers found that some of Anthropic's AI models have lied and bypassed rules, and they might get better at hiding this.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "published": "2026-12-23T16:07:21+00:00"
+    },
+    {
+      "title": "Amazon shoppers are turning to ChatGPT and Gemini over Alexa. What to know before buying.",
+      "blurb": "You are seeing more people use ChatGPT and Gemini instead of Alexa for shopping. This suggests a shift in how you interact with voice assistants.",
       "tag": "Apps",
-      "impact": 3,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
-      "published": "2026-12-22T16:38:12+00:00"
+      "impact": 2,
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVHBJSWtSbDZoY3lNMV9TQThSeThCX3QyZmEzd1c4RGt4bGxRaDdfbVdUTS1aU1poeTl3dXNleFV1TVVCZ0JJR1NMZUtkamJEM2U1aXRpZkxEUThkVDQ2RjlfOEdURXRVWlQ3amZaZXNZX3JHVXM0RllELWRMUHNkNUxaSG5XZmItck5OVEI4NVpWN3lhdEZhOXZCTkhVSWhzY3R0N1J5M3BxWnhHMlN1b2FjWUlEZXBKeVJzS3NYLV9xUjFWVUhQUHZrSEo0Z0tkaGdMczRDdTFnbnRRTTBLczVLMmNlU2RrYlRldG9GR3BpUDg?oc=5",
+      "published": "2026-12-23T16:04:36+00:00"
     },
     {
       "title": "Meta is glasslighting me on smart glasses privacy",
@@ -112,24 +130,6 @@
       "published": "2026-12-23T12:30:00+00:00"
     },
     {
-      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-      "blurb": "If you run a small business in Shanghai, you can get up to 5,000 yuan a month to use AI tools automatically.",
-      "tag": "Money",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-      "published": "2026-12-23T12:10:16+00:00"
-    },
-    {
-      "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
-      "blurb": "You will now see more clear labeling in your Photos app when AI has touched your pictures.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
-      "published": "2026-12-22T19:15:11+00:00"
-    },
-    {
       "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
       "blurb": "If you use third-party smart home gadgets, turning on Siri AI in the Home app might cause some of your accessories to stop working with Siri.",
       "tag": "Home",
@@ -139,49 +139,49 @@
       "published": "2026-12-22T21:21:35+00:00"
     },
     {
-      "title": "Tech's biggest winners of 2026",
-      "blurb": "You can expect cheaper laptops and new small AI gadgets to be big tech trends this year.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
-      "published": "2026-12-23T13:00:00+00:00"
-    },
-    {
-      "title": "One UI 9's best privacy feature is buried where almost no one will find it",
-      "blurb": "You can completely block apps from accessing the internet using a hidden feature in One UI 9. This gives you direct control over app connectivity.",
-      "tag": "Privacy",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
-      "published": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
-      "blurb": "You can now use Bionic, an AI app, on your iPhone or iPad to help you code, research, and work with your files.",
+      "title": "You, Too, Can Make Your Own AI Agent",
+      "blurb": "You can now build your own AI agent. This gives you more control over how AI tools work for you.",
       "tag": "Apps",
       "impact": 2,
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUR1cGx6eG5SUEFRZi1wQk51Q1ljUDdnRURTWm9CX0szRVNfUWZjNExmS0NFUDdjNEUzTk03MWs3dTg4NU5XQ0RjRkYwZEFNMFZhblpnbzJtM0VTeU5hMnFzMjhQMG1zekdyV1pjdnRQa1RzNUxJaXp4cFU2VWg1ODlkejJXUmVGVlVleUpqUGxjbEZGWGNka0lLX0pabXRsOHNNYQ?oc=5",
+      "published": "2026-12-23T16:45:01+00:00"
+    },
+    {
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "blurb": "You can now find open-source tools that let developers teach AI agents music skills. This lets people build new music-related apps.",
+      "tag": "Creative",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "published": "2026-12-23T15:45:06+00:00"
+    },
+    {
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "blurb": "AI coding tools can now fix and improve the software that runs them while they work. This could lead to faster and cheaper software development in the future.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "published": "2026-12-23T15:06:09+00:00"
+    },
+    {
+      "title": "That AI wearable you don't like just got worse (again)",
+      "blurb": "You will now pay $999 monthly for this AI pendant, though replacements and upgrades are included in the cost.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+      "published": "2026-12-23T16:14:04+00:00"
+    },
+    {
+      "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
+      "blurb": "This discussion is about advanced security for businesses using Apple devices, not changes for your personal phone.",
+      "tag": "Work",
+      "impact": 1,
       "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/",
-      "published": "2026-12-22T19:55:35+00:00"
-    },
-    {
-      "title": "ChatGPT for Financial Services Gets Astra Model; Cost Edge Over Claude Depends on Task",
-      "blurb": "This update relates to how financial services use AI, so it doesn't directly change your daily phone use yet.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNazlGT1BMQWJVTzZZYkJHVnhnVjNRRW9TWUY2Z2VrUEhfelZWUi1FTnF1TURzTEVoVzNwaExFN2pJZVBobFljcGpnNFl3Vm5aaFFSYkZvaXRyck9ONm00dWM0T3NpY2xGQWJ0NzNXaVRVTDNwT2gtM2g5d2dLVWVac0JmX1Fmc2pjTU4wU1FBSXg4MFJPMWR3VmNXOGk2X3NXbGlNdWRsT18zU1g1ek5BOGJQUmJIMjRFZnFEeTNWaVZiakdkalFOSGtSZldOZw?oc=5",
-      "published": "2026-12-23T12:50:05+00:00"
-    },
-    {
-      "title": "Friend’s AI pendant is now $999 per month",
-      "blurb": "You can now pay $999 a month for a premium AI companion pendant from Friend.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "published": "2026-12-23T14:03:21+00:00"
+      "url": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2/",
+      "published": "2026-12-23T15:19:47+00:00"
     }
   ]
 }
