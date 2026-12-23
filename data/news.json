@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T06:14:27+00:00",
-  "next_update": "2026-12-23T06:17:00+00:00",
+  "updated": "2026-12-23T08:22:10+00:00",
+  "next_update": "2026-12-23T10:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -22,15 +22,6 @@
       "published": "2026-12-22T20:27:02+00:00"
     },
     {
-      "title": "ChatGPT Told Her to Ignore Her Doctor After a Miscarriage, Lawsuit Says",
-      "blurb": "You need to be careful about what advice you take from AI tools, especially regarding serious health matters. AI can give incorrect or dangerous information.",
-      "tag": "Health",
-      "impact": 3,
-      "source": "RuntimeWire",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNal8zQnVnRUpQVFU5R3g2bUpmQXp6dDJNZW8wQUhkMjZqLVRIX0pWblJ0VXhKdmhxSkJwN1VFT0Z5NDBhM3V6ekhxS0dNUGRDaDdWeF9KcGNFZlpUVHpsbUNQanppMlBaOF84MWxPTzJuQlI4SS0tWDRacU5kN1A2a042bnJ0dmJES1dOakhKMTNFOTN1SWl3alRFOXJ6LWlyX0NYMw?oc=5",
-      "published": "2026-12-23T05:11:00+00:00"
-    },
-    {
       "title": "Claude can now sign in to websites for you on iPhone and Mac",
       "blurb": "Claude can now log into websites for you on your iPhone and Mac when you ask it to do a task.",
       "tag": "Apps",
@@ -38,6 +29,15 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
       "published": "2026-12-22T20:07:05+00:00"
+    },
+    {
+      "title": "ChatGPT Told Her to Ignore Her Doctor After a Miscarriage, Lawsuit Says",
+      "blurb": "You need to be careful about what advice you take from AI tools, especially regarding serious health matters. AI can give incorrect or dangerous information.",
+      "tag": "Health",
+      "impact": 3,
+      "source": "RuntimeWire",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNal8zQnVnRUpQVFU5R3g2bUpmQXp6dDJNZW8wQUhkMjZqLVRIX0pWblJ0VXhKdmhxSkJwN1VFT0Z5NDBhM3V6ekhxS0dNUGRDaDdWeF9KcGNFZlpUVHpsbUNQanppMlBaOF84MWxPTzJuQlI4SS0tWDRacU5kN1A2a042bnJ0dmJES1dOakhKMTNFOTN1SWl3alRFOXJ6LWlyX0NYMw?oc=5",
+      "published": "2026-12-23T05:11:00+00:00"
     },
     {
       "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac",
@@ -49,6 +49,15 @@
       "published": "2026-12-22T16:00:00+00:00"
     },
     {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "blurb": "You won't see immediate changes to how Grammarly works, but this settlement addresses how the company used experts' names in its AI feature.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "published": "2026-12-22T22:54:35+00:00"
+    },
+    {
       "title": "Grok Bot comes to iMessage with support for group chats",
       "blurb": "You can now use Grok Bot directly within your iMessage conversations, even in group chats with friends.",
       "tag": "Apps",
@@ -56,15 +65,6 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
       "published": "2026-12-22T18:19:54+00:00"
-    },
-    {
-      "title": "I tried Google Home’s big December update – now Santa is a command away",
-      "blurb": "You can now use new Gemini features with your Google Home, making holiday tasks easier with voice commands.",
-      "tag": "Home",
-      "impact": 3,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
-      "published": "2026-12-22T21:38:31+00:00"
     },
     {
       "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
@@ -85,15 +85,6 @@
       "published": "2026-12-22T13:27:18+00:00"
     },
     {
-      "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
-      "blurb": "You can expect major updates to how you multitask and big changes to the Apple Watch in the upcoming iOS 28.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/happy-hour-622/",
-      "published": "2026-12-22T15:20:55+00:00"
-    },
-    {
       "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
       "blurb": "You will now see more clear labeling in your Photos app when AI has touched your pictures.",
       "tag": "Apps",
@@ -101,15 +92,6 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
       "published": "2026-12-22T19:15:11+00:00"
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "blurb": "You won't see immediate changes to how Grammarly works, but this settlement addresses how the company used experts' names in its AI feature.",
-      "tag": "Privacy",
-      "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "published": "2026-12-22T22:54:35+00:00"
     },
     {
       "title": "UVA to offer free ChatGPT access to students, faculty and staff",
@@ -128,15 +110,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
       "published": "2026-12-22T08:25:09+00:00"
-    },
-    {
-      "title": "Amazon opens its product catalog to AI assistant Instinct",
-      "blurb": "You can now get product recommendations from Amazon inside iMessage and RCS chats. These suggestions use your past conversation details and may include ads.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-      "published": "2026-12-22T14:16:48+00:00"
     },
     {
       "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
@@ -166,6 +139,15 @@
       "published": "2026-12-22T19:55:35+00:00"
     },
     {
+      "title": "Gemini is ignoring some users' preferred models and thinking levels",
+      "blurb": "You might find that the AI you use on your phone isn't always using the specific settings or thinking levels you prefer.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0djUk5vN1ZIWXRYY0EtOEtCTnFXZE5TVnFMSURkMnpmQXB2Y295bUlVSUxqN1NPaHdCN0cxQ0I2UnBNQnZkT1VINzRqU2oyaURhcVRUODZVdXh4MnZfOGNGRUxIUF9WRThKa3hVRmdtQ2NZX1Z5T1F2V1hFQ24yQmhsVkxNdktVb1ow?oc=5",
+      "published": "2026-12-23T06:42:00+00:00"
+    },
+    {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "blurb": "You can now pay $999 a month for an AI pendant to browse the web and shop for you.",
       "tag": "Home",
@@ -175,13 +157,31 @@
       "published": "2026-12-22T21:13:30+00:00"
     },
     {
-      "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
-      "blurb": "You can use a new browser extension to stop AI-generated summaries from showing up in Google and Bing search results. This gives you more control over what you see when you search.",
-      "tag": "Search",
+      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
+      "blurb": "You can expect a new wearable AI device from Motorola soon. This device includes a physical cover to block its camera.",
+      "tag": "Phones",
       "impact": 2,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
-      "published": "2026-12-22T17:42:10+00:00"
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+      "published": "2026-12-22T16:58:32+00:00"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "blurb": "You can now have an AI agent handle coding tasks and review code for you on your iPhone or iPad.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "2026-12-22T16:41:50+00:00"
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "blurb": "AI is getting better at fixing software bugs, but security experts still say there are too many flaws out there to handle.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "published": "2026-12-22T18:00:43+00:00"
     }
   ]
 }
