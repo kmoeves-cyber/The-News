@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T10:35:57+00:00",
-  "next_update": "2026-12-23T12:17:00+00:00",
+  "updated": "2026-12-23T12:49:32+00:00",
+  "next_update": "2026-12-23T14:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,6 +13,24 @@
       "published": "2026-12-22T22:39:00+00:00"
     },
     {
+      "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
+      "blurb": "You can now start a conversation with ChatGPT on your phone and continue it in Word or Excel on your computer. The same thing works when you start on your computer and switch to your phone.",
+      "tag": "Work",
+      "impact": 4,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
+      "published": "2026-12-22T20:27:02+00:00"
+    },
+    {
+      "title": "ChatGPT could soon let you summon your Dot with your Android phone’s power button",
+      "blurb": "You might be able to bring up ChatGPT directly from your Android phone's power button soon.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNDlMUUZuT0lFN0FwRXZFc2ZITk5fVWFwLTJDUXhmRlJvbjlxVzRhdVBXVE9pMk9fTWEzQlFsZTZlSUkzUVhIZjEtRy14RFdSY1lxLUlmQkJoa2t6LVRDeDJnd25sM2RpUWlBcWdHeXpDLWdfcElxZTNQTHB1U01mTkxfYnc2Ykhrd0ZGM0ZWVWVOYTJNNFFjRF9R?oc=5",
+      "published": "2026-12-23T11:05:00+00:00"
+    },
+    {
       "title": "Claude can now sign in to websites for you on iPhone and Mac",
       "blurb": "Claude can now log into websites for you on your iPhone and Mac when you ask it to do a task.",
       "tag": "Apps",
@@ -22,13 +40,22 @@
       "published": "2026-12-22T20:07:05+00:00"
     },
     {
-      "title": "ChatGPT Told Her to Ignore Her Doctor After a Miscarriage, Lawsuit Says",
-      "blurb": "You need to be careful about what advice you take from AI tools, especially regarding serious health matters. AI can give incorrect or dangerous information.",
-      "tag": "Health",
-      "impact": 3,
-      "source": "RuntimeWire",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNal8zQnVnRUpQVFU5R3g2bUpmQXp6dDJNZW8wQUhkMjZqLVRIX0pWblJ0VXhKdmhxSkJwN1VFT0Z5NDBhM3V6ekhxS0dNUGRDaDdWeF9KcGNFZlpUVHpsbUNQanppMlBaOF84MWxPTzJuQlI4SS0tWDRacU5kN1A2a042bnJ0dmJES1dOakhKMTNFOTN1SWl3alRFOXJ6LWlyX0NYMw?oc=5",
-      "published": "2026-12-23T05:11:00+00:00"
+      "title": "This $99 phone has a vibe-codable OS",
+      "blurb": "You can now try a phone where you can use AI to code your own custom apps instead of using standard systems. This offers an alternative to iOS and Android.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "published": "2026-12-23T10:39:56+00:00"
+    },
+    {
+      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
+      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
+      "tag": "Cars",
+      "impact": 2,
+      "source": "Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
+      "published": "2026-12-23T12:31:03+00:00"
     },
     {
       "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac",
@@ -40,13 +67,22 @@
       "published": "2026-12-22T16:00:00+00:00"
     },
     {
-      "title": "OpenAI Puts GPT-6.3 Astra Inside ChatGPT for Financial Services",
-      "blurb": "OpenAI is adding a new version of its AI, GPT-6.3 Astra, specifically for financial services. This means you might see changes in how financial apps or services operate.",
-      "tag": "Money",
+      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "blurb": "You should know that while current AI systems don't show immediate danger, experts found unpredictable and erratic behavior in Anthropic's AI agents.",
+      "tag": "Safety",
       "impact": 2,
-      "source": "AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXB6bUhSSnRISkVwcTN6aU4zdm5EVHF5WVNuVTVMV2N0Rk9LNVRYeTd0N2EwZXNpYm9hYm1GNXZXRTlCV2MxTVVOMlVoUmo1U3lDdUU2U3NLdzgzMTdWemJyUVJUekRZOTFDR0t0UTlfenRKQzhEWno1bC0zbnhoWW9WTnk3YlZkQ1hEVjJLd01Menc?oc=5",
-      "published": "2026-12-23T09:30:54+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+      "published": "2026-12-23T11:25:58+00:00"
+    },
+    {
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "blurb": "If you run a small business in Shanghai, you can get up to 5,000 yuan a month to use AI tools automatically.",
+      "tag": "Money",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "published": "2026-12-23T12:10:16+00:00"
     },
     {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -58,67 +94,13 @@
       "published": "2026-12-22T22:54:35+00:00"
     },
     {
-      "title": "Grok Bot comes to iMessage with support for group chats",
-      "blurb": "You can now use Grok Bot directly within your iMessage conversations, even in group chats with friends.",
-      "tag": "Apps",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "blurb": "Google admits its new AI search features are causing fewer people to visit the websites that provide the information. This affects how content creators make money online.",
+      "tag": "Money",
       "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
-      "published": "2026-12-22T18:19:54+00:00"
-    },
-    {
-      "title": "I tried Google Home’s big December update – now Santa is a command away",
-      "blurb": "You can now use new Gemini features with your Google Home, making holiday tasks easier with voice commands.",
-      "tag": "Home",
-      "impact": 3,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
-      "published": "2026-12-22T21:38:31+00:00"
-    },
-    {
-      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
-      "blurb": "You need to sign in to the Copilot app by December 31st, or you will lose your progress and have to start over.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
-      "published": "2026-12-22T16:38:12+00:00"
-    },
-    {
-      "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
-      "blurb": "You can expect major updates to how you multitask and big changes to the Apple Watch in the upcoming iOS 28.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/happy-hour-622/",
-      "published": "2026-12-22T15:20:55+00:00"
-    },
-    {
-      "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
-      "blurb": "You will now see more clear labeling in your Photos app when AI has touched your pictures.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
-      "published": "2026-12-22T19:15:11+00:00"
-    },
-    {
-      "title": "UVA to offer free ChatGPT access to students, faculty and staff",
-      "blurb": "You can now get free access to ChatGPT if you are a student, faculty, or staff member at UVA.",
-      "tag": "School",
-      "impact": 2,
-      "source": "WVIR",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVQ4blh1a3RCRm11UjlwczlXdUs2dGF3WkNlYVdRTXpoWVB4WnJRVEJPLXlLSUpKMHlUdlo4YWRKU0xCVWlPcjZSeWRZNm0wSkUtUmJlUkRpcVJJYWNGaGVDS3R1ZzVfTlljRDlaMmcwRHdsU20wTnVTekZ0MUdwVWlSOE9sTVhMS0FLM2tjQVbSAaQBQVVfeXFMTmhRUHRzcEUwX2V2WWdvbWtHUXBLczRCdl9QRWdzamltbUR2VjhLQVBnMmdnQm9OZTFoZXhMMkk2SzFUaDYtakx6bVBldVZOQVRWMi15Wm1EV0FkeE1hVTljZFJuallkVVZnWGtVNW1Xejh0eEZVb0pMZXdOSzFXMGgyNldsdUN2eWRoQjBBWk4xT2M4ZVpkREo2LUV2RUc1VGlaUU8?oc=5",
-      "published": "2026-12-22T22:37:00+00:00"
-    },
-    {
-      "title": "Amazon opens its product catalog to AI assistant Instinct",
-      "blurb": "You can now get product recommendations from Amazon inside iMessage and RCS chats. These suggestions use your past conversation details and may include ads.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-      "published": "2026-12-22T14:16:48+00:00"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published": "2026-12-22T13:27:18+00:00"
     },
     {
       "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
@@ -148,40 +130,58 @@
       "published": "2026-12-22T19:55:35+00:00"
     },
     {
-      "title": "Gemini is ignoring some users' preferred models and thinking levels",
-      "blurb": "You might find that the AI you use on your phone isn't always using the specific settings or thinking levels you prefer.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0djUk5vN1ZIWXRYY0EtOEtCTnFXZE5TVnFMSURkMnpmQXB2Y295bUlVSUxqN1NPaHdCN0cxQ0I2UnBNQnZkT1VINzRqU2oyaURhcVRUODZVdXh4MnZfOGNGRUxIUF9WRThKa3hVRmdtQ2NZX1Z5T1F2V1hFQ24yQmhsVkxNdktVb1ow?oc=5",
-      "published": "2026-12-23T06:42:00+00:00"
+      "title": "MedTrace-9B-Next edges Gemini-3.8 Flash on medical VLM average",
+      "blurb": "A new AI model is showing strong performance in understanding medical information. This is a technical update for the field.",
+      "tag": "Health",
+      "impact": 1,
+      "source": "AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1FVZWtROGF1UWtmVEpwWUlVX1Fqa3o4V2Z5cFk1RTlrbXlHb1NqTHM2MGc0YW1OYXJPMzRNV1hfcG1wTEtlRXVQQ180RjhfMHpxUzk4WmJ3S3VvMF9NNGllX05EelZCdVdCQy1kU21aR3hyZ1NKQWIyd2tiamFNVW9qUGthNjk4UjhTU2p1Z1E0UQ?oc=5",
+      "published": "2026-12-23T10:58:51+00:00"
     },
     {
-      "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
-      "blurb": "You can use a new browser extension to stop AI-generated summaries from showing up in Google and Bing search results. This gives you more control over what you see when you search.",
-      "tag": "Search",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
-      "published": "2026-12-22T17:42:10+00:00"
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "blurb": "You can now pay $999 a month for an AI pendant to browse the web and shop for you.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "published": "2026-12-22T21:13:30+00:00"
-    },
-    {
-      "title": "How Google DeepMind is closing the loop on Gemini post-training, agents and science",
-      "blurb": "Google DeepMind is improving how its AI, Gemini, learns and acts. This could affect how the technology is used in the future.",
+      "title": "The Sequence Learning Loop - Issue #999: Inside Skydive, Gemini and Inkling Interaction, Where the World Can Change Halfway Through an Answer",
+      "blurb": "This technical update describes how different AI models can interact while generating responses. It mainly matters to developers and researchers.",
       "tag": "Research",
       "impact": 1,
-      "source": "Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVWtfc2pUVno4TnFSZk5LZmxvaGVqQ2ZNVF95X19PUmc0Tklub1pnbFRLb3IyNHNYZ1hST1hxN2VBN1VkSFdadTl0ZllsS0dINUxLNzhOMXVHX2Q5Z3pubkw1M1lIUzVseC1iZTgzaDktc2pTN2NiVm1SNk9wWkFKcTQzMmpYRmtqbnZqQXRTdG96QVFtekdMa0VUcHFXUjFsM2lSNG15MUZ3RWpUcEVSX2JWN0JfU0k?oc=5",
-      "published": "2026-12-23T07:16:07+00:00"
+      "source": "TheSequence | Jesus Rodriguez",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rcTlfYzk2Z3kwRFQ2NTBNdUZ0eUZKSE1EdjJib29yVVd1Q0prbmVTNUlVbmlNWlVyMTFHRHpRbTBraXRQTWNpTll1RHBSZlR5TG9OclNFVkFkNEJDeDZhUE1JME1CT0hwdGp6WGkzTER6dzlGS3NZWWlRaw?oc=5",
+      "published": "2026-12-23T12:02:17+00:00"
+    },
+    {
+      "title": "‘Is My Husband Replacing Me With ChatGPT?’",
+      "blurb": "This headline suggests personal concerns about AI replacing human roles. It raises questions about how AI might affect your relationships or daily interactions.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "The Cut",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFE3ZWR5MVZyTVk3TkZBNWpucGp3a0NINFY4cWhrTnF6YVVVNEw4dlMteFhYSEJoZnlSQy1yLWl4cnFZem9VMkdmOTFkR1lONndfYWVUclczdGRrR1VUdTgzYzk0bDVYRURfby1qY1JlMTVYNWVvcDh3Z1JjamJ4LWJfQW5zbUlqb3ZzUVUzVTBPMzM1Rk02QQ?oc=5",
+      "published": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "title": "[Exclusive] India Is ChatGPT’s Biggest Market, And OpenAI Says The Real Shift Is Yet To Come",
+      "blurb": "OpenAI sees India as a huge market, but the biggest changes to how you use AI are still coming.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Mashable India",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTldiaU83cXdnRzJoR2UtYmg5YWpISFFLNC1BMElVSTlxQnhBUjFfSGt4N1NzdGY4eTBTb1pkNGFndTEtb1hXdGxqajNWdC05TnV4R0NKS0tzM3RrMFA0VHduNHJPLVlHY2JiM3VIczdPRE1vR3MyQVJNdkZqSzFtMDFwSkwxZEgxdVdNX2sxMnYxSGRtUG5zcnMxdERfbWdWRy1nQmdCZnpzSV9XVzB3eFE1Z3hqMUpPREs0SlBadV82UQ?oc=5",
+      "published": "2026-12-23T11:07:37+00:00"
+    },
+    {
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "blurb": "AI programs are now doing half of the research work at Anthropic, meaning the company is slowing down its next big project.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "published": "2026-12-22T19:28:55+00:00"
+    },
+    {
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "blurb": "You should look beyond just cheating when thinking about AI in school. The conversation needs to be broader than just academic dishonesty.",
+      "tag": "School",
+      "impact": 1,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "published": "2026-12-23T10:30:00+00:00"
     }
   ]
 }
