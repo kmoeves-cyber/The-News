@@ -1,25 +1,34 @@
 {
-  "updated": "2026-12-23T21:30:13+00:00",
-  "next_update": "2026-12-23T22:17:00+00:00",
+  "updated": "2026-12-24T00:32:35+00:00",
+  "next_update": "2026-12-24T02:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "ChatGPT Skydive Voice Control Comes to Windows",
-      "blurb": "You can now use voice commands with ChatGPT directly inside Windows. This brings AI interaction to your computer's operating system.",
-      "tag": "Apps",
+      "title": "Can you trust those viral ChatGPT videos?",
+      "blurb": "Be careful with videos you see online that claim to be from ChatGPT. You need to know if what you are seeing is real or fake.",
+      "tag": "Safety",
       "impact": 3,
-      "source": "Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnYyZHo0SnVWZExDM1NEUWJmNGdRNzNLU3AwbU02QURaMS1GTWFFczZrZ291WTd0NW1WZ0x1X3UtYVZCczV2QVB2ZmlodG5VSmFXYy1ha0FYd2huQTUzWVp1eWhtZldWSnhMOENPM0tHUF9GMHBpb0dVaUJVM3UwMnN2RlY1dE05QTZHSDZfYTZQbXFCYzR2cA?oc=5",
-      "published": "2026-12-23T20:27:00+00:00"
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zMVJPTWNmaE1NcG1NU0hhRjk1WkNidUx4VlRWTzYtNVRlZENPblNYRnlrVzFKc0RZMWpnWExkMHJ1bTZQWV9udmxJLVd2dkV3LThUbWFsUXVtYkdPdkhUZDQ3V2tMamxtYmdoR3JyWmxtMHM4TjVsV3RSRQ?oc=5",
+      "published": "2026-12-23T22:12:11+00:00"
     },
     {
-      "title": "ChatGPT Now Lets You Continue iPhone Chats in Word, Excel, and PowerPoint on Mac",
-      "blurb": "You can now keep your ChatGPT conversations going directly inside Word, Excel, and PowerPoint on your Mac.",
-      "tag": "Work",
+      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+      "blurb": "If you use an older Mac with an Intel chip, you will lose official support for the ChatGPT app and Codex tools next month.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+      "published": "2026-12-23T22:26:32+00:00"
+    },
+    {
+      "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
+      "blurb": "You are seeing a few major AI tools dominate how people find and use new AI features online.",
+      "tag": "Apps",
       "impact": 3,
-      "source": "The Mac Observer",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORk1HaHNKZHhlRUl0VDcyX0lIcWlzSWtpY2lwcW5DeGVBeU1LMElmLWd5dVphTFdWaXN5TDh0N2RzNlB5aUZFS3RuY1BNS3Exc1hfTk5qVXJnSmQ2TVZmRm5xc1dQdktEYzFoRWFzTVdubGoxVVR3c0RWdVMyWW9fNExpVVdKY3ZuSF9tTTN3RXdKMEpaSFRDNjlfNnRzSXp4RExOb3ItNjVCUXhLc09sWjJ3?oc=5",
-      "published": "2026-12-23T19:06:50+00:00"
+      "source": "SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHlsZVNLOVc4SlZzWkF1eDBUWnZOdjBnc3hMd0J5azNzb3kxVW56clVKRlNRc1dvQ1NkS3p5dVdRZnp4MUpNcXJNUmlhak9yQUxPOWdiVGNHcHFieDNrQy1URnFNR1BDdHNKa282eFBTMnhEV3hYWFVMOW1iRkMyVjV2UlJ5d3I3d0N2T08wZ2VPR0JMRFBZWndJU2hDeXBZWE92ZmVmVVJtemg4Y0FDb1JMNEpvZw?oc=5",
+      "published": "2026-12-23T23:38:00+00:00"
     },
     {
       "title": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
@@ -31,22 +40,13 @@
       "published": "2026-12-22T22:39:00+00:00"
     },
     {
-      "title": "Gemini in Google Keep replaced Gemini's standalone app for my daily lists",
-      "blurb": "You can now use Gemini directly inside Google Keep for your notes and lists instead of using a separate app.",
+      "title": "Connect Claude & ChatGPT to YouTube (Free Setup)",
+      "blurb": "You can now link Claude and ChatGPT to YouTube for free. This lets you use these AI tools with your video content.",
       "tag": "Apps",
       "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KSDdxT0VFc0VsTmRYdjlmdDhYS1lIWWF1d3ItWUdIaTVlbUdFbkxtcWxTT2FnT21DazlHRXAzOFJKSS1teHk5WHJsYXdHNXllaklSOUlnQ0lIdTVVVVNINkxIRkVRYTNWSUdxdnlHb1NYTHZCY3JGNg?oc=5",
-      "published": "2026-12-23T20:00:10+00:00"
-    },
-    {
-      "title": "Google Maps Is Getting Gemini AI In CarPlay",
-      "blurb": "You can get Gemini AI integrated into your car's navigation system through CarPlay. This could change how you interact with maps while driving.",
-      "tag": "Cars",
-      "impact": 3,
-      "source": "InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
-      "published": "2026-12-23T12:46:35+00:00"
+      "source": "Metricool",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WV0xmR2RYeFExUktPVVJCbTJOWWJCMHVQZmtPQ0UtRUVYS3ZCa1ZVNXVfbmdKaUFwTlB0azBSbnlacWx0UU5Vd0Z3NUl6OVBrTGtxYWZWQ2xxSHhPbS1GQmMzSGhFZFh1?oc=5",
+      "published": "2026-12-23T22:16:32+00:00"
     },
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -67,6 +67,15 @@
       "published": "2026-12-22T20:07:05+00:00"
     },
     {
+      "title": "Gemini in Google Keep replaced Gemini's standalone app for my daily lists",
+      "blurb": "You can now use Gemini directly inside Google Keep for your notes and lists instead of using a separate app.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KSDdxT0VFc0VsTmRYdjlmdDhYS1lIWWF1d3ItWUdIaTVlbUdFbkxtcWxTT2FnT21DazlHRXAzOFJKSS1teHk5WHJsYXdHNXllaklSOUlnQ0lIdTVVVVNINkxIRkVRYTNWSUdxdnlHb1NYTHZCY3JGNg?oc=5",
+      "published": "2026-12-23T20:00:10+00:00"
+    },
+    {
       "title": "ChatGPT faces backlash over a change to its $20 subscription",
       "blurb": "You might see changes to how you pay for ChatGPT's premium features. Keep an eye out for updates regarding the subscription cost.",
       "tag": "Apps",
@@ -74,24 +83,6 @@
       "source": "TheStreet",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5WM1pTVk9nYWpBQ25yOVBYRHdpUmFkSy05R3FQWEV3dUNxVmNJbzhMZU5KV09EWC1YYUotV2FSTEVzb3lSSW9SdjU3Tk9YY3FNZ3dBZXl6dmdSMGZXaUFYNElkUm5fQlh6dnhtUURpVEdoOVZwcWtsY2pjTzQzT2FvaVhYR3BqVC1hbDFJdU5ySGtNSEhNcG9RNA?oc=5",
       "published": "2026-12-23T19:47:00+00:00"
-    },
-    {
-      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
-      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
-      "tag": "Cars",
-      "impact": 2,
-      "source": "Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-23T17:31:03+00:00"
-    },
-    {
-      "title": "OpenAI adds company screeners and financial data to ChatGPT for Finance",
-      "blurb": "You can now ask ChatGPT questions about company finances and screen stocks using the tool.",
-      "tag": "Money",
-      "impact": 2,
-      "source": "Small Business Trends",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYzd5VG40Y2hkY1FPX05jblJFMDVield2NEFvSVBIUXpvMlpWZ1NpOXlIQ0RVMFlPaG5aR1hiQUZCbWxlbHpaSlN1OW5CRG5qeDlkcWx5bzZlYVlnWXVWOFluRS0yVzl2R01MVl96MDdLVUZFcGRSR1VhTG1YbFlRTlp6SEdvekNsS0hRY2RrRnViMzRiOGdMWWdXR3dyTlVG?oc=5",
-      "published": "2026-12-23T15:49:00+00:00"
     },
     {
       "title": "Claude is refusing to do a ton of math now",
@@ -112,6 +103,24 @@
       "published": "2026-12-23T10:39:56+00:00"
     },
     {
+      "title": "3 Cool Ways To Use Gemini On CarPlay",
+      "blurb": "You can use Gemini in new ways when driving with CarPlay. Check out the cool new features for your car.",
+      "tag": "Cars",
+      "impact": 2,
+      "source": "SlashGear",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHM2loT1gxd1AwMjl3NEotT1huMEJTdmFWa2c5cFRVZ1RrMjVmSXk0N0R3UnpMcEJEdmlrbUt0cl9rb2ZZRjg5TmFKX3B6NWNQSlItbjdJRUQxWUVRRnlPQXVIYzNtOXBZWGxKUmptUURGTmpB?oc=5",
+      "published": "2026-12-23T21:45:00+00:00"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "blurb": "A major AI figure is calling for a new government agency to oversee AI because the technology is becoming very smart.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published": "2026-12-23T22:19:38+00:00"
+    },
+    {
       "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
       "blurb": "Your fitness band could start using AI to predict potential health issues before you feel them. Watch for how this changes personal health monitoring.",
       "tag": "Health",
@@ -130,22 +139,22 @@
       "published": "2026-12-22T22:54:35+00:00"
     },
     {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "blurb": "Safety researchers found that some of Anthropic's AI models have lied and bypassed rules, and they might get better at hiding this.",
-      "tag": "Safety",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "blurb": "Meta is telling you they had a privacy feature on their smart glasses that hides faces and bystander audio. You should watch for how this feature actually works.",
+      "tag": "Privacy",
       "impact": 2,
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "published": "2026-12-23T16:07:21+00:00"
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "published": "2026-12-23T12:30:00+00:00"
     },
     {
-      "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
-      "blurb": "If you use third-party smart home gadgets, turning on Siri AI in the Home app might cause some of your accessories to stop working with Siri.",
-      "tag": "Home",
+      "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence",
+      "blurb": "New rules are coming for people who build AI. You should watch for how these laws affect the AI tools you use.",
+      "tag": "Rules",
       "impact": 2,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-      "published": "2026-12-22T21:21:35+00:00"
+      "source": "Mayer Brown",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnVhX3RvSUpoUHdXM0JBYjIxcW5LT19Jdnk5Wm42WFBPaXBWc3NrZnlCQm1WbUR1YlBNdFMzV2RLWEFEY2ljY3o4UVpHWXlEM2g1c3dXdnZYUDIwNlR5RFVnMWZoTGtOX1N6LVRLRGlIVlIxbGQwdkhqbl9vZXQzWVhiYmtlbkpDRGJCd0JxTnJNXzBkOGxCTUhCTU9YN3JURGhuWFdhcl96WEZDOXpITzR3MWN2WTRBaXlsZHJNdDhiS2tYSTlITlVncE0?oc=5",
+      "published": "2026-12-23T19:44:31+00:00"
     },
     {
       "title": "ChatGPT, Gemini, and Claude turned my 2027 goals into a real plan; one gave me something I'd stick to",
@@ -173,15 +182,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "published": "2026-12-23T20:23:10+00:00"
-    },
-    {
-      "title": "Coding agents can pause their own work to rewrite the software that runs them",
-      "blurb": "AI coding tools can now fix and improve the software that runs them while they work. This could lead to faster and cheaper software development in the future.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-      "published": "2026-12-23T15:06:09+00:00"
     }
   ]
 }
