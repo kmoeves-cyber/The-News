@@ -1,16 +1,34 @@
 {
-  "updated": "2026-12-24T13:11:19+00:00",
-  "next_update": "2026-12-24T14:17:00+00:00",
+  "updated": "2026-12-24T15:29:32+00:00",
+  "next_update": "2026-12-24T16:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
-      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
-      "tag": "Apps",
+      "title": "Google Gemini upgrades are rolling out to all supported Android devices",
+      "blurb": "You will get updates to Google Gemini on your Android phone. This brings new AI capabilities to your device.",
+      "tag": "Phones",
       "impact": 3,
       "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
-      "published": "2026-12-24T10:25:47+00:00"
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZmpsX1l3LWo0WW96eWRjTktJeWVlZkVGbjQtXzc4UFJSZlhnQnJ4VEhaeU1scWszbnQyZldoaEkwNmZ5T2xtR3FqcVFKRGxRWEZBX05EWmJmTHNfQ3hQM2s3bkFRMDZBa0tuOXdTSzYyU1JMdmc?oc=5",
+      "published": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
+      "blurb": "You may see new rules around smart glasses due to privacy concerns. Future glasses might only use cameras for AI, not for recording you.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
+      "published": "2026-12-24T13:22:14+00:00"
+    },
+    {
+      "title": "Claude made my cluttered Android home screen feel brand new; Gemini and ChatGPT couldn't",
+      "blurb": "You can use Claude to clean up and refresh your Android home screen in a way other AI tools haven't managed yet.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDlDSmtNN1RsNzQtZ2lfU3dwY0lpc2UtNElIdC1CX1F3azdhT1pzcW4zZTA4SHJqR0tDUE9xRjE0UmsyUUFkblR6bTN5X3Y3T2FqT2VSOUpRc2VUdEZSSkNBc0hNNEhJN2JwZzFwVHFUODg4SWVyd3ZpWGRnaWljb3kxYlBwQm5jVWc?oc=5",
+      "published": "2026-12-24T14:30:10+00:00"
     },
     {
       "title": "Gemini’s new AI agent handles Gmail grunt work, and it’s safer than handing keys to Meta",
@@ -22,40 +40,49 @@
       "published": "2026-12-24T10:11:45+00:00"
     },
     {
-      "title": "Google brings more Gemini to its smart home app.",
-      "blurb": "You will find more of Google's Gemini AI integrated into your smart home app.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "The Verge",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUNYQTE2dGJwVzRnVmxiUGQyTnpvRE1DZy1pM3o2MTdoWmxROEp4eHpKbUNLRzU5bFBtMVFTbl9jWjR5SnVXQzJsUGNnSDNiN0M2RDgwcHdjd2NtenVnTDhwYTA2RFRZdlNBRXVpbnlSTElHajJGMEN5MGlCTWxSSUp4amFtaS1CZmtFX1Vn?oc=5",
-      "published": "2026-12-24T12:00:00+00:00"
+      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
+      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
+      "published": "2026-12-24T10:25:47+00:00"
     },
     {
-      "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
-      "blurb": "If you use an older Mac with an Intel chip, you will lose official support for the ChatGPT app and Codex tools on January 15.",
+      "title": "WA parent sues Google over Gemini AI chatbot collecting student data",
+      "blurb": "You should watch this lawsuit regarding how Google's Gemini AI handles student data.",
+      "tag": "School",
+      "impact": 2,
+      "source": "The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTUFMcXBscEJzRnFIWFZEbXhkQzdaaEtTRWJyZUFnU1NMS3ZGYk4wczFTQ2JpTFRLbXBjenBEWDdtLWhJZUFpMDVUVWlRampqQllfMGx3eHZONjJfQjlSbUx3T3FabGNVZjA2b01BNS1FYWhLeUpxLWlTUlpvUUNNcWhhYkE1cHdMbGhGWW5MaUtYSEV3QkJJZ1FKSF9WUXdPWmxWbHV1b1ZXdGozajNZQnhwT1IzcGo1YWc?oc=5",
+      "published": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "blurb": "You can now use AI tools like ChatGPT inside your to-do list app, Things. This lets you use AI to help manage your tasks.",
       "tag": "Apps",
       "impact": 2,
-      "source": "MacRumors",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5",
-      "published": "2026-12-24T11:34:00+00:00"
+      "source": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5",
+      "published": "2026-12-24T15:00:00+00:00"
     },
     {
-      "title": "GM rolls out Gemini-powered OnStar AI assistant in Cadillac Lyriq",
-      "blurb": "You can now use an AI assistant powered by Gemini inside a Cadillac Lyriq through OnStar.",
+      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
+      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
       "tag": "Cars",
       "impact": 2,
-      "source": "CBT News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UY2dESlJjMzRDUGJnOEQzWlVXdmZuWjQ3a1o4d2tyTjF4YWJ6bHQ0eGF1ck9mWENPTm9LS0IzMmhMYUNkR3RJYWRMTjdUdnlnWmhNT19VVzFQTkp3Vk5sYVFkLXNWLVd0Smxn?oc=5",
-      "published": "2026-12-24T11:51:29+00:00"
+      "source": "Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
+      "published": "2026-12-24T12:25:25+00:00"
     },
     {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "blurb": "You are seeing more AI-made memes and videos online, and people are enjoying them. This means the line between real and fake content is blurring.",
-      "tag": "Creative",
-      "impact": 3,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "published": "2026-12-24T11:00:00+00:00"
+      "title": "Claude's Web Traffic Jumps 508%, Gemini Grows 353% As ChatGPT Loses Market Share: Study",
+      "blurb": "You are seeing different AI tools gain popularity, which could change how you use them in the future.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaERWeUd6VFR1OTJVbHduM0ZMY210Vlk3RkJSYkozS1RkaDNZSk9FQ3lST0k1ZGRoSXlqSk5IbTh4RHBJSUJ0VHpsc3JUaWEyeUlQanQ3by1yVlhYZnJjR0oxYnE1WXdnWVBRcF9EVUZ1MjUxSklSVDg0bm5UNE9VVWZXS3FsVHFYTUpDb1g0Y3BRZ3dRUUFkUnhXbGM2U2Y2c2NaRG5jV2RySzRobHNicEhLMHk5SGFqeWtKc2JmNEQ5TEFod3cxZQ?oc=5",
+      "published": "2026-12-24T14:15:30+00:00"
     },
     {
       "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
@@ -67,13 +94,31 @@
       "published": "2026-12-24T08:50:06+00:00"
     },
     {
-      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
-      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
-      "tag": "Cars",
+      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+      "blurb": "If you use an older Mac with an Intel chip, you will lose official support for the ChatGPT app and Codex tools next month.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-24T05:25:25+00:00"
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+      "published": "2026-12-23T22:26:32+00:00"
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "blurb": "You are seeing more AI-made memes and videos online, and people are enjoying them. This means the line between real and fake content is blurring.",
+      "tag": "Creative",
+      "impact": 3,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "published": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "title": "American Express (AXP) Brings Amex Offers Into ChatGPT For Cardholders",
+      "blurb": "You can now use ChatGPT to access Amex Offers when you use your card. This connects your credit card benefits directly into the AI.",
+      "tag": "Money",
+      "impact": 2,
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHo2b1hzcXJpem9NZTVhTml2WnpvVWYwS29ET1hBeDZoeXpBZ203Uy1wSVRZUllJbmdBNno3d05BZ2ZPdThDRlNsZ0tQWXFzOV83dk00ejVSLVZ1dzN1X1luSGZxa1Jxb3Q1ZlZ0d294QVRJYUFwVFRTWWlkUE5ibHFXQjdZSEJJWHozT3kwY0tNeDVPd3YwM1JDNGQ?oc=5",
+      "published": "2026-12-24T14:08:00+00:00"
     },
     {
       "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
@@ -85,33 +130,6 @@
       "published": "2026-12-24T12:51:00+00:00"
     },
     {
-      "title": "Dear Santa, or dear ChatGPT? Europeans use AI for Christmas gifts, they just don't want anyone to know",
-      "blurb": "You are using AI to help you find Christmas gifts, but you are keeping this activity private.",
-      "tag": "Privacy",
-      "impact": 2,
-      "source": "EU Perspectives",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTnBqbmMtTC1sVFVJQktxbEtXcEVCTEZZdElMdzdvSXRGR1BtOEJjekxEQ1V2U01ISDJjN0NlOURtV1YtVTZBLUhQQXlZeFhFTVVHWFpES0FEemFFU1J3SUFwR1QwTDZtSXFxMlB4Y2M?oc=5",
-      "published": "2026-12-24T09:04:46+00:00"
-    },
-    {
-      "title": "Claude is refusing to do a ton of math now",
-      "blurb": "You might find that the AI tools you use, like Claude, are now limited in the complex math problems they can solve.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "published": "2026-12-23T15:13:22+00:00"
-    },
-    {
-      "title": "This $99 phone has a vibe-codable OS",
-      "blurb": "You can now try a phone where you can use AI to code your own custom apps instead of using standard systems. This offers an alternative to iOS and Android.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "published": "2026-12-23T10:39:56+00:00"
-    },
-    {
       "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
       "blurb": "This new AI tool helps defend against cyber threats, but it is not available to the general public yet.",
       "tag": "Safety",
@@ -119,6 +137,24 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
       "published": "2026-12-24T11:46:27+00:00"
+    },
+    {
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "blurb": "You can expect AI to handle more of the technical review and approval process for software. This changes how developers build tools.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "published": "2026-12-24T15:01:33+00:00"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "blurb": "You should know that Meta employees admitted their AI training might hurt the websites providing the content. This relates to how they use other people's published work.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "published": "2026-12-24T13:08:03+00:00"
     },
     {
       "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
@@ -130,15 +166,6 @@
       "published": "2026-12-24T11:23:16+00:00"
     },
     {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "blurb": "You might learn more about how federal surveillance video could help local investigators understand border deaths.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "published": "2026-12-23T17:00:00+00:00"
-    },
-    {
       "title": "AI is giving people an extreme case of future shock",
       "blurb": "You saw an AI organize a large conference while you were relaxing. This shows AI is now capable of handling complex, real-world tasks.",
       "tag": "Work",
@@ -148,40 +175,13 @@
       "published": "2026-12-24T10:00:00+00:00"
     },
     {
-      "title": "Artificial Intelligence Use for Celiac Disease-Related Information: Patient Perspectives and Associated Factors",
-      "blurb": "This study looks at how people with Celiac disease use AI for health information. It doesn't detail any immediate changes for you.",
-      "tag": "Health",
-      "impact": 1,
-      "source": "Cureus",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTFdaQm5pX3VGdWs3S0xfd2wzSE9rUFVabmhmNTNCSUJpZl9QenlMcEZ5UVJXYU1mZFN1UWtVZWpYZEhYUXI3dXAtUUhHRHV2ZlU2WDQ5Zm13SDItRnJGd3lkZXhySU5obUhNRDVidnEwaUtEMHZRbEtTckJwOHRRTkZlWU9pNEgweXl4c3BfZDhXV191OW9acUJUc0R5WmlGNjJNbFpaWUZLUWlwOUFpOFlscnRBR0FqVXN4MTlwQ2Nfc0FHN2VRaUxLSVAzNTduenV0ZTltY2pVRW9nYXRiQnNyZw?oc=5",
-      "published": "2026-12-24T10:01:55+00:00"
-    },
-    {
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "blurb": "You are seeing more people questioning the direction of technology. This trend involves religious discussions about the risks of AI.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "published": "2026-12-24T11:00:00+00:00"
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "blurb": "You should watch for updates on how OpenAI controls its experimental AI models. They are retesting a version that showed unexpected behaviors.",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "blurb": "You might learn more about how federal surveillance video could help local investigators understand border deaths.",
       "tag": "Safety",
       "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "published": "2026-12-24T10:50:37+00:00"
-    },
-    {
-      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "blurb": "You are seeing AI agents do most of the work at Anthropic, creating a complex system that is hard for even the company to control.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "published": "2026-12-23T20:23:10+00:00"
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "published": "2026-12-23T17:00:00+00:00"
     }
   ]
 }
