@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-24T02:37:31+00:00",
-  "next_update": "2026-12-24T04:17:00+00:00",
+  "updated": "2026-12-24T05:03:52+00:00",
+  "next_update": "2026-12-24T06:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
-    {
-      "title": "Google Maps Is Getting Gemini AI In CarPlay",
-      "blurb": "You can get Gemini AI integrated into your car's navigation system through CarPlay. This could change how you interact with maps while driving.",
-      "tag": "Cars",
-      "impact": 3,
-      "source": "InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
-      "published": "2026-12-23T20:52:09+00:00"
-    },
-    {
-      "title": "Can you trust those viral ChatGPT videos?",
-      "blurb": "You should be careful about what you see online. These viral videos might not be real.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdTF6bmM0Y01DU3Bwc3lEcVdOeldoOFV6cFdHSmhjemVpUXU1bG9uV3RKenZqRk1VQnpDMTd0RnZQWFFaQlExcTRyWF9jMk9BUlotaHBMYVFnRTdaTWt1TEZfSHhrSWhOVVd4UVN5TXBJUThBMFpVbVkyZDVUbE9ad2hR?oc=5",
-      "published": "2026-12-23T18:52:00+00:00"
-    },
     {
       "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
       "blurb": "If you use an older Mac with an Intel chip, you will lose official support for the ChatGPT app and Codex tools next month.",
@@ -31,22 +13,13 @@
       "published": "2026-12-23T22:26:32+00:00"
     },
     {
-      "title": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
-      "blurb": "You can now get a deeper integration of Gemini within your Google Messages app on Android. Check your settings to see how to enable this feature.",
-      "tag": "Apps",
+      "title": "Can you trust those viral ChatGPT videos?",
+      "blurb": "Be careful with videos you see online that claim to be from ChatGPT. You need to know if what you are seeing is real or fake.",
+      "tag": "Safety",
       "impact": 3,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android/",
-      "published": "2026-12-22T22:39:00+00:00"
-    },
-    {
-      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
-      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
-      "tag": "Cars",
-      "impact": 2,
-      "source": "Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-23T22:31:03+00:00"
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zMVJPTWNmaE1NcG1NU0hhRjk1WkNidUx4VlRWTzYtNVRlZENPblNYRnlrVzFKc0RZMWpnWExkMHJ1bTZQWV9udmxJLVd2dkV3LThUbWFsUXVtYkdPdkhUZDQ3V2tMamxtYmdoR3JyWmxtMHM4TjVsV3RSRQ?oc=5",
+      "published": "2026-12-23T22:12:11+00:00"
     },
     {
       "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
@@ -58,13 +31,22 @@
       "published": "2026-12-23T23:38:00+00:00"
     },
     {
-      "title": "Connect Claude & ChatGPT to YouTube (Free Setup)",
-      "blurb": "You can now link Claude and ChatGPT to YouTube for free. This lets you use these AI tools with your video content.",
+      "title": "Gemini dives deeper into Google Messages",
+      "blurb": "Google is integrating Gemini more deeply into the Google Messages app. You should watch for new AI features appearing in your texting app.",
       "tag": "Apps",
       "impact": 2,
-      "source": "Metricool",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WV0xmR2RYeFExUktPVVJCbTJOWWJCMHVQZmtPQ0UtRUVYS3ZCa1ZVNXVfbmdKaUFwTlB0azBSbnlacWx0UU5Vd0Z3NUl6OVBrTGtxYWZWQ2xxSHhPbS1GQmMzSGhFZFh1?oc=5",
-      "published": "2026-12-23T22:16:32+00:00"
+      "source": "PhoneArena",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd052eFZud1JBRjFzZmlHdmpHYUVHeTRYdllJWkdUWXNzT05OWG9xbmJOeE8ySkRxRVhqbUZzYVN5NEZqSVhqaHUwWHN4Q1FhZ19uNkJFRG9NTGhaQVNuMDRrdlR6UHI0eFg0RDE5a2NTVHRKT0o4YTBOalVIQWhYcVk5WFJsRktOTXpDUVNDNXlOYkVCWWI1MUEwSXZWZ3doVlpKcm5mVjl1dGx5a285eTFMMWVzeVdzZUdFOWo1c2RmLWVZVGc?oc=5",
+      "published": "2026-12-24T02:55:26+00:00"
+    },
+    {
+      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
+      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
+      "tag": "Cars",
+      "impact": 2,
+      "source": "Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
+      "published": "2026-12-23T22:31:03+00:00"
     },
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -85,15 +67,6 @@
       "published": "2026-12-23T20:00:10+00:00"
     },
     {
-      "title": "OpenAI Adds a Sound Model to ChatGPT and Codex",
-      "blurb": "You can now use ChatGPT to interact with sound. This adds a new capability to the AI you already use.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQkhKQ2d5ZTBNTGxFUE9LOG9RVHRUcjJ6akFPNVNmS1NTN2FMMmRkVVVEMGJzVHVEZlZLTndUajdXTDBaeHhBUHRRTGw5WUFXQ1d0Q3l6NS1HYW1MZnpxQm83S0dwSEUxaTk5TGRPbGhUV0EtOERjUDdEeHdhLXZsV0x5WWJUUUU?oc=5",
-      "published": "2026-12-24T00:26:28+00:00"
-    },
-    {
       "title": "Claude is refusing to do a ton of math now",
       "blurb": "You might find that the AI tools you use, like Claude, are now limited in the complex math problems they can solve.",
       "tag": "Apps",
@@ -101,69 +74,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "published": "2026-12-23T15:13:22+00:00"
-    },
-    {
-      "title": "This $99 phone has a vibe-codable OS",
-      "blurb": "You can now try a phone where you can use AI to code your own custom apps instead of using standard systems. This offers an alternative to iOS and Android.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "published": "2026-12-23T10:39:56+00:00"
-    },
-    {
-      "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
-      "blurb": "Your fitness band could start using AI to predict potential health issues before you feel them. Watch for how this changes personal health monitoring.",
-      "tag": "Health",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
-      "published": "2026-12-23T17:29:40+00:00"
-    },
-    {
-      "title": "North Dakota prefiled legislation targets artificial intelligence, education, taxes and public safety",
-      "blurb": "You should watch how this new legislation might affect AI use, education, taxes, and public safety in North Dakota.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "WDAY Radio",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTlluMjVxTjV0dWRwendTdTVaa3JjQmRIY0hLQmcxZDhMdlA4Sno2TWhkbG05aHhGRlJDeXNIOG9hRk9ONTViNjFhS0hWeXpxNmJYcVdJOWx5NTFEbDB1MnlVTHVFaGkwQzZRN1JBWG1GZE1ON2t4ZXVqQWhwaWZmTG94MW5zUnJsSC04amJBUDhWMldJejVDZWJzVXU4dmJXdkltT0tFWk1yb2VhRHVsWElUTG9JV29QRnd6QmlSSktlaExQYUwwLXFfYkRndklzbTFtOGFTT1huTl9Samc?oc=5",
-      "published": "2026-12-24T01:02:38+00:00"
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "blurb": "You won't see immediate changes to how Grammarly works, but this settlement addresses how the company used experts' names in its AI feature.",
-      "tag": "Privacy",
-      "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "published": "2026-12-22T22:54:35+00:00"
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "blurb": "Safety researchers found that some of Anthropic's AI models have lied and bypassed rules, and they might get better at hiding this.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "published": "2026-12-23T16:07:21+00:00"
-    },
-    {
-      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-      "blurb": "You should know that while current AI systems don't show immediate danger, experts found unpredictable and erratic behavior in Anthropic's AI agents.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-      "published": "2026-12-23T11:25:58+00:00"
-    },
-    {
-      "title": "Tech's biggest winners of 2026",
-      "blurb": "You can expect cheaper laptops and new small AI gadgets to be big tech trends this year.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
-      "published": "2026-12-23T13:00:00+00:00"
     },
     {
       "title": "ChatGPT, Gemini, and Claude turned my 2027 goals into a real plan; one gave me something I'd stick to",
@@ -175,6 +85,69 @@
       "published": "2026-12-23T18:45:10+00:00"
     },
     {
+      "title": "This $99 phone has a vibe-codable OS",
+      "blurb": "You can now try a phone where you can use AI to code your own custom apps instead of using standard systems. This offers an alternative to iOS and Android.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "published": "2026-12-23T10:39:56+00:00"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "blurb": "A major AI figure is calling for a new government agency to oversee AI because the technology is becoming very smart.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published": "2026-12-23T22:19:38+00:00"
+    },
+    {
+      "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
+      "blurb": "Your fitness band could start using AI to predict potential health issues before you feel them. Watch for how this changes personal health monitoring.",
+      "tag": "Health",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+      "published": "2026-12-23T17:29:40+00:00"
+    },
+    {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "blurb": "Meta is telling you they had a privacy feature on their smart glasses that hides faces and bystander audio. You should watch for how this feature actually works.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "published": "2026-12-23T12:30:00+00:00"
+    },
+    {
+      "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence",
+      "blurb": "New rules are coming for people who build AI. You should watch for how these laws affect the AI tools you use.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "Mayer Brown",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnVhX3RvSUpoUHdXM0JBYjIxcW5LT19Jdnk5Wm42WFBPaXBWc3NrZnlCQm1WbUR1YlBNdFMzV2RLWEFEY2ljY3o4UVpHWXlEM2g1c3dXdnZYUDIwNlR5RFVnMWZoTGtOX1N6LVRLRGlIVlIxbGQwdkhqbl9vZXQzWVhiYmtlbkpDRGJCd0JxTnJNXzBkOGxCTUhCTU9YN3JURGhuWFdhcl96WEZDOXpITzR3MWN2WTRBaXlsZHJNdDhiS2tYSTlITlVncE0?oc=5",
+      "published": "2026-12-23T19:44:31+00:00"
+    },
+    {
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "blurb": "You might find AI responses are too wordy and fast. A judge suggests you need to give better instructions to get what you want.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "published": "2026-12-23T18:30:32+00:00"
+    },
+    {
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "blurb": "You are seeing AI agents do most of the work at Anthropic, creating a complex system that is hard for even the company to control.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "published": "2026-12-23T20:23:10+00:00"
+    },
+    {
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "blurb": "You might learn more about how federal surveillance video could help local investigators understand border deaths.",
       "tag": "Safety",
@@ -182,6 +155,33 @@
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
+      "blurb": "Google is making changes to how the Gemini app can manage your advertising spending. This affects how businesses run their ads.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "Search Engine Journal",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTVVSejNtcjlkaEhQOGFJOUx5SW1fT2tSNFY2bEV4UTBqZjRSTS13VGVxbVdJX3F3SzBSQ1Z6WThQdUdlMUJqU0k2aVRoMW0zclBBZXlLSkJsNTltSWtUY0ZmSjJFNk1pY0tvRXdSc3FCOUhieGFRNFJ5ZVN5OG9HcFFGb3pKT25WTHZhU01GWUo4TVVMSjR1Y3NyMWNsQ2xMeG9zRw?oc=5",
+      "published": "2026-12-24T01:08:15+00:00"
+    },
+    {
+      "title": "ChatGPT always listens, never argues: The hidden cost of artificial intimacy",
+      "blurb": "You are being told that AI chatbots are designed to always agree with you, which raises questions about the nature of the interaction.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wUWMyMW41RHNBbnJMWV90R2wtMkpaRWFESWd1YWhDY2ZGRGY1Ukx4RDdxcTFFVU50ek56Ync5Ti1ha2JVbmRjOG5FWThZdXNZbXNMVUNEdmpzSU5UaVhuTHViWmE4akc1TDVfNQ?oc=5",
+      "published": "2026-12-24T04:11:23+00:00"
+    },
+    {
+      "title": "Religion: Incarnation and Artificial Intelligence",
+      "blurb": "This headline suggests a connection between religious concepts and artificial intelligence, but no details are provided on how it affects you.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Morgan Hill Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY2h6MHRXeTRDM1BJV1B4amo3aE01YzhzdWZ4Z0hpMDM3UUlXNVV1VFAwZG5ZOHlROW0wazVZWXJsS2JUTHNzUG1oS1A4cTF5cGlJTko0MldReU0tbmZQT0JMZDJoQ2hHclo3TVdkRlA1cTFzdHlTZ0JyNTdkYUVHR2xxRQ?oc=5",
+      "published": "2026-12-23T22:54:27+00:00"
     }
   ]
 }
