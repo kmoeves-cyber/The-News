@@ -2023,6 +2023,24 @@
    "tag": "Safety",
    "impact": 1,
    "at": "2026-12-24T05:03:52+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": {
+   "blurb": "You can now access data from an investigation into deaths at the US-Mexico border for your own analysis.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-24T07:22:38+00:00"
+  },
+  "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/": {
+   "blurb": "You won't see an immediate change to how Grammarly works because of this settlement. The company is paying a large sum to resolve a lawsuit.",
+   "tag": "Apps",
+   "impact": 1,
+   "at": "2026-12-24T07:22:58+00:00"
+  },
+  "https://www.theverge.com/features/1055139/no-human-in-the-loop": {
+   "blurb": "This story discusses a very advanced school concept, but it doesn't detail how it affects you right now.",
+   "tag": "School",
+   "impact": 1,
+   "at": "2026-12-24T07:23:18+00:00"
   }
  },
  "same": {
@@ -7541,6 +7559,30 @@
   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wUWMyMW41RHNBbnJMWV90R2wtMkpaRWFESWd1YWhDY2ZGRGY1Ukx4RDdxcTFFVU50ek56Ync5Ti1ha2JVbmRjOG5FWThZdXNZbXNMVUNEdmpzSU5UaVhuTHViWmE4akc1TDVfNQ?oc=5 | https://news.google.com/rss/articles/CBMiowFBVV95cUxNTmZha0Jlak03UGVCbkFhQXN2VXhSR2pjNGtXQ1dRdnlnV21KTUQ3ZXhjN2NYSHBrSXR0WEN6NmRQeVc3TmFxeEdfa3VYTGZ2b29MMjJ6Tjc0Z1p6azhMNGY4OXNSblhWdm1CV0pIampqckoyeldrRW8xY1JaTGtSNy1xaUl5Q3U1M1FQLWsxeFdNTWRlRDJlSlJld0pkM2lTX1Jr?oc=5": {
    "same": false,
    "at": "2026-12-24T05:03:07+00:00"
+  },
+  "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/ | https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/": {
+   "same": false,
+   "at": "2026-12-24T07:21:47+00:00"
+  },
+  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ | https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": {
+   "same": false,
+   "at": "2026-12-24T07:21:53+00:00"
+  },
+  "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss | https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
+   "same": false,
+   "at": "2026-12-24T07:21:59+00:00"
+  },
+  "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss | https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+   "same": true,
+   "at": "2026-12-24T07:22:05+00:00"
+  },
+  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ | https://www.theverge.com/features/1055139/no-human-in-the-loop": {
+   "same": false,
+   "at": "2026-12-24T07:22:12+00:00"
+  },
+  "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/ | https://www.theverge.com/features/1055139/no-human-in-the-loop": {
+   "same": false,
+   "at": "2026-12-24T07:22:19+00:00"
   }
  }
 }
