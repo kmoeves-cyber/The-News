@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-24T17:21:51+00:00",
-  "next_update": "2026-12-24T18:17:00+00:00",
+  "updated": "2026-12-24T19:28:45+00:00",
+  "next_update": "2026-12-24T20:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "Google Gemini upgrades are rolling out to all supported Android devices",
+      "blurb": "You will get updates to Google Gemini on your Android phone. This brings new AI capabilities to your device.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZmpsX1l3LWo0WW96eWRjTktJeWVlZkVGbjQtXzc4UFJSZlhnQnJ4VEhaeU1scWszbnQyZldoaEkwNmZ5T2xtR3FqcVFKRGxRWEZBX05EWmJmTHNfQ3hQM2s3bkFRMDZBa0tuOXdTSzYyU1JMdmc?oc=5",
+      "published": "2026-12-24T11:00:00+00:00"
+    },
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "blurb": "You can now use AI assistants like ChatGPT inside your to-do app to build tasks and manage your schedule.",
@@ -13,13 +22,13 @@
       "published": "2026-12-24T15:00:00+00:00"
     },
     {
-      "title": "Google Gemini upgrades are rolling out to all supported Android devices",
-      "blurb": "You will get updates to Google Gemini on your Android phone. This brings new AI capabilities to your device.",
-      "tag": "Phones",
+      "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats",
+      "blurb": "Google is making it easier to bring your old conversations from ChatGPT into its own AI tool, Gemini.",
+      "tag": "Apps",
       "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZmpsX1l3LWo0WW96eWRjTktJeWVlZkVGbjQtXzc4UFJSZlhnQnJ4VEhaeU1scWszbnQyZldoaEkwNmZ5T2xtR3FqcVFKRGxRWEZBX05EWmJmTHNfQ3hQM2s3bkFRMDZBa0tuOXdTSzYyU1JMdmc?oc=5",
-      "published": "2026-12-24T11:00:00+00:00"
+      "source": "Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTQ0MWc1NV9RQVBCNWhDYXBFQ2VXamxNUUZ2bzVXZnVhbGZQaUZBVGhrNFFpREx6bWZoWEtMcHJiYmJNaXU2U1RRQVhoMmRXSkZMSzRWcFRKU2RENnF0Ui0tY1R5c2R3aEFQajJkUGZIX0lfQzF1S3Bzeld4UmNxWnZsdGFlWmRVZkx6aVNYMVRaSEdBVXlF?oc=5",
+      "published": "2026-12-24T18:20:17+00:00"
     },
     {
       "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
@@ -40,13 +49,13 @@
       "published": "2026-12-24T14:30:10+00:00"
     },
     {
-      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
-      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
-      "published": "2026-12-24T10:25:47+00:00"
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "blurb": "You can now try a major software update on the Rabbit R1 device. This new operating system is being rolled out to the gadget.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published": "2026-12-24T18:00:00+00:00"
     },
     {
       "title": "WA parent sues Google over Gemini AI chatbot collecting student data",
@@ -67,22 +76,22 @@
       "published": "2026-12-24T12:25:25+00:00"
     },
     {
-      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-      "blurb": "You can now ask AI to create full soundscapes for videos and games just by typing what you want to hear.",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "blurb": "You are seeing more AI-made memes and videos online, and people are enjoying them. This means the line between real and fake content is blurring.",
       "tag": "Creative",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-      "published": "2026-12-24T08:50:06+00:00"
+      "impact": 3,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "published": "2026-12-24T11:00:00+00:00"
     },
     {
-      "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
-      "blurb": "If you use an older Mac with an Intel chip, you will lose official support for the ChatGPT app and Codex tools on January 15.",
+      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+      "blurb": "If you use an older Mac with an Intel chip, you will lose official support for the ChatGPT app and Codex tools next month.",
       "tag": "Apps",
       "impact": 2,
-      "source": "MacRumors",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5",
-      "published": "2026-12-24T11:34:00+00:00"
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+      "published": "2026-12-23T22:26:32+00:00"
     },
     {
       "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
@@ -94,13 +103,13 @@
       "published": "2026-12-24T12:51:00+00:00"
     },
     {
-      "title": "Claude's Web Traffic Jumps 508%, Gemini Grows 353% As ChatGPT Loses Market Share: Study",
-      "blurb": "You are seeing different AI tools gain popularity, which could change how you use them in the future.",
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "blurb": "You can now use Google's Gemini AI with a much larger memory for a set price. This gives the AI more information to work with.",
       "tag": "Apps",
       "impact": 2,
-      "source": "NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaERWeUd6VFR1OTJVbHduM0ZMY210Vlk3RkJSYkozS1RkaDNZSk9FQ3lST0k1ZGRoSXlqSk5IbTh4RHBJSUJ0VHpsc3JUaWEyeUlQanQ3by1yVlhYZnJjR0oxYnE1WXdnWVBRcF9EVUZ1MjUxSklSVDg0bm5UNE9VVWZXS3FsVHFYTUpDb1g0Y3BRZ3dRUUFkUnhXbGM2U2Y2c2NaRG5jV2RySzRobHNicEhLMHk5SGFqeWtKc2JmNEQ5TEFod3cxZQ?oc=5",
-      "published": "2026-12-24T14:15:30+00:00"
+      "source": "MarkTechPost",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYtIBeEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYg?oc=5",
+      "published": "2026-12-24T06:45:15+00:00"
     },
     {
       "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
@@ -130,6 +139,24 @@
       "published": "2026-12-24T11:23:16+00:00"
     },
     {
+      "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
+      "blurb": "You should watch how lawmakers are looking at how AI and new payment methods will change the financial services you use.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Consumer Finance Monitor",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVGg1XzdZZ0VraWo2NWNFcjh0bmc0VktBVlozWXZYOHJCOXRZdlBwSklCRXp6d04xQ2tiTHhtTmI3eDhuODQ2VXIwQjdzVUF3YWsxNzNqYlRCLVRzaE1XQ0w4UjFxRlZqRnBFSEk2bHlJRzNxZ2tBbGNuUzc3N3Q?oc=5",
+      "published": "2026-12-24T19:14:46+00:00"
+    },
+    {
+      "title": "Woman's alleged interaction with ChatGPT explained.",
+      "blurb": "This story discusses a specific interaction with ChatGPT. It doesn't provide enough detail to say how it affects you.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "The Mary Sue",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTmtRMV90ajRJZlhJdzlkaktsVE9mbkc5OWpHNnRiUkNkSVdHc3ZPd2xzM2NCVjMycE9HWGZpLTlJR1VKSGhNRTRlZU5uUzV1TWRPaW01ZjJfZnNRUXBJRnd5NzlxTERjR1NiVllzXzEyT21wbnkxZWpxUEZpR3RSQjVJVFBVVEQ1aDF0Sy1wWGxIblU0Y01EeU84X01HVFdaS3RLcXVzbjZPR3M4bG1CQXdlX0YwSGJVNEtGeVhJRE9wQmpadmNzNUp0eFpTbzNkNXI2ckRYb1puMnM5Z0RPMlhtMnR1eV9iTmgtRkI1WWpEZXdNT1FvVnRB?oc=5",
+      "published": "2026-12-24T18:45:00+00:00"
+    },
+    {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "blurb": "You should know that Meta employees admitted their AI training might hurt the websites providing the content. This relates to how they use other people's published work.",
       "tag": "Rules",
@@ -137,33 +164,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "published": "2026-12-24T13:08:03+00:00"
-    },
-    {
-      "title": "How to Build MCP Tools ChatGPT Can Use Safely",
-      "blurb": "This is about how to make sure the tools you build for ChatGPT are safe for you to use.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "SitePoint",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81TFNXWGp6LWtWNG90LWJ4Y2J5LTJ6MGF2WDhYb1pVbm1pcV9jOGJUSFcyZE42cXlrdzQ3OTdUMW1MN0hMS2tDRWZoa0ZVTlBreDdQdjlfYmJkUUZWWHdjSWtLR1JsVDRVU3FyVEpBbmROUGlteUxnc3pvV2k?oc=5",
-      "published": "2026-12-24T15:19:53+00:00"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "blurb": "You might learn more about how federal surveillance video could help local investigators understand border deaths.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "published": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "blurb": "The strange behaviors of technology are becoming more common as AI starts working without needing an internet connection.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "published": "2026-12-24T16:01:28+00:00"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -175,13 +175,13 @@
       "published": "2026-12-24T10:00:00+00:00"
     },
     {
-      "title": "Should you trust artificial intelligence to choose your next wine?",
-      "blurb": "You can use AI to help you pick wine, but the article doesn't say if you should trust its recommendations.",
-      "tag": "Apps",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "blurb": "You might learn more about how federal surveillance video could help local investigators understand border deaths.",
+      "tag": "Safety",
       "impact": 1,
-      "source": "Yakima Herald-Republic",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYUg2Wko3cG8wVDR6RG1ydWlaeFE2MWxqWDFUMlRSQ2RGMHVTUVN0VUExaVk1SXFVTFJ6MzZhYm5mSXp1VGpmMF9TcUtLRHFxSGQwZVBOUWJRUUs4aVotTGFDY19OMWVGSkJJWGQ3aEpsLVRIejVaSjFsLXpCNUZ5dkZqTF9pb1hpbHBUa3Z0enFraFZBeEFrdDNEYVZUTTNxNENucmgwZzFhMGVKOUc0dlFscGdWdXh0WDNTd1g2U01aLW1kcGRpZDk3MmFNdUxOVnQ3Y1hmaXVWTEI5eXpubjFxdDhRZ3NtNGt2aUtZXzPSAfYBQVVfeXFMUGxmTTRzOG11U2k5RTJrYlBLUWY5Q1Q3WUprTS1GX1pXck9Dc0tjd1Nna2tFM09Fc0trUXl5eWZWQXFtWXItMlducElUV0NsZ1hzT1gtZzEzM1JYTm4tXzcxLXdPY3dHZUdZU2lDcVUzV21XUWdwTmgwSEZkaUg5WGQ3NDluTUpQbmlRRUpIRTYyak95NnpwOUJOYk1LVzlzRWR6X1htaGE4X0dlQS1pT01PdWVlMzl2dHlFVEtyVDVNbHF5dzVyaW54S182V1VaVEdZWXhBQlJjNi1PcU0tRlFUQnV0T2x4MFlIX2h6aVR2aFIzR19n?oc=5",
-      "published": "2026-12-24T16:00:00+00:00"
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "published": "2026-12-23T17:00:00+00:00"
     }
   ]
 }
