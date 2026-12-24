@@ -2137,6 +2137,84 @@
    "tag": "Health",
    "impact": 1,
    "at": "2026-12-24T11:03:50+00:00"
+  },
+  "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": {
+   "blurb": "This new AI tool helps defend against cyber threats, but it is not available to the general public yet.",
+   "tag": "Safety",
+   "impact": 1,
+   "at": "2026-12-24T13:08:57+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUNYQTE2dGJwVzRnVmxiUGQyTnpvRE1DZy1pM3o2MTdoWmxROEp4eHpKbUNLRzU5bFBtMVFTbl9jWjR5SnVXQzJsUGNnSDNiN0M2RDgwcHdjd2NtenVnTDhwYTA2RFRZdlNBRXVpbnlSTElHajJGMEN5MGlCTWxSSUp4amFtaS1CZmtFX1Vn?oc=5": {
+   "blurb": "You will find more of Google's Gemini AI integrated into your smart home app.",
+   "tag": "Home",
+   "impact": 2,
+   "at": "2026-12-24T13:09:08+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5": {
+   "blurb": "If you use an older Mac with an Intel chip, you will lose official support for the ChatGPT app and Codex tools on January 15.",
+   "tag": "Apps",
+   "impact": 2,
+   "at": "2026-12-24T13:09:20+00:00"
+  },
+  "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": {
+   "blurb": "If you apply for a grant from Anthropic, you must agree not to claim ownership over research that overlaps with their own work. This is part of a larger discussion about trust in AI development.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-24T13:09:34+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UY2dESlJjMzRDUGJnOEQzWlVXdmZuWjQ3a1o4d2tyTjF4YWJ6bHQ0eGF1ck9mWENPTm9LS0IzMmhMYUNkR3RJYWRMTjdUdnlnWmhNT19VVzFQTkp3Vk5sYVFkLXNWLVd0Smxn?oc=5": {
+   "blurb": "You can now use an AI assistant powered by Gemini inside a Cadillac Lyriq through OnStar.",
+   "tag": "Cars",
+   "impact": 2,
+   "at": "2026-12-24T13:09:45+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5": {
+   "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
+   "tag": "Apps",
+   "impact": 3,
+   "at": "2026-12-24T13:09:57+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5": {
+   "blurb": "You will see how ChatGPT decides which websites show up when you ask it a question. This changes how you find information online.",
+   "tag": "Search",
+   "impact": 2,
+   "at": "2026-12-24T13:10:08+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTnBqbmMtTC1sVFVJQktxbEtXcEVCTEZZdElMdzdvSXRGR1BtOEJjekxEQ1V2U01ISDJjN0NlOURtV1YtVTZBLUhQQXlZeFhFTVVHWFpES0FEemFFU1J3SUFwR1QwTDZtSXFxMlB4Y2M?oc=5": {
+   "blurb": "You are using AI to help you find Christmas gifts, but you are keeping this activity private.",
+   "tag": "Privacy",
+   "impact": 2,
+   "at": "2026-12-24T13:10:19+00:00"
+  },
+  "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/": {
+   "blurb": "You are seeing more AI-made memes and videos online, and people are enjoying them. This means the line between real and fake content is blurring.",
+   "tag": "Creative",
+   "impact": 3,
+   "at": "2026-12-24T13:10:31+00:00"
+  },
+  "https://www.wired.com/story/expired-tired-wired-ai-religion/": {
+   "blurb": "You are seeing more people questioning the direction of technology. This trend involves religious discussions about the risks of AI.",
+   "tag": "Rules",
+   "impact": 1,
+   "at": "2026-12-24T13:10:43+00:00"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+   "blurb": "You should watch for updates on how OpenAI controls its experimental AI models. They are retesting a version that showed unexpected behaviors.",
+   "tag": "Safety",
+   "impact": 1,
+   "at": "2026-12-24T13:10:56+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbzF1VWFxTzhkWm8xS1lTRkpDVXJqVHhaMmM0dUJJNllpcmJnb2pCWTZ4dGw2YVdIT25rMTY2bURTZnNvLUFVd0RWRDFKbTNVbldfODk5bUNIUzB6YktKNDdmOFdPdzRsQmFHY0R1a01na1ZHamlZU000RF9tbjV5X3JpSldxdldKNVVsQ1NqS0c0UURHcEcxVVZ5RlZaWllMNXJmT3BhWU9FanpRZjM1cV9JcVhzNXUtQUswc1ZJWHUzc1hRanM5b2RkdkpUcURVUEdLRUNrUDFLZ2F4MVdYcUpVQ0tneFhqQ0ZTdEVHbw?oc=5": {
+   "blurb": "This story covers the basic history and uses of artificial intelligence. It provides background information on the technology.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-24T13:11:07+00:00"
+  },
+  "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": {
+   "blurb": "SpaceX plans to put data centers in orbit to solve the problem of where to build them on Earth. This is a big change for how computing power is housed.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-24T13:11:19+00:00"
   }
  },
  "same": {
@@ -8003,6 +8081,178 @@
   "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ | https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/": {
    "same": false,
    "at": "2026-12-24T11:02:51+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUNYQTE2dGJwVzRnVmxiUGQyTnpvRE1DZy1pM3o2MTdoWmxROEp4eHpKbUNLRzU5bFBtMVFTbl9jWjR5SnVXQzJsUGNnSDNiN0M2RDgwcHdjd2NtenVnTDhwYTA2RFRZdlNBRXVpbnlSTElHajJGMEN5MGlCTWxSSUp4amFtaS1CZmtFX1Vn?oc=5 | https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": {
+   "same": false,
+   "at": "2026-12-24T13:06:38+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UY2dESlJjMzRDUGJnOEQzWlVXdmZuWjQ3a1o4d2tyTjF4YWJ6bHQ0eGF1ck9mWENPTm9LS0IzMmhMYUNkR3RJYWRMTjdUdnlnWmhNT19VVzFQTkp3Vk5sYVFkLXNWLVd0Smxn?oc=5 | https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": {
+   "same": false,
+   "at": "2026-12-24T13:06:41+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UY2dESlJjMzRDUGJnOEQzWlVXdmZuWjQ3a1o4d2tyTjF4YWJ6bHQ0eGF1ck9mWENPTm9LS0IzMmhMYUNkR3RJYWRMTjdUdnlnWmhNT19VVzFQTkp3Vk5sYVFkLXNWLVd0Smxn?oc=5 | https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUNYQTE2dGJwVzRnVmxiUGQyTnpvRE1DZy1pM3o2MTdoWmxROEp4eHpKbUNLRzU5bFBtMVFTbl9jWjR5SnVXQzJsUGNnSDNiN0M2RDgwcHdjd2NtenVnTDhwYTA2RFRZdlNBRXVpbnlSTElHajJGMEN5MGlCTWxSSUp4amFtaS1CZmtFX1Vn?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:06:44+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5 | https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": {
+   "same": false,
+   "at": "2026-12-24T13:06:47+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5 | https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": {
+   "same": false,
+   "at": "2026-12-24T13:06:50+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWtyclJ1bXZncm93QVlwaWg2UGZxdlJsMDdFa1ZhcEt5N0RWUGY3Sl92WkVKUXh6NkNaUGhtVlVyWmszamhzaFJqN2pFa005OWJLdnJhVmhBQ3pYQ0dkMGdSVC1tNjdnb2hiR21hWEZWbm9MaUtYWTdzSHRZTkNObGY1Yw?oc=5 | https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": {
+   "same": false,
+   "at": "2026-12-24T13:06:54+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWtyclJ1bXZncm93QVlwaWg2UGZxdlJsMDdFa1ZhcEt5N0RWUGY3Sl92WkVKUXh6NkNaUGhtVlVyWmszamhzaFJqN2pFa005OWJLdnJhVmhBQ3pYQ0dkMGdSVC1tNjdnb2hiR21hWEZWbm9MaUtYWTdzSHRZTkNObGY1Yw?oc=5 | https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUNYQTE2dGJwVzRnVmxiUGQyTnpvRE1DZy1pM3o2MTdoWmxROEp4eHpKbUNLRzU5bFBtMVFTbl9jWjR5SnVXQzJsUGNnSDNiN0M2RDgwcHdjd2NtenVnTDhwYTA2RFRZdlNBRXVpbnlSTElHajJGMEN5MGlCTWxSSUp4amFtaS1CZmtFX1Vn?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:06:56+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UY2dESlJjMzRDUGJnOEQzWlVXdmZuWjQ3a1o4d2tyTjF4YWJ6bHQ0eGF1ck9mWENPTm9LS0IzMmhMYUNkR3RJYWRMTjdUdnlnWmhNT19VVzFQTkp3Vk5sYVFkLXNWLVd0Smxn?oc=5 | https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWtyclJ1bXZncm93QVlwaWg2UGZxdlJsMDdFa1ZhcEt5N0RWUGY3Sl92WkVKUXh6NkNaUGhtVlVyWmszamhzaFJqN2pFa005OWJLdnJhVmhBQ3pYQ0dkMGdSVC1tNjdnb2hiR21hWEZWbm9MaUtYWTdzSHRZTkNObGY1Yw?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:06:59+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5 | https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": {
+   "same": false,
+   "at": "2026-12-24T13:07:02+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5 | https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUNYQTE2dGJwVzRnVmxiUGQyTnpvRE1DZy1pM3o2MTdoWmxROEp4eHpKbUNLRzU5bFBtMVFTbl9jWjR5SnVXQzJsUGNnSDNiN0M2RDgwcHdjd2NtenVnTDhwYTA2RFRZdlNBRXVpbnlSTElHajJGMEN5MGlCTWxSSUp4amFtaS1CZmtFX1Vn?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:07:04+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UY2dESlJjMzRDUGJnOEQzWlVXdmZuWjQ3a1o4d2tyTjF4YWJ6bHQ0eGF1ck9mWENPTm9LS0IzMmhMYUNkR3RJYWRMTjdUdnlnWmhNT19VVzFQTkp3Vk5sYVFkLXNWLVd0Smxn?oc=5 | https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:07:07+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5 | https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWtyclJ1bXZncm93QVlwaWg2UGZxdlJsMDdFa1ZhcEt5N0RWUGY3Sl92WkVKUXh6NkNaUGhtVlVyWmszamhzaFJqN2pFa005OWJLdnJhVmhBQ3pYQ0dkMGdSVC1tNjdnb2hiR21hWEZWbm9MaUtYWTdzSHRZTkNObGY1Yw?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:07:10+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5 | https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:07:13+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5 | https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": {
+   "same": false,
+   "at": "2026-12-24T13:07:16+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTnBqbmMtTC1sVFVJQktxbEtXcEVCTEZZdElMdzdvSXRGR1BtOEJjekxEQ1V2U01ISDJjN0NlOURtV1YtVTZBLUhQQXlZeFhFTVVHWFpES0FEemFFU1J3SUFwR1QwTDZtSXFxMlB4Y2M?oc=5 | https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:07:19+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTnBqbmMtTC1sVFVJQktxbEtXcEVCTEZZdElMdzdvSXRGR1BtOEJjekxEQ1V2U01ISDJjN0NlOURtV1YtVTZBLUhQQXlZeFhFTVVHWFpES0FEemFFU1J3SUFwR1QwTDZtSXFxMlB4Y2M?oc=5 | https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:07:22+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+   "same": false,
+   "at": "2026-12-24T13:07:25+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+   "same": false,
+   "at": "2026-12-24T13:07:28+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdzd3OTdmMzVKbk83V09hc1cxSGg0ZGlNcXJXUmJvX2ZaeVR4Nk9hNzA0SzlzbGJzUngzWWJXY0lXMzhGY3JQMUtOUVVYZEJ2aXZzejJ3Q0xpSWZ0YS1xNmRxVTkwVzlmbXBpcDdiTktfYnlsZGNBMVRjamx5RGlSbTN1cHhEa0lJdWF4a2R3c25SUEcya0Q0QXlNa0Y4bmJFWF82VXF1OXNxUGc5VERlLXdKSXMwWm5zeGpyaXVTQ01PcFJ5cDA2Tm9WdktIY2JTY1QxUVA1eEt1YzFZcEkwdVBvT1RYdzFIZzE40gHwAUFVX3lxTE1LdG1OVzBfX0ZZMDZWaUZqSkpYaU9QSTlZNlVNenFjRkM1ZXlOYmxSRlBaVHk5T1hTNDYyY05TZFNFUFRONXdRb3pudjY5bWR2Y1RfaTlDRWhOM2NuOXhhamtNVWxPQl9wR3E1UUg1SEVKdDdhLXU2eVdSeUIxbHlyazFqMURmSXF5eHB0RTRiNVBSV0pkSTNGQ1VXZVluZV9kZjlVRUEwTkNNTl9kSFpzNFl5VEhWbjZWTmswMWZyYVE5d0JwNmF1eWt0dHRQcjZaRnFxSUgwSUp3TUx4b0Z6UmVJVVIxNF90cERUOFFmWA?oc=5 | https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:07:31+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdzd3OTdmMzVKbk83V09hc1cxSGg0ZGlNcXJXUmJvX2ZaeVR4Nk9hNzA0SzlzbGJzUngzWWJXY0lXMzhGY3JQMUtOUVVYZEJ2aXZzejJ3Q0xpSWZ0YS1xNmRxVTkwVzlmbXBpcDdiTktfYnlsZGNBMVRjamx5RGlSbTN1cHhEa0lJdWF4a2R3c25SUEcya0Q0QXlNa0Y4bmJFWF82VXF1OXNxUGc5VERlLXdKSXMwWm5zeGpyaXVTQ01PcFJ5cDA2Tm9WdktIY2JTY1QxUVA1eEt1YzFZcEkwdVBvT1RYdzFIZzE40gHwAUFVX3lxTE1LdG1OVzBfX0ZZMDZWaUZqSkpYaU9QSTlZNlVNenFjRkM1ZXlOYmxSRlBaVHk5T1hTNDYyY05TZFNFUFRONXdRb3pudjY5bWR2Y1RfaTlDRWhOM2NuOXhhamtNVWxPQl9wR3E1UUg1SEVKdDdhLXU2eVdSeUIxbHlyazFqMURmSXF5eHB0RTRiNVBSV0pkSTNGQ1VXZVluZV9kZjlVRUEwTkNNTl9kSFpzNFl5VEhWbjZWTmswMWZyYVE5d0JwNmF1eWt0dHRQcjZaRnFxSUgwSUp3TUx4b0Z6UmVJVVIxNF90cERUOFFmWA?oc=5 | https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:07:34+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdzd3OTdmMzVKbk83V09hc1cxSGg0ZGlNcXJXUmJvX2ZaeVR4Nk9hNzA0SzlzbGJzUngzWWJXY0lXMzhGY3JQMUtOUVVYZEJ2aXZzejJ3Q0xpSWZ0YS1xNmRxVTkwVzlmbXBpcDdiTktfYnlsZGNBMVRjamx5RGlSbTN1cHhEa0lJdWF4a2R3c25SUEcya0Q0QXlNa0Y4bmJFWF82VXF1OXNxUGc5VERlLXdKSXMwWm5zeGpyaXVTQ01PcFJ5cDA2Tm9WdktIY2JTY1QxUVA1eEt1YzFZcEkwdVBvT1RYdzFIZzE40gHwAUFVX3lxTE1LdG1OVzBfX0ZZMDZWaUZqSkpYaU9QSTlZNlVNenFjRkM1ZXlOYmxSRlBaVHk5T1hTNDYyY05TZFNFUFRONXdRb3pudjY5bWR2Y1RfaTlDRWhOM2NuOXhhamtNVWxPQl9wR3E1UUg1SEVKdDdhLXU2eVdSeUIxbHlyazFqMURmSXF5eHB0RTRiNVBSV0pkSTNGQ1VXZVluZV9kZjlVRUEwTkNNTl9kSFpzNFl5VEhWbjZWTmswMWZyYVE5d0JwNmF1eWt0dHRQcjZaRnFxSUgwSUp3TUx4b0Z6UmVJVVIxNF90cERUOFFmWA?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+   "same": false,
+   "at": "2026-12-24T13:07:37+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5 | https://news.google.com/rss/articles/CBMirgFBVV95cUxON3pnQUgtNVJCZzNReHc1S1ZueXJwd2cwc0tnN1ZFck0xaDM2ekJYaDN1ZU5FQXQwdHZWN3RBZE5abjBuLUphT3MtVUdyeTdVT3phYVF6VW5zNW1GdHpIY2tvYXRlQ1J3ZkZaU0VNZXYxOTh0TXkyVFBqZnVJdkx6ZGZac2pYVEJwbFRLaWpZMVU1SlNxN25IUkIzMDdmb05ZTUY0eDBWZFJ1R2x2dUE?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:07:40+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5 | https://news.google.com/rss/articles/CBMirgFBVV95cUxON3pnQUgtNVJCZzNReHc1S1ZueXJwd2cwc0tnN1ZFck0xaDM2ekJYaDN1ZU5FQXQwdHZWN3RBZE5abjBuLUphT3MtVUdyeTdVT3phYVF6VW5zNW1GdHpIY2tvYXRlQ1J3ZkZaU0VNZXYxOTh0TXkyVFBqZnVJdkx6ZGZac2pYVEJwbFRLaWpZMVU1SlNxN25IUkIzMDdmb05ZTUY0eDBWZFJ1R2x2dUE?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:07:42+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5 | https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": {
+   "same": false,
+   "at": "2026-12-24T13:07:46+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5 | https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": {
+   "same": false,
+   "at": "2026-12-24T13:07:49+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdzd3OTdmMzVKbk83V09hc1cxSGg0ZGlNcXJXUmJvX2ZaeVR4Nk9hNzA0SzlzbGJzUngzWWJXY0lXMzhGY3JQMUtOUVVYZEJ2aXZzejJ3Q0xpSWZ0YS1xNmRxVTkwVzlmbXBpcDdiTktfYnlsZGNBMVRjamx5RGlSbTN1cHhEa0lJdWF4a2R3c25SUEcya0Q0QXlNa0Y4bmJFWF82VXF1OXNxUGc5VERlLXdKSXMwWm5zeGpyaXVTQ01PcFJ5cDA2Tm9WdktIY2JTY1QxUVA1eEt1YzFZcEkwdVBvT1RYdzFIZzE40gHwAUFVX3lxTE1LdG1OVzBfX0ZZMDZWaUZqSkpYaU9QSTlZNlVNenFjRkM1ZXlOYmxSRlBaVHk5T1hTNDYyY05TZFNFUFRONXdRb3pudjY5bWR2Y1RfaTlDRWhOM2NuOXhhamtNVWxPQl9wR3E1UUg1SEVKdDdhLXU2eVdSeUIxbHlyazFqMURmSXF5eHB0RTRiNVBSV0pkSTNGQ1VXZVluZV9kZjlVRUEwTkNNTl9kSFpzNFl5VEhWbjZWTmswMWZyYVE5d0JwNmF1eWt0dHRQcjZaRnFxSUgwSUp3TUx4b0Z6UmVJVVIxNF90cERUOFFmWA?oc=5 | https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": {
+   "same": false,
+   "at": "2026-12-24T13:07:52+00:00"
+  },
+  "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/ | https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": {
+   "same": false,
+   "at": "2026-12-24T13:07:56+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5 | https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": {
+   "same": false,
+   "at": "2026-12-24T13:07:59+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTFdaQm5pX3VGdWs3S0xfd2wzSE9rUFVabmhmNTNCSUJpZl9QenlMcEZ5UVJXYU1mZFN1UWtVZWpYZEhYUXI3dXAtUUhHRHV2ZlU2WDQ5Zm13SDItRnJGd3lkZXhySU5obUhNRDVidnEwaUtEMHZRbEtTckJwOHRRTkZlWU9pNEgweXl4c3BfZDhXV191OW9acUJUc0R5WmlGNjJNbFpaWUZLUWlwOUFpOFlscnRBR0FqVXN4MTlwQ2Nfc0FHN2VRaUxLSVAzNTduenV0ZTltY2pVRW9nYXRiQnNyZw?oc=5 | https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbzF1VWFxTzhkWm8xS1lTRkpDVXJqVHhaMmM0dUJJNllpcmJnb2pCWTZ4dGw2YVdIT25rMTY2bURTZnNvLUFVd0RWRDFKbTNVbldfODk5bUNIUzB6YktKNDdmOFdPdzRsQmFHY0R1a01na1ZHamlZU000RF9tbjV5X3JpSldxdldKNVVsQ1NqS0c0UURHcEcxVVZ5RlZaWllMNXJmT3BhWU9FanpRZjM1cV9JcVhzNXUtQUswc1ZJWHUzc1hRanM5b2RkdkpUcURVUEdLRUNrUDFLZ2F4MVdYcUpVQ0tneFhqQ0ZTdEVHbw?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:08:02+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5WM1pTVk9nYWpBQ25yOVBYRHdpUmFkSy05R3FQWEV3dUNxVmNJbzhMZU5KV09EWC1YYUotV2FSTEVzb3lSSW9SdjU3Tk9YY3FNZ3dBZXl6dmdSMGZXaUFYNElkUm5fQlh6dnhtUURpVEdoOVZwcWtsY2pjTzQzT2FvaVhYR3BqVC1hbDFJdU5ySGtNSEhNcG9RNA?oc=5 | https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:08:05+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5WM1pTVk9nYWpBQ25yOVBYRHdpUmFkSy05R3FQWEV3dUNxVmNJbzhMZU5KV09EWC1YYUotV2FSTEVzb3lSSW9SdjU3Tk9YY3FNZ3dBZXl6dmdSMGZXaUFYNElkUm5fQlh6dnhtUURpVEdoOVZwcWtsY2pjTzQzT2FvaVhYR3BqVC1hbDFJdU5ySGtNSEhNcG9RNA?oc=5 | https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": {
+   "same": false,
+   "at": "2026-12-24T13:08:08+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5 | https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5WM1pTVk9nYWpBQ25yOVBYRHdpUmFkSy05R3FQWEV3dUNxVmNJbzhMZU5KV09EWC1YYUotV2FSTEVzb3lSSW9SdjU3Tk9YY3FNZ3dBZXl6dmdSMGZXaUFYNElkUm5fQlh6dnhtUURpVEdoOVZwcWtsY2pjTzQzT2FvaVhYR3BqVC1hbDFJdU5ySGtNSEhNcG9RNA?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:08:11+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTnBqbmMtTC1sVFVJQktxbEtXcEVCTEZZdElMdzdvSXRGR1BtOEJjekxEQ1V2U01ISDJjN0NlOURtV1YtVTZBLUhQQXlZeFhFTVVHWFpES0FEemFFU1J3SUFwR1QwTDZtSXFxMlB4Y2M?oc=5 | https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5WM1pTVk9nYWpBQ25yOVBYRHdpUmFkSy05R3FQWEV3dUNxVmNJbzhMZU5KV09EWC1YYUotV2FSTEVzb3lSSW9SdjU3Tk9YY3FNZ3dBZXl6dmdSMGZXaUFYNElkUm5fQlh6dnhtUURpVEdoOVZwcWtsY2pjTzQzT2FvaVhYR3BqVC1hbDFJdU5ySGtNSEhNcG9RNA?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:08:13+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5WM1pTVk9nYWpBQ25yOVBYRHdpUmFkSy05R3FQWEV3dUNxVmNJbzhMZU5KV09EWC1YYUotV2FSTEVzb3lSSW9SdjU3Tk9YY3FNZ3dBZXl6dmdSMGZXaUFYNElkUm5fQlh6dnhtUURpVEdoOVZwcWtsY2pjTzQzT2FvaVhYR3BqVC1hbDFJdU5ySGtNSEhNcG9RNA?oc=5 | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+   "same": false,
+   "at": "2026-12-24T13:08:16+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdzd3OTdmMzVKbk83V09hc1cxSGg0ZGlNcXJXUmJvX2ZaeVR4Nk9hNzA0SzlzbGJzUngzWWJXY0lXMzhGY3JQMUtOUVVYZEJ2aXZzejJ3Q0xpSWZ0YS1xNmRxVTkwVzlmbXBpcDdiTktfYnlsZGNBMVRjamx5RGlSbTN1cHhEa0lJdWF4a2R3c25SUEcya0Q0QXlNa0Y4bmJFWF82VXF1OXNxUGc5VERlLXdKSXMwWm5zeGpyaXVTQ01PcFJ5cDA2Tm9WdktIY2JTY1QxUVA1eEt1YzFZcEkwdVBvT1RYdzFIZzE40gHwAUFVX3lxTE1LdG1OVzBfX0ZZMDZWaUZqSkpYaU9QSTlZNlVNenFjRkM1ZXlOYmxSRlBaVHk5T1hTNDYyY05TZFNFUFRONXdRb3pudjY5bWR2Y1RfaTlDRWhOM2NuOXhhamtNVWxPQl9wR3E1UUg1SEVKdDdhLXU2eVdSeUIxbHlyazFqMURmSXF5eHB0RTRiNVBSV0pkSTNGQ1VXZVluZV9kZjlVRUEwTkNNTl9kSFpzNFl5VEhWbjZWTmswMWZyYVE5d0JwNmF1eWt0dHRQcjZaRnFxSUgwSUp3TUx4b0Z6UmVJVVIxNF90cERUOFFmWA?oc=5 | https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5WM1pTVk9nYWpBQ25yOVBYRHdpUmFkSy05R3FQWEV3dUNxVmNJbzhMZU5KV09EWC1YYUotV2FSTEVzb3lSSW9SdjU3Tk9YY3FNZ3dBZXl6dmdSMGZXaUFYNElkUm5fQlh6dnhtUURpVEdoOVZwcWtsY2pjTzQzT2FvaVhYR3BqVC1hbDFJdU5ySGtNSEhNcG9RNA?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:08:19+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5WM1pTVk9nYWpBQ25yOVBYRHdpUmFkSy05R3FQWEV3dUNxVmNJbzhMZU5KV09EWC1YYUotV2FSTEVzb3lSSW9SdjU3Tk9YY3FNZ3dBZXl6dmdSMGZXaUFYNElkUm5fQlh6dnhtUURpVEdoOVZwcWtsY2pjTzQzT2FvaVhYR3BqVC1hbDFJdU5ySGtNSEhNcG9RNA?oc=5 | https://news.google.com/rss/articles/CBMirgFBVV95cUxON3pnQUgtNVJCZzNReHc1S1ZueXJwd2cwc0tnN1ZFck0xaDM2ekJYaDN1ZU5FQXQwdHZWN3RBZE5abjBuLUphT3MtVUdyeTdVT3phYVF6VW5zNW1GdHpIY2tvYXRlQ1J3ZkZaU0VNZXYxOTh0TXkyVFBqZnVJdkx6ZGZac2pYVEJwbFRLaWpZMVU1SlNxN25IUkIzMDdmb05ZTUY0eDBWZFJ1R2x2dUE?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:08:21+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5WM1pTVk9nYWpBQ25yOVBYRHdpUmFkSy05R3FQWEV3dUNxVmNJbzhMZU5KV09EWC1YYUotV2FSTEVzb3lSSW9SdjU3Tk9YY3FNZ3dBZXl6dmdSMGZXaUFYNElkUm5fQlh6dnhtUURpVEdoOVZwcWtsY2pjTzQzT2FvaVhYR3BqVC1hbDFJdU5ySGtNSEhNcG9RNA?oc=5 | https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": {
+   "same": false,
+   "at": "2026-12-24T13:08:24+00:00"
+  },
+  "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/ | https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/": {
+   "same": false,
+   "at": "2026-12-24T13:08:28+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5 | https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/": {
+   "same": false,
+   "at": "2026-12-24T13:08:32+00:00"
+  },
+  "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/ | https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/": {
+   "same": false,
+   "at": "2026-12-24T13:08:36+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUNYQTE2dGJwVzRnVmxiUGQyTnpvRE1DZy1pM3o2MTdoWmxROEp4eHpKbUNLRzU5bFBtMVFTbl9jWjR5SnVXQzJsUGNnSDNiN0M2RDgwcHdjd2NtenVnTDhwYTA2RFRZdlNBRXVpbnlSTElHajJGMEN5MGlCTWxSSUp4amFtaS1CZmtFX1Vn?oc=5 | https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/": {
+   "same": false,
+   "at": "2026-12-24T13:08:39+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UY2dESlJjMzRDUGJnOEQzWlVXdmZuWjQ3a1o4d2tyTjF4YWJ6bHQ0eGF1ck9mWENPTm9LS0IzMmhMYUNkR3RJYWRMTjdUdnlnWmhNT19VVzFQTkp3Vk5sYVFkLXNWLVd0Smxn?oc=5 | https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/": {
+   "same": false,
+   "at": "2026-12-24T13:08:42+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5 | https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHlsZVNLOVc4SlZzWkF1eDBUWnZOdjBnc3hMd0J5azNzb3kxVW56clVKRlNRc1dvQ1NkS3p5dVdRZnp4MUpNcXJNUmlhak9yQUxPOWdiVGNHcHFieDNrQy1URnFNR1BDdHNKa282eFBTMnhEV3hYWFVMOW1iRkMyVjV2UlJ5d3I3d0N2T08wZ2VPR0JMRFBZWndJU2hDeXBZWE92ZmVmVVJtemg4Y0FDb1JMNEpvZw?oc=5": {
+   "same": false,
+   "at": "2026-12-24T13:08:45+00:00"
   }
  }
 }
