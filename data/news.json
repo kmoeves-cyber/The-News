@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-25T09:46:08+00:00",
-  "next_update": "2026-12-25T10:17:00+00:00",
+  "updated": "2026-12-25T12:02:09+00:00",
+  "next_update": "2026-12-25T12:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
-    {
-      "title": "ChatGPT Desktop App Support Ends January 15, 2027 on Intel Macs. Web Chats Will Still Work",
-      "blurb": "If you use an Intel Mac, you will need to switch to the web version of ChatGPT after January 15, 2027, for the desktop app.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Ubergizmo",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rczMtYW9USkZNREFPaXYtYVc0U2I5OWtuWVMxc2g0WFFla0d0NGVqM1djNWcyc1FVblF0UF8xZTZ1UHk4WmpGTk9IZWRPam94dnluUG5ac29lRUZPRUhCZ3BPcmlrWW4tSFJTTw?oc=5",
-      "published": "2026-12-25T08:08:59+00:00"
-    },
     {
       "title": "Google Antigravity resets Gemini quota as holiday surprise",
       "blurb": "You can use the Gemini AI more freely right now because Google reset the usage limits as a holiday gift.",
@@ -29,24 +20,6 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "published": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
-      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
-      "tag": "Cars",
-      "impact": 2,
-      "source": "Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-24T22:25:28+00:00"
-    },
-    {
-      "title": "My students compared my writing against ChatGPT – and they all preferred the AI",
-      "blurb": "You might see students preferring AI-generated writing over human work. This suggests a shift in how assignments are viewed.",
-      "tag": "School",
-      "impact": 2,
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX25jWTVCMWtHR1EzazA5Ynp5YjVmdnVZMXBEOEhIWm9JWEgwZHlsLWlHM1V3bVZTS0UyRUxRYlc2ZmMzRmY4bFdzVzZMWTFqZ0c0WHZSTi1VeFcwUlpITGhSTHhvdVpXTGVEQzVNOTNROXpXNVltZEJQRWpTUHBoay00UmpSenJXWUk2LWR3ZmluYm55Rkd5UzEzc3FYc3otdjhkTQ?oc=5",
-      "published": "2026-12-25T06:00:00+00:00"
     },
     {
       "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
@@ -67,13 +40,13 @@
       "published": "2026-12-25T09:20:41+00:00"
     },
     {
-      "title": "Claude made my cluttered Android home screen feel brand new; Gemini and ChatGPT couldn't",
-      "blurb": "You can use Claude to clean up and refresh your Android home screen in a way other AI tools haven't managed yet.",
-      "tag": "Phones",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "blurb": "Even the best AI assistants struggle with everyday tasks, failing about a third of the time because they don't ask you for necessary details.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDlDSmtNN1RsNzQtZ2lfU3dwY0lpc2UtNElIdC1CX1F3azdhT1pzcW4zZTA4SHJqR0tDUE9xRjE0UmsyUUFkblR6bTN5X3Y3T2FqT2VSOUpRc2VUdEZSSkNBc0hNNEhJN2JwZzFwVHFUODg4SWVyd3ZpWGRnaWljb3kxYlBwQm5jVWc?oc=5",
-      "published": "2026-12-24T14:30:10+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "published": "2026-12-25T08:00:10+00:00"
     },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -85,6 +58,15 @@
       "published": "2026-12-24T18:00:00+00:00"
     },
     {
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "blurb": "You can now ask AI to create full soundscapes for videos and games just by typing what you want to hear.",
+      "tag": "Creative",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "published": "2026-12-24T08:50:06+00:00"
+    },
+    {
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "blurb": "You are seeing more AI-made memes and videos online, and people are enjoying them. This means the line between real and fake content is blurring.",
       "tag": "Creative",
@@ -94,40 +76,31 @@
       "published": "2026-12-24T11:00:00+00:00"
     },
     {
-      "title": "What’s next for artificial intelligence?",
-      "blurb": "The headline doesn't give any details on what's coming next for AI. You will need to read more to know how it affects you.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "The Star Democrat",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONTJfWU9oNGJEX3NoUUlMOC10V0RwNWdNS3IyY3ZWUk9Zem81aTVFSDVxZ3N5QU80TVluaXZpTDA5VXZuQklDR2Q4RjB1blFHS1VPN3NITl81STJucE5PMXhrMkNqcW4ya1h5M3FiN1BxWk9vRm5xSGZpSUJ2czRHaFlSXzdzR002R3lRMHhoaWRTN1V5NEIyandUOWtTOElRRHdzRnFqYld3YjNZN1hkcWJVeW0tMEZWbnVVTU9n?oc=5",
-      "published": "2026-12-25T08:30:00+00:00"
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "blurb": "You should watch for new rules coming that could control the most powerful AI systems. This push is about making sure these advanced models are safe.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "published": "2026-12-24T09:55:58+00:00"
     },
     {
-      "title": "Gemini Helium Scores 50 on the Coding Agent Index: 2.6x Lower Cost",
-      "blurb": "This means AI coding tools are becoming significantly cheaper to run. It mainly matters to software developers and tech companies.",
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "blurb": "AI agents still struggle to automatically edit files based on meeting discussions. You should expect these tools to be unreliable for everyday office tasks for now.",
       "tag": "Work",
       "impact": 1,
-      "source": "OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUVBvSkdadlg3dXN4cUFxUi15dk90Z1F6YVFmeUpQVndZQWtfSm1zbFFiOVR0elNnaTJGclRDME5XRXp3azk4QlA4aDJQODIxZDFUNFczVGpyTVJ4TWN1WGgtUXYweDA4MU9QY2MwR1U?oc=5",
-      "published": "2026-12-25T09:27:24+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "published": "2026-12-25T10:15:53+00:00"
     },
     {
-      "title": "Gemini Helium vs Gemini 4 Pro: What Pro Actually Means",
-      "blurb": "You are looking at a comparison of different AI models, but the summary doesn't explain what the difference means for you.",
-      "tag": "Research",
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "blurb": "This new AI tool helps defend against cyber threats, but it is not available to the general public yet.",
+      "tag": "Safety",
       "impact": 1,
-      "source": "OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rNU5zNDB1Y1VDVmVYUjAyZWQ0TzFMNFRjZkxVa3BxeFF1WG9EWkFQQnFVUG9xbHhEdjViRmZabFhpcjdiNXc0WnNYdnp6SHNpdnNBcWppUm51SjQ1TVpNV3dkc2Q4NVZXS0llXw?oc=5",
-      "published": "2026-12-25T09:30:51+00:00"
-    },
-    {
-      "title": "Gemini Helium vs Gemini 4 Carbon: Same 55, Cheaper?",
-      "blurb": "You are seeing different versions of Gemini AI being compared on price. The headline suggests one might be cheaper than the other.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Pb25TSW44cGxoX2dsbnVoTWFULTR0c09ZZXB1TDhGNnhDdDlYUGE0dEI4ektwNmh0TDdwQTZlaTVVNzZtOU5vSEhFSU1HVU1aemZDVngyMHZ0anhBdGZCRFhOd3BjNlY3VGxPTUo2NGU?oc=5",
-      "published": "2026-12-25T09:32:01+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "published": "2026-12-24T11:46:27+00:00"
     },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -137,24 +110,6 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "published": "2026-12-24T22:32:42+00:00"
-    },
-    {
-      "title": "Put your whole team on GPT, Claude and Gemini for a one-time $64.97",
-      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single fee for your whole team.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "Macworld",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUE0wQnhLclc1UE5MLWNPN0JPY2hudXQzWXYtMHlPaFZYQTdnRXBWQTZzRjc4RjlxTWZIQ3NfMmEtaXlxdm52dzlvNUhqUFRxWVJLMEltYWFtUVYwUkNjeXM0dFpSRjRGMGJTU1ZjR1JpNFc2ZnZpVVZIZlJ1U0dIbGUxLVhZN1ZoRWdGcGhyS0d1NUV6eEE3UGZweDhZZ19tR0hsTDVPVDkzbGxGWTR4Qg?oc=5",
-      "published": "2026-12-25T08:16:04+00:00"
-    },
-    {
-      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results",
-      "blurb": "OpenAI is detailing how ChatGPT decides which websites to show you when you ask it a question. This affects how you find information online.",
-      "tag": "Search",
-      "impact": 1,
-      "source": "Search Engine Journal",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOREd2RjlZUFA4V3FIbEtJLU5FQ3I4OVZFTFBTVXhoazVSYU5NVTd5N1pxV0c0YnI4WF93YmthTzZXZnczWmFDSXkzNkZ3LUM4R0dlS0dKOFFaVEZjTVRoTl83YzdGYXBVbVZTd1BqaDFwN0NtcFdXb3o4WDBXYmNfZzZNcENlbkxqNlVjVUo2MDBWRm5wdHhZVUhhR3Y?oc=5",
-      "published": "2026-12-25T02:25:03+00:00"
     },
     {
       "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
@@ -182,6 +137,51 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "published": "2026-12-24T13:08:03+00:00"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "blurb": "This story is about a company leader's decision to return, which doesn't directly affect your daily life right now.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "published": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "blurb": "You saw an AI organize a large conference while you were relaxing. This shows AI is now capable of handling complex, real-world tasks.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "published": "2026-12-24T10:00:00+00:00"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "blurb": "The strange behaviors of technology are becoming more common as AI starts working without needing an internet connection.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published": "2026-12-24T16:01:28+00:00"
+    },
+    {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "blurb": "You are seeing more people questioning the direction of technology. This trend involves religious discussions about the risks of AI.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "published": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "blurb": "You should watch for updates on how OpenAI controls its experimental AI models. They are retesting a version that showed unexpected behaviors.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "published": "2026-12-24T10:50:37+00:00"
     }
   ]
 }
