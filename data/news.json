@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T16:05:38+00:00",
-  "next_update": "2026-12-25T16:17:00+00:00",
+  "updated": "2026-12-25T19:43:03+00:00",
+  "next_update": "2026-12-25T20:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -22,15 +22,6 @@
       "published": "2026-12-25T13:12:29+00:00"
     },
     {
-      "title": "Things 3.26 opens MCP public beta to ChatGPT, Claude, Grok",
-      "blurb": "You can now use your favorite AI to help you make to-do lists, organize projects, and manage your schedule inside the Things app.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObm94V2dZT05HSFZZZkUyTjl0U0RmRFV0Zmcxa1NGTE1aX1BzYUtDS1NCLUNYcEZwbDR4ZlFZTnpoazlGVDRmbFF6TExEcVF6STc1NTM5anh2X0tINldRRWJ6cjktNEp0Tmt6QU1ETUVLWEUtOHVaLU82UXViSGQxamhHR2VLSEVqdEE?oc=5",
-      "published": "2026-12-25T15:26:40+00:00"
-    },
-    {
       "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
       "blurb": "You can't buy Meta's AI smart glasses in the Netherlands right now because a court ruled they violate privacy laws. The company must stop selling them and stop using recordings for AI training.",
       "tag": "Privacy",
@@ -40,6 +31,33 @@
       "published": "2026-12-25T14:43:05+00:00"
     },
     {
+      "title": "How ChatGPT Health Helps Users Understand Labcorp and Quest Test Results",
+      "blurb": "You can use ChatGPT to help you understand the results from your lab tests at places like Labcorp and Quest.",
+      "tag": "Health",
+      "impact": 2,
+      "source": "Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGpHZkltUkFNX1Y4aWxsUW9oWmF0M1J3Wi1iZGloT2lib2RTeWVUbHJrcjA3QnFUODNjN2R3OU9Nb3FiZnJJcXB1MF8wSGh3czB0ek5Ca2wxeVpfYnBGMmVfekZQTlozcTFSYW96aTlmNkxabVNlZi13T3YzSWdQTHpBMW1LajQ2REp2VUY1X3JSVUhROUVVaVB3WDNBNk92Q0VZNE9POVlreXo1YW9xN3dhcGllekd1Slo4WnNJSm8?oc=5",
+      "published": "2026-12-25T16:01:02+00:00"
+    },
+    {
+      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
+      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
+      "tag": "Cars",
+      "impact": 2,
+      "source": "Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
+      "published": "2026-12-25T08:19:07+00:00"
+    },
+    {
+      "title": "5 ways Apple's accessibility features have updated with iOS 27",
+      "blurb": "You can expect Apple's accessibility tools to get smarter using AI in the new iOS 27 update.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "published": "2026-12-25T13:15:00+00:00"
+    },
+    {
       "title": "Google Antigravity resets Gemini quota as holiday surprise",
       "blurb": "You can use the Gemini AI more freely right now because Google reset the usage limits as a holiday gift.",
       "tag": "Apps",
@@ -47,42 +65,6 @@
       "source": "9to5Google",
       "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
       "published": "2026-12-25T00:28:54+00:00"
-    },
-    {
-      "title": "ChatGPT now makes sound effects and music: What paid plans get",
-      "blurb": "You can now ask ChatGPT to create sound effects and music. Check the paid plans to see what this new capability costs you.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWw1c2NzT200d3NwUTNiTk8xR0J0QW9aeXdzTGE1QjQzMW9NOXhoMEg3NDJSZ3V1dTV1UzZVeHJ4UG45cnZ3QjI1LW5ac1hUMnhGaXpsUDJBQ3prYU5CM2tvVTJBd1Ftbm5BYWc4U1V0bTNvTUJ4eTRpUDg3eXIyekREaHpfdVplRmlweGFGWURkbXlJelo2T1djMlJvYXNFdHFvbWhXRGJUUQ?oc=5",
-      "published": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "title": "Google Maps Is Getting Gemini AI In CarPlay",
-      "blurb": "You will get AI features from Gemini inside your car's navigation system. This will change how you use Google Maps while driving.",
-      "tag": "Cars",
-      "impact": 3,
-      "source": "InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
-      "published": "2026-12-24T22:42:00+00:00"
-    },
-    {
-      "title": "My students compared my writing against ChatGPT – and they all preferred the AI",
-      "blurb": "You might see students preferring AI-generated writing over human work. This suggests a shift in how assignments are viewed.",
-      "tag": "School",
-      "impact": 2,
-      "source": "The Independent",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX25jWTVCMWtHR1EzazA5Ynp5YjVmdnVZMXBEOEhIWm9JWEgwZHlsLWlHM1V3bVZTS0UyRUxRYlc2ZmMzRmY4bFdzVzZMWTFqZ0c0WHZSTi1VeFcwUlpITGhSTHhvdVpXTGVEQzVNOTNROXpXNVltZEJQRWpTUHBoay00UmpSenJXWUk2LWR3ZmluYm55Rkd5UzEzc3FYc3otdjhkTQ?oc=5",
-      "published": "2026-12-25T06:00:00+00:00"
-    },
-    {
-      "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
-      "blurb": "You may see new rules around smart glasses due to privacy concerns. Future glasses might only use cameras for AI, not for recording you.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
-      "published": "2026-12-24T13:22:14+00:00"
     },
     {
       "title": "An artificial intelligence model combining imaging and biochemical data may accurately diagnose acute cholecystitis",
@@ -103,6 +85,15 @@
       "published": "2026-12-25T09:20:41+00:00"
     },
     {
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "blurb": "Even the best AI assistants struggle with everyday tasks, failing about a third of the time because they don't ask you for necessary details.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "published": "2026-12-25T08:00:10+00:00"
+    },
+    {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "blurb": "You can now try a major software update on the Rabbit R1 device. This new operating system is being rolled out to the gadget.",
       "tag": "Phones",
@@ -112,13 +103,40 @@
       "published": "2026-12-24T18:00:00+00:00"
     },
     {
-      "title": "ChatGPT and Codex Lose Official Support on Intel Macs Jan. 15, 2027",
-      "blurb": "If you use an Intel Mac, you will lose official support for ChatGPT and Codex on January 15, 2027.",
+      "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better",
+      "blurb": "You can find out which AI tool performs best for everyday tasks by comparing Gemini, ChatGPT, and Claude.",
       "tag": "Apps",
       "impact": 2,
-      "source": "ClashReport",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQU9PM3BMSE0wdzJMM0t3RHVZU0VDbDhmQ0FhYnpfbUxOcXd1RXkzbnIzRmJNVm1JUTE4MHhJZ1o3N0xFSmlzaVZub3Q3ME1sMENBbk9VcFp3NThSVGNlNzdOTGFPMlpGczBDZGUtZFFNS0hxRzY4dlNmanBkUWlSNXU5MlRIR1BXdUlmSEFkVEo4YVY2WGx3UkhEdHFHWkswd3V1M2hWVGt3a1Q1WHZoOHR0WnU4cFUwZTJEX0RVUQ?oc=5",
-      "published": "2026-12-25T12:54:00+00:00"
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5",
+      "published": "2026-12-25T13:45:10+00:00"
+    },
+    {
+      "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes",
+      "blurb": "This topic covers how AI relates to security, fake content, and misinformation. You should watch for how these issues affect your digital life.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "Effingham Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTm5fSEVBWE9UeU4yT0ZmQ0hfaEt5SGJOSURkZ051eVBLek5fbC1NbExhYlBpUHNJbUhaMkJ6SDY0OWQwZlR5eHZ0d3VKZWtjM3Q2UW5nV2NOVGtiSk1VZHVYbnRHVHc5d2kxTGVUS3VCelpUWmtEcTFSLTBKVHpGS2hweklXNWxxeFZhVTUyTFBtNlpfc1VkaWdqRTViakVacElLR0N0OF9Vc2RxOGNMQkxGUl9penkza3BnbVVNWHh6cFhVM0VlcENCVVYycUxNZmlzT3Z3Zk0wa2FqdkpUSUZ2eTlLNUNhdHB6UzJFdnlCRVpxQ0NRVnloSWN4ZDRmRUpJUGlTbkE?oc=5",
+      "published": "2026-12-25T16:30:00+00:00"
+    },
+    {
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "blurb": "You can now use open-source tools to turn code directly into editable 3D scenes in Blender.",
+      "tag": "Creative",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "published": "2026-12-25T18:45:28+00:00"
+    },
+    {
+      "title": "How to Create and Save Reusable Prompts for ChatGPT, Claude and Gemini on Windows",
+      "blurb": "You can learn how to save reusable prompts for AI tools like ChatGPT and Gemini on your Windows computer.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVNiQ0ZKcVc2bWpqRFVmcnhxbkVPSFhHbGhFdzdWNF9Vdk55OE5EQ2M1T0RraWVUVVdJbjRaaHR3MVhZSDhFTzVoaDBkbGdFeDN0UldDQy1YVFp3WTc3Nm1MUGc0S28zVVR2YTExcUFNYnpJdm0zUDctV20yUzRSamR1QlJVZzN2UEhPSlNTeXhoby1WV2ZOSkg3VVhFNXpmNXFhWHZfSnhvaGZzcThNSVdFeXNENVpKaWc?oc=5",
+      "published": "2026-12-25T15:22:10+00:00"
     },
     {
       "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
@@ -130,58 +148,40 @@
       "published": "2026-12-25T10:15:53+00:00"
     },
     {
-      "title": "Why Sridhar Vembu Put Gemini, Claude In Charge Of Coding; And Kept Taste' For Himself",
-      "blurb": "This story is about who is making decisions regarding AI coding, which mainly matters to tech companies and developers.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmQwa1NGWTFWSjNySVVLTnpuRUZtZXRVbmJFQVNudGpadF9yRkMzcnhVRWxMM0hRdzRGbGlWMm9CV2Q1T2lTQXllWWtFQTVJNmx0QkstbGstVUE4N1ZDNzhIODJ1anhWMnM3eUR0dFMzd0lrNk1xWDBraWU1bVRZblVjRTZWdXM2QVBGNmg5Y3V0c3g4YUs3WTJRN2kzY3ZaTkpTZzFycGloYVNNUkZYZzVTQTBuWGJEQ2Rmc0VzcEhxbU9FNGJpVQ?oc=5",
-      "published": "2026-12-25T15:25:13+00:00"
-    },
-    {
-      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-      "blurb": "This new AI tool helps defend against cyber threats, but it is not available to the general public yet.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-      "published": "2026-12-24T11:46:27+00:00"
-    },
-    {
-      "title": "WATCH: Pope Leo Sounds Alarm Over Artificial Intelligence in Christmas Day Address",
-      "blurb": "The Pope has expressed concern about artificial intelligence in his Christmas address. This signals a high-level discussion about the technology's role.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2JkTVVpRGF0Z282Sm9lOHFCUmNkMTh3d2NxTzR3QXZlWjhKRWtXVzR4bXJCLWFzYzFOdkgydkhORUZUbHBNOW10aUZDWXc3ZHJQc0huQnZjRmh4U3RLbFFMNEx4b0VCV0VXSV9jSW1vWjJwUFBZSGhWYlZSVkZjU2l6NlduYXNz?oc=5",
-      "published": "2026-12-25T15:03:38+00:00"
-    },
-    {
-      "title": "Gemini 6A: The First Space Rendezvous and Its Jingle Bells Prank",
-      "blurb": "This story is about a space mission and a prank, so it doesn't affect your daily life right now.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "MiGFlug",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOHNwUzZOV2wzX1o2ejU0cnNCSDFPV2NKTnNBQTRaM0xHRUpieUV2cW53TjJNZ2hvMFVWX1M0WU9zTGFUb1BJYjBPdUF6QW5YZUZwQ3hCS2VJeV9RcGtjNnJMbTV1Ml9NRWxRdVVxUmVmWmc1czNBblVPelB4MV9zbDNsYkFDOWJDUkFJNjlPeG5KLXgwajk3LU53WkdDQWQza0dvTWtGQjhsVGtRQVdhdDhFVQ?oc=5",
-      "published": "2026-12-25T10:36:38+00:00"
-    },
-    {
-      "title": "Body, Soul, and … Artificial Intelligence?",
-      "blurb": "The headline suggests a broad look at AI's role in life, but without more information, it's unclear what specific changes you should expect.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "The Banner",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5",
-      "published": "2026-12-25T12:18:44+00:00"
-    },
-    {
-      "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street",
-      "blurb": "This news is about stock performance, not a change you will see in your daily life or devices.",
+      "title": "Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
+      "blurb": "You are seeing big spending on AI tools, but many people are still not paying for services like ChatGPT or Gemini.",
       "tag": "Money",
       "impact": 1,
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtfU083NDA4SFYtUGZwVGQwNk81MmxVSWhCeGZpQmJvbGlKd0ljOW42MExZN0d5WHNIckRkSFdBdGExWk1sX183T3l5Q1AzUERmOXBscEVLNU9nYnhaTklYSzNSeDBHODd6akcyTmFZaDFMaUc0NjNDWml6M0tsR1B2VHhWbzlLLVlPbWRJQk9PYzQ3SXowTktJSWdXbTl1aTVkazNzYw?oc=5",
-      "published": "2026-12-25T10:29:00+00:00"
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHNJa2xHYTQ5MWlvbkdHUUFISENkQ3pQTWFaMHJtRlprRFhFOVZnQUpqZkJuTV9PeEoyRHlBNmJ6T3dQRTlTSmJNNUF4ODVvaG5FN3p4NjY2ZDRvTnlHcmJ0dUdOWTM2T1lySDVKcnZOQi1UTGZZZ3Atc1RkNGpqX1lNRlRzeGsyQml0dTVXRFJJMzNhQzJRY0x6RnNmdHU3eFB5T3ZSc1BTTGdxYkdhN2FmTE52UHFxRWVTWDlXcTBNUlRxbTk2VTQ3X1BPWXdCUXVXWXI0alFkcllVNktPUlZhTHhaM0kyQmxZZDFRd3RWaTg?oc=5",
+      "published": "2026-12-25T18:00:05+00:00"
+    },
+    {
+      "title": "ChatGPT Ads Reach 181,000 Advertisers, but US Growth Has Stalled",
+      "blurb": "You will see more ads on ChatGPT, but the growth of these ads in the US has stopped.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "WeRSM",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpV2w4TFhtM0drd2FBM1JmVEpEd1RxVUVWeFo2Vzl6WUlIaGRlMFZzZFAydXphWkZBZjlVR0ZMODd3WTg3bFVEMFY1dUpFLThGZlJUQTIzUEVxWXFya1FEUG1vRUFjQUlZdzB3?oc=5",
+      "published": "2026-12-25T17:19:48+00:00"
+    },
+    {
+      "title": "Artificial Intelligence Enters the Pope’s Christmas Homily",
+      "blurb": "You might hear AI mentioned in religious speeches. This shows AI is becoming part of public life.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "La Voce di New York",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3NxSlZIOE00M2liUEFQZHRjc2JIU3RiZjJsTTFOTXE5LW5QT21KNU1PM3VqQ2pNUzd2QkphckdfVWxYNnpteFJUOVNaZ3NQeHk5UmpqU3AyRktTUEpyeHB4TlpjS2lXM1BqaXJ1MjlwRzE0dy1UTUdCY2NlTmFvWjVrVUE2elJXYUJUZFYyQnNBTlBvMXU1OE9pT3FNNktGSEYxdzNhTmU?oc=5",
+      "published": "2026-12-25T16:41:29+00:00"
+    },
+    {
+      "title": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
+      "blurb": "This story is about investing in AI hardware, not about changes to your daily life right now.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMm4ySnpMeEZnVGtWRGJjeFhibXN0SjI0b183b0U5a0JhaDFzTk44c2RyRVRTWENQTndYWGlVMXoycWIwdEZUWENDR3REbVVmZF9lc2syd3RsWHBVREVIU0FPY2dwcXAwTUJDcGdMdVU3dk1ianZsRk5fS0xydmVwTzRkZUJWemhnaVNHUnNRbnVDbHl0Q29fd2pHQnJsbXA0UWc?oc=5",
+      "published": "2026-12-25T13:04:01+00:00"
     }
   ]
 }
