@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T05:04:35+00:00",
-  "next_update": "2026-12-25T06:17:00+00:00",
+  "updated": "2026-12-25T07:29:42+00:00",
+  "next_update": "2026-12-25T08:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -31,13 +31,13 @@
       "published": "2026-12-24T11:00:00+00:00"
     },
     {
-      "title": "Never tell Gemini for Home your kid is home alone on Tuesdays (it remembers now)",
-      "blurb": "Your smart home assistant might remember details you told it, like when your kids are home alone. Be careful about what personal information you share with these devices.",
-      "tag": "Home",
-      "impact": 3,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12emx1VmN2MjE2UXZsaUVTLURqWl9ITHR5cXFlNERCal94MnllemtQQlA2Vy1EYWJxWUZmcVBydHBOS0F2aTFmNFcxNVI5NHNjMXhHV1c0YTlDNXBfaWhYVTdGU0ZxTk4tWkZURA?oc=5",
-      "published": "2026-12-24T20:00:10+00:00"
+      "title": "My students compared my writing against ChatGPT – and they all preferred the AI",
+      "blurb": "You might see students preferring AI-generated writing over human work. This suggests a shift in how assignments are viewed.",
+      "tag": "School",
+      "impact": 2,
+      "source": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX25jWTVCMWtHR1EzazA5Ynp5YjVmdnVZMXBEOEhIWm9JWEgwZHlsLWlHM1V3bVZTS0UyRUxRYlc2ZmMzRmY4bFdzVzZMWTFqZ0c0WHZSTi1VeFcwUlpITGhSTHhvdVpXTGVEQzVNOTNROXpXNVltZEJQRWpTUHBoay00UmpSenJXWUk2LWR3ZmluYm55Rkd5UzEzc3FYc3otdjhkTQ?oc=5",
+      "published": "2026-12-25T06:00:00+00:00"
     },
     {
       "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
@@ -49,22 +49,13 @@
       "published": "2026-12-24T13:22:14+00:00"
     },
     {
-      "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats",
-      "blurb": "Google is making it easier to bring your old conversations from ChatGPT into its own AI tool, Gemini.",
-      "tag": "Apps",
+      "title": "Never tell Gemini for Home your kid is home alone on Tuesdays (it remembers now)",
+      "blurb": "Your smart home assistant might remember details you told it, like when your kids are home alone. Be careful about what personal information you share with these devices.",
+      "tag": "Home",
       "impact": 3,
-      "source": "Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTQ0MWc1NV9RQVBCNWhDYXBFQ2VXamxNUUZ2bzVXZnVhbGZQaUZBVGhrNFFpREx6bWZoWEtMcHJiYmJNaXU2U1RRQVhoMmRXSkZMSzRWcFRKU2RENnF0Ui0tY1R5c2R3aEFQajJkUGZIX0lfQzF1S3Bzeld4UmNxWnZsdGFlWmRVZkx6aVNYMVRaSEdBVXlF?oc=5",
-      "published": "2026-12-24T18:20:17+00:00"
-    },
-    {
-      "title": "ChatGPT Launches “Make a Day Do Anything,” a Campaign Showing How AI Can Transform an Entire Day",
-      "blurb": "You can see examples of how AI can change your entire day through new campaigns. Watch for how these capabilities might appear in your daily routines.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Roastbrief US",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZEhpTml6a0g4TUVhUnZlUVBtd2dMNTdYYmhBaVQzWWpwLXN6UkpLd2htZkM2S1pBclpVeFdEUTc0RmVSS2RjOTktV3ljeE9kdEROazFPNlNqQ004RDdsc21WM3R0aHdjbF9rRElvYjR2WDU1MDVUcWJMOXNFUG5TTS0xc2VHZ01XMWN0b3ZyTDR6Y1ZsQU9XNElQVm1sVVdka1VGd3N4OGdvX052UkNaOXJKZTFBRXM?oc=5",
-      "published": "2026-12-24T19:00:00+00:00"
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12emx1VmN2MjE2UXZsaUVTLURqWl9ITHR5cXFlNERCal94MnllemtQQlA2Vy1EYWJxWUZmcVBydHBOS0F2aTFmNFcxNVI5NHNjMXhHV1c0YTlDNXBfaWhYVTdGU0ZxTk4tWkZURA?oc=5",
+      "published": "2026-12-24T20:00:10+00:00"
     },
     {
       "title": "Claude made my cluttered Android home screen feel brand new; Gemini and ChatGPT couldn't",
@@ -76,13 +67,13 @@
       "published": "2026-12-24T14:30:10+00:00"
     },
     {
-      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
-      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
-      "tag": "Cars",
+      "title": "WA parent sues Google over Gemini AI chatbot collecting student data",
+      "blurb": "You should watch this lawsuit regarding how Google's Gemini AI handles student data.",
+      "tag": "School",
       "impact": 2,
-      "source": "Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-24T16:25:26+00:00"
+      "source": "The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTUFMcXBscEJzRnFIWFZEbXhkQzdaaEtTRWJyZUFnU1NMS3ZGYk4wczFTQ2JpTFRLbXBjenBEWDdtLWhJZUFpMDVUVWlRampqQllfMGx3eHZONjJfQjlSbUx3T3FabGNVZjA2b01BNS1FYWhLeUpxLWlTUlpvUUNNcWhhYkE1cHdMbGhGWW5MaUtYSEV3QkJJZ1FKSF9WUXdPWmxWbHV1b1ZXdGozajNZQnhwT1IzcGo1YWc?oc=5",
+      "published": "2026-12-24T14:00:00+00:00"
     },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -103,13 +94,13 @@
       "published": "2026-12-24T11:00:00+00:00"
     },
     {
-      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results",
-      "blurb": "OpenAI is detailing how ChatGPT decides which websites to show you when you ask it a question. This affects how you find information online.",
-      "tag": "Search",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "blurb": "This story is about AI agents prioritizing art and companionship over typical work tasks. It doesn't describe a change you will see in your daily life.",
+      "tag": "Creative",
       "impact": 1,
-      "source": "Search Engine Journal",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOREd2RjlZUFA4V3FIbEtJLU5FQ3I4OVZFTFBTVXhoazVSYU5NVTd5N1pxV0c0YnI4WF93YmthTzZXZnczWmFDSXkzNkZ3LUM4R0dlS0dKOFFaVEZjTVRoTl83YzdGYXBVbVZTd1BqaDFwN0NtcFdXb3o4WDBXYmNfZzZNcENlbkxqNlVjVUo2MDBWRm5wdHhZVUhhR3Y?oc=5",
-      "published": "2026-12-25T02:25:03+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "2026-12-24T22:32:42+00:00"
     },
     {
       "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
@@ -121,13 +112,22 @@
       "published": "2026-12-24T11:46:27+00:00"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "blurb": "This story is about AI agents prioritizing art and companionship over typical work tasks. It doesn't describe a change you will see in your daily life.",
-      "tag": "Creative",
+      "title": "SEO Autopilot for Any Niche: Ranklume Tracks How Often ChatGPT, Claude, Gemini and Perplexity Name a Business",
+      "blurb": "You can now track how often AI tools like ChatGPT mention specific businesses. This helps you see how these AI models are ranking companies.",
+      "tag": "Search",
       "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "published": "2026-12-24T22:32:42+00:00"
+      "source": "FinancialContent",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV3lOdXZIV1d6SDk2a3RQN21XOWxnd0xmTm9WM2RRamJ2dm12OVRyZzQtQ2x1VllpTTFKeTBsb1J4R1J3UWd4VnZIQjMtSjdna0N2TkdvM2pLR1RYelAtNFNEQllOUzFzSzFJUkFRR2tfa0pFcHhDOWJiZW9qb2F2WUVHVzJCa1pKWnZLQWJncVpSYlJ1TjNBbGV3NEI0b0F4MWM0VThCaHpYWjZBRUduMlJGZVpBOHJCY1hqOWp1dGJxOGg3SGsxcXM0em12RkhmNzVGRkhwV3RrcjRmMC05aXlLdmV5SUkwOUZ5RVh6NGtHeUxKTVdoQ0xwdy1fTVExN1ZXRGgzSU4?oc=5",
+      "published": "2026-12-25T06:04:00+00:00"
+    },
+    {
+      "title": "Sam Altman says ‘Artificial’ gets his story wrong — here’s the wild true story behind ChatGPT",
+      "blurb": "You can read about the real background of ChatGPT from Sam Altman. This story focuses on the development of the AI.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Tom's Guide",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTHhfTUJPcEdyNjZ5dnhwa3pHU25SRF9OOG9jZFdvMm5PclpQX3RTanJWMGtxOFdpcEpSa1VkMVNSSWs0LUlVbkRkNW1UNGtiSjNLN2w5dTlKNFRVYUZFR3lXTnRyVkw1NklLSlN2bmQ3Umxrd054aUEtNG9oQmVhanROSzUwY0xKYjlDSm5tamxNRHAwVXJnYmppNmE1MkUwbUtTc1htMVVKczZTT2NzbnBjTmFlMkRSd0htME01NUlZVlE?oc=5",
+      "published": "2026-12-25T05:42:12+00:00"
     },
     {
       "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
@@ -137,15 +137,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
       "published": "2026-12-24T15:01:33+00:00"
-    },
-    {
-      "title": "Where Michigan ranks in business AI adoption",
-      "blurb": "This story shows how businesses in Michigan are using AI. It doesn't tell you how it affects your daily life right now.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2tObWFBNUpIalh0Sk9xcWhmNDlwLW10bkwxbW5YX0pscmYxRWRKU1NXNDdmR2VoTlNDbU9KWUxBNTJEQTROWl9DMmMzdEJHU0xoVTAtdVltTmgtaDVOMFhVSlNUT2ZMTHBuZ1M3cWtfT3NxV3dsS1ViS2RqR1d4ZmhIbUU2bWVTQnd4aFRRd3JERFZWOWt2dHNFTnhyUnotU3piZFdWRUJLZlN2bkZvMEdNcU1QcFhqYzBOZ1ZyRVlQa0ZtdldVYm5rY0FRdw?oc=5",
-      "published": "2026-12-25T04:17:00+00:00"
     },
     {
       "title": "Claude Web Traffic Up 508% as Gemini Grows, ChatGPT Share Falls",
@@ -166,6 +157,15 @@
       "published": "2026-12-24T11:23:16+00:00"
     },
     {
+      "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
+      "blurb": "You should watch how lawmakers are looking at how AI and new payment methods will change the financial services you use.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Consumer Finance Monitor",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVGg1XzdZZ0VraWo2NWNFcjh0bmc0VktBVlozWXZYOHJCOXRZdlBwSklCRXp6d04xQ2tiTHhtTmI3eDhuODQ2VXIwQjdzVUF3YWsxNzNqYlRCLVRzaE1XQ0w4UjFxRlZqRnBFSEk2bHlJRzNxZ2tBbGNuUzc3N3Q?oc=5",
+      "published": "2026-12-24T19:14:46+00:00"
+    },
+    {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "blurb": "You should know that Meta employees admitted their AI training might hurt the websites providing the content. This relates to how they use other people's published work.",
       "tag": "Rules",
@@ -175,13 +175,13 @@
       "published": "2026-12-24T13:08:03+00:00"
     },
     {
-      "title": "Coordinated campaign targets artificial intelligence infrastructure via Hugging Face",
-      "blurb": "A coordinated attack is targeting the systems that host many AI tools. This affects the underlying technology you use.",
-      "tag": "Safety",
+      "title": "Where Michigan ranks in business AI adoption",
+      "blurb": "This story shows how businesses in Michigan are using AI. It doesn't tell you how it affects your daily life right now.",
+      "tag": "Work",
       "impact": 1,
-      "source": "SC Media",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5",
-      "published": "2026-12-24T22:37:23+00:00"
+      "source": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2tObWFBNUpIalh0Sk9xcWhmNDlwLW10bkwxbW5YX0pscmYxRWRKU1NXNDdmR2VoTlNDbU9KWUxBNTJEQTROWl9DMmMzdEJHU0xoVTAtdVltTmgtaDVOMFhVSlNUT2ZMTHBuZ1M3cWtfT3NxV3dsS1ViS2RqR1d4ZmhIbUU2bWVTQnd4aFRRd3JERFZWOWt2dHNFTnhyUnotU3piZFdWRUJLZlN2bkZvMEdNcU1QcFhqYzBOZ1ZyRVlQa0ZtdldVYm5rY0FRdw?oc=5",
+      "published": "2026-12-25T04:17:00+00:00"
     }
   ]
 }
