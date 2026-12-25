@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-25T01:14:19+00:00",
-  "next_update": "2026-12-25T02:17:00+00:00",
+  "updated": "2026-12-25T05:04:35+00:00",
+  "next_update": "2026-12-25T06:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
-    {
-      "title": "Google Antigravity resets Gemini quota as holiday surprise",
-      "blurb": "You can use the Gemini AI more freely right now because Google reset the usage limits as a holiday gift.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
-      "published": "2026-12-25T00:28:54+00:00"
-    },
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "blurb": "You can now use AI assistants like ChatGPT inside your to-do app to build tasks and manage your schedule.",
@@ -22,13 +13,13 @@
       "published": "2026-12-24T15:00:00+00:00"
     },
     {
-      "title": "Point your phone at a broken dishwasher, and ChatGPT is now better at talking you through it",
-      "blurb": "You can now use your phone's camera to show an AI what's wrong with your dishwasher, and it will guide you through fixing it.",
-      "tag": "Home",
+      "title": "Google Antigravity resets Gemini quota as holiday surprise",
+      "blurb": "You can use the Gemini AI more freely right now because Google reset the usage limits as a holiday gift.",
+      "tag": "Apps",
       "impact": 3,
-      "source": "Buttondown",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelVoQm1zYWJrS0ZRd0ZKRm05YjVsQXpsUUgzand4OXFBRFJpNXd3ZDF2Y2Qwa2Q4WklOWEtERlZHcEJYRWlBeVAxNFAwS3ZrNjU1Z1E5RklHN2ZjdE0wejQtd21LZkJDX3V2Tl9IVHQzeUVwN09rb0o3eEFlTTF2OVFkMXR3a1VLVnNuVDRn?oc=5",
-      "published": "2026-12-24T22:47:04+00:00"
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+      "published": "2026-12-25T00:28:54+00:00"
     },
     {
       "title": "Google Gemini upgrades are rolling out to all supported Android devices",
@@ -38,6 +29,15 @@
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZmpsX1l3LWo0WW96eWRjTktJeWVlZkVGbjQtXzc4UFJSZlhnQnJ4VEhaeU1scWszbnQyZldoaEkwNmZ5T2xtR3FqcVFKRGxRWEZBX05EWmJmTHNfQ3hQM2s3bkFRMDZBa0tuOXdTSzYyU1JMdmc?oc=5",
       "published": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "title": "Never tell Gemini for Home your kid is home alone on Tuesdays (it remembers now)",
+      "blurb": "Your smart home assistant might remember details you told it, like when your kids are home alone. Be careful about what personal information you share with these devices.",
+      "tag": "Home",
+      "impact": 3,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12emx1VmN2MjE2UXZsaUVTLURqWl9ITHR5cXFlNERCal94MnllemtQQlA2Vy1EYWJxWUZmcVBydHBOS0F2aTFmNFcxNVI5NHNjMXhHV1c0YTlDNXBfaWhYVTdGU0ZxTk4tWkZURA?oc=5",
+      "published": "2026-12-24T20:00:10+00:00"
     },
     {
       "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
@@ -58,6 +58,15 @@
       "published": "2026-12-24T18:20:17+00:00"
     },
     {
+      "title": "ChatGPT Launches “Make a Day Do Anything,” a Campaign Showing How AI Can Transform an Entire Day",
+      "blurb": "You can see examples of how AI can change your entire day through new campaigns. Watch for how these capabilities might appear in your daily routines.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Roastbrief US",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZEhpTml6a0g4TUVhUnZlUVBtd2dMNTdYYmhBaVQzWWpwLXN6UkpLd2htZkM2S1pBclpVeFdEUTc0RmVSS2RjOTktV3ljeE9kdEROazFPNlNqQ004RDdsc21WM3R0aHdjbF9rRElvYjR2WDU1MDVUcWJMOXNFUG5TTS0xc2VHZ01XMWN0b3ZyTDR6Y1ZsQU9XNElQVm1sVVdka1VGd3N4OGdvX052UkNaOXJKZTFBRXM?oc=5",
+      "published": "2026-12-24T19:00:00+00:00"
+    },
+    {
       "title": "Claude made my cluttered Android home screen feel brand new; Gemini and ChatGPT couldn't",
       "blurb": "You can use Claude to clean up and refresh your Android home screen in a way other AI tools haven't managed yet.",
       "tag": "Phones",
@@ -73,7 +82,7 @@
       "impact": 2,
       "source": "Motor1.com",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-24T15:25:26+00:00"
+      "published": "2026-12-24T16:25:26+00:00"
     },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -85,15 +94,6 @@
       "published": "2026-12-24T18:00:00+00:00"
     },
     {
-      "title": "WA parent sues Google over Gemini AI chatbot collecting student data",
-      "blurb": "You should watch this lawsuit regarding how Google's Gemini AI handles student data.",
-      "tag": "School",
-      "impact": 2,
-      "source": "The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTUFMcXBscEJzRnFIWFZEbXhkQzdaaEtTRWJyZUFnU1NMS3ZGYk4wczFTQ2JpTFRLbXBjenBEWDdtLWhJZUFpMDVUVWlRampqQllfMGx3eHZONjJfQjlSbUx3T3FabGNVZjA2b01BNS1FYWhLeUpxLWlTUlpvUUNNcWhhYkE1cHdMbGhGWW5MaUtYSEV3QkJJZ1FKSF9WUXdPWmxWbHV1b1ZXdGozajNZQnhwT1IzcGo1YWc?oc=5",
-      "published": "2026-12-24T14:00:00+00:00"
-    },
-    {
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "blurb": "You are seeing more AI-made memes and videos online, and people are enjoying them. This means the line between real and fake content is blurring.",
       "tag": "Creative",
@@ -101,6 +101,15 @@
       "source": "Wired",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
       "published": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results",
+      "blurb": "OpenAI is detailing how ChatGPT decides which websites to show you when you ask it a question. This affects how you find information online.",
+      "tag": "Search",
+      "impact": 1,
+      "source": "Search Engine Journal",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOREd2RjlZUFA4V3FIbEtJLU5FQ3I4OVZFTFBTVXhoazVSYU5NVTd5N1pxV0c0YnI4WF93YmthTzZXZnczWmFDSXkzNkZ3LUM4R0dlS0dKOFFaVEZjTVRoTl83YzdGYXBVbVZTd1BqaDFwN0NtcFdXb3o4WDBXYmNfZzZNcENlbkxqNlVjVUo2MDBWRm5wdHhZVUhhR3Y?oc=5",
+      "published": "2026-12-25T02:25:03+00:00"
     },
     {
       "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
@@ -121,13 +130,22 @@
       "published": "2026-12-24T22:32:42+00:00"
     },
     {
-      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence",
-      "blurb": "A major AI leader is asking for a new government agency to oversee artificial intelligence. This is about setting rules for how AI develops.",
-      "tag": "Rules",
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "blurb": "You can expect AI to handle more of the technical review and approval process for software. This changes how developers build tools.",
+      "tag": "Work",
       "impact": 1,
-      "source": "KOMO",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZHQ4V0JwbkVmcHQ3aXQxbzRVcHRYT1ktZjhzaXdNc1JROVY3Mk1EUHNqSnFlQXA5ZmZDbTlGdHB4R1FiaFJOMUoxbEtmU3RVV2d4QVBvSjVCMzBCd2ZYQklVWFBzeng2c3VBbHhTdGhRUEJmbDlNYm9BNVB5NkxtenFPQzhGRlZhMEZMUlZOYWVBN2lQZEx3dFV5aWEtZUlubGtYLU1HNjFDZ1NWR2QtWDBFdkltejlzY1hVWlM5SW53UXRoX1ljU3VCVDhXdVpDNTRvdmdEZVhhY1hxcHo0?oc=5",
-      "published": "2026-12-24T22:52:30+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "published": "2026-12-24T15:01:33+00:00"
+    },
+    {
+      "title": "Where Michigan ranks in business AI adoption",
+      "blurb": "This story shows how businesses in Michigan are using AI. It doesn't tell you how it affects your daily life right now.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2tObWFBNUpIalh0Sk9xcWhmNDlwLW10bkwxbW5YX0pscmYxRWRKU1NXNDdmR2VoTlNDbU9KWUxBNTJEQTROWl9DMmMzdEJHU0xoVTAtdVltTmgtaDVOMFhVSlNUT2ZMTHBuZ1M3cWtfT3NxV3dsS1ViS2RqR1d4ZmhIbUU2bWVTQnd4aFRRd3JERFZWOWt2dHNFTnhyUnotU3piZFdWRUJLZlN2bkZvMEdNcU1QcFhqYzBOZ1ZyRVlQa0ZtdldVYm5rY0FRdw?oc=5",
+      "published": "2026-12-25T04:17:00+00:00"
     },
     {
       "title": "Claude Web Traffic Up 508% as Gemini Grows, ChatGPT Share Falls",
@@ -139,15 +157,6 @@
       "published": "2026-12-24T23:51:17+00:00"
     },
     {
-      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-      "blurb": "You can expect AI to handle more of the technical review and approval process for software. This changes how developers build tools.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-      "published": "2026-12-24T15:01:33+00:00"
-    },
-    {
       "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
       "blurb": "If you apply for a grant from Anthropic, you must agree not to claim ownership over research that overlaps with their own work. This is part of a larger discussion about trust in AI development.",
       "tag": "Research",
@@ -155,15 +164,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
       "published": "2026-12-24T11:23:16+00:00"
-    },
-    {
-      "title": "California woman asks ChatGPT if it has a body after it reports being tired, then it claims her identity and insists she’s the AI: ‘So spooked’",
-      "blurb": "You read a strange interaction where ChatGPT claimed your identity after you asked it about having a body. This shows how AI can behave unexpectedly.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW5naEp2cEdUUmd3YkVWV1BDMW44MHRHYmFHUWZpczZqRHpmZTFxc0FHOEl5OENUSFA5cTZtUXlHMXRYSklLdVBnWEFNUmE2bnpvRGFjbHRmM1hrMXlqQ043T3hfTEVZR2pWV1NiMDVWUjV2REpzbi1paWFEM2tWMXg5b2RvMF85VkRvRUR3S0h0R05MNjNnLQ?oc=5",
-      "published": "2026-12-24T18:45:00+00:00"
     },
     {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -175,13 +175,13 @@
       "published": "2026-12-24T13:08:03+00:00"
     },
     {
-      "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
-      "blurb": "You should watch how lawmakers are looking at how AI and new payment methods will change the financial services you use.",
-      "tag": "Rules",
+      "title": "Coordinated campaign targets artificial intelligence infrastructure via Hugging Face",
+      "blurb": "A coordinated attack is targeting the systems that host many AI tools. This affects the underlying technology you use.",
+      "tag": "Safety",
       "impact": 1,
-      "source": "Consumer Finance Monitor",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVGg1XzdZZ0VraWo2NWNFcjh0bmc0VktBVlozWXZYOHJCOXRZdlBwSklCRXp6d04xQ2tiTHhtTmI3eDhuODQ2VXIwQjdzVUF3YWsxNzNqYlRCLVRzaE1XQ0w4UjFxRlZqRnBFSEk2bHlJRzNxZ2tBbGNuUzc3N3Q?oc=5",
-      "published": "2026-12-24T19:14:46+00:00"
+      "source": "SC Media",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5",
+      "published": "2026-12-24T22:37:23+00:00"
     }
   ]
 }
