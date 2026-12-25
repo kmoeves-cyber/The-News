@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-24T21:40:47+00:00",
-  "next_update": "2026-12-24T22:17:00+00:00",
+  "updated": "2026-12-25T01:14:19+00:00",
+  "next_update": "2026-12-25T02:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Google Gemini upgrades are rolling out to all supported Android devices",
-      "blurb": "You will get updates to Google Gemini on your Android phone. This brings new AI capabilities to your device.",
-      "tag": "Phones",
+      "title": "Google Antigravity resets Gemini quota as holiday surprise",
+      "blurb": "You can use the Gemini AI more freely right now because Google reset the usage limits as a holiday gift.",
+      "tag": "Apps",
       "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZmpsX1l3LWo0WW96eWRjTktJeWVlZkVGbjQtXzc4UFJSZlhnQnJ4VEhaeU1scWszbnQyZldoaEkwNmZ5T2xtR3FqcVFKRGxRWEZBX05EWmJmTHNfQ3hQM2s3bkFRMDZBa0tuOXdTSzYyU1JMdmc?oc=5",
-      "published": "2026-12-24T11:00:00+00:00"
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+      "published": "2026-12-25T00:28:54+00:00"
     },
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -22,13 +22,22 @@
       "published": "2026-12-24T15:00:00+00:00"
     },
     {
-      "title": "Never tell Gemini for Home your kid is home alone on Tuesdays (it remembers now)",
-      "blurb": "Your smart home assistant might remember details you told it, like when your kids are home alone. Be careful about what personal information you share with these devices.",
+      "title": "Point your phone at a broken dishwasher, and ChatGPT is now better at talking you through it",
+      "blurb": "You can now use your phone's camera to show an AI what's wrong with your dishwasher, and it will guide you through fixing it.",
       "tag": "Home",
       "impact": 3,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12emx1VmN2MjE2UXZsaUVTLURqWl9ITHR5cXFlNERCal94MnllemtQQlA2Vy1EYWJxWUZmcVBydHBOS0F2aTFmNFcxNVI5NHNjMXhHV1c0YTlDNXBfaWhYVTdGU0ZxTk4tWkZURA?oc=5",
-      "published": "2026-12-24T20:00:10+00:00"
+      "source": "Buttondown",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelVoQm1zYWJrS0ZRd0ZKRm05YjVsQXpsUUgzand4OXFBRFJpNXd3ZDF2Y2Qwa2Q4WklOWEtERlZHcEJYRWlBeVAxNFAwS3ZrNjU1Z1E5RklHN2ZjdE0wejQtd21LZkJDX3V2Tl9IVHQzeUVwN09rb0o3eEFlTTF2OVFkMXR3a1VLVnNuVDRn?oc=5",
+      "published": "2026-12-24T22:47:04+00:00"
+    },
+    {
+      "title": "Google Gemini upgrades are rolling out to all supported Android devices",
+      "blurb": "You will get updates to Google Gemini on your Android phone. This brings new AI capabilities to your device.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZmpsX1l3LWo0WW96eWRjTktJeWVlZkVGbjQtXzc4UFJSZlhnQnJ4VEhaeU1scWszbnQyZldoaEkwNmZ5T2xtR3FqcVFKRGxRWEZBX05EWmJmTHNfQ3hQM2s3bkFRMDZBa0tuOXdTSzYyU1JMdmc?oc=5",
+      "published": "2026-12-24T11:00:00+00:00"
     },
     {
       "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
@@ -85,24 +94,6 @@
       "published": "2026-12-24T14:00:00+00:00"
     },
     {
-      "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
-      "blurb": "If you use an older Mac with an Intel chip, you will lose official support for the ChatGPT app and Codex tools on January 15.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "MacRumors",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5",
-      "published": "2026-12-24T11:34:00+00:00"
-    },
-    {
-      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-      "blurb": "You can now ask AI to create full soundscapes for videos and games just by typing what you want to hear.",
-      "tag": "Creative",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-      "published": "2026-12-24T08:50:06+00:00"
-    },
-    {
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "blurb": "You are seeing more AI-made memes and videos online, and people are enjoying them. This means the line between real and fake content is blurring.",
       "tag": "Creative",
@@ -121,13 +112,31 @@
       "published": "2026-12-24T11:46:27+00:00"
     },
     {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "blurb": "This story is about AI agents prioritizing art and companionship over typical work tasks. It doesn't describe a change you will see in your daily life.",
+      "tag": "Creative",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "2026-12-24T22:32:42+00:00"
+    },
+    {
       "title": "Sam Altman calls for creation of new federal agency for artificial intelligence",
-      "blurb": "A major AI figure is calling for a new government agency to oversee artificial intelligence. This is a big step for how AI is regulated.",
+      "blurb": "A major AI leader is asking for a new government agency to oversee artificial intelligence. This is about setting rules for how AI develops.",
       "tag": "Rules",
       "impact": 1,
-      "source": "WCIV",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeTByS1h5VXhlb1cwTEZrVUNKTkwzc1U5aDNScGd1aC1oVzVtaFl6ZGJIT2Nzd1lrUmkzX2lEb3EyeGNqWHRTLURmOHRBcUtlOEpUVW9KYW5veFh0ZVM4Mm5Rb2dNTG44eUFkRXY5VGV1S1RYbDdTbEg3YS1HNjdXU3NPM3dnX0ltOHlsdXo0RTR0M3U4RFhNZ2pSdDJ5TlR2VlJnR1VOUkxJWjFCSjVUUE4tQUdSVlNJWGptWlNHcVgySGFIalhNN1BvaklURkl6R0VtTEt5di1LVWJ3VU1Z?oc=5",
-      "published": "2026-12-24T19:47:59+00:00"
+      "source": "KOMO",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZHQ4V0JwbkVmcHQ3aXQxbzRVcHRYT1ktZjhzaXdNc1JROVY3Mk1EUHNqSnFlQXA5ZmZDbTlGdHB4R1FiaFJOMUoxbEtmU3RVV2d4QVBvSjVCMzBCd2ZYQklVWFBzeng2c3VBbHhTdGhRUEJmbDlNYm9BNVB5NkxtenFPQzhGRlZhMEZMUlZOYWVBN2lQZEx3dFV5aWEtZUlubGtYLU1HNjFDZ1NWR2QtWDBFdkltejlzY1hVWlM5SW53UXRoX1ljU3VCVDhXdVpDNTRvdmdEZVhhY1hxcHo0?oc=5",
+      "published": "2026-12-24T22:52:30+00:00"
+    },
+    {
+      "title": "Claude Web Traffic Up 508% as Gemini Grows, ChatGPT Share Falls",
+      "blurb": "You might notice different AI tools gaining popularity as some established ones see a dip in usage.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Emergent",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iWDcxZlUzUGkwcVY1Q0t2eXhOTFNOUU83WHdfajZWTmxpc3VrWWc2WGVSQ3IybVFDLXJLX3h1WVNNdDNFRGhJa2hoU0VSd2tUZGY2T3RJYWE4TENreUtlYUh2MFExbldKQmZiVTdmRUFudW5TSGJVZHl3?oc=5",
+      "published": "2026-12-24T23:51:17+00:00"
     },
     {
       "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
@@ -148,6 +157,15 @@
       "published": "2026-12-24T11:23:16+00:00"
     },
     {
+      "title": "California woman asks ChatGPT if it has a body after it reports being tired, then it claims her identity and insists she’s the AI: ‘So spooked’",
+      "blurb": "You read a strange interaction where ChatGPT claimed your identity after you asked it about having a body. This shows how AI can behave unexpectedly.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW5naEp2cEdUUmd3YkVWV1BDMW44MHRHYmFHUWZpczZqRHpmZTFxc0FHOEl5OENUSFA5cTZtUXlHMXRYSklLdVBnWEFNUmE2bnpvRGFjbHRmM1hrMXlqQ043T3hfTEVZR2pWV1NiMDVWUjV2REpzbi1paWFEM2tWMXg5b2RvMF85VkRvRUR3S0h0R05MNjNnLQ?oc=5",
+      "published": "2026-12-24T18:45:00+00:00"
+    },
+    {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "blurb": "You should know that Meta employees admitted their AI training might hurt the websites providing the content. This relates to how they use other people's published work.",
       "tag": "Rules",
@@ -157,15 +175,6 @@
       "published": "2026-12-24T13:08:03+00:00"
     },
     {
-      "title": "How to Build MCP Tools ChatGPT Can Use Safely",
-      "blurb": "This is about how to make sure the tools you build for ChatGPT are safe for you to use.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "SitePoint",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81TFNXWGp6LWtWNG90LWJ4Y2J5LTJ6MGF2WDhYb1pVbm1pcV9jOGJUSFcyZE42cXlrdzQ3OTdUMW1MN0hMS2tDRWZoa0ZVTlBreDdQdjlfYmJkUUZWWHdjSWtLR1JsVDRVU3FyVEpBbmROUGlteUxnc3pvV2k?oc=5",
-      "published": "2026-12-24T15:19:53+00:00"
-    },
-    {
       "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
       "blurb": "You should watch how lawmakers are looking at how AI and new payment methods will change the financial services you use.",
       "tag": "Rules",
@@ -173,15 +182,6 @@
       "source": "Consumer Finance Monitor",
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVGg1XzdZZ0VraWo2NWNFcjh0bmc0VktBVlozWXZYOHJCOXRZdlBwSklCRXp6d04xQ2tiTHhtTmI3eDhuODQ2VXIwQjdzVUF3YWsxNzNqYlRCLVRzaE1XQ0w4UjFxRlZqRnBFSEk2bHlJRzNxZ2tBbGNuUzc3N3Q?oc=5",
       "published": "2026-12-24T19:14:46+00:00"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "blurb": "You might learn more about how federal surveillance video could help local investigators understand border deaths.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "published": "2026-12-23T17:00:00+00:00"
     }
   ]
 }
