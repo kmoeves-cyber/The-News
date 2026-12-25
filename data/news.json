@@ -1,16 +1,43 @@
 {
-  "updated": "2026-12-25T13:56:50+00:00",
-  "next_update": "2026-12-25T14:17:00+00:00",
+  "updated": "2026-12-25T16:05:38+00:00",
+  "next_update": "2026-12-25T16:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "An artificial intelligence model combining imaging and biochemical data may accurately diagnose acute cholecystitis",
-      "blurb": "AI can help doctors diagnose gallbladder inflammation more accurately by looking at images and lab results.",
-      "tag": "Health",
-      "impact": 2,
-      "source": "2 Minute Medicine",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc0VKQ0x5ejAwbnpubENZcFZYb0l2Wk5IYm0zajhhV0NPel9XYXRUZ0FxdnFXcWpycGdkUkIta1JlOEtnQ3ZXN0xnQ2FsVGNKMjZQdDhsdkFaY0h0Y05ndUxmTnc5YjFuWWQ5SXIydXA3dnpuQUNKMzNIX19pU0Q5WWw1N1N6TVk0WmR4RlUzMmU3OXFfcXE3UkxlSzFoYXBlc3dLQk44QkI1ZDROcXRDbldRbGNDTGFSSmFyYkVoaTlzZ0VQcjZ2YTloZ1dhSXUxTUtVVG9ZRll6Nm1KN0tiZHVR?oc=5",
-      "published": "2026-12-25T12:21:07+00:00"
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "blurb": "Your location, past chats, and other searches influence what ChatGPT shows you. If you want neutral answers, you must use a temporary chat.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "published": "2026-12-25T14:32:20+00:00"
+    },
+    {
+      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
+      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
+      "published": "2026-12-25T13:12:29+00:00"
+    },
+    {
+      "title": "Things 3.26 opens MCP public beta to ChatGPT, Claude, Grok",
+      "blurb": "You can now use your favorite AI to help you make to-do lists, organize projects, and manage your schedule inside the Things app.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObm94V2dZT05HSFZZZkUyTjl0U0RmRFV0Zmcxa1NGTE1aX1BzYUtDS1NCLUNYcEZwbDR4ZlFZTnpoazlGVDRmbFF6TExEcVF6STc1NTM5anh2X0tINldRRWJ6cjktNEp0Tmt6QU1ETUVLWEUtOHVaLU82UXViSGQxamhHR2VLSEVqdEE?oc=5",
+      "published": "2026-12-25T15:26:40+00:00"
+    },
+    {
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "blurb": "You can't buy Meta's AI smart glasses in the Netherlands right now because a court ruled they violate privacy laws. The company must stop selling them and stop using recordings for AI training.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "published": "2026-12-25T14:43:05+00:00"
     },
     {
       "title": "Google Antigravity resets Gemini quota as holiday surprise",
@@ -22,22 +49,22 @@
       "published": "2026-12-25T00:28:54+00:00"
     },
     {
-      "title": "5 ways Apple's accessibility features have updated with iOS 27",
-      "blurb": "You can expect Apple's accessibility tools to get smarter using AI in the new iOS 27 update.",
-      "tag": "Phones",
+      "title": "ChatGPT now makes sound effects and music: What paid plans get",
+      "blurb": "You can now ask ChatGPT to create sound effects and music. Check the paid plans to see what this new capability costs you.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
-      "published": "2026-12-25T13:15:00+00:00"
+      "source": "Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWw1c2NzT200d3NwUTNiTk8xR0J0QW9aeXdzTGE1QjQzMW9NOXhoMEg3NDJSZ3V1dTV1UzZVeHJ4UG45cnZ3QjI1LW5ac1hUMnhGaXpsUDJBQ3prYU5CM2tvVTJBd1Ftbm5BYWc4U1V0bTNvTUJ4eTRpUDg3eXIyekREaHpfdVplRmlweGFGWURkbXlJelo2T1djMlJvYXNFdHFvbWhXRGJUUQ?oc=5",
+      "published": "2026-12-25T14:00:00+00:00"
     },
     {
-      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
-      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
+      "title": "Google Maps Is Getting Gemini AI In CarPlay",
+      "blurb": "You will get AI features from Gemini inside your car's navigation system. This will change how you use Google Maps while driving.",
       "tag": "Cars",
-      "impact": 2,
-      "source": "Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-25T02:29:46+00:00"
+      "impact": 3,
+      "source": "InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+      "published": "2026-12-24T22:42:00+00:00"
     },
     {
       "title": "My students compared my writing against ChatGPT – and they all preferred the AI",
@@ -49,24 +76,6 @@
       "published": "2026-12-25T06:00:00+00:00"
     },
     {
-      "title": "ChatGPT and Codex Lose Official Support on Intel Macs Jan. 15, 2027",
-      "blurb": "If you use an Intel Mac, you will lose official support for ChatGPT and Codex on January 15, 2027.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "ClashReport",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQU9PM3BMSE0wdzJMM0t3RHVZU0VDbDhmQ0FhYnpfbUxOcXd1RXkzbnIzRmJNVm1JUTE4MHhJZ1o3N0xFSmlzaVZub3Q3ME1sMENBbk9VcFp3NThSVGNlNzdOTGFPMlpGczBDZGUtZFFNS0hxRzY4dlNmanBkUWlSNXU5MlRIR1BXdUlmSEFkVEo4YVY2WGx3UkhEdHFHWkswd3V1M2hWVGt3a1Q1WHZoOHR0WnU4cFUwZTJEX0RVUQ?oc=5",
-      "published": "2026-12-25T12:54:00+00:00"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "blurb": "You can now use AI assistants like ChatGPT inside your to-do app to build tasks and manage your schedule.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "published": "2026-12-24T15:00:00+00:00"
-    },
-    {
       "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
       "blurb": "You may see new rules around smart glasses due to privacy concerns. Future glasses might only use cameras for AI, not for recording you.",
       "tag": "Privacy",
@@ -74,6 +83,15 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
       "published": "2026-12-24T13:22:14+00:00"
+    },
+    {
+      "title": "An artificial intelligence model combining imaging and biochemical data may accurately diagnose acute cholecystitis",
+      "blurb": "AI can help doctors diagnose gallbladder inflammation more accurately by looking at images and lab results.",
+      "tag": "Health",
+      "impact": 2,
+      "source": "2 Minute Medicine",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc0VKQ0x5ejAwbnpubENZcFZYb0l2Wk5IYm0zajhhV0NPel9XYXRUZ0FxdnFXcWpycGdkUkIta1JlOEtnQ3ZXN0xnQ2FsVGNKMjZQdDhsdkFaY0h0Y05ndUxmTnc5YjFuWWQ5SXIydXA3dnpuQUNKMzNIX19pU0Q5WWw1N1N6TVk0WmR4RlUzMmU3OXFfcXE3UkxlSzFoYXBlc3dLQk44QkI1ZDROcXRDbldRbGNDTGFSSmFyYkVoaTlzZ0VQcjZ2YTloZ1dhSXUxTUtVVG9ZRll6Nm1KN0tiZHVR?oc=5",
+      "published": "2026-12-25T12:21:07+00:00"
     },
     {
       "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
@@ -94,13 +112,13 @@
       "published": "2026-12-24T18:00:00+00:00"
     },
     {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "blurb": "You are seeing more AI-made memes and videos online, and people are enjoying them. This means the line between real and fake content is blurring.",
-      "tag": "Creative",
-      "impact": 3,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "published": "2026-12-24T11:00:00+00:00"
+      "title": "ChatGPT and Codex Lose Official Support on Intel Macs Jan. 15, 2027",
+      "blurb": "If you use an Intel Mac, you will lose official support for ChatGPT and Codex on January 15, 2027.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQU9PM3BMSE0wdzJMM0t3RHVZU0VDbDhmQ0FhYnpfbUxOcXd1RXkzbnIzRmJNVm1JUTE4MHhJZ1o3N0xFSmlzaVZub3Q3ME1sMENBbk9VcFp3NThSVGNlNzdOTGFPMlpGczBDZGUtZFFNS0hxRzY4dlNmanBkUWlSNXU5MlRIR1BXdUlmSEFkVEo4YVY2WGx3UkhEdHFHWkswd3V1M2hWVGt3a1Q1WHZoOHR0WnU4cFUwZTJEX0RVUQ?oc=5",
+      "published": "2026-12-25T12:54:00+00:00"
     },
     {
       "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
@@ -112,76 +130,58 @@
       "published": "2026-12-25T10:15:53+00:00"
     },
     {
+      "title": "Why Sridhar Vembu Put Gemini, Claude In Charge Of Coding; And Kept Taste' For Himself",
+      "blurb": "This story is about who is making decisions regarding AI coding, which mainly matters to tech companies and developers.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmQwa1NGWTFWSjNySVVLTnpuRUZtZXRVbmJFQVNudGpadF9yRkMzcnhVRWxMM0hRdzRGbGlWMm9CV2Q1T2lTQXllWWtFQTVJNmx0QkstbGstVUE4N1ZDNzhIODJ1anhWMnM3eUR0dFMzd0lrNk1xWDBraWU1bVRZblVjRTZWdXM2QVBGNmg5Y3V0c3g4YUs3WTJRN2kzY3ZaTkpTZzFycGloYVNNUkZYZzVTQTBuWGJEQ2Rmc0VzcEhxbU9FNGJpVQ?oc=5",
+      "published": "2026-12-25T15:25:13+00:00"
+    },
+    {
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "blurb": "This new AI tool helps defend against cyber threats, but it is not available to the general public yet.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "published": "2026-12-24T11:46:27+00:00"
+    },
+    {
+      "title": "WATCH: Pope Leo Sounds Alarm Over Artificial Intelligence in Christmas Day Address",
+      "blurb": "The Pope has expressed concern about artificial intelligence in his Christmas address. This signals a high-level discussion about the technology's role.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2JkTVVpRGF0Z282Sm9lOHFCUmNkMTh3d2NxTzR3QXZlWjhKRWtXVzR4bXJCLWFzYzFOdkgydkhORUZUbHBNOW10aUZDWXc3ZHJQc0huQnZjRmh4U3RLbFFMNEx4b0VCV0VXSV9jSW1vWjJwUFBZSGhWYlZSVkZjU2l6NlduYXNz?oc=5",
+      "published": "2026-12-25T15:03:38+00:00"
+    },
+    {
       "title": "Gemini 6A: The First Space Rendezvous and Its Jingle Bells Prank",
-      "blurb": "This story is about a space mission and doesn't describe any changes to your daily life or technology.",
+      "blurb": "This story is about a space mission and a prank, so it doesn't affect your daily life right now.",
       "tag": "Research",
       "impact": 1,
       "source": "MiGFlug",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS05wNGFjamEyTlNxellkcU5fMV9rRkJrNTZjTUt0dG1PcGJ5aXJneDVJeHFTTG9GbVdRcVlac1RBekppdzd6MFAwRjBrQ0QybnNYRWJZdFRZZ3h3N3Q4UDlpUEFiRER1UlhScV9KU084Ni0xSkJvMHFSRXQ2UmJZOU1WWHZkeURRLWlCeS1PVllNNDNJcmJISE10enlZdWY1ZXg2QWNrWnU3bGdRSDQ2OWtqQQ?oc=5",
-      "published": "2026-12-25T10:36:54+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOHNwUzZOV2wzX1o2ejU0cnNCSDFPV2NKTnNBQTRaM0xHRUpieUV2cW53TjJNZ2hvMFVWX1M0WU9zTGFUb1BJYjBPdUF6QW5YZUZwQ3hCS2VJeV9RcGtjNnJMbTV1Ml9NRWxRdVVxUmVmWmc1czNBblVPelB4MV9zbDNsYkFDOWJDUkFJNjlPeG5KLXgwajk3LU53WkdDQWQza0dvTWtGQjhsVGtRQVdhdDhFVQ?oc=5",
+      "published": "2026-12-25T10:36:38+00:00"
     },
     {
-      "title": "Gemini Helium vs Gemini 4 Carbon: Same 55, Cheaper?",
-      "blurb": "You are seeing different versions of Gemini AI being compared on price. The headline suggests one might be cheaper than the other.",
+      "title": "Body, Soul, and … Artificial Intelligence?",
+      "blurb": "The headline suggests a broad look at AI's role in life, but without more information, it's unclear what specific changes you should expect.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "The Banner",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5",
+      "published": "2026-12-25T12:18:44+00:00"
+    },
+    {
+      "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street",
+      "blurb": "This news is about stock performance, not a change you will see in your daily life or devices.",
       "tag": "Money",
       "impact": 1,
-      "source": "OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Pb25TSW44cGxoX2dsbnVoTWFULTR0c09ZZXB1TDhGNnhDdDlYUGE0dEI4ektwNmh0TDdwQTZlaTVVNzZtOU5vSEhFSU1HVU1aemZDVngyMHZ0anhBdGZCRFhOd3BjNlY3VGxPTUo2NGU?oc=5",
-      "published": "2026-12-25T09:32:01+00:00"
-    },
-    {
-      "title": "Gemini Helium vs Gemini 4 Pro: What Pro Actually Means",
-      "blurb": "You are looking at a comparison of different AI models, but the summary doesn't explain what the difference means for you.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rNU5zNDB1Y1VDVmVYUjAyZWQ0TzFMNFRjZkxVa3BxeFF1WG9EWkFQQnFVUG9xbHhEdjViRmZabFhpcjdiNXc0WnNYdnp6SHNpdnNBcWppUm51SjQ1TVpNV3dkc2Q4NVZXS0llXw?oc=5",
-      "published": "2026-12-25T09:30:51+00:00"
-    },
-    {
-      "title": "Put your whole team on GPT, Claude and Gemini for a one-time $64.97",
-      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single fee for your whole team.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "Macworld",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUE0wQnhLclc1UE5MLWNPN0JPY2hudXQzWXYtMHlPaFZYQTdnRXBWQTZzRjc4RjlxTWZIQ3NfMmEtaXlxdm52dzlvNUhqUFRxWVJLMEltYWFtUVYwUkNjeXM0dFpSRjRGMGJTU1ZjR1JpNFc2ZnZpVVZIZlJ1U0dIbGUxLVhZN1ZoRWdGcGhyS0d1NUV6eEE3UGZweDhZZ19tR0hsTDVPVDkzbGxGWTR4Qg?oc=5",
-      "published": "2026-12-25T08:16:04+00:00"
-    },
-    {
-      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results",
-      "blurb": "OpenAI is detailing how ChatGPT decides which websites to show you when you ask it a question. This affects how you find information online.",
-      "tag": "Search",
-      "impact": 1,
-      "source": "Search Engine Journal",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOREd2RjlZUFA4V3FIbEtJLU5FQ3I4OVZFTFBTVXhoazVSYU5NVTd5N1pxV0c0YnI4WF93YmthTzZXZnczWmFDSXkzNkZ3LUM4R0dlS0dKOFFaVEZjTVRoTl83YzdGYXBVbVZTd1BqaDFwN0NtcFdXb3o4WDBXYmNfZzZNcENlbkxqNlVjVUo2MDBWRm5wdHhZVUhhR3Y?oc=5",
-      "published": "2026-12-25T02:25:03+00:00"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "blurb": "This story is about AI agents prioritizing art and companionship over typical work tasks. It doesn't describe a change you will see in your daily life.",
-      "tag": "Creative",
-      "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "published": "2026-12-24T22:32:42+00:00"
-    },
-    {
-      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-      "blurb": "You can expect AI to handle more of the technical review and approval process for software. This changes how developers build tools.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-      "published": "2026-12-24T15:01:33+00:00"
-    },
-    {
-      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-      "blurb": "If you apply for a grant from Anthropic, you must agree not to claim ownership over research that overlaps with their own work. This is part of a larger discussion about trust in AI development.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-      "published": "2026-12-24T11:23:16+00:00"
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtfU083NDA4SFYtUGZwVGQwNk81MmxVSWhCeGZpQmJvbGlKd0ljOW42MExZN0d5WHNIckRkSFdBdGExWk1sX183T3l5Q1AzUERmOXBscEVLNU9nYnhaTklYSzNSeDBHODd6akcyTmFZaDFMaUc0NjNDWml6M0tsR1B2VHhWbzlLLVlPbWRJQk9PYzQ3SXowTktJSWdXbTl1aTVkazNzYw?oc=5",
+      "published": "2026-12-25T10:29:00+00:00"
     }
   ]
 }
