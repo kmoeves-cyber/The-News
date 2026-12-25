@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-25T07:29:42+00:00",
-  "next_update": "2026-12-25T08:17:00+00:00",
+  "updated": "2026-12-25T09:46:08+00:00",
+  "next_update": "2026-12-25T10:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "blurb": "You can now use AI assistants like ChatGPT inside your to-do app to build tasks and manage your schedule.",
+      "title": "ChatGPT Desktop App Support Ends January 15, 2027 on Intel Macs. Web Chats Will Still Work",
+      "blurb": "If you use an Intel Mac, you will need to switch to the web version of ChatGPT after January 15, 2027, for the desktop app.",
       "tag": "Apps",
-      "impact": 3,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "published": "2026-12-24T15:00:00+00:00"
+      "impact": 2,
+      "source": "Ubergizmo",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rczMtYW9USkZNREFPaXYtYVc0U2I5OWtuWVMxc2g0WFFla0d0NGVqM1djNWcyc1FVblF0UF8xZTZ1UHk4WmpGTk9IZWRPam94dnluUG5ac29lRUZPRUhCZ3BPcmlrWW4tSFJTTw?oc=5",
+      "published": "2026-12-25T08:08:59+00:00"
     },
     {
       "title": "Google Antigravity resets Gemini quota as holiday surprise",
@@ -22,13 +22,22 @@
       "published": "2026-12-25T00:28:54+00:00"
     },
     {
-      "title": "Google Gemini upgrades are rolling out to all supported Android devices",
-      "blurb": "You will get updates to Google Gemini on your Android phone. This brings new AI capabilities to your device.",
-      "tag": "Phones",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "blurb": "You can now use AI assistants like ChatGPT inside your to-do app to build tasks and manage your schedule.",
+      "tag": "Apps",
       "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZmpsX1l3LWo0WW96eWRjTktJeWVlZkVGbjQtXzc4UFJSZlhnQnJ4VEhaeU1scWszbnQyZldoaEkwNmZ5T2xtR3FqcVFKRGxRWEZBX05EWmJmTHNfQ3hQM2s3bkFRMDZBa0tuOXdTSzYyU1JMdmc?oc=5",
-      "published": "2026-12-24T11:00:00+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
+      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
+      "tag": "Cars",
+      "impact": 2,
+      "source": "Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
+      "published": "2026-12-24T22:25:28+00:00"
     },
     {
       "title": "My students compared my writing against ChatGPT – and they all preferred the AI",
@@ -49,13 +58,13 @@
       "published": "2026-12-24T13:22:14+00:00"
     },
     {
-      "title": "Never tell Gemini for Home your kid is home alone on Tuesdays (it remembers now)",
-      "blurb": "Your smart home assistant might remember details you told it, like when your kids are home alone. Be careful about what personal information you share with these devices.",
-      "tag": "Home",
-      "impact": 3,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12emx1VmN2MjE2UXZsaUVTLURqWl9ITHR5cXFlNERCal94MnllemtQQlA2Vy1EYWJxWUZmcVBydHBOS0F2aTFmNFcxNVI5NHNjMXhHV1c0YTlDNXBfaWhYVTdGU0ZxTk4tWkZURA?oc=5",
-      "published": "2026-12-24T20:00:10+00:00"
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "blurb": "New AI tools are being made to trick systems that check if writing is human or AI. This affects how easily you can get AI-written content past detection.",
+      "tag": "School",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "published": "2026-12-25T09:20:41+00:00"
     },
     {
       "title": "Claude made my cluttered Android home screen feel brand new; Gemini and ChatGPT couldn't",
@@ -65,15 +74,6 @@
       "source": "Android Police",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDlDSmtNN1RsNzQtZ2lfU3dwY0lpc2UtNElIdC1CX1F3azdhT1pzcW4zZTA4SHJqR0tDUE9xRjE0UmsyUUFkblR6bTN5X3Y3T2FqT2VSOUpRc2VUdEZSSkNBc0hNNEhJN2JwZzFwVHFUODg4SWVyd3ZpWGRnaWljb3kxYlBwQm5jVWc?oc=5",
       "published": "2026-12-24T14:30:10+00:00"
-    },
-    {
-      "title": "WA parent sues Google over Gemini AI chatbot collecting student data",
-      "blurb": "You should watch this lawsuit regarding how Google's Gemini AI handles student data.",
-      "tag": "School",
-      "impact": 2,
-      "source": "The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTUFMcXBscEJzRnFIWFZEbXhkQzdaaEtTRWJyZUFnU1NMS3ZGYk4wczFTQ2JpTFRLbXBjenBEWDdtLWhJZUFpMDVUVWlRampqQllfMGx3eHZONjJfQjlSbUx3T3FabGNVZjA2b01BNS1FYWhLeUpxLWlTUlpvUUNNcWhhYkE1cHdMbGhGWW5MaUtYSEV3QkJJZ1FKSF9WUXdPWmxWbHV1b1ZXdGozajNZQnhwT1IzcGo1YWc?oc=5",
-      "published": "2026-12-24T14:00:00+00:00"
     },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -94,6 +94,42 @@
       "published": "2026-12-24T11:00:00+00:00"
     },
     {
+      "title": "What’s next for artificial intelligence?",
+      "blurb": "The headline doesn't give any details on what's coming next for AI. You will need to read more to know how it affects you.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "The Star Democrat",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONTJfWU9oNGJEX3NoUUlMOC10V0RwNWdNS3IyY3ZWUk9Zem81aTVFSDVxZ3N5QU80TVluaXZpTDA5VXZuQklDR2Q4RjB1blFHS1VPN3NITl81STJucE5PMXhrMkNqcW4ya1h5M3FiN1BxWk9vRm5xSGZpSUJ2czRHaFlSXzdzR002R3lRMHhoaWRTN1V5NEIyandUOWtTOElRRHdzRnFqYld3YjNZN1hkcWJVeW0tMEZWbnVVTU9n?oc=5",
+      "published": "2026-12-25T08:30:00+00:00"
+    },
+    {
+      "title": "Gemini Helium Scores 50 on the Coding Agent Index: 2.6x Lower Cost",
+      "blurb": "This means AI coding tools are becoming significantly cheaper to run. It mainly matters to software developers and tech companies.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUVBvSkdadlg3dXN4cUFxUi15dk90Z1F6YVFmeUpQVndZQWtfSm1zbFFiOVR0elNnaTJGclRDME5XRXp3azk4QlA4aDJQODIxZDFUNFczVGpyTVJ4TWN1WGgtUXYweDA4MU9QY2MwR1U?oc=5",
+      "published": "2026-12-25T09:27:24+00:00"
+    },
+    {
+      "title": "Gemini Helium vs Gemini 4 Pro: What Pro Actually Means",
+      "blurb": "You are looking at a comparison of different AI models, but the summary doesn't explain what the difference means for you.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rNU5zNDB1Y1VDVmVYUjAyZWQ0TzFMNFRjZkxVa3BxeFF1WG9EWkFQQnFVUG9xbHhEdjViRmZabFhpcjdiNXc0WnNYdnp6SHNpdnNBcWppUm51SjQ1TVpNV3dkc2Q4NVZXS0llXw?oc=5",
+      "published": "2026-12-25T09:30:51+00:00"
+    },
+    {
+      "title": "Gemini Helium vs Gemini 4 Carbon: Same 55, Cheaper?",
+      "blurb": "You are seeing different versions of Gemini AI being compared on price. The headline suggests one might be cheaper than the other.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Pb25TSW44cGxoX2dsbnVoTWFULTR0c09ZZXB1TDhGNnhDdDlYUGE0dEI4ektwNmh0TDdwQTZlaTVVNzZtOU5vSEhFSU1HVU1aemZDVngyMHZ0anhBdGZCRFhOd3BjNlY3VGxPTUo2NGU?oc=5",
+      "published": "2026-12-25T09:32:01+00:00"
+    },
+    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "blurb": "This story is about AI agents prioritizing art and companionship over typical work tasks. It doesn't describe a change you will see in your daily life.",
       "tag": "Creative",
@@ -103,31 +139,22 @@
       "published": "2026-12-24T22:32:42+00:00"
     },
     {
-      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-      "blurb": "This new AI tool helps defend against cyber threats, but it is not available to the general public yet.",
-      "tag": "Safety",
+      "title": "Put your whole team on GPT, Claude and Gemini for a one-time $64.97",
+      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single fee for your whole team.",
+      "tag": "Work",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-      "published": "2026-12-24T11:46:27+00:00"
+      "source": "Macworld",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUE0wQnhLclc1UE5MLWNPN0JPY2hudXQzWXYtMHlPaFZYQTdnRXBWQTZzRjc4RjlxTWZIQ3NfMmEtaXlxdm52dzlvNUhqUFRxWVJLMEltYWFtUVYwUkNjeXM0dFpSRjRGMGJTU1ZjR1JpNFc2ZnZpVVZIZlJ1U0dIbGUxLVhZN1ZoRWdGcGhyS0d1NUV6eEE3UGZweDhZZ19tR0hsTDVPVDkzbGxGWTR4Qg?oc=5",
+      "published": "2026-12-25T08:16:04+00:00"
     },
     {
-      "title": "SEO Autopilot for Any Niche: Ranklume Tracks How Often ChatGPT, Claude, Gemini and Perplexity Name a Business",
-      "blurb": "You can now track how often AI tools like ChatGPT mention specific businesses. This helps you see how these AI models are ranking companies.",
+      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results",
+      "blurb": "OpenAI is detailing how ChatGPT decides which websites to show you when you ask it a question. This affects how you find information online.",
       "tag": "Search",
       "impact": 1,
-      "source": "FinancialContent",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV3lOdXZIV1d6SDk2a3RQN21XOWxnd0xmTm9WM2RRamJ2dm12OVRyZzQtQ2x1VllpTTFKeTBsb1J4R1J3UWd4VnZIQjMtSjdna0N2TkdvM2pLR1RYelAtNFNEQllOUzFzSzFJUkFRR2tfa0pFcHhDOWJiZW9qb2F2WUVHVzJCa1pKWnZLQWJncVpSYlJ1TjNBbGV3NEI0b0F4MWM0VThCaHpYWjZBRUduMlJGZVpBOHJCY1hqOWp1dGJxOGg3SGsxcXM0em12RkhmNzVGRkhwV3RrcjRmMC05aXlLdmV5SUkwOUZ5RVh6NGtHeUxKTVdoQ0xwdy1fTVExN1ZXRGgzSU4?oc=5",
-      "published": "2026-12-25T06:04:00+00:00"
-    },
-    {
-      "title": "Sam Altman says ‘Artificial’ gets his story wrong — here’s the wild true story behind ChatGPT",
-      "blurb": "You can read about the real background of ChatGPT from Sam Altman. This story focuses on the development of the AI.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Tom's Guide",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTHhfTUJPcEdyNjZ5dnhwa3pHU25SRF9OOG9jZFdvMm5PclpQX3RTanJWMGtxOFdpcEpSa1VkMVNSSWs0LUlVbkRkNW1UNGtiSjNLN2w5dTlKNFRVYUZFR3lXTnRyVkw1NklLSlN2bmQ3Umxrd054aUEtNG9oQmVhanROSzUwY0xKYjlDSm5tamxNRHAwVXJnYmppNmE1MkUwbUtTc1htMVVKczZTT2NzbnBjTmFlMkRSd0htME01NUlZVlE?oc=5",
-      "published": "2026-12-25T05:42:12+00:00"
+      "source": "Search Engine Journal",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOREd2RjlZUFA4V3FIbEtJLU5FQ3I4OVZFTFBTVXhoazVSYU5NVTd5N1pxV0c0YnI4WF93YmthTzZXZnczWmFDSXkzNkZ3LUM4R0dlS0dKOFFaVEZjTVRoTl83YzdGYXBVbVZTd1BqaDFwN0NtcFdXb3o4WDBXYmNfZzZNcENlbkxqNlVjVUo2MDBWRm5wdHhZVUhhR3Y?oc=5",
+      "published": "2026-12-25T02:25:03+00:00"
     },
     {
       "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
@@ -139,15 +166,6 @@
       "published": "2026-12-24T15:01:33+00:00"
     },
     {
-      "title": "Claude Web Traffic Up 508% as Gemini Grows, ChatGPT Share Falls",
-      "blurb": "You might notice different AI tools gaining popularity as some established ones see a dip in usage.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Emergent",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iWDcxZlUzUGkwcVY1Q0t2eXhOTFNOUU83WHdfajZWTmxpc3VrWWc2WGVSQ3IybVFDLXJLX3h1WVNNdDNFRGhJa2hoU0VSd2tUZGY2T3RJYWE4TENreUtlYUh2MFExbldKQmZiVTdmRUFudW5TSGJVZHl3?oc=5",
-      "published": "2026-12-24T23:51:17+00:00"
-    },
-    {
       "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
       "blurb": "If you apply for a grant from Anthropic, you must agree not to claim ownership over research that overlaps with their own work. This is part of a larger discussion about trust in AI development.",
       "tag": "Research",
@@ -157,15 +175,6 @@
       "published": "2026-12-24T11:23:16+00:00"
     },
     {
-      "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
-      "blurb": "You should watch how lawmakers are looking at how AI and new payment methods will change the financial services you use.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Consumer Finance Monitor",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVGg1XzdZZ0VraWo2NWNFcjh0bmc0VktBVlozWXZYOHJCOXRZdlBwSklCRXp6d04xQ2tiTHhtTmI3eDhuODQ2VXIwQjdzVUF3YWsxNzNqYlRCLVRzaE1XQ0w4UjFxRlZqRnBFSEk2bHlJRzNxZ2tBbGNuUzc3N3Q?oc=5",
-      "published": "2026-12-24T19:14:46+00:00"
-    },
-    {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "blurb": "You should know that Meta employees admitted their AI training might hurt the websites providing the content. This relates to how they use other people's published work.",
       "tag": "Rules",
@@ -173,15 +182,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "published": "2026-12-24T13:08:03+00:00"
-    },
-    {
-      "title": "Where Michigan ranks in business AI adoption",
-      "blurb": "This story shows how businesses in Michigan are using AI. It doesn't tell you how it affects your daily life right now.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2tObWFBNUpIalh0Sk9xcWhmNDlwLW10bkwxbW5YX0pscmYxRWRKU1NXNDdmR2VoTlNDbU9KWUxBNTJEQTROWl9DMmMzdEJHU0xoVTAtdVltTmgtaDVOMFhVSlNUT2ZMTHBuZ1M3cWtfT3NxV3dsS1ViS2RqR1d4ZmhIbUU2bWVTQnd4aFRRd3JERFZWOWt2dHNFTnhyUnotU3piZFdWRUJLZlN2bkZvMEdNcU1QcFhqYzBOZ1ZyRVlQa0ZtdldVYm5rY0FRdw?oc=5",
-      "published": "2026-12-25T04:17:00+00:00"
     }
   ]
 }
