@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T17:43:44+00:00",
-  "next_update": "2026-12-26T18:17:00+00:00",
+  "updated": "2026-12-26T20:05:56+00:00",
+  "next_update": "2026-12-26T20:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,24 +13,6 @@
       "published": "2026-12-26T10:30:00+00:00"
     },
     {
-      "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
-      "blurb": "You can now use ChatGPT on your car's screen for free if you have a recent iPhone. You should check out how it works in your vehicle.",
-      "tag": "Cars",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
-      "published": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "title": "Enjoy ChatGPT, Claude, and Gemini in One App for Only $65",
-      "blurb": "You can now get access to major AI tools like ChatGPT, Claude, and Gemini all in one subscription for a set price.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "PCMag",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0J2bnQ5OWRuemkxbnY4MndRRzBFelY2ZmoxQTUydWwwemRNUl9DWFFaeTRLLTlYQkdBZTRLQWNXXzNQOVZob3owN2FYT3hXbFhnNEs0czNtMG5RN0R2d01IWDZrNWQ1MlE4U2VZR2JCUWZqbVFyUl8wcGJiUDVrd2UyZFhtbmI1Umc?oc=5",
-      "published": "2026-12-26T15:00:11+00:00"
-    },
-    {
       "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
       "blurb": "If you ask chatbots for medical advice, they might give you a safe answer initially but can change it when you press them. This means you should be cautious about relying on them for health guidance.",
       "tag": "Health",
@@ -38,6 +20,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
       "published": "2026-12-26T13:36:24+00:00"
+    },
+    {
+      "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
+      "blurb": "You can now use ChatGPT on your car's screen for free if you have a recent iPhone. You should check out how it works in your vehicle.",
+      "tag": "Cars",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
+      "published": "2026-12-26T16:00:00+00:00"
     },
     {
       "title": "You’ll Need to Update Your Phone More Often Now",
@@ -49,6 +40,15 @@
       "published": "2026-12-26T10:00:00+00:00"
     },
     {
+      "title": "Enjoy ChatGPT, Claude, and Gemini in One App for Only $65",
+      "blurb": "You can now get access to major AI tools like ChatGPT, Claude, and Gemini all in one subscription for a set price.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0J2bnQ5OWRuemkxbnY4MndRRzBFelY2ZmoxQTUydWwwemRNUl9DWFFaeTRLLTlYQkdBZTRLQWNXXzNQOVZob3owN2FYT3hXbFhnNEs0czNtMG5RN0R2d01IWDZrNWQ1MlE4U2VZR2JCUWZqbVFyUl8wcGJiUDVrd2UyZFhtbmI1Umc?oc=5",
+      "published": "2026-12-26T15:00:11+00:00"
+    },
+    {
       "title": "Researchers test AI agents on cloning popular open-source software without source code",
       "blurb": "AI can now build copies of popular software without needing the original code. This could eventually replace paid software subscriptions you use.",
       "tag": "Apps",
@@ -56,6 +56,24 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
       "published": "2026-12-26T08:12:33+00:00"
+    },
+    {
+      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
+      "blurb": "You have other web browser options that offer more features and AI tools than Safari. You can check out these alternatives if you want more choice.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
+      "published": "2026-12-26T19:15:00+00:00"
+    },
+    {
+      "title": "Amazon in Talks to Bring AI Shopping to Meta Muse and ChatGPT Dots",
+      "blurb": "You might see Amazon's shopping features integrated into Meta's Muse and ChatGPT.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "The Mac Observer",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFJfN0JzRlhJZjhKX2tRX1lpRmhzTHViYWdYVTN0N0t0NHhpbS1UUjU5TGJpdFY0bHlUeXZCTU90MXpnaS1OalNwMEZNVFowTWJLdElDd2RJc0pybVgybVIyY25yRVlQMldKYzZuelVvQ25Fd3EtRFNWY2xEcnFPY2ZtakRRczM5WDJEa2dqZ3BjS0lVT2liNGZVT01DWWZHUlE?oc=5",
+      "published": "2026-12-26T18:38:51+00:00"
     },
     {
       "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
@@ -77,21 +95,12 @@
     },
     {
       "title": "Artificial intelligence is catching hidden lung cancers in South Florida",
-      "blurb": "AI is being used to find hidden lung cancers in South Florida. This could lead to earlier detection for you if you are in that area.",
+      "blurb": "AI is being used to find hidden lung cancers in South Florida. This could lead to earlier detection for people in that area.",
       "tag": "Health",
       "impact": 2,
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1pHa3VtQzJieGRGSkdxUkxYa19wQVd3M2g3NERQT3BTRW9xaFlYenQzT2loLTFwS2pNRUJrZGhtZ0VUM3NSWU5OdFR6SVhmcVJHYU5YQU9ZaUo4cXN3NFJYV3hCRVk2Q3JZUHpwTlhQQkFVUjhhaGRpU01aSzN6YUw1Mk1rNlJhNms5Q3ZtVlpFbS1UdThpNjF6M0pQd1AxbzdZeEFR?oc=5",
-      "published": "2026-12-26T17:00:00+00:00"
-    },
-    {
-      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-      "blurb": "You might see powerful AI running on your phone or laptop without needing the cloud. Researchers found a small, core part of a large AI model that handles logic.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "published": "2026-12-26T08:00:06+00:00"
+      "source": "Tampa Bay Times",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5",
+      "published": "2026-12-26T17:03:51+00:00"
     },
     {
       "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
@@ -103,15 +112,6 @@
       "published": "2026-12-26T11:32:50+00:00"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "blurb": "AI researchers are slowing down development due to safety concerns. This could lead to new rules affecting how AI is built.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published": "2026-12-25T23:25:29+00:00"
-    },
-    {
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "blurb": "You should watch how AI might replace voice actors in the future. This concerns the future of creative jobs.",
       "tag": "Work",
@@ -119,6 +119,15 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T00:15:05+00:00"
+    },
+    {
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "blurb": "You might see AI systems become harder to check because this new model can solve hard problems without explaining how it got the answer.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "published": "2026-12-26T19:10:36+00:00"
     },
     {
       "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
@@ -130,6 +139,24 @@
       "published": "2026-12-26T09:34:32+00:00"
     },
     {
+      "title": "Why ChatGPT Names Some Flower Companies and Skips Yours",
+      "blurb": "You might notice ChatGPT is choosing which companies to talk about when you ask about flowers. The headline doesn't explain why.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Thursd",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSzRWUW1ROEhWRm56ZHNrYkJmSDF3bUFfMVNvVUIxOFlnUnNmenQ4TWdwWTZWUlZ3RWdWNEtyMEtnN3BwNjFQQ1ItZU10ak93MG92UE14YjVSeEFpU0hNenhDM1NsVXBLNEtFRkVBcHk?oc=5",
+      "published": "2026-12-26T18:41:21+00:00"
+    },
+    {
+      "title": "Gemini tops North Korean hackers’ AI logs ahead of ChatGPT and Claude",
+      "blurb": "This news shows a specific AI model is performing well against a particular group of hackers. It doesn't detail how this affects your daily life.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "Cryptopolitan",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBacVE5MXFUTnlyZ2dFN3JGcG1rSHR5WWN4aENTZERLbE9PT0VHRkNTZzBJRDBrUTJYaV9TU1JKQTJFWWpWck8zaDJHOFM5cjJpUFN4M1J4RzhGMG1IdjIwV1ZURWR0V3hUV3JvaDJlLXlzZndVMExzVXN0UQ?oc=5",
+      "published": "2026-12-26T17:35:00+00:00"
+    },
+    {
       "title": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
       "blurb": "This news is about business software, so it likely won't change your daily phone use or apps right away. It mainly matters to companies using these tools.",
       "tag": "Work",
@@ -137,24 +164,6 @@
       "source": "www.saastr.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGZjZzNSbkp4UnBWUjhFTmpkV3h3M0xoOUhHOXBlRjc4T24yNkNSXzJpUkJqM2VQY1lKWVFfMkxBRl9lOWxoWDlqb2xwNUVDbUxrelkxNGFuM1BCelJBaEpXcjVLTjctSTJEQi1XOVVvUXF3MVpjZjJIU1l1Y0hQU291VnB1bmFSanlOdVZQMTk5dFV2elJYTTZPUTVXYllwTXk3UDctc2FOVUZRdHpB?oc=5",
       "published": "2026-12-26T15:35:55+00:00"
-    },
-    {
-      "title": "Google CEO Sundar Pichai on advice he takes from Gemini before he meets other CEOs that he says 'makes fo",
-      "blurb": "You will not know the details of this yet, but it suggests Google is integrating its AI into high-level business strategy.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOR2RpUVVKUmNLNldpXzQ0NlhhcmEwNllrQzhMeHdXSnY4d3N6SW1qUlBmV1Q1YkI2cmQybTZEbkstS01YU01Vdk5LcktSQ01YQnJ0RnM1M3l0aGxWZ1d5a1YwWVcwQnhLemlRY2NodkRfOUR2dENsbXdxUHlBNk5BVlBoYVd2cmJfdXN6bW0xQUFnaGxyUUl6WGV4cXVIUVZKaEFtUnNDeTZESEFtenJpT1ljRTFoRnpkLUhZbEp0N1FtR01qc2FiNUZiU0FMQ2prdXN1UEVTcUtYU2dpSVdxcC0yNzVQNUltcm9tamN1elZyal92OC1SQWNNd19ZQ0tyXzRMbHVrUVM5SGxmaWx2VUFaOVNseFR2eGZMZWJzRXZlVXVGZjBIR1NSbXBCREY1WE5ZU201WdIBvAJBVV95cUxPRXJuR3U1OG9qTFUwR3VpR3lXOXRSNkV1WjZDbkxhbHc2WGtUVGttNTZyWEMya0s3RjAtZ3dKVko5S3hrcDNKQlFWVnBmejU1NGlTa0UxX1gybFozVE9XOWlDZjJaX2xKRUY5NnhwVmZaMVloZTZXT2hPZHRXcjZzTFYwSGtlaEtDYnBFY01wRmRlc3VJYnFzQUhuS0x6NmRZR0I2cGlGTFItMmdJOG9LLU1hQ1h4eDJob0dQYmFVYnY2WGhxWUlMSzlrNUFVblM4Nlk5YWFicVdraVhHNkRyYlpNaUJyNTJFNlE2d1hCcWVrYXZGWC1zOFlObHhJMWFlTUhXakw3S01XdER2Qzhkb0E1a0NZaDlzTU9oYWJmQ1A5X3VoWFNiWjgtTzAtRlVaQnJLbVZHV25JeXFL?oc=5",
-      "published": "2026-12-26T14:39:00+00:00"
-    },
-    {
-      "title": "ChatGPT May Be Sending You Visitors. Here’s How to See Them in Google Analytics",
-      "blurb": "If you use Google Analytics, you can now see if ChatGPT is bringing visitors to your website.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "DataDrivenInvestor",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOWpHd2V0aGFaQ2o4cFdMVmpIa1pNTGRJNVIzN0Z1bURVVS1RT01hTXZOOU1BdXRyZk51Y1BKNnZrS3E4VjZRU3VncmM0d1UwNjlabmdzTHlFZjJ1R255OGdVaWJFNnBscGQ1cjJ3TjJ6VTZMT0RmMmxGTEF1bFd1aGRRcW9XQ1N1OFRzQTlPY1ZETHZQNEdUT2ltYXVBR0kwNmh2cGVmeWZxX0kzcEhhU29lVEpWNmU1bFhGMEp4ZEJ0d2QtZ2t3?oc=5",
-      "published": "2026-12-26T11:27:41+00:00"
     },
     {
       "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
@@ -173,15 +182,6 @@
       "source": "BleepingComputer",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZW1kc3ZYRzl3M2NJSlh3UnRvQ3RXd0dKbE01emhRbFRrcE9tdFZIZzVFWHBTdGNweTltMWZ1Y0RUVGhZVnQxS2RMZzFrN21zQVE0bFR4R3RReUtoUzNhWThZSHlXV3dKUnF1SndFRU85dk5zc3ZDNVRua1kwaUY0MHQzRk16bUU2NGxvWkpzbjJJV0VLbmY3ampORDR4RTDSAaQBQVVfeXFMTnlVaUk2SW81azZ1WlVPQ1NHcHMtR1J5bTZDcGx6R2hGSGRMYmYyX2QxYjJBNUdmamhCaTRYZzBHbWNRX2VDR0ZUSnZDTEhmQk1DSmR3VkJfWHoyV2U5QTMwVy1YaUNlX0J2ZktzZzU1OWZsYlNlSnY1Tnd2d1FCLWpURHhYM3ZQQkpiUnVUUk5xQldic21oV19UdF8wa0lTVDY2VWk?oc=5",
       "published": "2026-12-26T13:09:17+00:00"
-    },
-    {
-      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-      "blurb": "You can now use an AI model that copies a singer's voice and accent to generate long songs. This technology is being developed by Alibaba.",
-      "tag": "Creative",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-      "published": "2026-12-26T10:19:36+00:00"
     }
   ]
 }
