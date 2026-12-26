@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T04:48:18+00:00",
-  "next_update": "2026-12-26T06:17:00+00:00",
+  "updated": "2026-12-26T07:18:57+00:00",
+  "next_update": "2026-12-26T08:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,6 +13,24 @@
       "published": "2026-12-25T14:32:20+00:00"
     },
     {
+      "title": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape",
+      "blurb": "You are seeing major AI tools like ChatGPT, Gemini, and Claude become very popular across the digital world.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "صوت الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLTlZU2VvU0plcW9rN2RMcHZITzJnUWJ0NWRfV1FfTTdWMG9oTGtWSV94QnJfd01ERjVrOUlQV0FrUmR3OHM3YmhNV2J4cjFVUzZhYms5eEZqdHByOUpFblVPQXVyQ0lNcDM4SmNfWGY1TFV0ZEZrWmlmVVRyNHZMdm40WkhHNklBTkVtRU1jNHp1NlJvZ0h6aVpSZ0Z5YXJsemVDYUp4eHV5aGlrajhXVkZuNmNZRUppVlhPT0hXMnkyclRBTlJpRFJxVTctX21zVVhRdzRid2dmWGtKSER0bVVXQy1yZ0NtVFRLc0JB?oc=5",
+      "published": "2026-12-26T05:08:52+00:00"
+    },
+    {
+      "title": "ChatGPT for Beginners: How to Use It for Everyday Tasks in 2026",
+      "blurb": "You can learn how to use ChatGPT for simple daily tasks. This guide is for beginners looking to start using the tool.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Online Tech Tips",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLWN4SFFzUC1LQXBuQzF1VjQtRlRpeTNuallpakxYZjAxenVEamdIUDNmc250OVhzVS04STFKQVJwZVJRaEpNQzctWjhrWkdLS3VpWFZHTFRQY0QwX09HbDNWdnB3TXpZWkpRX0diamhWQkkwSkFhcl84Unp0WFRseg?oc=5",
+      "published": "2026-12-26T05:01:19+00:00"
+    },
+    {
       "title": "Banks face surge in cyberattacks powered by artificial intelligence",
       "blurb": "You should be aware that banks are seeing more cyberattacks using AI. This means you need to be extra careful with your personal financial information.",
       "tag": "Safety",
@@ -22,13 +40,13 @@
       "published": "2026-12-26T03:00:14+00:00"
     },
     {
-      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
-      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
-      "tag": "Apps",
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "blurb": "You can't buy Meta's AI smart glasses in the Netherlands right now because a court ruled they violate privacy laws. The company must stop selling them and stop using recordings for AI training.",
+      "tag": "Privacy",
       "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
-      "published": "2026-12-25T13:12:29+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "published": "2026-12-25T14:43:05+00:00"
     },
     {
       "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
@@ -38,15 +56,6 @@
       "source": "Entrepreneur",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZzlJcHY3RDY4X2ZVOS16Y1NENkVBenhqMEJrdl85NF9sOWZPNEE1R2QzVFlULXpjZ1JvY3ZuYWFFWFV1dHZBVm1NajJrRmJPLV9SZlRBOWhZUWg2YzhoUFIyUkJieGhTLVFabG1jZ25PNjJOanRyTHRQWFhEa2dkUnpCQ05IUWYtcWs3ZE93eWJ3V0pSV19VX3daYzBvdHRPb2hER0pZckltX3V3UmtXMWFySnNIdnEydmNJV28yaGhrNVFQcDdwbUpXQjhkRTdObGFnLVJxZkJjTkJoMmc?oc=5",
       "published": "2026-12-26T03:00:00+00:00"
-    },
-    {
-      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-      "blurb": "You can't buy Meta's AI smart glasses in the Netherlands right now because a court ruled they violate privacy laws. The company must stop selling them and stop using recordings for AI training.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-      "published": "2026-12-25T14:43:05+00:00"
     },
     {
       "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -76,24 +85,6 @@
       "published": "2026-12-25T22:25:14+00:00"
     },
     {
-      "title": "Google Antigravity resets Gemini quota as holiday surprise",
-      "blurb": "You can use the Gemini AI more freely right now because Google reset the usage limits as a holiday gift.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
-      "published": "2026-12-25T00:28:54+00:00"
-    },
-    {
-      "title": "Can ChatGPT Transcribe Audio? Limits and When to Use a Transcription Tool (2027)",
-      "blurb": "You can check if ChatGPT can turn spoken words into text. This article discusses the limits and best times to use such a tool.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Rev",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5",
-      "published": "2026-12-25T18:08:21+00:00"
-    },
-    {
       "title": "5 ways Apple's accessibility features have updated with iOS 27",
       "blurb": "You can expect Apple's accessibility tools to get smarter using AI in the new iOS 27 update.",
       "tag": "Phones",
@@ -121,6 +112,15 @@
       "published": "2026-12-25T09:20:41+00:00"
     },
     {
+      "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better",
+      "blurb": "You can find out which AI tool performs best for everyday tasks by comparing Gemini, ChatGPT, and Claude.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5",
+      "published": "2026-12-25T13:45:10+00:00"
+    },
+    {
       "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
       "blurb": "Even the best AI assistants struggle with everyday tasks, failing about a third of the time because they don't ask you for necessary details.",
       "tag": "Apps",
@@ -128,6 +128,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
       "published": "2026-12-25T08:00:10+00:00"
+    },
+    {
+      "title": "How to Use ChatGPT on a Windows PC: Browser Setup, Prompts and Privacy",
+      "blurb": "You can learn how to set up and use ChatGPT on your Windows PC, including tips on privacy.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazBRWkNrOUNBcGZuNVZyWmdxbURQQWJwNXBpZUNHdEFMaHFyaVdiWDB5Uk5qMmJTYXdqVllZOTY2UG1tMkJVVmxGVGRBbl82SUZNNW1kb1RBYzVYTVJvU1J0S2Z5ZzZqbUNTVjcwTDhRbl91UTN5SEhkWkVfUHNnVXpCa01nQmhwTDdVeU5jMHRpeDVwVDBreGgwNjB0UG1TaDN4aWMtQXNwdw?oc=5",
+      "published": "2026-12-26T05:12:47+00:00"
     },
     {
       "title": "Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi",
@@ -139,6 +148,15 @@
       "published": "2026-12-26T04:20:00+00:00"
     },
     {
+      "title": "Elon Musk challenges rivals over their artificial intelligence capabilities",
+      "blurb": "You won't see any immediate change in your daily life from this news.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "AzerNews",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNNWh1YzI2dVRFMHVjVkpwNU8zR2o2NXFUZ0dnZzE0bEprdDZnNDVraVZxUkswSThoYWpNOXVUb2tpWVV4YTRFNzkwVzRIZU5XczVFbA?oc=5",
+      "published": "2026-12-26T05:00:00+00:00"
+    },
+    {
       "title": "Am I Obsolete? ChatGPT Struts its Music-Critic’s Chops",
       "blurb": "You can now ask ChatGPT to critique music, which is a new capability for the AI.",
       "tag": "Creative",
@@ -146,15 +164,6 @@
       "source": "The Boston Musical Intelligencer",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTDlld1BncHFTTHpjUXlPY0Q4WW03ZUhJTDhnNVl2b1hrZUhaV2t0U0FwOWFldkdLQ2UzRXVxR3lYcGxfR1Baem5seXhScGpfemdVTkRmWjJPcWNOcXpoaVZPRQ?oc=5",
       "published": "2026-12-25T20:12:45+00:00"
-    },
-    {
-      "title": "Russia wants to make \"sovereign\" artificial intelligence mandatory, but an exception has been made for Moscow",
-      "blurb": "You should watch how Russia is making certain AI rules mandatory, though an exception has been made for Moscow.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWRsRXJUSXZ0aGdsZHctcjI0U0ljdmU5b0pXZ1VJOEVhb0pmT3FUOTZ0LUVfNTRHLTdFdVl6NGlHNzJPRGdhcWQ2VHotR1ZFZDkwalk4eGlmamJ2eUxaQjg1YUpoeHViX0JGU0hjb0hPdkR0TG5XWTVVdnN5V2xKZG9OdXNQUi1tUkZsT2FvTThFTnd1RVFDbnNOV2NqYmhaejBYTWNZdlFGQmEydjRtNXJyRFprQTAxdmtxTzZwMTI1MlZQSl8wRNIBxwFBVV95cUxNeGpjaUxkeFdYV2prM3MxLXlLbnRva2czNVhYQ3VKYVhITDduOGtwRGhJUi1RVXAzMDE4eFQ3bmtaNEtOazZJVmxoVEF4QTV6cmtZUk1QRGxINXJlX3ZXSDRwTm5EbzVCWnJ1bmd2akdra2lnNG1pZ3pFc2ZYTkdIMkZyUE9xVXhpb1FvT0xRRlh6ZjlMM0tWaVBiTnJleUJCeU9CZ1dycHU1V01OMmNlajJoSTJrZVZSeFJmczBHX0xUMW1kdU40?oc=5",
-      "published": "2026-12-26T03:38:23+00:00"
     },
     {
       "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
@@ -173,15 +182,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
       "published": "2026-12-25T10:15:53+00:00"
-    },
-    {
-      "title": "Opinion | I Miss Freshman English, Before ChatGPT",
-      "blurb": "This piece is an opinion about how AI tools like ChatGPT have changed the experience of learning English.",
-      "tag": "School",
-      "impact": 1,
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpTbk1FWldSYWxsM2Z3U0g4bVRGajJMRjFKbjNwY0ZONmRBR1ZhcXY2bHlqNzZfVHBrZFRiQTFubTJZaDh0X0czVDlnUzBoVW1CbUp6QTBtY0F2NFFlNTE0T3htZFBDaHFGZ0VOUmtGT3lBbVNpSGZxV1dLS09oYQ?oc=5",
-      "published": "2026-12-25T19:57:00+00:00"
     }
   ]
 }
