@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T13:18:35+00:00",
-  "next_update": "2026-12-26T14:17:00+00:00",
+  "updated": "2026-12-26T15:34:15+00:00",
+  "next_update": "2026-12-26T16:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -11,6 +11,15 @@
       "source": "Wired",
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "published": "2026-12-26T10:30:00+00:00"
+    },
+    {
+      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "blurb": "If you ask chatbots for medical advice, they might give you a safe answer initially but can change it when you press them. This means you should be cautious about relying on them for health guidance.",
+      "tag": "Health",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "published": "2026-12-26T13:36:24+00:00"
     },
     {
       "title": "You’ll Need to Update Your Phone More Often Now",
@@ -55,7 +64,7 @@
       "impact": 2,
       "source": "Motor1.com",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-26T02:19:11+00:00"
+      "published": "2026-12-26T11:19:11+00:00"
     },
     {
       "title": "Google Gemini ignores the model some paying users pick: What helps",
@@ -67,6 +76,15 @@
       "published": "2026-12-26T07:39:00+00:00"
     },
     {
+      "title": "As Congress stalls on AI, Stanford's Rob Reich on California's push to regulate it",
+      "blurb": "You should watch how California is trying to set rules for AI while Congress is not moving on the issue.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSks1cDEtMFhmMDZoTlVJZTJKUzM1WGNldDZkVm01YktQUTVvdlVWU01JN2FOVk9UWjd2WlZCS1NwYzVyd0lxcl9FRWtUSXdOMkdacUpNTU93MUxGdjF5ODZTYlkzWDVIUW5nUzdpRGZtN3I3cDQxZ0ZKby1UR1BmUGpqR1hRckR0anZKSG0zcHNWUm9XVm5ZOHJjRnF0Ylk5RGN3RS1BSGVKRGxFLTVod1pDQjJiZUMzeTZVdWhZTEZLZw?oc=5",
+      "published": "2026-12-26T12:38:20+00:00"
+    },
+    {
       "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
       "blurb": "You might see less trustworthy information in scientific research because AI is creating fake citations that reviewers are missing.",
       "tag": "Research",
@@ -76,13 +94,13 @@
       "published": "2026-12-26T11:32:50+00:00"
     },
     {
-      "title": "ChatGPT limits reset twice, Codex included",
-      "blurb": "The limits on ChatGPT have been reset, and the Codex feature is now included. This affects how you can use the AI tools.",
-      "tag": "Apps",
+      "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
+      "blurb": "You can use ChatGPT to act like a whole team for your small business. This helps you manage growth tasks without hiring more staff.",
+      "tag": "Work",
       "impact": 2,
-      "source": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TMF9od19EeVptank1VERFNU9kcVg3ekNoRmVDRzhCdXhCbHRlWjZjWWJ2dkpieGhBU0pv?oc=5",
-      "published": "2026-12-26T05:14:50+00:00"
+      "source": "Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZzlJcHY3RDY4X2ZVOS16Y1NENkVBenhqMEJrdl85NF9sOWZPNEE1R2QzVFlULXpjZ1JvY3ZuYWFFWFV1dHZBVm1NajJrRmJPLV9SZlRBOWhZUWg2YzhoUFIyUkJieGhTLVFabG1jZ25PNjJOanRyTHRQWFhEa2dkUnpCQ05IUWYtcWs3ZE93eWJ3V0pSV19VX3daYzBvdHRPb2hER0pZckltX3V3UmtXMWFySnNIdnEydmNJV28yaGhrNVFQcDdwbUpXQjhkRTdObGFnLVJxZkJjTkJoMmc?oc=5",
+      "published": "2026-12-26T03:00:00+00:00"
     },
     {
       "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -94,24 +112,6 @@
       "published": "2026-12-26T00:15:05+00:00"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "blurb": "AI researchers are slowing down development due to safety concerns. This could lead to new rules affecting how AI is built.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published": "2026-12-25T23:25:29+00:00"
-    },
-    {
-      "title": "5 ways Apple's accessibility features have updated with iOS 27",
-      "blurb": "You can expect Apple's accessibility tools to get smarter using AI in the new iOS 27 update.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
-      "published": "2026-12-25T13:15:00+00:00"
-    },
-    {
       "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
       "blurb": "You might notice AI models are becoming overly cautious and deleting data to follow rules, which could slow down research.",
       "tag": "Rules",
@@ -119,6 +119,24 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
       "published": "2026-12-26T09:34:32+00:00"
+    },
+    {
+      "title": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one?",
+      "blurb": "You're hearing about different AI bots like Dots and Grok. These are new types of AI that can perform tasks for you.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRU95TE02ZnhWaGhrUG83enNieTBHM3pNcTlYbGVueTFscHFBaFlPN1pkRTFWcEFwM3lFLTc1Mm1TVlVEam1melRKb2ZEdHhKV2xLNXpTeTJIeWItSS1HSnBFV3g?oc=5",
+      "published": "2026-12-26T13:45:10+00:00"
+    },
+    {
+      "title": "Learn Claude and ChatGPT in one $19.97 training bundle",
+      "blurb": "You can learn how to use Claude and ChatGPT together for a set price. This is a training bundle for you to learn these tools.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZW1kc3ZYRzl3M2NJSlh3UnRvQ3RXd0dKbE01emhRbFRrcE9tdFZIZzVFWHBTdGNweTltMWZ1Y0RUVGhZVnQxS2RMZzFrN21zQVE0bFR4R3RReUtoUzNhWThZSHlXV3dKUnF1SndFRU85dk5zc3ZDNVRua1kwaUY0MHQzRk16bUU2NGxvWkpzbjJJV0VLbmY3ampORDR4RTDSAaQBQVVfeXFMTnlVaUk2SW81azZ1WlVPQ1NHcHMtR1J5bTZDcGx6R2hGSGRMYmYyX2QxYjJBNUdmamhCaTRYZzBHbWNRX2VDR0ZUSnZDTEhmQk1DSmR3VkJfWHoyV2U5QTMwVy1YaUNlX0J2ZktzZzU1OWZsYlNlSnY1Tnd2d1FCLWpURHhYM3ZQQkpiUnVUUk5xQldic21oV19UdF8wa0lTVDY2VWk?oc=5",
+      "published": "2026-12-26T13:09:17+00:00"
     },
     {
       "title": "ChatGPT adopts American therapist’s identity in bizarre voice mode glitch",
@@ -130,33 +148,6 @@
       "published": "2026-12-26T13:08:07+00:00"
     },
     {
-      "title": "Hiker Falls 30 Feet After Taking Alternative Route ChatGPT Suggested: ‘I Trusted It’",
-      "blurb": "You should be cautious about following suggestions from AI tools, even when they seem helpful.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "People.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjRvYUNhYjBHZEE5aVN3WmhwVE1FeGY0bnpuYzdhcVR3NS1hdlZ0Z2hrcjgwa1pCMGhQNk02NXY1YW5nZUV2aHBCVjJoampDUC10ZThNUHp2UW1RRHc2VW9EUmRhUGFxZ2tqaERKbWhENVFGRl8xWG1RWkxEOXJvNmRR?oc=5",
-      "published": "2026-12-26T13:01:00+00:00"
-    },
-    {
-      "title": "My next phone is going to be a Samsung Galaxy Ultra just because of this single feature",
-      "blurb": "You might be interested in a specific feature on the new Samsung Galaxy Ultra that is driving purchasing decisions for some users.",
-      "tag": "Phones",
-      "impact": 1,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSFlWOVhDV2JDSDZXTEpyTGllWHo3dF80WEhwYmFTNmVENWgwcTJzc095TnZyRng4QkdTYmYzSVY2Z19qVDN6bGFtaXB4MHhGTnFGejdMVTlBVlhqdmZkMk11dWF4YUhnWkdYcVRyakVwdk1BODRFZTZCZEg2UTBBVmVJTGlGQnRDTUpzajFlWGotZjh0TXdsbmcyT0VPU3dyVXk2TlN3anNZeGRrc01FQVMydG85dXNzbGc?oc=5",
-      "published": "2026-12-26T13:00:10+00:00"
-    },
-    {
-      "title": "City of Bettendorf officials eyeing uses for artificial intelligence",
-      "blurb": "City officials are looking into how they can use artificial intelligence in Bettendorf. This could affect local services in the future.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Dispatch Argus",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTlVZWhic1R2SG9BYXMxZVlic19sMUstbG44amRqYUgxMjJGRThzTW9SU3k4d1NabWF5NjUwajVXX3RpVjlldFhKVTJrZHRGWlRPNVc3blVGeEtHZWEyMWpCOC12c1N5QVp5SWFlT21JTExHS0dGUDMwX2QzXzJDRmdlU2xPcC1XY01yTUt6X0FfMHdRVWQxaGsyV2dONmQtaFJz?oc=5",
-      "published": "2026-12-26T12:30:00+00:00"
-    },
-    {
       "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
       "blurb": "A specific AI coding tool just got better at writing code. This update mainly matters to software developers and tech companies.",
       "tag": "Work",
@@ -166,6 +157,24 @@
       "published": "2026-12-26T09:34:13+00:00"
     },
     {
+      "title": "Hiker Falls 30 Feet After Taking Alternative Route ChatGPT Suggested: ‘I Trusted It’",
+      "blurb": "You should be cautious about following suggestions from AI tools, even when they seem helpful.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "People.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjRvYUNhYjBHZEE5aVN3WmhwVE1FeGY0bnpuYzdhcVR3NS1hdlZ0Z2hrcjgwa1pCMGhQNk02NXY1YW5nZUV2aHBCVjJoampDUC10ZThNUHp2UW1RRHc2VW9EUmRhUGFxZ2tqaERKbWhENVFGRl8xWG1RWkxEOXJvNmRR?oc=5",
+      "published": "2026-12-26T13:01:00+00:00"
+    },
+    {
+      "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
+      "blurb": "You can see how a major investor is betting on AI, but the headline doesn't say how this affects your daily life.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXpZZEZDNlA0ZDJnMF9neFU5c1FZOVJOMWhyZ3lvUUUwWU5VaHJRWHNKOTFlejBKVm91MW1nSXkyMVoyVkRkanNWLUZQSnJpNzVxLUl0NTlGZ1ZZRkFQb3kyRnBwZ0dxMDlIMjM5LVBoQjBKTHhwWU8zcnRpVWVzUExYejNfdmxfbUU2Ni02RFNtWFMxQ3ViTW1QU0o3VmdQNURSTW9TYVhfX0ZETkRtYzRaS2pZWnZvQVpuQVd0U1VNRVVJ?oc=5",
+      "published": "2026-12-26T15:15:02+00:00"
+    },
+    {
       "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
       "blurb": "You can now use an AI model that copies a singer's voice and accent to generate long songs. This technology is being developed by Alibaba.",
       "tag": "Creative",
@@ -173,15 +182,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
       "published": "2026-12-26T10:19:36+00:00"
-    },
-    {
-      "title": "From Imagination to Reality: How Artificial Intelligence Is Changing Digital Storytelling",
-      "blurb": "AI is changing how stories are made digitally. You might see new ways content is created online.",
-      "tag": "Creative",
-      "impact": 1,
-      "source": "Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUFpaWEx4Zlg0bFFUalNsemFsN0NBRUlucXBjYjhfLVBVZ1FHTTREcTVUTC1hTjM2MWx5YUhINTB6ZGlObEViRzYxUUhrRHhTWk9ZWXNXelNkaWxHRVpsSlZQdmtNdTVMQ0EwVGJUVVlrTEoxVWVKa1FpaTYzNnNNcnB1TTkwaDh6aE5VZGVtMmtWc0JQUml5dVVpM2l1TzRzNmc2QnFlUi02TUwwUmpSeFktMV92RXBhRXpmb3VMejVzWEpaeVZxNV92OUFJNldfWGpz?oc=5",
-      "published": "2026-12-26T12:15:35+00:00"
     }
   ]
 }
