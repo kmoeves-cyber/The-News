@@ -1,8 +1,26 @@
 {
-  "updated": "2026-12-26T07:18:57+00:00",
-  "next_update": "2026-12-26T08:17:00+00:00",
+  "updated": "2026-12-26T09:25:48+00:00",
+  "next_update": "2026-12-26T10:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "blurb": "AI can now build copies of popular software without needing the original code. This could eventually replace paid software subscriptions you use.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "published": "2026-12-26T08:12:33+00:00"
+    },
+    {
+      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
+      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
+      "published": "2026-12-26T06:16:53+00:00"
+    },
     {
       "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
       "blurb": "Your location, past chats, and other searches influence what ChatGPT shows you. If you want neutral answers, you must use a temporary chat.",
@@ -13,22 +31,22 @@
       "published": "2026-12-25T14:32:20+00:00"
     },
     {
-      "title": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape",
-      "blurb": "You are seeing major AI tools like ChatGPT, Gemini, and Claude become very popular across the digital world.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "صوت الإمارات",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLTlZU2VvU0plcW9rN2RMcHZITzJnUWJ0NWRfV1FfTTdWMG9oTGtWSV94QnJfd01ERjVrOUlQV0FrUmR3OHM3YmhNV2J4cjFVUzZhYms5eEZqdHByOUpFblVPQXVyQ0lNcDM4SmNfWGY1TFV0ZEZrWmlmVVRyNHZMdm40WkhHNklBTkVtRU1jNHp1NlJvZ0h6aVpSZ0Z5YXJsemVDYUp4eHV5aGlrajhXVkZuNmNZRUppVlhPT0hXMnkyclRBTlJpRFJxVTctX21zVVhRdzRid2dmWGtKSER0bVVXQy1yZ0NtVFRLc0JB?oc=5",
-      "published": "2026-12-26T05:08:52+00:00"
-    },
-    {
-      "title": "ChatGPT for Beginners: How to Use It for Everyday Tasks in 2026",
-      "blurb": "You can learn how to use ChatGPT for simple daily tasks. This guide is for beginners looking to start using the tool.",
+      "title": "Google Gemini ignores the model some paying users pick: What helps",
+      "blurb": "It seems Google's AI is not always using the specific models you pay for. You should watch to see if this affects the quality of the service you are paying for.",
       "tag": "Apps",
       "impact": 2,
-      "source": "Online Tech Tips",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLWN4SFFzUC1LQXBuQzF1VjQtRlRpeTNuallpakxYZjAxenVEamdIUDNmc250OVhzVS04STFKQVJwZVJRaEpNQzctWjhrWkdLS3VpWFZHTFRQY0QwX09HbDNWdnB3TXpZWkpRX0diamhWQkkwSkFhcl84Unp0WFRseg?oc=5",
-      "published": "2026-12-26T05:01:19+00:00"
+      "source": "Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0Ryem43OEFKaWpiMzkwNWYzckVia1czdktZUTNiN0UyS1FWbjg5RGQ5bC1OLXNKTVBZZGZLd0xtWFU1eFJULUJPN2FQV0lYT1haWnRod3Z4Qk42amV0em1za2ZoNkhtNVZaNHdnM0w2dkNyYkJSbGJNWlhyZjFjYkE5dERDTl9zNHVST29sUUlCUFprNDFReHRWMWtTM2ZCdENpUjBLNUJ6aC1MMDBB?oc=5",
+      "published": "2026-12-26T07:39:00+00:00"
+    },
+    {
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "blurb": "You might see powerful AI running on your phone or laptop without needing the cloud. Researchers found a small, core part of a large AI model that handles logic.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "published": "2026-12-26T08:00:06+00:00"
     },
     {
       "title": "Banks face surge in cyberattacks powered by artificial intelligence",
@@ -94,15 +112,6 @@
       "published": "2026-12-25T13:15:00+00:00"
     },
     {
-      "title": "Fake AI Website — When Humans Pretend to Be Artificial Intelligence Online",
-      "blurb": "Be aware that people are creating fake websites that pretend to be artificial intelligence. You need to be careful about what you interact with online.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "The Korea Daily",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWxteS1pUlNhd1pzVzAyZkUwc2FQNlRWV01Pa2hUVnh4cWhOS1ZGSkpwV25ua3Y3WE1KdWY5a3hBX2k3YlFIQlBoaFhzelRTQ3A0alNEZU9DMWpIcFBaU1hFWjMtM1JvS1BZcHB1MEw3RnltcmFKZmtBUS1LRVpnZTRUOXBKemdOc0J4Z1k2Yzg?oc=5",
-      "published": "2026-12-25T21:13:20+00:00"
-    },
-    {
       "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
       "blurb": "New AI tools are being made to trick systems that check if writing is human or AI. This affects how easily you can get AI-written content past detection.",
       "tag": "School",
@@ -110,15 +119,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
       "published": "2026-12-25T09:20:41+00:00"
-    },
-    {
-      "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better",
-      "blurb": "You can find out which AI tool performs best for everyday tasks by comparing Gemini, ChatGPT, and Claude.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5",
-      "published": "2026-12-25T13:45:10+00:00"
     },
     {
       "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
@@ -130,6 +130,24 @@
       "published": "2026-12-25T08:00:10+00:00"
     },
     {
+      "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better",
+      "blurb": "You can find out which AI tool performs best for everyday tasks by comparing Gemini, ChatGPT, and Claude.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5",
+      "published": "2026-12-25T13:45:10+00:00"
+    },
+    {
+      "title": "Pope Leo warns about artificial intelligence in Christmas message",
+      "blurb": "The Pope issued a warning regarding artificial intelligence in his Christmas message. This is a statement on the topic, not a change to your daily life.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "11Alive.com",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVmh3SGxyNWtvVG1kY1J1R0h2Yzd0Tm4tWlZrOVRhWHRMSmNNZWFMa2FHMEFTS1hUN1JtYTloWXRzVDBTY2xPSDZSTU0ySTZUTWVOaEJUNVZZRmM0ZHlzT0N2VUNPMkxXMTQyZm05eEQ1dkJXMzZsQWt6dnk4SE5MeEptSUV1Tll0MG9YOWJuUTlWVWNDdzZ2VjRuTnBBdW5qVmtnMFhWNkpoWEZUN1hDaHAxcnowR1dDbUsxUVA5bC1jNHhUVVRSSkRDV3h6RU1kbkNCcHhjOVV5TzZKdWZDYzBOejFzQzE4VzZBMjBCck81b1BNLU1iUjlYSQ?oc=5",
+      "published": "2026-12-26T09:20:00+00:00"
+    },
+    {
       "title": "How to Use ChatGPT on a Windows PC: Browser Setup, Prompts and Privacy",
       "blurb": "You can learn how to set up and use ChatGPT on your Windows PC, including tips on privacy.",
       "tag": "Apps",
@@ -139,22 +157,22 @@
       "published": "2026-12-26T05:12:47+00:00"
     },
     {
-      "title": "Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi",
-      "blurb": "A religious leader is warning about the potential dangers of artificial intelligence. This is a general caution about the technology.",
-      "tag": "Safety",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "blurb": "You should know that many people are skeptical about AI. This suggests public trust in AI tools is currently low.",
+      "tag": "Rules",
       "impact": 1,
-      "source": "WUSA9",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5",
-      "published": "2026-12-26T04:20:00+00:00"
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjRxWF82LWtLZkZUNkJpT1dPT2hVWWV2M0U5d1ltZS1fSnFHZV93YlZuTFBrWWhfelpZaUhkdFc3c2JabHA0ekJpa3hIeEFFUTA5ZjVtTTNId1dyUENjbnJMZXFkUmc0QkM4ZTBsUHhhTVpRbkhjYWdFUXlSaHRxbUI4YTVZZXV6aDRsYXVaeDVoSFFYZU8wcUNrN1o0UWtyY1BDb2twWGVyMmpRaVNTQ1h6U2dkMEwy?oc=5",
+      "published": "2026-12-26T08:10:00+00:00"
     },
     {
-      "title": "Elon Musk challenges rivals over their artificial intelligence capabilities",
-      "blurb": "You won't see any immediate change in your daily life from this news.",
+      "title": "AI, Divine revelation and the future of humanity: Can artificial intelligence and spiritual consciousness coexist?",
+      "blurb": "This story discusses the philosophical relationship between AI and consciousness. It does not describe any immediate changes to your daily life or technology.",
       "tag": "Research",
       "impact": 1,
-      "source": "AzerNews",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNNWh1YzI2dVRFMHVjVkpwNU8zR2o2NXFUZ0dnZzE0bEprdDZnNDVraVZxUkswSThoYWpNOXVUb2tpWVV4YTRFNzkwVzRIZU5XczVFbA?oc=5",
-      "published": "2026-12-26T05:00:00+00:00"
+      "source": "Newswav",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajBfM3hPazdKUllQNHJRTWpSZVhCTG9PRnhob3VSTzJxcXlOTDNTTDk3X0xkbWtTSXgyYlBkajk1clJoZ2lIa25xa2pfOFhqNmNIN0tNVkNjQm14dFBsbHQ4SUZDMFFTV1U2WGZRMkpXbS1TbzU4QlBOWXhWUXljWFNwaktfbHhQRjRBT2ZVMWgtVGpyQU5mNGI5Q2dUQ3lzVFVFX2hrTTFyNTAzVWtDd0Q2aDZlNlU?oc=5",
+      "published": "2026-12-26T08:00:25+00:00"
     },
     {
       "title": "Am I Obsolete? ChatGPT Struts its Music-Critic’s Chops",
@@ -164,24 +182,6 @@
       "source": "The Boston Musical Intelligencer",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTDlld1BncHFTTHpjUXlPY0Q4WW03ZUhJTDhnNVl2b1hrZUhaV2t0U0FwOWFldkdLQ2UzRXVxR3lYcGxfR1Baem5seXhScGpfemdVTkRmWjJPcWNOcXpoaVZPRQ?oc=5",
       "published": "2026-12-25T20:12:45+00:00"
-    },
-    {
-      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-      "blurb": "You can now use open-source tools to turn code directly into editable 3D scenes in Blender.",
-      "tag": "Creative",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-      "published": "2026-12-25T18:45:28+00:00"
-    },
-    {
-      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-      "blurb": "AI agents still struggle to automatically edit files based on meeting discussions. You should expect these tools to be unreliable for everyday office tasks for now.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-      "published": "2026-12-25T10:15:53+00:00"
     }
   ]
 }
