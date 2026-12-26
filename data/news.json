@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T00:08:25+00:00",
-  "next_update": "2026-12-26T00:17:00+00:00",
+  "updated": "2026-12-26T02:18:37+00:00",
+  "next_update": "2026-12-26T04:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,6 +13,24 @@
       "published": "2026-12-25T14:32:20+00:00"
     },
     {
+      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
+      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
+      "published": "2026-12-25T13:12:29+00:00"
+    },
+    {
+      "title": "Banks face surge in cyberattacks powered by artificial intelligence: Report",
+      "blurb": "You should be aware that banks are seeing more cyberattacks using artificial intelligence. This means your money and personal accounts need extra protection.",
+      "tag": "Safety",
+      "impact": 3,
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5",
+      "published": "2026-12-26T00:39:15+00:00"
+    },
+    {
       "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
       "blurb": "You can't buy Meta's AI smart glasses in the Netherlands right now because a court ruled they violate privacy laws. The company must stop selling them and stop using recordings for AI training.",
       "tag": "Privacy",
@@ -22,13 +40,13 @@
       "published": "2026-12-25T14:43:05+00:00"
     },
     {
-      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
-      "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
-      "published": "2026-12-25T13:12:29+00:00"
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "blurb": "You should watch how AI might replace voice actors in the future. This concerns the future of creative jobs.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T00:15:05+00:00"
     },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -49,13 +67,13 @@
       "published": "2026-12-25T22:25:14+00:00"
     },
     {
-      "title": "How ChatGPT Health Helps Users Understand Labcorp and Quest Test Results",
-      "blurb": "You can use ChatGPT to help you understand the results from your lab tests at places like Labcorp and Quest.",
-      "tag": "Health",
+      "title": "Can ChatGPT Transcribe Audio? Limits and When to Use a Transcription Tool (2027)",
+      "blurb": "You can check if ChatGPT can turn spoken words into text. This article discusses the limits and best times to use such a tool.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGpHZkltUkFNX1Y4aWxsUW9oWmF0M1J3Wi1iZGloT2lib2RTeWVUbHJrcjA3QnFUODNjN2R3OU9Nb3FiZnJJcXB1MF8wSGh3czB0ek5Ca2wxeVpfYnBGMmVfekZQTlozcTFSYW96aTlmNkxabVNlZi13T3YzSWdQTHpBMW1LajQ2REp2VUY1X3JSVUhROUVVaVB3WDNBNk92Q0VZNE9POVlreXo1YW9xN3dhcGllekd1Slo4WnNJSm8?oc=5",
-      "published": "2026-12-25T16:01:02+00:00"
+      "source": "Rev",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5",
+      "published": "2026-12-25T18:08:21+00:00"
     },
     {
       "title": "Google Antigravity resets Gemini quota as holiday surprise",
@@ -74,6 +92,15 @@
       "source": "Engadget",
       "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
       "published": "2026-12-25T13:15:00+00:00"
+    },
+    {
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "blurb": "You now have a faster, open-source tool that lets AI run computer tasks without needing special training. This could change how AI interacts with your digital life.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "published": "2026-12-25T19:35:47+00:00"
     },
     {
       "title": "Fake AI Website — When Humans Pretend to Be Artificial Intelligence Online",
@@ -101,24 +128,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
       "published": "2026-12-25T09:20:41+00:00"
-    },
-    {
-      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-      "blurb": "Even the best AI assistants struggle with everyday tasks, failing about a third of the time because they don't ask you for necessary details.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-      "published": "2026-12-25T08:00:10+00:00"
-    },
-    {
-      "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better",
-      "blurb": "You can find out which AI tool performs best for everyday tasks by comparing Gemini, ChatGPT, and Claude.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5",
-      "published": "2026-12-25T13:45:10+00:00"
     },
     {
       "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
@@ -157,15 +166,6 @@
       "published": "2026-12-25T19:57:00+00:00"
     },
     {
-      "title": "Faith leaders warn AI personhood would harm society",
-      "blurb": "Faith leaders are concerned about what it means if AI is ever considered a person. This raises questions about how society should treat advanced AI.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "NPR",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
-      "published": "2026-12-25T22:23:20+00:00"
-    },
-    {
       "title": "Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
       "blurb": "You are seeing big spending on AI tools, but many people are still not paying for services like ChatGPT or Gemini.",
       "tag": "Money",
@@ -175,13 +175,13 @@
       "published": "2026-12-25T18:00:05+00:00"
     },
     {
-      "title": "ChatGPT Ads Reach 181,000 Advertisers, but US Growth Has Stalled",
-      "blurb": "You will see more ads on ChatGPT, but the growth of these ads in the US has stopped.",
-      "tag": "Apps",
+      "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+      "blurb": "This is a geopolitical warning about military action involving AI infrastructure. It does not affect your daily life right now.",
+      "tag": "Safety",
       "impact": 1,
-      "source": "WeRSM",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpV2w4TFhtM0drd2FBM1JmVEpEd1RxVUVWeFo2Vzl6WUlIaGRlMFZzZFAydXphWkZBZjlVR0ZMODd3WTg3bFVEMFY1dUpFLThGZlJUQTIzUEVxWXFya1FEUG1vRUFjQUlZdzB3?oc=5",
-      "published": "2026-12-25T17:19:48+00:00"
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5",
+      "published": "2026-12-25T19:15:48+00:00"
     }
   ]
 }
