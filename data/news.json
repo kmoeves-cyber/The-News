@@ -1,8 +1,26 @@
 {
-  "updated": "2026-12-25T21:53:53+00:00",
-  "next_update": "2026-12-25T22:17:00+00:00",
+  "updated": "2026-12-26T00:08:25+00:00",
+  "next_update": "2026-12-26T00:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "blurb": "Your location, past chats, and other searches influence what ChatGPT shows you. If you want neutral answers, you must use a temporary chat.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "published": "2026-12-25T14:32:20+00:00"
+    },
+    {
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "blurb": "You can't buy Meta's AI smart glasses in the Netherlands right now because a court ruled they violate privacy laws. The company must stop selling them and stop using recordings for AI training.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "published": "2026-12-25T14:43:05+00:00"
+    },
     {
       "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
       "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
@@ -13,22 +31,22 @@
       "published": "2026-12-25T13:12:29+00:00"
     },
     {
-      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-      "blurb": "You will learn how the personal data you provide influences the information ChatGPT gives you when it searches the web.",
-      "tag": "Privacy",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "blurb": "AI researchers are slowing down development due to safety concerns. This could lead to new rules affecting how AI is built.",
+      "tag": "Rules",
       "impact": 2,
-      "source": "The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFA1RS1CQU51TlhyM3BrbmhZTXcwZXBYRnZPWDQ3MnhMVFV4MlBsZFZCa2VPampPdkNvd0N6Nk1QMXctbl9rM0J0bDdBMXJ5b0toQ0xKdTIwUFNLUU5TUWY3clZmOFktdlJ5MHNnTF9NZ254VUw4VWotQllPT2ZKQ2JISGxXS0U5VUo2TVZuQjJTVTlPZHZmWG9oQlFreXBZd3c?oc=5",
-      "published": "2026-12-25T14:32:20+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published": "2026-12-25T23:25:29+00:00"
     },
     {
-      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
-      "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
-      "tag": "Cars",
+      "title": "Gemini Live audio is scaring users who believe it sounds like an alien is talking to them",
+      "blurb": "You might hear strange voices from AI features. Some users are concerned about how Gemini Live sounds.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-25T14:19:07+00:00"
+      "source": "PhoneArena",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXV2ZEI1OThuYnpBUDV6eEpENnA3NHFLWkE4bzlfY1o2WDltVTRzRGhHaTRkSGtKQmQzQk9fbnZZQmhmSERsOGt4Ry1wTWNpTG9fMlpyVFY4ZXVnVlAtM3RBOGswd1pvNUpCMzJtbTlLbnBJREE3ZThmckx2eG5ieA?oc=5",
+      "published": "2026-12-25T22:25:14+00:00"
     },
     {
       "title": "How ChatGPT Health Helps Users Understand Labcorp and Quest Test Results",
@@ -38,24 +56,6 @@
       "source": "Tech Times",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGpHZkltUkFNX1Y4aWxsUW9oWmF0M1J3Wi1iZGloT2lib2RTeWVUbHJrcjA3QnFUODNjN2R3OU9Nb3FiZnJJcXB1MF8wSGh3czB0ek5Ca2wxeVpfYnBGMmVfekZQTlozcTFSYW96aTlmNkxabVNlZi13T3YzSWdQTHpBMW1LajQ2REp2VUY1X3JSVUhROUVVaVB3WDNBNk92Q0VZNE9POVlreXo1YW9xN3dhcGllekd1Slo4WnNJSm8?oc=5",
       "published": "2026-12-25T16:01:02+00:00"
-    },
-    {
-      "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes",
-      "blurb": "This topic covers how AI is being used to create fake content and threats. You should watch for new ways these technologies might affect your safety and information.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "The Daily Independent",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOUl4YmRfcVlQdlUxTW56c3VMNTBNWmFweFBPaDctXy1lOFgwbTFJLTdzTWo2Nm12NjlrUG01Q3BaUUx3ckdjNmQzUjlCcEZqOHZZY2pVREp5Mkh0MURzbHBqak9SSVdsRGZxYmFoQ0RuV0dMbUFvZlI4OGF4U2F0TjFrOExtRExka2NMQjF2TVBhRkszUnlYNk5kMjhHRXVIaWhoUXJpUnpuTDNEZEJIbFBQNUxmZ3d2OFZITWtpT0ZOWldPMy1JMlJ3NmN1X0hMeWFsbnd4bS0xUkhUaklFYTRMSGR5aGFXQ1FBMmZWM2g?oc=5",
-      "published": "2026-12-25T19:52:00+00:00"
-    },
-    {
-      "title": "ChatGPT now makes sound effects and music: What paid plans get",
-      "blurb": "You can now ask ChatGPT to create sound effects and music. Check the paid plans to see what this new capability costs you.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWw1c2NzT200d3NwUTNiTk8xR0J0QW9aeXdzTGE1QjQzMW9NOXhoMEg3NDJSZ3V1dTV1UzZVeHJ4UG45cnZ3QjI1LW5ac1hUMnhGaXpsUDJBQ3prYU5CM2tvVTJBd1Ftbm5BYWc4U1V0bTNvTUJ4eTRpUDg3eXIyekREaHpfdVplRmlweGFGWURkbXlJelo2T1djMlJvYXNFdHFvbWhXRGJUUQ?oc=5",
-      "published": "2026-12-25T14:00:00+00:00"
     },
     {
       "title": "Google Antigravity resets Gemini quota as holiday surprise",
@@ -94,13 +94,22 @@
       "published": "2026-12-25T12:21:07+00:00"
     },
     {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "blurb": "You can now try a major software update on the Rabbit R1 device. This new operating system is being rolled out to the gadget.",
-      "tag": "Phones",
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "blurb": "New AI tools are being made to trick systems that check if writing is human or AI. This affects how easily you can get AI-written content past detection.",
+      "tag": "School",
       "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "published": "2026-12-24T18:00:00+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "published": "2026-12-25T09:20:41+00:00"
+    },
+    {
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "blurb": "Even the best AI assistants struggle with everyday tasks, failing about a third of the time because they don't ask you for necessary details.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "published": "2026-12-25T08:00:10+00:00"
     },
     {
       "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better",
@@ -112,6 +121,33 @@
       "published": "2026-12-25T13:45:10+00:00"
     },
     {
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "blurb": "You can now use open-source tools to turn code directly into editable 3D scenes in Blender.",
+      "tag": "Creative",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "published": "2026-12-25T18:45:28+00:00"
+    },
+    {
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "blurb": "AI agents still struggle to automatically edit files based on meeting discussions. You should expect these tools to be unreliable for everyday office tasks for now.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "published": "2026-12-25T10:15:53+00:00"
+    },
+    {
+      "title": "Pope Leo XIV is sounding the alarm on artificial intelligence in his Christmas message",
+      "blurb": "The Pope is expressing concern about artificial intelligence in his Christmas message. This is a statement from a religious leader, not a change to your daily technology.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "WUSA9",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzl0N0dpbXFFWEFyN1NjRDZQLWNtWUNkNDgxU0tmQWZXbUkteTdWZ1N3UkpOSC13aXJPQlZUcEstZ0JJa3Z2aURkSWpVZ3RPRkFCSjJjbk5YRTA1Ujc2YWY3UnFia3ZKR0FqelNvcFZOS1ZzdjVXSDBVa01DYzI5aDZvb3pTWUtpTEdGQWU5VkdmdDQtcGtjMXdJVHUyMklaOTE2WFdFekloeXByYXVuX3JhREtnRWlSZkxPV1dNVERJSjNJNm5KRl9UYmtfY09sWkFLTDF0SmFKRV9HZURzVy1BVDVXMmFwcFRuUTk5UDVjVWNfNzlBbjQ4MHZ4cWg0NU9WSUU0SHV4NFk?oc=5",
+      "published": "2026-12-25T23:26:00+00:00"
+    },
+    {
       "title": "Opinion | I Miss Freshman English, Before ChatGPT",
       "blurb": "This piece is an opinion about how AI tools like ChatGPT have changed the experience of learning English.",
       "tag": "School",
@@ -119,6 +155,15 @@
       "source": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpTbk1FWldSYWxsM2Z3U0g4bVRGajJMRjFKbjNwY0ZONmRBR1ZhcXY2bHlqNzZfVHBrZFRiQTFubTJZaDh0X0czVDlnUzBoVW1CbUp6QTBtY0F2NFFlNTE0T3htZFBDaHFGZ0VOUmtGT3lBbVNpSGZxV1dLS09oYQ?oc=5",
       "published": "2026-12-25T19:57:00+00:00"
+    },
+    {
+      "title": "Faith leaders warn AI personhood would harm society",
+      "blurb": "Faith leaders are concerned about what it means if AI is ever considered a person. This raises questions about how society should treat advanced AI.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+      "published": "2026-12-25T22:23:20+00:00"
     },
     {
       "title": "Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
@@ -137,51 +182,6 @@
       "source": "WeRSM",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpV2w4TFhtM0drd2FBM1JmVEpEd1RxVUVWeFo2Vzl6WUlIaGRlMFZzZFAydXphWkZBZjlVR0ZMODd3WTg3bFVEMFY1dUpFLThGZlJUQTIzUEVxWXFya1FEUG1vRUFjQUlZdzB3?oc=5",
       "published": "2026-12-25T17:19:48+00:00"
-    },
-    {
-      "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-      "blurb": "This is a geopolitical warning about military action involving AI infrastructure. It does not affect your daily life right now.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5",
-      "published": "2026-12-25T19:15:48+00:00"
-    },
-    {
-      "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
-      "blurb": "This headline suggests a critique of OpenAI's AI models. It doesn't detail any specific changes for you right now.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
-      "published": "2026-12-25T17:26:00+00:00"
-    },
-    {
-      "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street",
-      "blurb": "This news is about stock performance, not a change you will see in your daily life or devices.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtfU083NDA4SFYtUGZwVGQwNk81MmxVSWhCeGZpQmJvbGlKd0ljOW42MExZN0d5WHNIckRkSFdBdGExWk1sX183T3l5Q1AzUERmOXBscEVLNU9nYnhaTklYSzNSeDBHODd6akcyTmFZaDFMaUc0NjNDWml6M0tsR1B2VHhWbzlLLVlPbWRJQk9PYzQ3SXowTktJSWdXbTl1aTVkazNzYw?oc=5",
-      "published": "2026-12-25T10:29:00+00:00"
-    },
-    {
-      "title": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
-      "blurb": "This news is about investing in AI hardware, not about changes to your daily life right now.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVZUVTZDVVhsaXEzVUh2UkVTTmJRRDdOZEVfMS1WT2pyNHpEQ0dhZ0plZlIwT29Pd2tGdzZ3MGRfaE90Qk53YldlUHpYbU8xWWJhakcxNC12dUdHcU52d2hkVVV2d2JEX05NRjF0WHNUYl8yNElzSEhLT0FrYnlOQUQ3cE1uZlRVTWRQajBRU2x5MnVa?oc=5",
-      "published": "2026-12-25T13:04:00+00:00"
-    },
-    {
-      "title": "Amblin’ Man: A.I.: Artificial Intelligence",
-      "blurb": "This headline is too general to tell you what it means for your daily life right now.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Midwest Film Journal",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sd1J4cEFnSHQyd2stVXY5SFZKbUhUSlM2cTNiQlpNcXZCNzktRXFpanRYUkRNRlVZRkVJT1VoaFItYmxVbGhFcVc0ZjZ6S29ta3l2b0Z1a3JrNjQxT05iZWhmNFBfZGFVbzZlc3ZkR2hnTHdzVTFoaTNR0gF_QVVfeXFMUHlYRHlOcXFfSGl6LTkyeUxuczRhSzVhTkVSM1lOVGFWd0djN2ZyRDBELWhCX2xZQzE2RU83VzdtSE9rYnpQTU1Ldk11STJ6U25sa2ZyLWxiVTJ2NnhIWDQ0TGItaXNvcTgycFpMY0ZzTmJnNVRUUGluRDBzdDZrYw?oc=5",
-      "published": "2026-12-25T14:00:00+00:00"
     }
   ]
 }

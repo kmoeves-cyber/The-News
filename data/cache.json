@@ -1783,6 +1783,30 @@
    "tag": "Rules",
    "impact": 1,
    "at": "2026-12-25T21:53:53+00:00"
+  },
+  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": {
+   "blurb": "AI researchers are slowing down development due to safety concerns. This could lead to new rules affecting how AI is built.",
+   "tag": "Rules",
+   "impact": 2,
+   "at": "2026-12-26T00:07:29+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXV2ZEI1OThuYnpBUDV6eEpENnA3NHFLWkE4bzlfY1o2WDltVTRzRGhHaTRkSGtKQmQzQk9fbnZZQmhmSERsOGt4Ry1wTWNpTG9fMlpyVFY4ZXVnVlAtM3RBOGswd1pvNUpCMzJtbTlLbnBJREE3ZThmckx2eG5ieA?oc=5": {
+   "blurb": "You might hear strange voices from AI features. Some users are concerned about how Gemini Live sounds.",
+   "tag": "Apps",
+   "impact": 2,
+   "at": "2026-12-26T00:07:47+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzl0N0dpbXFFWEFyN1NjRDZQLWNtWUNkNDgxU0tmQWZXbUkteTdWZ1N3UkpOSC13aXJPQlZUcEstZ0JJa3Z2aURkSWpVZ3RPRkFCSjJjbk5YRTA1Ujc2YWY3UnFia3ZKR0FqelNvcFZOS1ZzdjVXSDBVa01DYzI5aDZvb3pTWUtpTEdGQWU5VkdmdDQtcGtjMXdJVHUyMklaOTE2WFdFekloeXByYXVuX3JhREtnRWlSZkxPV1dNVERJSjNJNm5KRl9UYmtfY09sWkFLTDF0SmFKRV9HZURzVy1BVDVXMmFwcFRuUTk5UDVjVWNfNzlBbjQ4MHZ4cWg0NU9WSUU0SHV4NFk?oc=5": {
+   "blurb": "The Pope is expressing concern about artificial intelligence in his Christmas message. This is a statement from a religious leader, not a change to your daily technology.",
+   "tag": "Rules",
+   "impact": 1,
+   "at": "2026-12-26T00:08:06+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5": {
+   "blurb": "Faith leaders are concerned about what it means if AI is ever considered a person. This raises questions about how society should treat advanced AI.",
+   "tag": "Rules",
+   "impact": 1,
+   "at": "2026-12-26T00:08:25+00:00"
   }
  },
  "same": {
@@ -7069,6 +7093,90 @@
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpTbk1FWldSYWxsM2Z3U0g4bVRGajJMRjFKbjNwY0ZONmRBR1ZhcXY2bHlqNzZfVHBrZFRiQTFubTJZaDh0X0czVDlnUzBoVW1CbUp6QTBtY0F2NFFlNTE0T3htZFBDaHFGZ0VOUmtGT3lBbVNpSGZxV1dLS09oYQ?oc=5 | https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTFsSnNZeGVWQS1EazU0UHIxejJzZERWODM3UEtWSG95ekk3SWFCUV9yUXo4elQzbHZuMU05Y25UV2hVS05EeU52cEdkV2kzcFJpQnpEck5JcGQ4N3VPaXRNRGdLU2Fqa2ZaTUtkNjdacmt3VXgxTXpjbXRGNDRVWWJzNDEwQ3dMNloxOEJ2Ry0zYm84TDhzNXc0NWs5V1dPeUpHTnVyQzBVQTdHODJqOGxXTFVxTXZ3UVV3RHZ4TQ?oc=5": {
    "same": false,
    "at": "2026-12-25T21:52:42+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpTbk1FWldSYWxsM2Z3U0g4bVRGajJMRjFKbjNwY0ZONmRBR1ZhcXY2bHlqNzZfVHBrZFRiQTFubTJZaDh0X0czVDlnUzBoVW1CbUp6QTBtY0F2NFFlNTE0T3htZFBDaHFGZ0VOUmtGT3lBbVNpSGZxV1dLS09oYQ?oc=5 | https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/": {
+   "same": false,
+   "at": "2026-12-26T00:05:27+00:00"
+  },
+  "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/ | https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/": {
+   "same": false,
+   "at": "2026-12-26T00:05:34+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGpHZkltUkFNX1Y4aWxsUW9oWmF0M1J3Wi1iZGloT2lib2RTeWVUbHJrcjA3QnFUODNjN2R3OU9Nb3FiZnJJcXB1MF8wSGh3czB0ek5Ca2wxeVpfYnBGMmVfekZQTlozcTFSYW96aTlmNkxabVNlZi13T3YzSWdQTHpBMW1LajQ2REp2VUY1X3JSVUhROUVVaVB3WDNBNk92Q0VZNE9POVlreXo1YW9xN3dhcGllekd1Slo4WnNJSm8?oc=5 | https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": {
+   "same": false,
+   "at": "2026-12-26T00:05:39+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpTbk1FWldSYWxsM2Z3U0g4bVRGajJMRjFKbjNwY0ZONmRBR1ZhcXY2bHlqNzZfVHBrZFRiQTFubTJZaDh0X0czVDlnUzBoVW1CbUp6QTBtY0F2NFFlNTE0T3htZFBDaHFGZ0VOUmtGT3lBbVNpSGZxV1dLS09oYQ?oc=5 | https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": {
+   "same": false,
+   "at": "2026-12-26T00:05:44+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHNJa2xHYTQ5MWlvbkdHUUFISENkQ3pQTWFaMHJtRlprRFhFOVZnQUpqZkJuTV9PeEoyRHlBNmJ6T3dQRTlTSmJNNUF4ODVvaG5FN3p4NjY2ZDRvTnlHcmJ0dUdOWTM2T1lySDVKcnZOQi1UTGZZZ3Atc1RkNGpqX1lNRlRzeGsyQml0dTVXRFJJMzNhQzJRY0x6RnNmdHU3eFB5T3ZSc1BTTGdxYkdhN2FmTE52UHFxRWVTWDlXcTBNUlRxbTk2VTQ3X1BPWXdCUXVXWXI0alFkcllVNktPUlZhTHhaM0kyQmxZZDFRd3RWaTg?oc=5 | https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": {
+   "same": false,
+   "at": "2026-12-26T00:05:50+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpV2w4TFhtM0drd2FBM1JmVEpEd1RxVUVWeFo2Vzl6WUlIaGRlMFZzZFAydXphWkZBZjlVR0ZMODd3WTg3bFVEMFY1dUpFLThGZlJUQTIzUEVxWXFya1FEUG1vRUFjQUlZdzB3?oc=5 | https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": {
+   "same": false,
+   "at": "2026-12-26T00:05:55+00:00"
+  },
+  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/ | https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": {
+   "same": false,
+   "at": "2026-12-26T00:06:02+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5 | https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": {
+   "same": false,
+   "at": "2026-12-26T00:06:07+00:00"
+  },
+  "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/ | https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXV2ZEI1OThuYnpBUDV6eEpENnA3NHFLWkE4bzlfY1o2WDltVTRzRGhHaTRkSGtKQmQzQk9fbnZZQmhmSERsOGt4Ry1wTWNpTG9fMlpyVFY4ZXVnVlAtM3RBOGswd1pvNUpCMzJtbTlLbnBJREE3ZThmckx2eG5ieA?oc=5": {
+   "same": false,
+   "at": "2026-12-26T00:06:12+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5 | https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzl0N0dpbXFFWEFyN1NjRDZQLWNtWUNkNDgxU0tmQWZXbUkteTdWZ1N3UkpOSC13aXJPQlZUcEstZ0JJa3Z2aURkSWpVZ3RPRkFCSjJjbk5YRTA1Ujc2YWY3UnFia3ZKR0FqelNvcFZOS1ZzdjVXSDBVa01DYzI5aDZvb3pTWUtpTEdGQWU5VkdmdDQtcGtjMXdJVHUyMklaOTE2WFdFekloeXByYXVuX3JhREtnRWlSZkxPV1dNVERJSjNJNm5KRl9UYmtfY09sWkFLTDF0SmFKRV9HZURzVy1BVDVXMmFwcFRuUTk5UDVjVWNfNzlBbjQ4MHZ4cWg0NU9WSUU0SHV4NFk?oc=5": {
+   "same": true,
+   "at": "2026-12-26T00:06:16+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hZFNEVVgydU1ldHg5N010Y0wyWjNCSUJQRVFUWncxVEZYbXRxQ0o3Z05MWHJwSTBEcXpadFFJeW5nX3hYSGU5RFR6TGEtSGlITXIyOXJRci03ZUxmVVNhNjFzZEU?oc=5 | https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzl0N0dpbXFFWEFyN1NjRDZQLWNtWUNkNDgxU0tmQWZXbUkteTdWZ1N3UkpOSC13aXJPQlZUcEstZ0JJa3Z2aURkSWpVZ3RPRkFCSjJjbk5YRTA1Ujc2YWY3UnFia3ZKR0FqelNvcFZOS1ZzdjVXSDBVa01DYzI5aDZvb3pTWUtpTEdGQWU5VkdmdDQtcGtjMXdJVHUyMklaOTE2WFdFekloeXByYXVuX3JhREtnRWlSZkxPV1dNVERJSjNJNm5KRl9UYmtfY09sWkFLTDF0SmFKRV9HZURzVy1BVDVXMmFwcFRuUTk5UDVjVWNfNzlBbjQ4MHZ4cWg0NU9WSUU0SHV4NFk?oc=5": {
+   "same": false,
+   "at": "2026-12-26T00:06:21+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sd1J4cEFnSHQyd2stVXY5SFZKbUhUSlM2cTNiQlpNcXZCNzktRXFpanRYUkRNRlVZRkVJT1VoaFItYmxVbGhFcVc0ZjZ6S29ta3l2b0Z1a3JrNjQxT05iZWhmNFBfZGFVbzZlc3ZkR2hnTHdzVTFoaTNR0gF_QVVfeXFMUHlYRHlOcXFfSGl6LTkyeUxuczRhSzVhTkVSM1lOVGFWd0djN2ZyRDBELWhCX2xZQzE2RU83VzdtSE9rYnpQTU1Ldk11STJ6U25sa2ZyLWxiVTJ2NnhIWDQ0TGItaXNvcTgycFpMY0ZzTmJnNVRUUGluRDBzdDZrYw?oc=5 | https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzl0N0dpbXFFWEFyN1NjRDZQLWNtWUNkNDgxU0tmQWZXbUkteTdWZ1N3UkpOSC13aXJPQlZUcEstZ0JJa3Z2aURkSWpVZ3RPRkFCSjJjbk5YRTA1Ujc2YWY3UnFia3ZKR0FqelNvcFZOS1ZzdjVXSDBVa01DYzI5aDZvb3pTWUtpTEdGQWU5VkdmdDQtcGtjMXdJVHUyMklaOTE2WFdFekloeXByYXVuX3JhREtnRWlSZkxPV1dNVERJSjNJNm5KRl9UYmtfY09sWkFLTDF0SmFKRV9HZURzVy1BVDVXMmFwcFRuUTk5UDVjVWNfNzlBbjQ4MHZ4cWg0NU9WSUU0SHV4NFk?oc=5": {
+   "same": false,
+   "at": "2026-12-26T00:06:25+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXV2ZEI1OThuYnpBUDV6eEpENnA3NHFLWkE4bzlfY1o2WDltVTRzRGhHaTRkSGtKQmQzQk9fbnZZQmhmSERsOGt4Ry1wTWNpTG9fMlpyVFY4ZXVnVlAtM3RBOGswd1pvNUpCMzJtbTlLbnBJREE3ZThmckx2eG5ieA?oc=5 | https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/": {
+   "same": false,
+   "at": "2026-12-26T00:06:31+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTFsSnNZeGVWQS1EazU0UHIxejJzZERWODM3UEtWSG95ekk3SWFCUV9yUXo4elQzbHZuMU05Y25UV2hVS05EeU52cEdkV2kzcFJpQnpEck5JcGQ4N3VPaXRNRGdLU2Fqa2ZaTUtkNjdacmt3VXgxTXpjbXRGNDRVWWJzNDEwQ3dMNloxOEJ2Ry0zYm84TDhzNXc0NWs5V1dPeUpHTnVyQzBVQTdHODJqOGxXTFVxTXZ3UVV3RHZ4TQ?oc=5 | https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/": {
+   "same": false,
+   "at": "2026-12-26T00:06:36+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHNJa2xHYTQ5MWlvbkdHUUFISENkQ3pQTWFaMHJtRlprRFhFOVZnQUpqZkJuTV9PeEoyRHlBNmJ6T3dQRTlTSmJNNUF4ODVvaG5FN3p4NjY2ZDRvTnlHcmJ0dUdOWTM2T1lySDVKcnZOQi1UTGZZZ3Atc1RkNGpqX1lNRlRzeGsyQml0dTVXRFJJMzNhQzJRY0x6RnNmdHU3eFB5T3ZSc1BTTGdxYkdhN2FmTE52UHFxRWVTWDlXcTBNUlRxbTk2VTQ3X1BPWXdCUXVXWXI0alFkcllVNktPUlZhTHhaM0kyQmxZZDFRd3RWaTg?oc=5 | https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTFsSnNZeGVWQS1EazU0UHIxejJzZERWODM3UEtWSG95ekk3SWFCUV9yUXo4elQzbHZuMU05Y25UV2hVS05EeU52cEdkV2kzcFJpQnpEck5JcGQ4N3VPaXRNRGdLU2Fqa2ZaTUtkNjdacmt3VXgxTXpjbXRGNDRVWWJzNDEwQ3dMNloxOEJ2Ry0zYm84TDhzNXc0NWs5V1dPeUpHTnVyQzBVQTdHODJqOGxXTFVxTXZ3UVV3RHZ4TQ?oc=5": {
+   "same": false,
+   "at": "2026-12-26T00:06:41+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpV2w4TFhtM0drd2FBM1JmVEpEd1RxVUVWeFo2Vzl6WUlIaGRlMFZzZFAydXphWkZBZjlVR0ZMODd3WTg3bFVEMFY1dUpFLThGZlJUQTIzUEVxWXFya1FEUG1vRUFjQUlZdzB3?oc=5 | https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTFsSnNZeGVWQS1EazU0UHIxejJzZERWODM3UEtWSG95ekk3SWFCUV9yUXo4elQzbHZuMU05Y25UV2hVS05EeU52cEdkV2kzcFJpQnpEck5JcGQ4N3VPaXRNRGdLU2Fqa2ZaTUtkNjdacmt3VXgxTXpjbXRGNDRVWWJzNDEwQ3dMNloxOEJ2Ry0zYm84TDhzNXc0NWs5V1dPeUpHTnVyQzBVQTdHODJqOGxXTFVxTXZ3UVV3RHZ4TQ?oc=5": {
+   "same": false,
+   "at": "2026-12-26T00:06:45+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTFsSnNZeGVWQS1EazU0UHIxejJzZERWODM3UEtWSG95ekk3SWFCUV9yUXo4elQzbHZuMU05Y25UV2hVS05EeU52cEdkV2kzcFJpQnpEck5JcGQ4N3VPaXRNRGdLU2Fqa2ZaTUtkNjdacmt3VXgxTXpjbXRGNDRVWWJzNDEwQ3dMNloxOEJ2Ry0zYm84TDhzNXc0NWs5V1dPeUpHTnVyQzBVQTdHODJqOGxXTFVxTXZ3UVV3RHZ4TQ?oc=5 | https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": {
+   "same": false,
+   "at": "2026-12-26T00:06:51+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTFsSnNZeGVWQS1EazU0UHIxejJzZERWODM3UEtWSG95ekk3SWFCUV9yUXo4elQzbHZuMU05Y25UV2hVS05EeU52cEdkV2kzcFJpQnpEck5JcGQ4N3VPaXRNRGdLU2Fqa2ZaTUtkNjdacmt3VXgxTXpjbXRGNDRVWWJzNDEwQ3dMNloxOEJ2Ry0zYm84TDhzNXc0NWs5V1dPeUpHTnVyQzBVQTdHODJqOGxXTFVxTXZ3UVV3RHZ4TQ?oc=5 | https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/": {
+   "same": false,
+   "at": "2026-12-26T00:06:56+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5 | https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTFsSnNZeGVWQS1EazU0UHIxejJzZERWODM3UEtWSG95ekk3SWFCUV9yUXo4elQzbHZuMU05Y25UV2hVS05EeU52cEdkV2kzcFJpQnpEck5JcGQ4N3VPaXRNRGdLU2Fqa2ZaTUtkNjdacmt3VXgxTXpjbXRGNDRVWWJzNDEwQ3dMNloxOEJ2Ry0zYm84TDhzNXc0NWs5V1dPeUpHTnVyQzBVQTdHODJqOGxXTFVxTXZ3UVV3RHZ4TQ?oc=5": {
+   "same": false,
+   "at": "2026-12-26T00:07:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXV2ZEI1OThuYnpBUDV6eEpENnA3NHFLWkE4bzlfY1o2WDltVTRzRGhHaTRkSGtKQmQzQk9fbnZZQmhmSERsOGt4Ry1wTWNpTG9fMlpyVFY4ZXVnVlAtM3RBOGswd1pvNUpCMzJtbTlLbnBJREE3ZThmckx2eG5ieA?oc=5 | https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5": {
+   "same": false,
+   "at": "2026-12-26T00:07:05+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHNJa2xHYTQ5MWlvbkdHUUFISENkQ3pQTWFaMHJtRlprRFhFOVZnQUpqZkJuTV9PeEoyRHlBNmJ6T3dQRTlTSmJNNUF4ODVvaG5FN3p4NjY2ZDRvTnlHcmJ0dUdOWTM2T1lySDVKcnZOQi1UTGZZZ3Atc1RkNGpqX1lNRlRzeGsyQml0dTVXRFJJMzNhQzJRY0x6RnNmdHU3eFB5T3ZSc1BTTGdxYkdhN2FmTE52UHFxRWVTWDlXcTBNUlRxbTk2VTQ3X1BPWXdCUXVXWXI0alFkcllVNktPUlZhTHhaM0kyQmxZZDFRd3RWaTg?oc=5 | https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5": {
+   "same": false,
+   "at": "2026-12-26T00:07:10+00:00"
   }
  }
 }
