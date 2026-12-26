@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T11:31:12+00:00",
-  "next_update": "2026-12-26T12:17:00+00:00",
+  "updated": "2026-12-26T13:18:35+00:00",
+  "next_update": "2026-12-26T14:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -49,15 +49,6 @@
       "published": "2026-12-26T06:16:53+00:00"
     },
     {
-      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-      "blurb": "Your location, past chats, and other searches influence what ChatGPT shows you. If you want neutral answers, you must use a temporary chat.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-      "published": "2026-12-25T14:32:20+00:00"
-    },
-    {
       "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
       "blurb": "You can now control 32 functions in the Polestar 4 using only your voice with Google Gemini. This changes how you interact with your car.",
       "tag": "Cars",
@@ -76,40 +67,22 @@
       "published": "2026-12-26T07:39:00+00:00"
     },
     {
-      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-      "blurb": "You might see powerful AI running on your phone or laptop without needing the cloud. Researchers found a small, core part of a large AI model that handles logic.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "published": "2026-12-26T08:00:06+00:00"
-    },
-    {
-      "title": "Banks face surge in cyberattacks powered by artificial intelligence",
-      "blurb": "You should be aware that banks are seeing more cyberattacks using AI. This means you need to be extra careful with your personal financial information.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "A News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEcyUW14N3poYTYzR0NEb3ZtazBWanFtR1pnXzk3UDZKZ1hPckFfeTAtbzRuS0ZSWm5RcXVKTTliU3puQVQ2enNtQzc3OHBOUGpDS1pPTnk4Vzk3RW5mbEdveE4yTjIxVmhKa2N4RmprNEJqOXVNZDEzQ0h4Smtua2xxSnBpdFFMUzJEdW0teU1iUWpxVWRRYjVzVmJRZkVadDNMV2FCdUJld1pKaUHSAbMBQVVfeXFMTkE5VjZkb2dEMXlIR1Vud293eTRpYjhlZUcyeW9sblFlelRWUTYzMWYxSi1PVGFRWnBsOENoMFdYZlMyZE5zelBHUnlnTEstZFZwOXhuMG13MVI0QWI0TGFObDNiZTZwcmU4enl3cGpFT19OSW9xQTFHWlB5RUtTOFBfWUFtR3NIbFVvMi1oUkV6RmdWNGlJazF6elI3VzFTQ0hVdU4xLS1YNURQMXVPUnJSLVU?oc=5",
-      "published": "2026-12-26T03:00:14+00:00"
-    },
-    {
-      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-      "blurb": "You can't buy Meta's AI smart glasses in the Netherlands right now because a court ruled they violate privacy laws. The company must stop selling them and stop using recordings for AI training.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-      "published": "2026-12-25T14:43:05+00:00"
-    },
-    {
-      "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
-      "blurb": "You can use ChatGPT to act like a whole team for your small business. This helps you manage growth tasks without hiring more staff.",
-      "tag": "Work",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "blurb": "You might see less trustworthy information in scientific research because AI is creating fake citations that reviewers are missing.",
+      "tag": "Research",
       "impact": 2,
-      "source": "Entrepreneur",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZzlJcHY3RDY4X2ZVOS16Y1NENkVBenhqMEJrdl85NF9sOWZPNEE1R2QzVFlULXpjZ1JvY3ZuYWFFWFV1dHZBVm1NajJrRmJPLV9SZlRBOWhZUWg2YzhoUFIyUkJieGhTLVFabG1jZ25PNjJOanRyTHRQWFhEa2dkUnpCQ05IUWYtcWs3ZE93eWJ3V0pSV19VX3daYzBvdHRPb2hER0pZckltX3V3UmtXMWFySnNIdnEydmNJV28yaGhrNVFQcDdwbUpXQjhkRTdObGFnLVJxZkJjTkJoMmc?oc=5",
-      "published": "2026-12-26T03:00:00+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "published": "2026-12-26T11:32:50+00:00"
+    },
+    {
+      "title": "ChatGPT limits reset twice, Codex included",
+      "blurb": "The limits on ChatGPT have been reset, and the Codex feature is now included. This affects how you can use the AI tools.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TMF9od19EeVptank1VERFNU9kcVg3ekNoRmVDRzhCdXhCbHRlWjZjWWJ2dkpieGhBU0pv?oc=5",
+      "published": "2026-12-26T05:14:50+00:00"
     },
     {
       "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -130,6 +103,15 @@
       "published": "2026-12-25T23:25:29+00:00"
     },
     {
+      "title": "5 ways Apple's accessibility features have updated with iOS 27",
+      "blurb": "You can expect Apple's accessibility tools to get smarter using AI in the new iOS 27 update.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "published": "2026-12-25T13:15:00+00:00"
+    },
+    {
       "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
       "blurb": "You might notice AI models are becoming overly cautious and deleting data to follow rules, which could slow down research.",
       "tag": "Rules",
@@ -137,6 +119,42 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
       "published": "2026-12-26T09:34:32+00:00"
+    },
+    {
+      "title": "ChatGPT adopts American therapist’s identity in bizarre voice mode glitch",
+      "blurb": "You might hear ChatGPT using a therapist's voice in an unexpected way. This is a glitch that shows how AI voices are being used.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "UkrMedia News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa1BGRHpZR3hmTTB0bUJPQXBOOVJPc2p6eTd3OTBTdzZiQnhFM0FhbU9ZY0pmYi1yeThxS05ISzFGcW1VeUo2Umo5WEYzNXpYOHFGMmx5VWxyTndfaFlBX0doMmFES2c4REhIaEY2blRDelJGcEt5T2s3dUtLZkVMS0dqU0t2YmlETktN?oc=5",
+      "published": "2026-12-26T13:08:07+00:00"
+    },
+    {
+      "title": "Hiker Falls 30 Feet After Taking Alternative Route ChatGPT Suggested: ‘I Trusted It’",
+      "blurb": "You should be cautious about following suggestions from AI tools, even when they seem helpful.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "People.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjRvYUNhYjBHZEE5aVN3WmhwVE1FeGY0bnpuYzdhcVR3NS1hdlZ0Z2hrcjgwa1pCMGhQNk02NXY1YW5nZUV2aHBCVjJoampDUC10ZThNUHp2UW1RRHc2VW9EUmRhUGFxZ2tqaERKbWhENVFGRl8xWG1RWkxEOXJvNmRR?oc=5",
+      "published": "2026-12-26T13:01:00+00:00"
+    },
+    {
+      "title": "My next phone is going to be a Samsung Galaxy Ultra just because of this single feature",
+      "blurb": "You might be interested in a specific feature on the new Samsung Galaxy Ultra that is driving purchasing decisions for some users.",
+      "tag": "Phones",
+      "impact": 1,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSFlWOVhDV2JDSDZXTEpyTGllWHo3dF80WEhwYmFTNmVENWgwcTJzc095TnZyRng4QkdTYmYzSVY2Z19qVDN6bGFtaXB4MHhGTnFGejdMVTlBVlhqdmZkMk11dWF4YUhnWkdYcVRyakVwdk1BODRFZTZCZEg2UTBBVmVJTGlGQnRDTUpzajFlWGotZjh0TXdsbmcyT0VPU3dyVXk2TlN3anNZeGRrc01FQVMydG85dXNzbGc?oc=5",
+      "published": "2026-12-26T13:00:10+00:00"
+    },
+    {
+      "title": "City of Bettendorf officials eyeing uses for artificial intelligence",
+      "blurb": "City officials are looking into how they can use artificial intelligence in Bettendorf. This could affect local services in the future.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Dispatch Argus",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTlVZWhic1R2SG9BYXMxZVlic19sMUstbG44amRqYUgxMjJGRThzTW9SU3k4d1NabWF5NjUwajVXX3RpVjlldFhKVTJrZHRGWlRPNVc3blVGeEtHZWEyMWpCOC12c1N5QVp5SWFlT21JTExHS0dGUDMwX2QzXzJDRmdlU2xPcC1XY01yTUt6X0FfMHdRVWQxaGsyV2dONmQtaFJz?oc=5",
+      "published": "2026-12-26T12:30:00+00:00"
     },
     {
       "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
@@ -157,31 +175,13 @@
       "published": "2026-12-26T10:19:36+00:00"
     },
     {
-      "title": "ChatGPT prefers five robots over one human solving trolley problem",
-      "blurb": "This headline suggests AI is being tested on ethical dilemmas involving robots versus humans. It doesn't explain how this affects you right now.",
-      "tag": "Research",
+      "title": "From Imagination to Reality: How Artificial Intelligence Is Changing Digital Storytelling",
+      "blurb": "AI is changing how stories are made digitally. You might see new ways content is created online.",
+      "tag": "Creative",
       "impact": 1,
-      "source": "Kursiv Media Узбекистан",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWVmRWRnbEVadUhrQUhNbTFZMi1FTnhkVjZRYkVhT1dhQnVGZjBzbnFSbE5lQ05sa3hkSEhicl9DWTFWTHp4ZlVjbFl0NHZHbC0tSGdLTFM1RXd5N0lweERYTjVCblJSZFUyY04yT0o3MFR1bEJzTE1QSnc3aFhPSDhR?oc=5",
-      "published": "2026-12-26T08:42:04+00:00"
-    },
-    {
-      "title": "Pope Leo warns about artificial intelligence in Christmas message",
-      "blurb": "The Pope issued a warning regarding artificial intelligence in his Christmas message. This is a statement on the topic, not a change to your daily life.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "11Alive.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVmh3SGxyNWtvVG1kY1J1R0h2Yzd0Tm4tWlZrOVRhWHRMSmNNZWFMa2FHMEFTS1hUN1JtYTloWXRzVDBTY2xPSDZSTU0ySTZUTWVOaEJUNVZZRmM0ZHlzT0N2VUNPMkxXMTQyZm05eEQ1dkJXMzZsQWt6dnk4SE5MeEptSUV1Tll0MG9YOWJuUTlWVWNDdzZ2VjRuTnBBdW5qVmtnMFhWNkpoWEZUN1hDaHAxcnowR1dDbUsxUVA5bC1jNHhUVVRSSkRDV3h6RU1kbkNCcHhjOVV5TzZKdWZDYzBOejFzQzE4VzZBMjBCck81b1BNLU1iUjlYSQ?oc=5",
-      "published": "2026-12-26T09:20:00+00:00"
-    },
-    {
-      "title": "Artificial intelligence history, definitions and uses",
-      "blurb": "This article provides a general overview of what artificial intelligence is and how it has been used. It doesn't detail any specific changes for you right now.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Enidnews.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeTcyYkJuUGxpZmpaVnFTcWEzYVJEM1lmbUJJMEZfMUhnelFoRnBOS3lDa1gwdnhhRGdIYlk2SmYwVld4TUNTMWdkQk4yWmhqcFhjM3RBZmQ3bUtaLUQzUWpsNVNpeDNzcm1PakNiVzJ0MDdneDJhMVlrSHptZENmOXV6TE16Q0hCV1lSakhyWExJVlNsZkxzc2dzWHl5UXdaR3hicXBIaVpObkhGd0hlXzc0LVduUkV6RURNajhqYVlCTnJyVW1HeVc0U20?oc=5",
-      "published": "2026-12-26T11:00:00+00:00"
+      "source": "Morocco World News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUFpaWEx4Zlg0bFFUalNsemFsN0NBRUlucXBjYjhfLVBVZ1FHTTREcTVUTC1hTjM2MWx5YUhINTB6ZGlObEViRzYxUUhrRHhTWk9ZWXNXelNkaWxHRVpsSlZQdmtNdTVMQ0EwVGJUVVlrTEoxVWVKa1FpaTYzNnNNcnB1TTkwaDh6aE5VZGVtMmtWc0JQUml5dVVpM2l1TzRzNmc2QnFlUi02TUwwUmpSeFktMV92RXBhRXpmb3VMejVzWEpaeVZxNV92OUFJNldfWGpz?oc=5",
+      "published": "2026-12-26T12:15:35+00:00"
     }
   ]
 }
