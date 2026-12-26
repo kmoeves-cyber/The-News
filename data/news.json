@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T02:18:37+00:00",
-  "next_update": "2026-12-26T04:17:00+00:00",
+  "updated": "2026-12-26T04:48:18+00:00",
+  "next_update": "2026-12-26T06:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,6 +13,15 @@
       "published": "2026-12-25T14:32:20+00:00"
     },
     {
+      "title": "Banks face surge in cyberattacks powered by artificial intelligence",
+      "blurb": "You should be aware that banks are seeing more cyberattacks using AI. This means you need to be extra careful with your personal financial information.",
+      "tag": "Safety",
+      "impact": 3,
+      "source": "A News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEcyUW14N3poYTYzR0NEb3ZtazBWanFtR1pnXzk3UDZKZ1hPckFfeTAtbzRuS0ZSWm5RcXVKTTliU3puQVQ2enNtQzc3OHBOUGpDS1pPTnk4Vzk3RW5mbEdveE4yTjIxVmhKa2N4RmprNEJqOXVNZDEzQ0h4Smtua2xxSnBpdFFMUzJEdW0teU1iUWpxVWRRYjVzVmJRZkVadDNMV2FCdUJld1pKaUHSAbMBQVVfeXFMTkE5VjZkb2dEMXlIR1Vud293eTRpYjhlZUcyeW9sblFlelRWUTYzMWYxSi1PVGFRWnBsOENoMFdYZlMyZE5zelBHUnlnTEstZFZwOXhuMG13MVI0QWI0TGFObDNiZTZwcmU4enl3cGpFT19OSW9xQTFHWlB5RUtTOFBfWUFtR3NIbFVvMi1oUkV6RmdWNGlJazF6elI3VzFTQ0hVdU4xLS1YNURQMXVPUnJSLVU?oc=5",
+      "published": "2026-12-26T03:00:14+00:00"
+    },
+    {
       "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
       "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
       "tag": "Apps",
@@ -22,13 +31,13 @@
       "published": "2026-12-25T13:12:29+00:00"
     },
     {
-      "title": "Banks face surge in cyberattacks powered by artificial intelligence: Report",
-      "blurb": "You should be aware that banks are seeing more cyberattacks using artificial intelligence. This means your money and personal accounts need extra protection.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5",
-      "published": "2026-12-26T00:39:15+00:00"
+      "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
+      "blurb": "You can use ChatGPT to act like a whole team for your small business. This helps you manage growth tasks without hiring more staff.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZzlJcHY3RDY4X2ZVOS16Y1NENkVBenhqMEJrdl85NF9sOWZPNEE1R2QzVFlULXpjZ1JvY3ZuYWFFWFV1dHZBVm1NajJrRmJPLV9SZlRBOWhZUWg2YzhoUFIyUkJieGhTLVFabG1jZ25PNjJOanRyTHRQWFhEa2dkUnpCQ05IUWYtcWs3ZE93eWJ3V0pSV19VX3daYzBvdHRPb2hER0pZckltX3V3UmtXMWFySnNIdnEydmNJV28yaGhrNVFQcDdwbUpXQjhkRTdObGFnLVJxZkJjTkJoMmc?oc=5",
+      "published": "2026-12-26T03:00:00+00:00"
     },
     {
       "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
@@ -67,15 +76,6 @@
       "published": "2026-12-25T22:25:14+00:00"
     },
     {
-      "title": "Can ChatGPT Transcribe Audio? Limits and When to Use a Transcription Tool (2027)",
-      "blurb": "You can check if ChatGPT can turn spoken words into text. This article discusses the limits and best times to use such a tool.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Rev",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5",
-      "published": "2026-12-25T18:08:21+00:00"
-    },
-    {
       "title": "Google Antigravity resets Gemini quota as holiday surprise",
       "blurb": "You can use the Gemini AI more freely right now because Google reset the usage limits as a holiday gift.",
       "tag": "Apps",
@@ -83,6 +83,15 @@
       "source": "9to5Google",
       "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
       "published": "2026-12-25T00:28:54+00:00"
+    },
+    {
+      "title": "Can ChatGPT Transcribe Audio? Limits and When to Use a Transcription Tool (2027)",
+      "blurb": "You can check if ChatGPT can turn spoken words into text. This article discusses the limits and best times to use such a tool.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Rev",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5",
+      "published": "2026-12-25T18:08:21+00:00"
     },
     {
       "title": "5 ways Apple's accessibility features have updated with iOS 27",
@@ -94,15 +103,6 @@
       "published": "2026-12-25T13:15:00+00:00"
     },
     {
-      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-      "blurb": "You now have a faster, open-source tool that lets AI run computer tasks without needing special training. This could change how AI interacts with your digital life.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-      "published": "2026-12-25T19:35:47+00:00"
-    },
-    {
       "title": "Fake AI Website — When Humans Pretend to Be Artificial Intelligence Online",
       "blurb": "Be aware that people are creating fake websites that pretend to be artificial intelligence. You need to be careful about what you interact with online.",
       "tag": "Safety",
@@ -112,15 +112,6 @@
       "published": "2026-12-25T21:13:20+00:00"
     },
     {
-      "title": "An artificial intelligence model combining imaging and biochemical data may accurately diagnose acute cholecystitis",
-      "blurb": "AI can help doctors diagnose gallbladder inflammation more accurately by looking at images and lab results.",
-      "tag": "Health",
-      "impact": 2,
-      "source": "2 Minute Medicine",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc0VKQ0x5ejAwbnpubENZcFZYb0l2Wk5IYm0zajhhV0NPel9XYXRUZ0FxdnFXcWpycGdkUkIta1JlOEtnQ3ZXN0xnQ2FsVGNKMjZQdDhsdkFaY0h0Y05ndUxmTnc5YjFuWWQ5SXIydXA3dnpuQUNKMzNIX19pU0Q5WWw1N1N6TVk0WmR4RlUzMmU3OXFfcXE3UkxlSzFoYXBlc3dLQk44QkI1ZDROcXRDbldRbGNDTGFSSmFyYkVoaTlzZ0VQcjZ2YTloZ1dhSXUxTUtVVG9ZRll6Nm1KN0tiZHVR?oc=5",
-      "published": "2026-12-25T12:21:07+00:00"
-    },
-    {
       "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
       "blurb": "New AI tools are being made to trick systems that check if writing is human or AI. This affects how easily you can get AI-written content past detection.",
       "tag": "School",
@@ -128,6 +119,42 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
       "published": "2026-12-25T09:20:41+00:00"
+    },
+    {
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "blurb": "Even the best AI assistants struggle with everyday tasks, failing about a third of the time because they don't ask you for necessary details.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "published": "2026-12-25T08:00:10+00:00"
+    },
+    {
+      "title": "Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi",
+      "blurb": "A religious leader is warning about the potential dangers of artificial intelligence. This is a general caution about the technology.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "WUSA9",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5",
+      "published": "2026-12-26T04:20:00+00:00"
+    },
+    {
+      "title": "Am I Obsolete? ChatGPT Struts its Music-Critic’s Chops",
+      "blurb": "You can now ask ChatGPT to critique music, which is a new capability for the AI.",
+      "tag": "Creative",
+      "impact": 1,
+      "source": "The Boston Musical Intelligencer",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTDlld1BncHFTTHpjUXlPY0Q4WW03ZUhJTDhnNVl2b1hrZUhaV2t0U0FwOWFldkdLQ2UzRXVxR3lYcGxfR1Baem5seXhScGpfemdVTkRmWjJPcWNOcXpoaVZPRQ?oc=5",
+      "published": "2026-12-25T20:12:45+00:00"
+    },
+    {
+      "title": "Russia wants to make \"sovereign\" artificial intelligence mandatory, but an exception has been made for Moscow",
+      "blurb": "You should watch how Russia is making certain AI rules mandatory, though an exception has been made for Moscow.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Українські Національні Новини (УНН)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWRsRXJUSXZ0aGdsZHctcjI0U0ljdmU5b0pXZ1VJOEVhb0pmT3FUOTZ0LUVfNTRHLTdFdVl6NGlHNzJPRGdhcWQ2VHotR1ZFZDkwalk4eGlmamJ2eUxaQjg1YUpoeHViX0JGU0hjb0hPdkR0TG5XWTVVdnN5V2xKZG9OdXNQUi1tUkZsT2FvTThFTnd1RVFDbnNOV2NqYmhaejBYTWNZdlFGQmEydjRtNXJyRFprQTAxdmtxTzZwMTI1MlZQSl8wRNIBxwFBVV95cUxNeGpjaUxkeFdYV2prM3MxLXlLbnRva2czNVhYQ3VKYVhITDduOGtwRGhJUi1RVXAzMDE4eFQ3bmtaNEtOazZJVmxoVEF4QTV6cmtZUk1QRGxINXJlX3ZXSDRwTm5EbzVCWnJ1bmd2akdra2lnNG1pZ3pFc2ZYTkdIMkZyUE9xVXhpb1FvT0xRRlh6ZjlMM0tWaVBiTnJleUJCeU9CZ1dycHU1V01OMmNlajJoSTJrZVZSeFJmczBHX0xUMW1kdU40?oc=5",
+      "published": "2026-12-26T03:38:23+00:00"
     },
     {
       "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
@@ -148,15 +175,6 @@
       "published": "2026-12-25T10:15:53+00:00"
     },
     {
-      "title": "Pope Leo XIV is sounding the alarm on artificial intelligence in his Christmas message",
-      "blurb": "The Pope is expressing concern about artificial intelligence in his Christmas message. This is a statement from a religious leader, not a change to your daily technology.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "WUSA9",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzl0N0dpbXFFWEFyN1NjRDZQLWNtWUNkNDgxU0tmQWZXbUkteTdWZ1N3UkpOSC13aXJPQlZUcEstZ0JJa3Z2aURkSWpVZ3RPRkFCSjJjbk5YRTA1Ujc2YWY3UnFia3ZKR0FqelNvcFZOS1ZzdjVXSDBVa01DYzI5aDZvb3pTWUtpTEdGQWU5VkdmdDQtcGtjMXdJVHUyMklaOTE2WFdFekloeXByYXVuX3JhREtnRWlSZkxPV1dNVERJSjNJNm5KRl9UYmtfY09sWkFLTDF0SmFKRV9HZURzVy1BVDVXMmFwcFRuUTk5UDVjVWNfNzlBbjQ4MHZ4cWg0NU9WSUU0SHV4NFk?oc=5",
-      "published": "2026-12-25T23:26:00+00:00"
-    },
-    {
       "title": "Opinion | I Miss Freshman English, Before ChatGPT",
       "blurb": "This piece is an opinion about how AI tools like ChatGPT have changed the experience of learning English.",
       "tag": "School",
@@ -164,24 +182,6 @@
       "source": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpTbk1FWldSYWxsM2Z3U0g4bVRGajJMRjFKbjNwY0ZONmRBR1ZhcXY2bHlqNzZfVHBrZFRiQTFubTJZaDh0X0czVDlnUzBoVW1CbUp6QTBtY0F2NFFlNTE0T3htZFBDaHFGZ0VOUmtGT3lBbVNpSGZxV1dLS09oYQ?oc=5",
       "published": "2026-12-25T19:57:00+00:00"
-    },
-    {
-      "title": "Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
-      "blurb": "You are seeing big spending on AI tools, but many people are still not paying for services like ChatGPT or Gemini.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHNJa2xHYTQ5MWlvbkdHUUFISENkQ3pQTWFaMHJtRlprRFhFOVZnQUpqZkJuTV9PeEoyRHlBNmJ6T3dQRTlTSmJNNUF4ODVvaG5FN3p4NjY2ZDRvTnlHcmJ0dUdOWTM2T1lySDVKcnZOQi1UTGZZZ3Atc1RkNGpqX1lNRlRzeGsyQml0dTVXRFJJMzNhQzJRY0x6RnNmdHU3eFB5T3ZSc1BTTGdxYkdhN2FmTE52UHFxRWVTWDlXcTBNUlRxbTk2VTQ3X1BPWXdCUXVXWXI0alFkcllVNktPUlZhTHhaM0kyQmxZZDFRd3RWaTg?oc=5",
-      "published": "2026-12-25T18:00:05+00:00"
-    },
-    {
-      "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-      "blurb": "This is a geopolitical warning about military action involving AI infrastructure. It does not affect your daily life right now.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5",
-      "published": "2026-12-25T19:15:48+00:00"
     }
   ]
 }
