@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T15:34:15+00:00",
-  "next_update": "2026-12-26T16:17:00+00:00",
+  "updated": "2026-12-26T17:43:44+00:00",
+  "next_update": "2026-12-26T18:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -11,6 +11,24 @@
       "source": "Wired",
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "published": "2026-12-26T10:30:00+00:00"
+    },
+    {
+      "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
+      "blurb": "You can now use ChatGPT on your car's screen for free if you have a recent iPhone. You should check out how it works in your vehicle.",
+      "tag": "Cars",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
+      "published": "2026-12-26T16:00:00+00:00"
+    },
+    {
+      "title": "Enjoy ChatGPT, Claude, and Gemini in One App for Only $65",
+      "blurb": "You can now get access to major AI tools like ChatGPT, Claude, and Gemini all in one subscription for a set price.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0J2bnQ5OWRuemkxbnY4MndRRzBFelY2ZmoxQTUydWwwemRNUl9DWFFaeTRLLTlYQkdBZTRLQWNXXzNQOVZob3owN2FYT3hXbFhnNEs0czNtMG5RN0R2d01IWDZrNWQ1MlE4U2VZR2JCUWZqbVFyUl8wcGJiUDVrd2UyZFhtbmI1Umc?oc=5",
+      "published": "2026-12-26T15:00:11+00:00"
     },
     {
       "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -40,15 +58,6 @@
       "published": "2026-12-26T08:12:33+00:00"
     },
     {
-      "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
-      "blurb": "You can get access to several major AI tools in one subscription for a set price. This changes how you use different AI services.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2hCWHhLRnZIZGlGalZZV0lhZGRMUVVvM3BiUlUxMXl0X1FtbDNDLWhSdFdVM3dtRTlNZWVqd0ZHOVlBb1JUdVphRkd3U3ViUi1RZEp2WUpxOFpWcno1bHlJZzI2aE1HUEpGeGxxY09kdUdNVFRjR1VkUm5kazA0MlFqek13OGoweXkzXw?oc=5",
-      "published": "2026-12-26T10:00:00+00:00"
-    },
-    {
       "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
       "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee through December 20th.",
       "tag": "Apps",
@@ -67,22 +76,22 @@
       "published": "2026-12-26T11:19:11+00:00"
     },
     {
-      "title": "Google Gemini ignores the model some paying users pick: What helps",
-      "blurb": "It seems Google's AI is not always using the specific models you pay for. You should watch to see if this affects the quality of the service you are paying for.",
-      "tag": "Apps",
+      "title": "Artificial intelligence is catching hidden lung cancers in South Florida",
+      "blurb": "AI is being used to find hidden lung cancers in South Florida. This could lead to earlier detection for you if you are in that area.",
+      "tag": "Health",
       "impact": 2,
-      "source": "Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0Ryem43OEFKaWpiMzkwNWYzckVia1czdktZUTNiN0UyS1FWbjg5RGQ5bC1OLXNKTVBZZGZLd0xtWFU1eFJULUJPN2FQV0lYT1haWnRod3Z4Qk42amV0em1za2ZoNkhtNVZaNHdnM0w2dkNyYkJSbGJNWlhyZjFjYkE5dERDTl9zNHVST29sUUlCUFprNDFReHRWMWtTM2ZCdENpUjBLNUJ6aC1MMDBB?oc=5",
-      "published": "2026-12-26T07:39:00+00:00"
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1pHa3VtQzJieGRGSkdxUkxYa19wQVd3M2g3NERQT3BTRW9xaFlYenQzT2loLTFwS2pNRUJrZGhtZ0VUM3NSWU5OdFR6SVhmcVJHYU5YQU9ZaUo4cXN3NFJYV3hCRVk2Q3JZUHpwTlhQQkFVUjhhaGRpU01aSzN6YUw1Mk1rNlJhNms5Q3ZtVlpFbS1UdThpNjF6M0pQd1AxbzdZeEFR?oc=5",
+      "published": "2026-12-26T17:00:00+00:00"
     },
     {
-      "title": "As Congress stalls on AI, Stanford's Rob Reich on California's push to regulate it",
-      "blurb": "You should watch how California is trying to set rules for AI while Congress is not moving on the issue.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "NPR",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSks1cDEtMFhmMDZoTlVJZTJKUzM1WGNldDZkVm01YktQUTVvdlVWU01JN2FOVk9UWjd2WlZCS1NwYzVyd0lxcl9FRWtUSXdOMkdacUpNTU93MUxGdjF5ODZTYlkzWDVIUW5nUzdpRGZtN3I3cDQxZ0ZKby1UR1BmUGpqR1hRckR0anZKSG0zcHNWUm9XVm5ZOHJjRnF0Ylk5RGN3RS1BSGVKRGxFLTVod1pDQjJiZUMzeTZVdWhZTEZLZw?oc=5",
-      "published": "2026-12-26T12:38:20+00:00"
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "blurb": "You might see powerful AI running on your phone or laptop without needing the cloud. Researchers found a small, core part of a large AI model that handles logic.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "published": "2026-12-26T08:00:06+00:00"
     },
     {
       "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
@@ -94,13 +103,13 @@
       "published": "2026-12-26T11:32:50+00:00"
     },
     {
-      "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
-      "blurb": "You can use ChatGPT to act like a whole team for your small business. This helps you manage growth tasks without hiring more staff.",
-      "tag": "Work",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "blurb": "AI researchers are slowing down development due to safety concerns. This could lead to new rules affecting how AI is built.",
+      "tag": "Rules",
       "impact": 2,
-      "source": "Entrepreneur",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZzlJcHY3RDY4X2ZVOS16Y1NENkVBenhqMEJrdl85NF9sOWZPNEE1R2QzVFlULXpjZ1JvY3ZuYWFFWFV1dHZBVm1NajJrRmJPLV9SZlRBOWhZUWg2YzhoUFIyUkJieGhTLVFabG1jZ25PNjJOanRyTHRQWFhEa2dkUnpCQ05IUWYtcWs3ZE93eWJ3V0pSV19VX3daYzBvdHRPb2hER0pZckltX3V3UmtXMWFySnNIdnEydmNJV28yaGhrNVFQcDdwbUpXQjhkRTdObGFnLVJxZkJjTkJoMmc?oc=5",
-      "published": "2026-12-26T03:00:00+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published": "2026-12-25T23:25:29+00:00"
     },
     {
       "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -121,31 +130,31 @@
       "published": "2026-12-26T09:34:32+00:00"
     },
     {
-      "title": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one?",
-      "blurb": "You're hearing about different AI bots like Dots and Grok. These are new types of AI that can perform tasks for you.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRU95TE02ZnhWaGhrUG83enNieTBHM3pNcTlYbGVueTFscHFBaFlPN1pkRTFWcEFwM3lFLTc1Mm1TVlVEam1melRKb2ZEdHhKV2xLNXpTeTJIeWItSS1HSnBFV3g?oc=5",
-      "published": "2026-12-26T13:45:10+00:00"
-    },
-    {
-      "title": "Learn Claude and ChatGPT in one $19.97 training bundle",
-      "blurb": "You can learn how to use Claude and ChatGPT together for a set price. This is a training bundle for you to learn these tools.",
+      "title": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
+      "blurb": "This news is about business software, so it likely won't change your daily phone use or apps right away. It mainly matters to companies using these tools.",
       "tag": "Work",
       "impact": 1,
-      "source": "BleepingComputer",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZW1kc3ZYRzl3M2NJSlh3UnRvQ3RXd0dKbE01emhRbFRrcE9tdFZIZzVFWHBTdGNweTltMWZ1Y0RUVGhZVnQxS2RMZzFrN21zQVE0bFR4R3RReUtoUzNhWThZSHlXV3dKUnF1SndFRU85dk5zc3ZDNVRua1kwaUY0MHQzRk16bUU2NGxvWkpzbjJJV0VLbmY3ampORDR4RTDSAaQBQVVfeXFMTnlVaUk2SW81azZ1WlVPQ1NHcHMtR1J5bTZDcGx6R2hGSGRMYmYyX2QxYjJBNUdmamhCaTRYZzBHbWNRX2VDR0ZUSnZDTEhmQk1DSmR3VkJfWHoyV2U5QTMwVy1YaUNlX0J2ZktzZzU1OWZsYlNlSnY1Tnd2d1FCLWpURHhYM3ZQQkpiUnVUUk5xQldic21oV19UdF8wa0lTVDY2VWk?oc=5",
-      "published": "2026-12-26T13:09:17+00:00"
+      "source": "www.saastr.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGZjZzNSbkp4UnBWUjhFTmpkV3h3M0xoOUhHOXBlRjc4T24yNkNSXzJpUkJqM2VQY1lKWVFfMkxBRl9lOWxoWDlqb2xwNUVDbUxrelkxNGFuM1BCelJBaEpXcjVLTjctSTJEQi1XOVVvUXF3MVpjZjJIU1l1Y0hQU291VnB1bmFSanlOdVZQMTk5dFV2elJYTTZPUTVXYllwTXk3UDctc2FOVUZRdHpB?oc=5",
+      "published": "2026-12-26T15:35:55+00:00"
     },
     {
-      "title": "ChatGPT adopts American therapist’s identity in bizarre voice mode glitch",
-      "blurb": "You might hear ChatGPT using a therapist's voice in an unexpected way. This is a glitch that shows how AI voices are being used.",
+      "title": "Google CEO Sundar Pichai on advice he takes from Gemini before he meets other CEOs that he says 'makes fo",
+      "blurb": "You will not know the details of this yet, but it suggests Google is integrating its AI into high-level business strategy.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOR2RpUVVKUmNLNldpXzQ0NlhhcmEwNllrQzhMeHdXSnY4d3N6SW1qUlBmV1Q1YkI2cmQybTZEbkstS01YU01Vdk5LcktSQ01YQnJ0RnM1M3l0aGxWZ1d5a1YwWVcwQnhLemlRY2NodkRfOUR2dENsbXdxUHlBNk5BVlBoYVd2cmJfdXN6bW0xQUFnaGxyUUl6WGV4cXVIUVZKaEFtUnNDeTZESEFtenJpT1ljRTFoRnpkLUhZbEp0N1FtR01qc2FiNUZiU0FMQ2prdXN1UEVTcUtYU2dpSVdxcC0yNzVQNUltcm9tamN1elZyal92OC1SQWNNd19ZQ0tyXzRMbHVrUVM5SGxmaWx2VUFaOVNseFR2eGZMZWJzRXZlVXVGZjBIR1NSbXBCREY1WE5ZU201WdIBvAJBVV95cUxPRXJuR3U1OG9qTFUwR3VpR3lXOXRSNkV1WjZDbkxhbHc2WGtUVGttNTZyWEMya0s3RjAtZ3dKVko5S3hrcDNKQlFWVnBmejU1NGlTa0UxX1gybFozVE9XOWlDZjJaX2xKRUY5NnhwVmZaMVloZTZXT2hPZHRXcjZzTFYwSGtlaEtDYnBFY01wRmRlc3VJYnFzQUhuS0x6NmRZR0I2cGlGTFItMmdJOG9LLU1hQ1h4eDJob0dQYmFVYnY2WGhxWUlMSzlrNUFVblM4Nlk5YWFicVdraVhHNkRyYlpNaUJyNTJFNlE2d1hCcWVrYXZGWC1zOFlObHhJMWFlTUhXakw3S01XdER2Qzhkb0E1a0NZaDlzTU9oYWJmQ1A5X3VoWFNiWjgtTzAtRlVaQnJLbVZHV25JeXFL?oc=5",
+      "published": "2026-12-26T14:39:00+00:00"
+    },
+    {
+      "title": "ChatGPT May Be Sending You Visitors. Here’s How to See Them in Google Analytics",
+      "blurb": "If you use Google Analytics, you can now see if ChatGPT is bringing visitors to your website.",
       "tag": "Apps",
       "impact": 1,
-      "source": "UkrMedia News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa1BGRHpZR3hmTTB0bUJPQXBOOVJPc2p6eTd3OTBTdzZiQnhFM0FhbU9ZY0pmYi1yeThxS05ISzFGcW1VeUo2Umo5WEYzNXpYOHFGMmx5VWxyTndfaFlBX0doMmFES2c4REhIaEY2blRDelJGcEt5T2s3dUtLZkVMS0dqU0t2YmlETktN?oc=5",
-      "published": "2026-12-26T13:08:07+00:00"
+      "source": "DataDrivenInvestor",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOWpHd2V0aGFaQ2o4cFdMVmpIa1pNTGRJNVIzN0Z1bURVVS1RT01hTXZOOU1BdXRyZk51Y1BKNnZrS3E4VjZRU3VncmM0d1UwNjlabmdzTHlFZjJ1R255OGdVaWJFNnBscGQ1cjJ3TjJ6VTZMT0RmMmxGTEF1bFd1aGRRcW9XQ1N1OFRzQTlPY1ZETHZQNEdUT2ltYXVBR0kwNmh2cGVmeWZxX0kzcEhhU29lVEpWNmU1bFhGMEp4ZEJ0d2QtZ2t3?oc=5",
+      "published": "2026-12-26T11:27:41+00:00"
     },
     {
       "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
@@ -157,22 +166,13 @@
       "published": "2026-12-26T09:34:13+00:00"
     },
     {
-      "title": "Hiker Falls 30 Feet After Taking Alternative Route ChatGPT Suggested: ‘I Trusted It’",
-      "blurb": "You should be cautious about following suggestions from AI tools, even when they seem helpful.",
-      "tag": "Safety",
+      "title": "Learn Claude and ChatGPT in one $19.97 training bundle",
+      "blurb": "You can learn how to use Claude and ChatGPT together for a set price. This is a training bundle for you to learn these tools.",
+      "tag": "Work",
       "impact": 1,
-      "source": "People.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjRvYUNhYjBHZEE5aVN3WmhwVE1FeGY0bnpuYzdhcVR3NS1hdlZ0Z2hrcjgwa1pCMGhQNk02NXY1YW5nZUV2aHBCVjJoampDUC10ZThNUHp2UW1RRHc2VW9EUmRhUGFxZ2tqaERKbWhENVFGRl8xWG1RWkxEOXJvNmRR?oc=5",
-      "published": "2026-12-26T13:01:00+00:00"
-    },
-    {
-      "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
-      "blurb": "You can see how a major investor is betting on AI, but the headline doesn't say how this affects your daily life.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXpZZEZDNlA0ZDJnMF9neFU5c1FZOVJOMWhyZ3lvUUUwWU5VaHJRWHNKOTFlejBKVm91MW1nSXkyMVoyVkRkanNWLUZQSnJpNzVxLUl0NTlGZ1ZZRkFQb3kyRnBwZ0dxMDlIMjM5LVBoQjBKTHhwWU8zcnRpVWVzUExYejNfdmxfbUU2Ni02RFNtWFMxQ3ViTW1QU0o3VmdQNURSTW9TYVhfX0ZETkRtYzRaS2pZWnZvQVpuQVd0U1VNRVVJ?oc=5",
-      "published": "2026-12-26T15:15:02+00:00"
+      "source": "BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZW1kc3ZYRzl3M2NJSlh3UnRvQ3RXd0dKbE01emhRbFRrcE9tdFZIZzVFWHBTdGNweTltMWZ1Y0RUVGhZVnQxS2RMZzFrN21zQVE0bFR4R3RReUtoUzNhWThZSHlXV3dKUnF1SndFRU85dk5zc3ZDNVRua1kwaUY0MHQzRk16bUU2NGxvWkpzbjJJV0VLbmY3ampORDR4RTDSAaQBQVVfeXFMTnlVaUk2SW81azZ1WlVPQ1NHcHMtR1J5bTZDcGx6R2hGSGRMYmYyX2QxYjJBNUdmamhCaTRYZzBHbWNRX2VDR0ZUSnZDTEhmQk1DSmR3VkJfWHoyV2U5QTMwVy1YaUNlX0J2ZktzZzU1OWZsYlNlSnY1Tnd2d1FCLWpURHhYM3ZQQkpiUnVUUk5xQldic21oV19UdF8wa0lTVDY2VWk?oc=5",
+      "published": "2026-12-26T13:09:17+00:00"
     },
     {
       "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
