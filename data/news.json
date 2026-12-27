@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T22:17:22+00:00",
-  "next_update": "2026-12-27T00:17:00+00:00",
+  "updated": "2026-12-27T00:24:41+00:00",
+  "next_update": "2026-12-27T02:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -22,15 +22,6 @@
       "published": "2026-12-26T10:30:00+00:00"
     },
     {
-      "title": "Gemini built me a Spotify Wrapped for my whole year using my Google data",
-      "blurb": "Gemini created a personalized Spotify Wrapped for you using your Google data. This shows how AI can pull together your personal information.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWswNU9UcHV1RmlhaEpvR2FVbl9hbUNfVTg3M0cxUkhKd2t5cy04Uy1kVUloekk2LXRadlVudW82cnlUQ09Cd011Z0ZrZjdDQ2c0UFBLY0g5dld3M3ZyalNkUUI2MlFEbEIwTE9VcHhMNDJsbHgxSlVJYk4ydnRsR3o5QQ?oc=5",
-      "published": "2026-12-26T22:00:10+00:00"
-    },
-    {
       "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
       "blurb": "If you ask chatbots for medical advice, they might give you a safe answer initially but can change it when you press them. This means you should be cautious about relying on them for health guidance.",
       "tag": "Health",
@@ -38,6 +29,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
       "published": "2026-12-26T13:36:24+00:00"
+    },
+    {
+      "title": "Gemini built me a Spotify Wrapped for my whole year using my Google data",
+      "blurb": "Gemini created a personalized Spotify Wrapped for you using your Google data. This shows how AI can pull together your personal information.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWswNU9UcHV1RmlhaEpvR2FVbl9hbUNfVTg3M0cxUkhKd2t5cy04Uy1kVUloekk2LXRadlVudW82cnlUQ09Cd011Z0ZrZjdDQ2c0UFBLY0g5dld3M3ZyalNkUUI2MlFEbEIwTE9VcHhMNDJsbHgxSlVJYk4ydnRsR3o5QQ?oc=5",
+      "published": "2026-12-26T22:00:10+00:00"
     },
     {
       "title": "You’ll Need to Update Your Phone More Often Now",
@@ -76,6 +76,15 @@
       "published": "2026-12-26T20:23:51+00:00"
     },
     {
+      "title": "Love ChatGPT? Here's a Cheaper Way to Get Lifetime Access",
+      "blurb": "You can now find a less expensive way to get permanent access to ChatGPT. Check out this new option for your AI tools.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Lifehacker",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2hfREtMRHVicmR2dWNHMW9xdUFTRlVyTW5fY1FiSVBQa2NrWlRNckxUR0dfdk00anFiM1d5UEpmakhoUGlzbExVWWxtUTliU042OWRNYTBPVllSbnVEbHlFOHJMWnZRa1lsSnJ4dEdvNUF0MlVlaHRIOTQ2LXRVa2Jmb0JDZE4xNF9lUFJCdGxPazZONHhXbw?oc=5",
+      "published": "2026-12-27T00:01:35+00:00"
+    },
+    {
       "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
       "blurb": "You have other web browser options that offer more features and AI tools than Safari. You can check out these alternatives if you want more choice.",
       "tag": "Apps",
@@ -94,24 +103,6 @@
       "published": "2026-12-26T18:38:51+00:00"
     },
     {
-      "title": "ChatGPT is making student essays ‘soulless,’ says 17-year-old Indian American in WSJ op-ed",
-      "blurb": "A student is worried that AI tools like ChatGPT are making school essays lack genuine thought. This raises questions about how AI affects student writing.",
-      "tag": "School",
-      "impact": 2,
-      "source": "The American Bazaar",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTzFoUEROb3FFVzRBWklNYmprY2ljalJ2VUgyQ1R1RFRrMXRPRTlnaDhKMHJGWV8tUy1ibjZnU3BqV3EzTEI4VWplRDlXcXdGMVl3RG1xbnktekh2MHVWU01tdmY0eHIzOHotSU5CVURhYjVCajZZSlNrMDJsOXFaVWFnalA0UTBIODFJNWlrYW1Md0hjUDY3Q2FjcThGeC0taEJkTW1ucFE?oc=5",
-      "published": "2026-12-26T20:56:29+00:00"
-    },
-    {
-      "title": "Using ChatGPT In CarPlay Is Great, But There Are Some Limitations",
-      "blurb": "You can use ChatGPT in your car's system, but there are some current limits to what it can do.",
-      "tag": "Cars",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnJpUEhiZEJ3eGRRLUVvZ2NhWXd1aEs1QmdyTUZBRk9TZnFpd2FvazQyOXdsdjAtQ182cEQ4ZEhVWkZSQ0lOQ245R2hoOXl3NU5JNzdEbnZBMFBlbFdCcXUtNFJKVVM4NWZ6aTJXUHFPZExSOHlNTFBHZS16UjNCSXVn?oc=5",
-      "published": "2026-12-26T16:00:00+00:00"
-    },
-    {
       "title": "Google Search edits photos now, so I tested it against Photos and Gemini",
       "blurb": "Google Search can now edit photos. You can test this new capability against Google Photos and Gemini.",
       "tag": "Search",
@@ -127,7 +118,7 @@
       "impact": 2,
       "source": "Tampa Bay Times",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5",
-      "published": "2026-12-26T16:45:56+00:00"
+      "published": "2026-12-26T17:03:51+00:00"
     },
     {
       "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
@@ -139,6 +130,15 @@
       "published": "2026-12-26T11:32:50+00:00"
     },
     {
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "blurb": "You should watch how AI might replace voice actors in the future. This concerns the future of creative jobs.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T00:15:05+00:00"
+    },
+    {
       "title": "OpenAI Launches ChatGPT Marketing Plugin to Connect Campaign Tools and Data",
       "blurb": "You can now connect ChatGPT to marketing tools and data. This helps businesses run campaigns more easily.",
       "tag": "Work",
@@ -146,6 +146,15 @@
       "source": "Small Business Trends",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkZRSG56TU1pRGx3TE5laFZGeWxOOV9weGg1WUUxLXJNbEpVUEUwamg0akxkRWpFdm9xenBiaVp2TktUTkYyS1Z5Wk1LUy05ZnJlM3hnczhLcE5IV2FGcGl2bXpsZG15UFFNdHhzTTlGVTFKcmZ6MFNHQzVwWjZXSUV3VUZ5eGdfTHlrb2h4UU00RlZXdHRCdm9XOHJ4NmN4VFpZdm1R?oc=5",
       "published": "2026-12-26T20:14:00+00:00"
+    },
+    {
+      "title": "OpenAI Persimmon: What is a loyalty program for ChatGPT?",
+      "blurb": "You can expect a loyalty program for ChatGPT, which is a way to reward your continued use of the service.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Memeburn",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ram15Nk5JNkZBU3lySlhGY2pMZmM1UmFqNTY2VExLYzFpcHU1YmZDTHZPUlFXRXZ2SWw1ZXBxWkNPN0xpM29NSlJwLWduRVY4aThFcmE5bWN5V0NjLXNKXzl5bm5RUQ?oc=5",
+      "published": "2026-12-26T22:21:52+00:00"
     },
     {
       "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
@@ -157,6 +166,15 @@
       "published": "2026-12-26T09:34:32+00:00"
     },
     {
+      "title": "Watch David Kennedy reveals the real threats posed by artificial intelligence - The Big Weekend Show",
+      "blurb": "You should pay attention to what experts are saying about the potential dangers of artificial intelligence.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "FOX One",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXdHc2Fya0hLd3FxRk5FSGFnblNVd3JRQXVkWFZBZnRYYnBpRU0yRzlWbXFZLUp4RjV4cldQeEVlRFZZWUI2WXptTGowRy15aGpCNldRRmtlclNaWTZrakR2V09wOWIxT25vZVBhMU4yekxlenZ5WTFGUWlDbENhMDIwaXNvbzN6RTZQanRRNEtvTi1XMWpaTW9kQ185U2xNajlER3pGTXJNby1jM2F1cDZFaTByUld4QWFmcGcxb2c?oc=5",
+      "published": "2026-12-26T23:48:33+00:00"
+    },
+    {
       "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
       "blurb": "You might see AI systems become harder to check because this new model can solve hard problems without explaining how it got the answer.",
       "tag": "Safety",
@@ -164,24 +182,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
       "published": "2026-12-26T19:10:36+00:00"
-    },
-    {
-      "title": "Drones and artificial intelligence: a new tool to restore Patagonian forests after fires",
-      "blurb": "AI and drones are being used to help bring back Patagonian forests after fires. This is about environmental restoration.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Noticias Ambientales",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFNfYW5iTHBCQ0ZrQ2NoVTFsVnRJUDRRNjhReGhjbktranhPOFZ6S3Rkbk9Zbm9iUXROTk1iNllQX1lLZW9aUjYzX2RMR2htTFZlN1hITXNLMGQ5ZVJXOHNfb2EzZDB3TF92bUY1YVRCZGlHYTdQZllGbnA2aER1SUY5NFQtRXR2M0paVVd5NWs0bUF0Z2lKR1VKQWxUcmRpTUhBQ2l1ZlFBYnN5Z3JieUZiYUVaREVJeGdfQTZZUlFPeExURVg40gHMAUFVX3lxTE44Q2dZamlxNklFNXNQVkg2bDVYVzEzY2VWaTRuTUE1ZTBrN3ZudzVXM01kRzAyelRTaV9yX2xzS1Uzbkc1d08tb29CdUEtcWNZZVpENDV1MkxuazM4aUttdmxrdmJ4dWUzbWdiaC0ycFpYamptRnAyZTFRd2R3LWxhTlVWX1MwTE5sNjh5T1B2TjJfS3VkdmYtd2ZpeVB2c1RaTEZjZUdPNnpxcVRtS3JLdmNxR2k1TGpoNlV4S0FXQ0dsZHZTSlRjX0RCUA?oc=5",
-      "published": "2026-12-26T22:04:51+00:00"
-    },
-    {
-      "title": "Gemini tops North Korean hackers’ AI logs ahead of ChatGPT and Claude",
-      "blurb": "This news shows a specific AI model is performing well against a particular group of hackers. It doesn't detail how this affects your daily life.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "Cryptopolitan",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBacVE5MXFUTnlyZ2dFN3JGcG1rSHR5WWN4aENTZERLbE9PT0VHRkNTZzBJRDBrUTJYaV9TU1JKQTJFWWpWck8zaDJHOFM5cjJpUFN4M1J4RzhGMG1IdjIwV1ZURWR0V3hUV3JvaDJlLXlzZndVMExzVXN0UQ?oc=5",
-      "published": "2026-12-26T17:35:00+00:00"
     }
   ]
 }
