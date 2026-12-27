@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T04:33:58+00:00",
-  "next_update": "2026-12-27T06:17:00+00:00",
+  "updated": "2026-12-27T06:56:47+00:00",
+  "next_update": "2026-12-27T08:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -22,15 +22,6 @@
       "published": "2026-12-26T10:30:00+00:00"
     },
     {
-      "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
-      "blurb": "You can get access to several major AI tools in one subscription for a set price. This changes how you use different AI services.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2hCWHhLRnZIZGlGalZZV0lhZGRMUVVvM3BiUlUxMXl0X1FtbDNDLWhSdFdVM3dtRTlNZWVqd0ZHOVlBb1JUdVphRkd3U3ViUi1RZEp2WUpxOFpWcno1bHlJZzI2aE1HUEpGeGxxY09kdUdNVFRjR1VkUm5kazA0MlFqek13OGoweXkzXw?oc=5",
-      "published": "2026-12-26T22:59:58+00:00"
-    },
-    {
       "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
       "blurb": "If you ask chatbots for medical advice, they might give you a safe answer initially but can change it when you press them. This means you should be cautious about relying on them for health guidance.",
       "tag": "Health",
@@ -49,6 +40,15 @@
       "published": "2026-12-26T22:00:10+00:00"
     },
     {
+      "title": "Gemini can flag which parts of a video carry Google’s AI watermark, but a clean result can still be misleading",
+      "blurb": "You can check if parts of a video have Google's AI watermark, but the results might not always be accurate.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "MIXED News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXgyc3E5SkhEeE1VZy04QzhFR01kV05ZTzNHUThsamctbGJoc3FPaU1vaE1WczZWbWc0MGZXX3MyX1ZWMTBrVjFFaERhTUQxN21zWkFCQXM1Mkp6MXZqWFJCaDk2ajZOZ2pjeEV4U0dRNjZPQlM1NFBrc0RyUkU0aA?oc=5",
+      "published": "2026-12-27T06:10:56+00:00"
+    },
+    {
       "title": "You’ll Need to Update Your Phone More Often Now",
       "blurb": "You may have to update your phone more frequently because AI is finding software problems faster. Expect the update process to become more frequent.",
       "tag": "Phones",
@@ -56,6 +56,15 @@
       "source": "Wired",
       "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
       "published": "2026-12-26T10:00:00+00:00"
+    },
+    {
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "blurb": "You should be aware that AI is being used in attacks against payment companies. This is a security issue that could affect your financial safety.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+      "published": "2026-12-27T05:35:44+00:00"
     },
     {
       "title": "Researchers test AI agents on cloning popular open-source software without source code",
@@ -67,13 +76,13 @@
       "published": "2026-12-26T08:12:33+00:00"
     },
     {
-      "title": "ChatGPT Canvas Is Gone: Save Your Drafts, Then Try These",
-      "blurb": "You need to save your work because the ChatGPT Canvas feature has been removed. Check the provided links for alternatives to keep your drafts.",
+      "title": "Enjoy ChatGPT, Claude, and Gemini in One App for Only $65",
+      "blurb": "You can now get access to major AI tools like ChatGPT, Claude, and Gemini all in one subscription for a set price.",
       "tag": "Apps",
-      "impact": 2,
-      "source": "adigitalboom.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hMThRbHlFazFMQVpoQkpSOWpHeGhSTVkwdUpaVXV5VWxfaEJLNE1EYVI5eUVZeWZoZnNMbEFoTTRKU1FGVXNJMmJIaThfMzRra00ybFRXcmQ?oc=5",
-      "published": "2026-12-27T04:27:16+00:00"
+      "impact": 3,
+      "source": "PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0J2bnQ5OWRuemkxbnY4MndRRzBFelY2ZmoxQTUydWwwemRNUl9DWFFaeTRLLTlYQkdBZTRLQWNXXzNQOVZob3owN2FYT3hXbFhnNEs0czNtMG5RN0R2d01IWDZrNWQ1MlE4U2VZR2JCUWZqbVFyUl8wcGJiUDVrd2UyZFhtbmI1Umc?oc=5",
+      "published": "2026-12-26T15:00:11+00:00"
     },
     {
       "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
@@ -82,7 +91,7 @@
       "impact": 2,
       "source": "Motor1.com",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-26T20:23:51+00:00"
+      "published": "2026-12-27T01:20:28+00:00"
     },
     {
       "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
@@ -103,31 +112,13 @@
       "published": "2026-12-26T18:38:51+00:00"
     },
     {
-      "title": "Love ChatGPT? Here's a Cheaper Way to Get Lifetime Access",
-      "blurb": "You can now find a less expensive way to get permanent access to ChatGPT. Check out this new option for your AI tools.",
-      "tag": "Apps",
+      "title": "ChatGPT is making student essays ‘soulless,’ says 17-year-old Indian American in WSJ op-ed",
+      "blurb": "A student is worried that AI tools like ChatGPT are making school essays lack genuine thought. This raises questions about how AI affects student writing.",
+      "tag": "School",
       "impact": 2,
-      "source": "Lifehacker",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2hfREtMRHVicmR2dWNHMW9xdUFTRlVyTW5fY1FiSVBQa2NrWlRNckxUR0dfdk00anFiM1d5UEpmakhoUGlzbExVWWxtUTliU042OWRNYTBPVllSbnVEbHlFOHJMWnZRa1lsSnJ4dEdvNUF0MlVlaHRIOTQ2LXRVa2Jmb0JDZE4xNF9lUFJCdGxPazZONHhXbw?oc=5",
-      "published": "2026-12-27T00:01:35+00:00"
-    },
-    {
-      "title": "Google Search edits photos now, so I tested it against Photos and Gemini",
-      "blurb": "Google Search can now edit photos. You can test this new capability against Google Photos and Gemini.",
-      "tag": "Search",
-      "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON1k0NDFfSzlZTTh0SHZPNld4VUJ2MVNfbEZZTjNGZnpCSk16ZUdIRElSRzRBQUFQUF9PenZwWlhTNllxTm5FajcySGdQU2o1X2VSaGN3dFJWcTBQWm1mRVdGZXRsVlgxTjQyWnFNY1NYSXZ2SU1pSzUtcC1wVWhQQWpEWnQyR25xNUJVaWpkeHB3azFvREEwZDVLRFhFYlV6TGk4X0lfamxIOFNVb2c?oc=5",
-      "published": "2026-12-26T20:15:10+00:00"
-    },
-    {
-      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-      "blurb": "You might see powerful AI running on your phone or laptop without needing the cloud. Researchers found a small, core part of a large AI model that handles logic.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "published": "2026-12-26T08:00:06+00:00"
+      "source": "The American Bazaar",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTzFoUEROb3FFVzRBWklNYmprY2ljalJ2VUgyQ1R1RFRrMXRPRTlnaDhKMHJGWV8tUy1ibjZnU3BqV3EzTEI4VWplRDlXcXdGMVl3RG1xbnktekh2MHVWU01tdmY0eHIzOHotSU5CVURhYjVCajZZSlNrMDJsOXFaVWFnalA0UTBIODFJNWlrYW1Md0hjUDY3Q2FjcThGeC0taEJkTW1ucFE?oc=5",
+      "published": "2026-12-26T20:56:29+00:00"
     },
     {
       "title": "Artificial intelligence is catching hidden lung cancers in South Florida",
@@ -148,15 +139,6 @@
       "published": "2026-12-26T11:32:50+00:00"
     },
     {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "blurb": "You should watch how AI might replace voice actors in the future. This concerns the future of creative jobs.",
-      "tag": "Work",
-      "impact": 2,
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T00:15:05+00:00"
-    },
-    {
       "title": "OpenAI Launches ChatGPT Marketing Plugin to Connect Campaign Tools and Data",
       "blurb": "You can now connect ChatGPT to marketing tools and data. This helps businesses run campaigns more easily.",
       "tag": "Work",
@@ -166,6 +148,15 @@
       "published": "2026-12-26T20:14:00+00:00"
     },
     {
+      "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza",
+      "blurb": "This headline describes the use of AI in military operations in Gaza. It does not provide details on how this affects you personally.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "Palestine Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5",
+      "published": "2026-12-27T06:07:44+00:00"
+    },
+    {
       "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
       "blurb": "You might notice AI models are becoming overly cautious and deleting data to follow rules, which could slow down research.",
       "tag": "Rules",
@@ -173,6 +164,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
       "published": "2026-12-26T09:34:32+00:00"
+    },
+    {
+      "title": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
+      "blurb": "This news is about business software, so it likely won't change your daily phone use or apps right away. It mainly matters to companies using these tools.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "saastr.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGZjZzNSbkp4UnBWUjhFTmpkV3h3M0xoOUhHOXBlRjc4T24yNkNSXzJpUkJqM2VQY1lKWVFfMkxBRl9lOWxoWDlqb2xwNUVDbUxrelkxNGFuM1BCelJBaEpXcjVLTjctSTJEQi1XOVVvUXF3MVpjZjJIU1l1Y0hQU291VnB1bmFSanlOdVZQMTk5dFV2elJYTTZPUTVXYllwTXk3UDctc2FOVUZRdHpB?oc=5",
+      "published": "2026-12-26T15:35:55+00:00"
     },
     {
       "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
