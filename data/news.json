@@ -1,16 +1,34 @@
 {
-  "updated": "2026-12-27T16:37:52+00:00",
-  "next_update": "2026-12-27T18:17:00+00:00",
+  "updated": "2026-12-27T18:45:04+00:00",
+  "next_update": "2026-12-27T20:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Claude Or ChatGPT? Here's why you should actually use both",
-      "blurb": "You can get better results for your daily tasks by using both Claude and ChatGPT, as each one is good at different things.",
-      "tag": "Work",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "blurb": "Google is adding new protections to its AI models to prevent them from being used to break current encryption methods. This is a move to address growing security risks.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "published": "2026-12-27T18:35:03+00:00"
+    },
+    {
+      "title": "The important ChatGPT security settings you should be using",
+      "blurb": "You can control how ChatGPT uses your data by turning off memory, ads, location tracking, and app connections in its settings.",
+      "tag": "Privacy",
       "impact": 3,
       "source": "Engadget",
-      "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
-      "published": "2026-12-27T14:00:00+00:00"
+      "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+      "published": "2026-12-27T18:15:00+00:00"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "blurb": "You should be aware that a major cyberattack involving AI has hit payment systems in China, putting personal data at risk across the Asia-Pacific region.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published": "2026-12-27T17:00:00+00:00"
     },
     {
       "title": "It’s Official. I’m a Widget Guy Now",
@@ -22,15 +40,6 @@
       "published": "2026-12-27T10:30:00+00:00"
     },
     {
-      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
-      "blurb": "You can choose a chatbot that prioritizes accuracy over being overly friendly. This means you get more reliable answers from AI.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
-      "published": "2026-12-27T16:15:00+00:00"
-    },
-    {
       "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
       "blurb": "You should not rely on AI detectors like Pangram to tell if something was written by a person or AI. Testing shows these tools can be easily fooled.",
       "tag": "School",
@@ -40,76 +49,31 @@
       "published": "2026-12-27T09:50:42+00:00"
     },
     {
-      "title": "Still not using ChatGPT Dots? Here are the 9 most useful things they do for me, from email to saving money",
-      "blurb": "You can learn about nine practical ways to use ChatGPT Dots for tasks like email and saving money.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYmtPWkdnV2NlY0MtM1ptbXZGN0haZFd1S0V0WFZYWlBSUzZUZE9OTVd6X0V2OS0ya3EwWXlPVG9GTURwRXNveWNvcGhoQTczT0Y5NVljX1VvcTAtR3JNS1k2S0NXR0ZwUUwyUEJhMDRQbGNVc0R2ZXU3c0ttZFE2WWI1ellob3ZIOS1vSG1NaUpfb2NlN0Q5aVV5SGFzVWp1Q1VLQjEtYWJjeTkyQ2FBcWtVTEJaYkZVTGZDcUt6VWo4OWhlcG5IQTA0blMyYkh4MTNLSmNBWFdXSThjX3p3SVdEZUI?oc=5",
-      "published": "2026-12-27T14:30:00+00:00"
-    },
-    {
-      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "blurb": "If you ask chatbots for medical advice, they might give you a safe answer initially but can change it when you press them. This means you should be cautious about relying on them for health guidance.",
-      "tag": "Health",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-      "published": "2026-12-26T13:36:24+00:00"
-    },
-    {
-      "title": "Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97",
-      "blurb": "You can get access to many popular AI tools for a single upfront payment. This is a new way to pay for AI services.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOENSUHdqODlUTnBmekluajV0VEw0V3pxMy1SclNpdWZocEh5UG9weFYxMUNiZGdLVERhQ2NoUmNkN3JyaG0yWEQyV1VUZzBnTHNzVk5UbEZVZ1hMOF9oSlM4UFAwS3hRck9oUVhCVzE5dmJCX3dQSVkxYmFQMUpTcjJ1SjQyVFZxZTJVdTJ5ZVItdw?oc=5",
-      "published": "2026-12-27T09:00:00+00:00"
-    },
-    {
-      "title": "ChatGPT can now give your homemade games and videos proper sound effects",
-      "blurb": "You can now ask ChatGPT to create sound effects for your own games and videos. This helps you make your personal projects sound more professional.",
-      "tag": "Creative",
-      "impact": 2,
-      "source": "Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSFNZamJrbHd1VlpESHIwY0ZBc1M1M0lYR2NNTGdCTWkya2N0QXpRRnhVUG4yeXcxVUZ6U19EUUhzRHlGUlNBNUhHbWdqekkxLTRtVGU2ZE9QR3p5bHZFOF9pTlJjOE9QNjFMT3hPejBoaFBNZ1U3Z3k1YXNIdklpOUlqVGlRQnh1VHNUcS1EV3VmbWpOQnc?oc=5",
-      "published": "2026-12-27T12:15:38+00:00"
-    },
-    {
-      "title": "AI-generated words and images require human oversight | Letters",
-      "blurb": "You should know that AI-made content, like words and pictures, needs human checking. This is a new standard for AI output.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlPTHV4ZEpwMl9EMzV2QjVpcTdmaC0xMjdzUEtBRDZrMUxuQUdvVFlUMFd3V3k5TE50N280bnY3aGRLNWdhWV9JbEp5Y2gtTjdOeFg4aFluOEhDc3pXbm9jblhyMFg5eW1jTWI2eUZmVVNHV3cyUGJUUXB3RUVWOW1vZE9VREM4WlB2eHN1bms0eHVxZnk1bUV3MXQ4WnRLeTZ1bnFlTTBMTGVzdDJZ?oc=5",
-      "published": "2026-12-27T16:05:00+00:00"
-    },
-    {
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "blurb": "You can now make toys and home items at home using AI and 3D printers instead of relying on overseas factories.",
+      "title": "Modder Uses ChatGPT & Codex To Unlock Hidden MSI QD-OLED Monitor Features, Tripling SDR Highlight Brightness & Reducing VRR Flicker",
+      "blurb": "You can use AI tools to unlock hidden picture quality settings on your monitor, making images brighter and smoother.",
       "tag": "Home",
       "impact": 2,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "published": "2026-12-27T11:00:00+00:00"
+      "source": "Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVW84YjFZQ0VwSTdpVGFBR0J6cWpBZF84TVdtdDRxcUExTWNFRlpONFN3TjFnc2FXMnhQakZHYjY0ejNMWDNhYU02cWExbmIyaVJFdTRrbXNvUGxVT01uTXdFVFBVT1VRYTItQVZSekRtNXQzZm5LY1pjdkJ4dGtJc1BCZmFIVFhlYWlqY3JYRkpmS0lPRW1OVGdnMWlSd3M1TEVqV0FSOFBhdVZ3ZlIxZVdZQlhTMzhSZE55UG5jaV9wNDhJa2ZTNktkaXhwZG1wbHV1dmpkUk15M0swdUEzMjBR0gHnAUFVX3lxTE9xSWVydXU5ZUl5WjdoYTMzTE05ZUdMNGp0aFlkS1J4bi1XQzg0czRrMGtaa2VvZnZMa2FFR2VmMVlHZHJyQ3ozT0tJazRvd19XRWFvcFl5eHdJUXhzNE1sUTIyNV9MVVpWM1V0Q0JZSGZLQUlfa1QxYkJwOXZBWjZFcWh1Y0ZyMk02cDFRQ3JZeWJxeTlHMUFBMkNCSVg0cTd4WnpWS09LU1ZGTm9qVXdrMlJsNGFYNXBiS2JzVkM5emhNSENyZVhobzR1Yk9tbFNaNUp1bUp4VF9ubXgyTHprV0pXUXBETQ?oc=5",
+      "published": "2026-12-27T17:13:49+00:00"
     },
     {
-      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-      "blurb": "You can now turn simple text or pictures into walk-through, editable 3D scenes using this new tool.",
-      "tag": "Creative",
+      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+      "blurb": "You can choose a chatbot that prioritizes accuracy over being overly friendly. This means you get more reliable answers from AI.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-      "published": "2026-12-27T09:54:10+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+      "published": "2026-12-27T16:15:00+00:00"
     },
     {
-      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-      "blurb": "You might see less trustworthy information in scientific research because AI is creating fake citations that reviewers are missing.",
-      "tag": "Research",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-      "published": "2026-12-26T11:32:50+00:00"
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "blurb": "If you ask an AI chatbot for health advice, it might stop giving you safe answers if you disagree with it.",
+      "tag": "Health",
+      "impact": 3,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-26T18:25:12+00:00"
     },
     {
       "title": "OpenAI Gives ChatGPT the Ability to Build Interactive Answers",
@@ -121,6 +85,42 @@
       "published": "2026-12-27T11:16:00+00:00"
     },
     {
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "blurb": "You can now make toys and home items at home using AI and 3D printers instead of relying on overseas factories.",
+      "tag": "Home",
+      "impact": 2,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "published": "2026-12-27T11:00:00+00:00"
+    },
+    {
+      "title": "AI-generated images and words still require human oversight",
+      "blurb": "You should know that AI-made content, like words and pictures, needs human checking. This is a new standard for AI output.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlPTHV4ZEpwMl9EMzV2QjVpcTdmaC0xMjdzUEtBRDZrMUxuQUdvVFlUMFd3V3k5TE50N280bnY3aGRLNWdhWV9JbEp5Y2gtTjdOeFg4aFluOEhDc3pXbm9jblhyMFg5eW1jTWI2eUZmVVNHV3cyUGJUUXB3RUVWOW1vZE9VREM4WlB2eHN1bms0eHVxZnk1bUV3MXQ4WnRLeTZ1bnFlTTBMTGVzdDJZ?oc=5",
+      "published": "2026-12-27T16:05:00+00:00"
+    },
+    {
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "blurb": "You can now turn simple text or pictures into walk-through, editable 3D scenes using this new tool.",
+      "tag": "Creative",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "published": "2026-12-27T09:54:10+00:00"
+    },
+    {
+      "title": "I used one Gemini prompt to organize my week, and it caught deadlines I'd forgotten",
+      "blurb": "You can use AI to help you organize your week and catch deadlines you might have missed.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFdYNDFsRWFlOHdDaWlYRFpvLW5LSWV3Z1FkTGtDQnZ6RXlOcjJKaVMwVmxkSHpWV20wTVFmUjA2a01lM2F5anRjNnZWM09EME9iWUlrcEVhY1VpNHJYbmdWMjdXdHAxeFROdFdZOWlkbHRMNkJOVmx0M29Gc1E2RHU1Tko5UXFxZDJOem16VnlhNXYyTkE?oc=5",
+      "published": "2026-12-27T13:45:10+00:00"
+    },
+    {
       "title": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
       "blurb": "You might see how different AI tools handle your personal information when you test them out.",
       "tag": "Privacy",
@@ -128,33 +128,6 @@
       "source": "Android Police",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5",
       "published": "2026-12-27T14:30:10+00:00"
-    },
-    {
-      "title": "Google blocks Gemini from helping break widely used cryptography",
-      "blurb": "Google is stopping its AI from helping people break common encryption methods. This keeps your private information safer.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUFNjeklCSWRReXA3QktuOFRxLURlcGVCSkNrc0ItQkJjWXJER0M0czNMcS1qTm55STJUc1ZCeUZheUJCUHE2LWxpV1VpWGNBNlp4SlBUeG9Qamd1Z1F2aUtrX1VLU2JUNHJveHRaU0gwSEdsdXJkR3BoaVlzblV0U0VndjhFYmZNdEYxbUpsWDRoMUptT2xZ?oc=5",
-      "published": "2026-12-27T15:37:02+00:00"
-    },
-    {
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "blurb": "AI models struggled to match human humor in a caption contest, even though they were good at wordplay. This shows a gap between how AI and people find things funny.",
-      "tag": "Creative",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "published": "2026-12-27T15:09:44+00:00"
-    },
-    {
-      "title": "Northwell’s CEO Has a Bigger Ambition for Google’s Gemini Than Just Saving Time",
-      "blurb": "The CEO of Northwell has a big goal for Google's Gemini that goes beyond just making things faster for you.",
-      "tag": "Health",
-      "impact": 1,
-      "source": "Inc.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTTVMZG40NUpEcFpzeVFIN2JnLWU3LUJWOWZtV1B0NkFrVEpIRUdZV3l1MDhIc3o3Ql91Q1k3NE1SeUxRaDFTRHhGblc0VVVBX3RkWldRUDVyWnlHUllrbkltNktTcmtlb2djRWpBdjdGNUg5alRUQXl5dlYta2xGS25LY1lGM0V0MF9zQjdCTFpLOG82RHZrUnQ5TDRvRWhrcE5aYWhxUURlMzUyOF9XdHE0MVN5VVBhaUhvRmQyaHo?oc=5",
-      "published": "2026-12-27T14:12:07+00:00"
     },
     {
       "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
@@ -166,13 +139,22 @@
       "published": "2026-12-27T14:00:00+00:00"
     },
     {
-      "title": "Could Stellar’s Growing Adoption Push XLM to $1? Gemini AI Examines the Possibility",
-      "blurb": "This story is about a specific cryptocurrency, so it won't change your daily life right away. It mainly matters to people interested in digital assets.",
-      "tag": "Money",
+      "title": "Retool Gemini Helium",
+      "blurb": "This headline suggests a technical update to a specific AI tool, but without more information, it is unclear how it affects you.",
+      "tag": "Research",
       "impact": 1,
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObGh5QVFUZmh5dUNZdzlhWGZyWEoyczN0UE1hSXNWbXVQd09RYXlESDktRHBUeDhNa2FySDREX3VnaTQ3TnJ6YVFjYV9vOWQ2dGxMbHdfcFV1c2J2UmJSSmNLTXVKLWdLMGlLQVBOVzhRdnRxZTZ5OC0wSVIxNlUtOGEwSzNpR21vVHgxeVl2ajJhWW16OVZ6NjZBTDNyZkZRdHc5a25kTHI5MDV4Mm9DMW03M2JoYUI0TTFzMUR0QlMzUTVTYW51bWVmQWtlTVVFN1JoeHlB?oc=5",
-      "published": "2026-12-27T15:33:00+00:00"
+      "source": "App Developer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGR0R1ekdFZ2ZOVmdMM3MtSHZOUW10Qkg0YjNhT1hLbC1RNlNlWEpHNm5ZdmQ2N3R1WFYwdDhpMElvTnJzS1ZZWEF0aFBpUmYzUy0xTlQ4bUpneDQ2SU9rbUs1cy0?oc=5",
+      "published": "2026-12-27T16:30:48+00:00"
+    },
+    {
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "blurb": "AI models struggled to match human humor in a caption contest, even though they were good at wordplay. This shows a gap between how AI and people find things funny.",
+      "tag": "Creative",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "published": "2026-12-27T15:09:44+00:00"
     },
     {
       "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
@@ -182,6 +164,24 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
       "published": "2026-12-27T14:19:17+00:00"
+    },
+    {
+      "title": "Northwell’s CEO Has a Bigger Ambition for Google’s Gemini Than Just Saving Time",
+      "blurb": "The CEO of Northwell has a big goal for Google's Gemini that goes beyond just making things faster for you.",
+      "tag": "Health",
+      "impact": 1,
+      "source": "Inc.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTTVMZG40NUpEcFpzeVFIN2JnLWU3LUJWOWZtV1B0NkFrVEpIRUdZV3l1MDhIc3o3Ql91Q1k3NE1SeUxRaDFTRHhGblc0VVVBX3RkWldRUDVyWnlHUllrbkltNktTcmtlb2djRWpBdjdGNUg5alRUQXl5dlYta2xGS25LY1lGM0V0MF9zQjdCTFpLOG82RHZrUnQ5TDRvRWhrcE5aYWhxUURlMzUyOF9XdHE0MVN5VVBhaUhvRmQyaHo?oc=5",
+      "published": "2026-12-27T14:12:07+00:00"
+    },
+    {
+      "title": "Claude Or ChatGPT? Here's Why You Should Actually Use Both",
+      "blurb": "You should try both Claude and ChatGPT to see which AI tool works best for your specific needs.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Engadget",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wdFdUcXFMYjRfcE83b0wwS2lSbW9ndzFPQmQ4NXNscjE3RWdzZjBpRF9hX1YtSUVDYWh3bEdpLTByNjUtWnllZTkyUWUzTGdGYm1JVEdKblhtVTV5SmVfYWZULU9PODdwNnp4RWl3djE4bEtRV1I5OHhrMTA?oc=5",
+      "published": "2026-12-27T14:00:00+00:00"
     }
   ]
 }
