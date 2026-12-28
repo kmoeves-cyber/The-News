@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-28T02:27:06+00:00",
-  "next_update": "2026-12-28T04:17:00+00:00",
+  "updated": "2026-12-28T04:58:39+00:00",
+  "next_update": "2026-12-28T06:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
-    {
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "blurb": "Google is adding new protections to its AI models to prevent them from being used to break current encryption methods. This is a move to address growing security risks.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "published": "2026-12-27T18:35:03+00:00"
-    },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "blurb": "You should be aware that a major cyberattack involving AI has hit payment systems in China, putting personal data at risk across the Asia-Pacific region.",
@@ -20,6 +11,15 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "published": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "title": "Google Maps Is Getting Gemini AI In CarPlay",
+      "blurb": "You will get AI features from Gemini inside your car's navigation system. This will change how you use Google Maps while driving.",
+      "tag": "Cars",
+      "impact": 3,
+      "source": "InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+      "published": "2026-12-27T15:47:12+00:00"
     },
     {
       "title": "Watch ChatGPT’s Memory Feature Raises Privacy Concerns",
@@ -40,24 +40,6 @@
       "published": "2026-12-27T10:30:00+00:00"
     },
     {
-      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
-      "blurb": "You can now control 32 functions in the Polestar 4 using hands-free commands from Google Gemini.",
-      "tag": "Cars",
-      "impact": 2,
-      "source": "Motor1.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
-      "published": "2026-12-27T18:51:25+00:00"
-    },
-    {
-      "title": "The Important ChatGPT Security Settings You Should Be Using",
-      "blurb": "You should check your ChatGPT security settings to keep your information safe when using the service.",
-      "tag": "Privacy",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzgyTEdDRUZrWFpfMzVnWU5leDVnUktjOFA1dE9xcEFVVExqU2taOGwxX1JsUVcyVVowR3JTcnlwZzF4VGNlYk9DLXJ5enZmc0lOcmRGaGh5Q3hDbDYtUUJ2Sk9DdmFxMHc3MVJNTE5jMy1GcjR0UmZRdTNuYXVod3kxOThfOVJhVFB2Z0t3?oc=5",
-      "published": "2026-12-27T18:15:00+00:00"
-    },
-    {
       "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
       "blurb": "You should not rely on AI detectors like Pangram to tell if something was written by a person or AI. Testing shows these tools can be easily fooled.",
       "tag": "School",
@@ -76,13 +58,13 @@
       "published": "2026-12-27T23:04:18+00:00"
     },
     {
-      "title": "Indian courts have more than 50 million pending cases - can AI help?",
-      "blurb": "AI tools are being looked at to help speed up the massive backlog of legal cases in India. This could change how quickly you get justice.",
-      "tag": "Rules",
+      "title": "The Important ChatGPT Security Settings You Should Be Using",
+      "blurb": "You should check your ChatGPT security settings to keep your information safe when using the service.",
+      "tag": "Privacy",
       "impact": 2,
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T00:20:31+00:00"
+      "source": "Engadget",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzgyTEdDRUZrWFpfMzVnWU5leDVnUktjOFA1dE9xcEFVVExqU2taOGwxX1JsUVcyVVowR3JTcnlwZzF4VGNlYk9DLXJ5enZmc0lOcmRGaGh5Q3hDbDYtUUJ2Sk9DdmFxMHc3MVJNTE5jMy1GcjR0UmZRdTNuYXVod3kxOThfOVJhVFB2Z0t3?oc=5",
+      "published": "2026-12-27T18:15:00+00:00"
     },
     {
       "title": "DDG Says ChatGPT Can Replace Lawyers and Predicts College Will Be ‘Irrelevant’ Within 10 Years",
@@ -92,6 +74,15 @@
       "source": "Complex",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5",
       "published": "2026-12-27T22:41:25+00:00"
+    },
+    {
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "blurb": "AI tools are being looked at to help speed up the massive backlog of legal cases in India. This could change how quickly you get justice.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T00:20:31+00:00"
     },
     {
       "title": "Claude May Seem A Little Meaner Than ChatGPT, But It's For Your Own Good",
@@ -139,6 +130,24 @@
       "published": "2026-12-27T14:30:10+00:00"
     },
     {
+      "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+      "blurb": "Google is adding protections to its AI models to prevent them from being used to attack current encryption methods. This is a move to address growing security risks.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPanJjLV9FUlFhUU9ZU2lSaHFEY3ZEWkVDREU3cjNnaGFvQVhaOS16VzgtUWtFa3dfV1prZkxOY0ZkeWVvelBLMkp2TGx5bS1pRGZ2ZXgxSEFtSHNTemhrc3NHR0p4a0xqRXNYd1d4aW84cngtSFFSS1ZZc1YwbEFHNFlnNXF2WmRIaHMxVWFHUVhOdFFFUFFweXlIdVgxcDBKYnBtVENfeHpsdmdoczhHNmpzMUlvckpu?oc=5",
+      "published": "2026-12-27T22:33:00+00:00"
+    },
+    {
+      "title": "FEATURE -EARLY BIRD TICKET DEADLINE closing soon for Savannah’s Artificial Intelligence Event",
+      "blurb": "This is an announcement about a local AI event, so it doesn't affect your daily life right now.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Savannah Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWXFmcWswekxQVGZEODlkdkVUT2t1MWlFZXNHU0VRcHltM2lXbVVPckRmRHk5X0FLdTd4anRuYVp2RUJKbFQxU0wtM2E2TkxuU1NBZ19wTTZ5NC0wNTEyanBXVTJBZTk4Z2hUa01NWU10U19nRGxzM2paSmVSU25VY2JKLUpjT0EzUkhvOUNLcW1zU2dqSU9xOWlKMHpkelB1aTgtTGl4UTdYVm1MNS1VVm8tWUEyYWVzNkduZVhON1dFQ3NuLXVwUWVLdXA1NHVVOW5ocHhDUkVUdDZsaUhURmpqU2xOZ1pwVXM1eHk1UmpqRjZjVkpCRE5qbWVYd0Jfbm1QWVo1MWdHUWNfX0VDYThndE5YV2dEYVBzT3dGUXpLWTFQTUpHQ3VzdWQ?oc=5",
+      "published": "2026-12-28T04:45:27+00:00"
+    },
+    {
       "title": "How I work between Claude, ChatGPT, and Gemini without losing context",
       "blurb": "This article shares how to manage different AI tools like Claude, ChatGPT, and Gemini while keeping your conversation history organized.",
       "tag": "Apps",
@@ -173,15 +182,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
       "published": "2026-12-27T14:19:17+00:00"
-    },
-    {
-      "title": "Claude Or ChatGPT? Here's Why You Should Actually Use Both",
-      "blurb": "You should try both Claude and ChatGPT to see which AI tool works best for your specific needs.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Engadget",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wdFdUcXFMYjRfcE83b0wwS2lSbW9ndzFPQmQ4NXNscjE3RWdzZjBpRF9hX1YtSUVDYWh3bEdpLTByNjUtWnllZTkyUWUzTGdGYm1JVEdKblhtVTV5SmVfYWZULU9PODdwNnp4RWl3djE4bEtRV1I5OHhrMTA?oc=5",
-      "published": "2026-12-27T14:00:00+00:00"
     }
   ]
 }
