@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T04:58:39+00:00",
-  "next_update": "2026-12-28T06:17:00+00:00",
+  "updated": "2026-12-28T06:46:22+00:00",
+  "next_update": "2026-12-28T08:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,24 +13,6 @@
       "published": "2026-12-27T17:00:00+00:00"
     },
     {
-      "title": "Google Maps Is Getting Gemini AI In CarPlay",
-      "blurb": "You will get AI features from Gemini inside your car's navigation system. This will change how you use Google Maps while driving.",
-      "tag": "Cars",
-      "impact": 3,
-      "source": "InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
-      "published": "2026-12-27T15:47:12+00:00"
-    },
-    {
-      "title": "Watch ChatGPT’s Memory Feature Raises Privacy Concerns",
-      "blurb": "A new memory feature in ChatGPT raises questions about how your personal data is being stored and used.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHNyRXlQVTdJbkk1ci1ZcEUwQXp6Q3FVYThPbXBzT3ZLTXlTQU03MEdSYkRxZF9QMm5PRTRoV2NQMnMwbTA1N2NhSWlRa0NsQkc2Z2pvSDFRbGlCNmxGWm41aXZOanpYQUc1VC10Wi0xVTdFWDJNSWhRX3MwbjhiblVuOHRFYXp2Y0VUWXZocE9TQlhHNjY0dnVLMnU0TnhlTk5rVlp3?oc=5",
-      "published": "2026-12-27T14:55:13+00:00"
-    },
-    {
       "title": "It’s Official. I’m a Widget Guy Now",
       "blurb": "You can now use AI to create personalized widgets on your phone that feel tailored to your own space.",
       "tag": "Phones",
@@ -40,13 +22,13 @@
       "published": "2026-12-27T10:30:00+00:00"
     },
     {
-      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-      "blurb": "You should not rely on AI detectors like Pangram to tell if something was written by a person or AI. Testing shows these tools can be easily fooled.",
-      "tag": "School",
+      "title": "Google Maps Is Getting Gemini AI In CarPlay",
+      "blurb": "You will get AI features from Gemini inside your car's navigation system. This will change how you use Google Maps while driving.",
+      "tag": "Cars",
       "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-      "published": "2026-12-27T09:50:42+00:00"
+      "source": "InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+      "published": "2026-12-27T15:47:12+00:00"
     },
     {
       "title": "ChatGPT is working on a built-in Spotify music player",
@@ -55,7 +37,7 @@
       "impact": 2,
       "source": "TestingCatalog AI News",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5",
-      "published": "2026-12-27T23:04:18+00:00"
+      "published": "2026-12-27T23:04:27+00:00"
     },
     {
       "title": "The Important ChatGPT Security Settings You Should Be Using",
@@ -103,24 +85,6 @@
       "published": "2026-12-27T11:00:00+00:00"
     },
     {
-      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-      "blurb": "You can now turn simple text or pictures into walk-through, editable 3D scenes using this new tool.",
-      "tag": "Creative",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-      "published": "2026-12-27T09:54:10+00:00"
-    },
-    {
-      "title": "I used one Gemini prompt to organize my week, and it caught deadlines I'd forgotten",
-      "blurb": "You can use AI to help you organize your week and catch deadlines you might have missed.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFdYNDFsRWFlOHdDaWlYRFpvLW5LSWV3Z1FkTGtDQnZ6RXlOcjJKaVMwVmxkSHpWV20wTVFmUjA2a01lM2F5anRjNnZWM09EME9iWUlrcEVhY1VpNHJYbmdWMjdXdHAxeFROdFdZOWlkbHRMNkJOVmx0M29Gc1E2RHU1Tko5UXFxZDJOem16VnlhNXYyTkE?oc=5",
-      "published": "2026-12-27T13:45:10+00:00"
-    },
-    {
       "title": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
       "blurb": "You might see how different AI tools handle your personal information when you test them out.",
       "tag": "Privacy",
@@ -130,22 +94,13 @@
       "published": "2026-12-27T14:30:10+00:00"
     },
     {
-      "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
-      "blurb": "Google is adding protections to its AI models to prevent them from being used to attack current encryption methods. This is a move to address growing security risks.",
-      "tag": "Safety",
+      "title": "Google implements new safeguards for Gemini models to protect cryptographic security",
+      "blurb": "Google is adding new security updates to its Gemini AI to protect your private information from future hacking threats.",
+      "tag": "Privacy",
       "impact": 1,
-      "source": "SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPanJjLV9FUlFhUU9ZU2lSaHFEY3ZEWkVDREU3cjNnaGFvQVhaOS16VzgtUWtFa3dfV1prZkxOY0ZkeWVvelBLMkp2TGx5bS1pRGZ2ZXgxSEFtSHNTemhrc3NHR0p4a0xqRXNYd1d4aW84cngtSFFSS1ZZc1YwbEFHNFlnNXF2WmRIaHMxVWFHUVhOdFFFUFFweXlIdVgxcDBKYnBtVENfeHpsdmdoczhHNmpzMUlvckpu?oc=5",
-      "published": "2026-12-27T22:33:00+00:00"
-    },
-    {
-      "title": "FEATURE -EARLY BIRD TICKET DEADLINE closing soon for Savannah’s Artificial Intelligence Event",
-      "blurb": "This is an announcement about a local AI event, so it doesn't affect your daily life right now.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Savannah Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWXFmcWswekxQVGZEODlkdkVUT2t1MWlFZXNHU0VRcHltM2lXbVVPckRmRHk5X0FLdTd4anRuYVp2RUJKbFQxU0wtM2E2TkxuU1NBZ19wTTZ5NC0wNTEyanBXVTJBZTk4Z2hUa01NWU10U19nRGxzM2paSmVSU25VY2JKLUpjT0EzUkhvOUNLcW1zU2dqSU9xOWlKMHpkelB1aTgtTGl4UTdYVm1MNS1VVm8tWUEyYWVzNkduZVhON1dFQ3NuLXVwUWVLdXA1NHVVOW5ocHhDUkVUdDZsaUhURmpqU2xOZ1pwVXM1eHk1UmpqRjZjVkpCRE5qbWVYd0Jfbm1QWVo1MWdHUWNfX0VDYThndE5YV2dEYVBzT3dGUXpLWTFQTUpHQ3VzdWQ?oc=5",
-      "published": "2026-12-28T04:45:27+00:00"
+      "source": "SC Media",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRDFFUm1uNUhmQWF4cC1TNTQ1Y0hYQnNoM2dnVFktemN1Nkl5WTJ0MmZLSkdheFdsbUVzR21kMVNxOWM1ZXllb3BOUUF0NjZOUENzOUdVREdEUHlMQnVhNVNybE83anlZWDEzbjBKazlJd1UtSkxzMUwwQXdVNkVON25IcHpkV052dk9MT2UzMnZyVU5rcENwNjVhUzJaUGtlcm9rZF9TNUUyNmZld3B5c04xQXE?oc=5",
+      "published": "2026-12-27T23:50:31+00:00"
     },
     {
       "title": "How I work between Claude, ChatGPT, and Gemini without losing context",
@@ -157,6 +112,24 @@
       "published": "2026-12-27T22:00:10+00:00"
     },
     {
+      "title": "Prime Video’s 24-Part Dystopian Sci-Fi Thriller Delivers A Masterclass In Artificial Intelligence",
+      "blurb": "This story is about a TV show, not a new technology you will use. It shows how AI is portrayed in fiction.",
+      "tag": "Creative",
+      "impact": 1,
+      "source": "ScreenRant",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGRLWU9uMGF6d1NWSjQ0NVV3OElZcnMtUXRxU0V1c3FCSncyRVNVR3Vpd0JtTTBBSE1tUFZXdUJaN0UtREN6Y3FadHplcGN6em0wRkFFdWpfM2FURm9uX3JJbk03dEJEQWdsXzgzY3BkM2k4OHZpQVRQaW1KTGpwTTdORThYbTVGOFlmRllfNEVMc1oxRk5kRQ?oc=5",
+      "published": "2026-12-28T04:52:00+00:00"
+    },
+    {
+      "title": "FEATURE -EARLY BIRD TICKET DEADLINE closing soon for Savannah’s Artificial Intelligence Event",
+      "blurb": "This is an announcement about a local AI event, so it doesn't affect your daily life right now.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Savannah Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWXFmcWswekxQVGZEODlkdkVUT2t1MWlFZXNHU0VRcHltM2lXbVVPckRmRHk5X0FLdTd4anRuYVp2RUJKbFQxU0wtM2E2TkxuU1NBZ19wTTZ5NC0wNTEyanBXVTJBZTk4Z2hUa01NWU10U19nRGxzM2paSmVSU25VY2JKLUpjT0EzUkhvOUNLcW1zU2dqSU9xOWlKMHpkelB1aTgtTGl4UTdYVm1MNS1VVm8tWUEyYWVzNkduZVhON1dFQ3NuLXVwUWVLdXA1NHVVOW5ocHhDUkVUdDZsaUhURmpqU2xOZ1pwVXM1eHk1UmpqRjZjVkpCRE5qbWVYd0Jfbm1QWVo1MWdHUWNfX0VDYThndE5YV2dEYVBzT3dGUXpLWTFQTUpHQ3VzdWQ?oc=5",
+      "published": "2026-12-28T04:45:27+00:00"
+    },
+    {
       "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
       "blurb": "This article is a general look back at Android updates, so it doesn't detail a specific change you will see soon.",
       "tag": "Phones",
@@ -166,22 +139,22 @@
       "published": "2026-12-27T14:00:00+00:00"
     },
     {
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "blurb": "AI models struggled to match human humor in a caption contest, even though they were good at wordplay. This shows a gap between how AI and people find things funny.",
-      "tag": "Creative",
+      "title": "Claude Or ChatGPT? Here's Why You Should Actually Use Both",
+      "blurb": "You should try both Claude and ChatGPT to see which AI tool works best for your specific needs.",
+      "tag": "Apps",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "published": "2026-12-27T15:09:44+00:00"
+      "source": "Engadget",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wdFdUcXFMYjRfcE83b0wwS2lSbW9ndzFPQmQ4NXNscjE3RWdzZjBpRF9hX1YtSUVDYWh3bEdpLTByNjUtWnllZTkyUWUzTGdGYm1JVEdKblhtVTV5SmVfYWZULU9PODdwNnp4RWl3djE4bEtRV1I5OHhrMTA?oc=5",
+      "published": "2026-12-27T14:00:00+00:00"
     },
     {
-      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "blurb": "You need to watch for hidden ways bad actors could secretly control AI models by subtly changing how they are trained.",
-      "tag": "Safety",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "blurb": "You should watch how trade rules affect global tensions regarding computer chips and Taiwan.",
+      "tag": "Rules",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "published": "2026-12-27T14:19:17+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "2026-12-27T22:15:00+00:00"
     }
   ]
 }
