@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-27T20:50:24+00:00",
-  "next_update": "2026-12-27T22:17:00+00:00",
+  "updated": "2026-12-28T00:04:39+00:00",
+  "next_update": "2026-12-28T00:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
-    {
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "blurb": "Google is adding new protections to its AI models to prevent them from being used to break current encryption methods. This is a move to address growing security risks.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "published": "2026-12-27T18:35:03+00:00"
-    },
     {
       "title": "The important ChatGPT security settings you should be using",
       "blurb": "You can control how ChatGPT uses your data by turning off memory, ads, location tracking, and app connections in its settings.",
@@ -40,6 +31,33 @@
       "published": "2026-12-27T10:30:00+00:00"
     },
     {
+      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
+      "blurb": "You can now control 32 functions in the Polestar 4 using hands-free commands from Google Gemini.",
+      "tag": "Cars",
+      "impact": 2,
+      "source": "Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
+      "published": "2026-12-27T17:21:18+00:00"
+    },
+    {
+      "title": "ChatGPT arrived after young workers had already lost ground in AI-exposed jobs",
+      "blurb": "This suggests that some jobs vulnerable to AI might already be in decline before tools like ChatGPT became widely available.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "CryptoSlate",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVJRlRPOUFNcmdmZk0xT0tqWjhXazRLV2UyRFluWHdvYkRSUW5oTVgtUmtXZmdXR2RqTmcySGhvNGhGR1ZFR1dSRGx6NG5ISGo4Z0pDUGN4ak5JRzZ0a2syN2FyRkpFbkkxb1FlUXJ3SWstYWpyalFuWko2X1MyNElpd3BpVUZseGM4RWZ4dUJ0VFp5bDhDTVEtamJSTUFYOVZXR2lR?oc=5",
+      "published": "2026-12-27T21:00:12+00:00"
+    },
+    {
+      "title": "ChatGPT is working on a built-in Spotify music player",
+      "blurb": "You might get a music player built right into ChatGPT soon. This could change how you use the app.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "TestingCatalog AI News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5",
+      "published": "2026-12-27T23:04:18+00:00"
+    },
+    {
       "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
       "blurb": "You should not rely on AI detectors like Pangram to tell if something was written by a person or AI. Testing shows these tools can be easily fooled.",
       "tag": "School",
@@ -49,22 +67,22 @@
       "published": "2026-12-27T09:50:42+00:00"
     },
     {
-      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
-      "blurb": "You can choose a chatbot that prioritizes accuracy over being overly friendly. This means you get more reliable answers from AI.",
+      "title": "DDG Says ChatGPT Can Replace Lawyers and Predicts College Will Be ‘Irrelevant’ Within 10 Years",
+      "blurb": "You should watch how AI tools might change the legal profession and the value of a college education.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "Complex",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5",
+      "published": "2026-12-27T22:41:25+00:00"
+    },
+    {
+      "title": "Claude May Seem A Little Meaner Than ChatGPT, But It's For Your Own Good",
+      "blurb": "You might find that a different AI assistant, Claude, is more direct in its responses compared to ChatGPT. This could change how you interact with AI tools.",
       "tag": "Apps",
       "impact": 2,
       "source": "Engadget",
-      "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSTE2aE5LZ2k0WGhZZThwcUZkM1A4OXlOQWJWeGVIc2dpVXo3QXYycUdlSnc0UkVrLVNEcGVtRlpCRkdVOEdQMl80WkVoT0NfbEg2Y21kQ2lCbm1jWFl3cUIzbWNUQi1CRGowemdSZnFrOWhwLXFlN0ZPUXBvQQ?oc=5",
       "published": "2026-12-27T16:15:00+00:00"
-    },
-    {
-      "title": "Modder Uses ChatGPT & Codex To Unlock Hidden MSI QD-OLED Monitor Features, Tripling SDR Highlight Brightness & Reducing VRR Flicker",
-      "blurb": "You can use AI tools to unlock hidden picture quality settings on your monitor, making images brighter and smoother.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "Wccftech",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVW84YjFZQ0VwSTdpVGFBR0J6cWpBZF84TVdtdDRxcUExTWNFRlpONFN3TjFnc2FXMnhQakZHYjY0ejNMWDNhYU02cWExbmIyaVJFdTRrbXNvUGxVT01uTXdFVFBVT1VRYTItQVZSekRtNXQzZm5LY1pjdkJ4dGtJc1BCZmFIVFhlYWlqY3JYRkpmS0lPRW1OVGdnMWlSd3M1TEVqV0FSOFBhdVZ3ZlIxZVdZQlhTMzhSZE55UG5jaV9wNDhJa2ZTNktkaXhwZG1wbHV1dmpkUk15M0swdUEzMjBR0gHnAUFVX3lxTE9xSWVydXU5ZUl5WjdoYTMzTE05ZUdMNGp0aFlkS1J4bi1XQzg0czRrMGtaa2VvZnZMa2FFR2VmMVlHZHJyQ3ozT0tJazRvd19XRWFvcFl5eHdJUXhzNE1sUTIyNV9MVVpWM1V0Q0JZSGZLQUlfa1QxYkJwOXZBWjZFcWh1Y0ZyMk02cDFRQ3JZeWJxeTlHMUFBMkNCSVg0cTd4WnpWS09LU1ZGTm9qVXdrMlJsNGFYNXBiS2JzVkM5emhNSENyZVhobzR1Yk9tbFNaNUp1bUp4VF9ubXgyTHprV0pXUXBETQ?oc=5",
-      "published": "2026-12-27T17:13:49+00:00"
     },
     {
       "title": "Vibe Printing Is the Future of Manufacturing",
@@ -94,15 +112,6 @@
       "published": "2026-12-27T09:54:10+00:00"
     },
     {
-      "title": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
-      "blurb": "You might see how different AI tools handle your personal information when you test them out.",
-      "tag": "Privacy",
-      "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5",
-      "published": "2026-12-27T14:30:10+00:00"
-    },
-    {
       "title": "I used one Gemini prompt to organize my week, and it caught deadlines I'd forgotten",
       "blurb": "You can use AI to help you organize your week and catch deadlines you might have missed.",
       "tag": "Apps",
@@ -112,13 +121,40 @@
       "published": "2026-12-27T13:45:10+00:00"
     },
     {
-      "title": "AgentMsgr Launches an AI Agent Team Workspace for ChatGPT and Claude Users",
-      "blurb": "You can now use an AI agent team workspace with ChatGPT and Claude. This is a new tool for managing AI interactions.",
+      "title": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
+      "blurb": "You might see how different AI tools handle your personal information when you test them out.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5",
+      "published": "2026-12-27T14:30:10+00:00"
+    },
+    {
+      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+      "blurb": "Google is adding new protections to its AI models to stop them from helping hackers break common encryption methods.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "SRN News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYjB2N1o1aTFLOUR5MTE3MTMteXUwNlRqU1lOVVljUmd1RmdiNGE0REFPUFhKZzRWek1KZV9hU01kRUJ5RThmejJLd21QazNMajNuMUhpNHZtalduX19uYm9TUkRYRGdaOVRHd05XYWNrVG9LSTdtMVVZRXlKN19yOUxSd0ZuTVZyeHc?oc=5",
+      "published": "2026-12-27T22:45:09+00:00"
+    },
+    {
+      "title": "How I work between Claude, ChatGPT, and Gemini without losing context",
+      "blurb": "This article shares how to manage different AI tools like Claude, ChatGPT, and Gemini while keeping your conversation history organized.",
       "tag": "Apps",
       "impact": 1,
-      "source": "Florida Today",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeDdwU1JBNkxIbDU0aW1qbGp2dGpKXzhvcDdvd3hOMmJleXR3cjFjSWNhbUtjbEMtRGktZk40YnZsS2lDMUhyUUNvWjFWZVBtYjNlX0RmWFhPWnZ0MWs2Y2M2TV9NWV95ZWgzVE54cnYzM1gzTi11NzJEa0p6eXZQR1l0VDZHV1BCSGxRLTdCOHA3amltb0Z6S2JjX0d5NDFLUFRtQ0Q5MFJ4MU9XdmZFNnVUc0luQ1JFeGVKQjlxMWM1S1pReUxrQWFpdw?oc=5",
-      "published": "2026-12-27T20:00:05+00:00"
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnpKaWc4Qk1OdU9ZM18zaE9CRE00V1FkYjVLNUYxbVJpbkdtSFdNYVYwQUp4alhDR2RGU1d2NWRZdFhfRzZ0ZmVCZXVZVTM0RHFackV4aTNpd0IzZmtTczYzNjZOMDVWQlZrNW1iT201cTZ3Qk5uSWs4NnZ0a285NjBQcEdEdDZ0NzZ6ZkdUVlhyaXRVN0JvVmtjaVNONmc?oc=5",
+      "published": "2026-12-27T22:00:10+00:00"
+    },
+    {
+      "title": "AgentMsgr Launches an AI Agent Team Workspace for ChatGPT and Claude Users",
+      "blurb": "You can now use a team workspace for AI agents within ChatGPT and Claude. This is a new tool for organizing AI work.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "Kitsap Sun",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdklJS0oxZHhVbW1qVTg1MXhUbW1XYnI0cHZ6MXQ5cWZoeDY1R1NudW9hMVdHQXE4blZiaUZBcUhuRXV4NWc4ZGZmUERYNHBDdjJVdGhsTDVBYmZzSzJna2JWQlVMNlN5a1hYV19qS0IyandrWmxQTnltR1htQ1NudzJ0S1pkY1VUUTVEaWVzdEVmaWNUdk9jS202a1UwdkwtWkNQRzJxaTAtZVFuMDJRWlRzS2JHWGFPRGQ3M1gwaTJ3cXVVOEpZ?oc=5",
+      "published": "2026-12-27T19:55:03+00:00"
     },
     {
       "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
@@ -128,15 +164,6 @@
       "source": "9to5Google",
       "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
       "published": "2026-12-27T14:00:00+00:00"
-    },
-    {
-      "title": "Could Stellar’s Growing Adoption Push XLM to $1? Gemini AI Examines the Possibility",
-      "blurb": "This story is about a specific cryptocurrency, so it won't change your daily life right away. It mainly matters to people interested in digital assets.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObGh5QVFUZmh5dUNZdzlhWGZyWEoyczN0UE1hSXNWbXVQd09RYXlESDktRHBUeDhNa2FySDREX3VnaTQ3TnJ6YVFjYV9vOWQ2dGxMbHdfcFV1c2J2UmJSSmNLTXVKLWdLMGlLQVBOVzhRdnRxZTZ5OC0wSVIxNlUtOGEwSzNpR21vVHgxeVl2ajJhWW16OVZ6NjZBTDNyZkZRdHc5a25kTHI5MDV4Mm9DMW03M2JoYUI0TTFzMUR0QlMzUTVTYW51bWVmQWtlTVVFN1JoeHlB?oc=5",
-      "published": "2026-12-27T15:33:00+00:00"
     },
     {
       "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
@@ -155,33 +182,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
       "published": "2026-12-27T14:19:17+00:00"
-    },
-    {
-      "title": "ChatGPT Predicts Which Cryptocurrency Under $1 Could Gain the Most in 2027",
-      "blurb": "You can use ChatGPT to get predictions on which low-priced cryptocurrencies might grow the most by 2027.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdWQzRkNjNE4yZjRrcFlYX3VsUF94QzBOd0tmTXpLNEc2d2dPQThZS3h2VkxldzloSHMzcU8zcVVWRHluVGotUzVjYVo4ekdzN1lfX0NGcXNUUkhOZXdDYndacjRSSDY0QkpGOF90MG9FdUZkcUtJUWFVYlc1eGo4OE9QUVc0aHkteWp4WEFQdmdNMm9oTVN0NVZPM04tV0ZQOFJ3TndHQUtLLXFGR2dUM0NjZHRmSkN4OGFqQS1WbXAybndtMk1NMjJjX08?oc=5",
-      "published": "2026-12-27T13:59:00+00:00"
-    },
-    {
-      "title": "Florida Supreme Court cites artificial intelligence in need for new judges",
-      "blurb": "The court is looking at how AI fits into the legal system. This could change how legal decisions are made in the future.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "chronicleonline.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTkJOMmE2MWNEQXljLU9tcmh1UV82bm11ZTNuWEZLbTZrSDRreXMwOUVCckw5dnZybFhLekVPY29UY2tfZW5pZVBLVGh0N1M3cmQ2LUpVaG12NHhNUWUtblZHLW5GaXJlczJVbkRmczVESGVGZ0VkWmZwRTJIdnc0REtubHJEblRzaF81VGRyUUNKdGtjWnZyNmU1RTNNTE1IaGx3YkMtakZRY1NvQnR3WVdWWlVlSHFfUUZfLUFCdmNiclBTZG05STZ4MzZvbTNBOGRxTUoyY0k0Ql9fVUtQTzRNT3hrWmRBLURyMVh6MjgyaEtaWTczZjNNcw?oc=5",
-      "published": "2026-12-27T15:30:00+00:00"
-    },
-    {
-      "title": "Claude Or ChatGPT? Here's Why You Should Actually Use Both",
-      "blurb": "You should try both Claude and ChatGPT to see which AI tool works best for your specific needs.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Engadget",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wdFdUcXFMYjRfcE83b0wwS2lSbW9ndzFPQmQ4NXNscjE3RWdzZjBpRF9hX1YtSUVDYWh3bEdpLTByNjUtWnllZTkyUWUzTGdGYm1JVEdKblhtVTV5SmVfYWZULU9PODdwNnp4RWl3djE4bEtRV1I5OHhrMTA?oc=5",
-      "published": "2026-12-27T14:00:00+00:00"
     }
   ]
 }
