@@ -1,25 +1,43 @@
 {
-  "updated": "2026-12-28T15:15:49+00:00",
-  "next_update": "2026-12-28T16:17:00+00:00",
+  "updated": "2026-12-28T17:25:54+00:00",
+  "next_update": "2026-12-28T18:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Google Restricts Gemini From Helping Crack Encryption",
-      "blurb": "Google is adding safety rules to its AI to stop it from helping people break digital locks. This is a move to protect your online security.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "Dataconomy",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekthZUQwWHVBOUZpcjlTVGVJMUNWSy13eGJzRWhOMXlTT3lpQUwtcmgzNVh1LTV1TF9Na3lON3BnQzlNTFluYmdlcmswMnQzeVBJWUVpLWtzS0NmTUlTdHA0M3pabS1sS1NVcWR2UkFnU09CUXJnQ3B2ckd6OHotYmVvTHJ1X0w3V1FoS3VsZDhUQQ?oc=5",
-      "published": "2026-12-28T14:34:01+00:00"
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "blurb": "You should watch how Anthropic handles user data collection in its apps after a user reported tracking activity.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "published": "2026-12-28T15:38:17+00:00"
+    },
+    {
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "blurb": "You could be held responsible for mistakes made by AI agents, even if you didn't control them. Experts say the current system puts the blame on users.",
+      "tag": "Rules",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "published": "2026-12-28T15:14:57+00:00"
     },
     {
       "title": "Position Edge Launches Service Showing Local Businesses Whether ChatGPT Recommends Them",
-      "blurb": "You can now see if AI tools suggest local businesses in your area. This service helps you find recommendations for shops and services near you.",
+      "blurb": "You can now see if AI tools recommend local businesses in your area. This service helps local businesses get noticed by AI.",
       "tag": "Search",
       "impact": 2,
-      "source": "The Des Moines Register",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORkJCbENlMGJzeXMyOU1lbjhEdjBZS1JEZEowSTNBMGpZaktIUXNYZ2NNYkZOVUNqUXZUTkE2aF9wWnlBbUtWR3hsVEZ1ZHFQNDdEaDJhME1QYUMtYkMtZUpVOWZvNFhRZGZ1bzZWaHlEdDd0VHM3RkVHMV9ZVFRLcnZBaHliVk9SQXRuek44Vi1FOFhYSHBGaWxjNmpIaFVnNy1ZSzlGSzJtVkkycnV1X3BPWDhrT1NhV0hLaHo5TS0xS1R4U1NEYWNRc09QWm9YOHRtcWNUUGRqak4xUjVxajlTcw?oc=5",
-      "published": "2026-12-28T14:51:03+00:00"
+      "source": "Florida Today",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdkNqbGRfZ0lENTdtYUY4cFZzYkc4QllXcTBqWVNaZWJXdlYxYXliSFNwM21Ec2FqRGRyZG9yQk5RV0EwaUJ2eHpLd2dqY3FFS051VkV0RVFhZUszd0p5eG1UMTB3dEY4RE9UcndhRlRwRk13RXNseGZFcjZVSVU3Q3J1VzlWLWczamllNzdVZjBFVmpsdVg0cmNTOEc1ZHhBUXBKRUtmYnhmNy1vOVFXRm1GVnNFSUt3dW9ESFR4U2V1cERhRmJLQ1pPZFdFU05iNkJ1Zk1STGlZRXAw?oc=5",
+      "published": "2026-12-28T14:50:07+00:00"
+    },
+    {
+      "title": "OpenAI Expands ChatGPT’s Financial Tools With GPT-6.3 Astra",
+      "blurb": "OpenAI is adding more financial capabilities to ChatGPT with its new update. Watch for how these tools might change how you manage money.",
+      "tag": "Money",
+      "impact": 2,
+      "source": "TechRepublic",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmZoMG1MOGZKZDVzUTlTTVpDSDc4SlUtelVDSlI3dDhEUC1MZXZUZTk3ZkJWVXRtWVVzMjdFTWhnUlR2QXB5dWZwWk84ZG44Tk5jOEozWjBkN3oyX1lEQWhhUUp5bDlPY0tfdFFMMERrNHhScmZJczNWV25CUlpaajV4SkZNMUNDQVd6TWdCYUU5anZXc1VvNjhDRDg?oc=5",
+      "published": "2026-12-28T16:42:19+00:00"
     },
     {
       "title": "The year AI broke our faith in the written world",
@@ -40,15 +58,6 @@
       "published": "2026-12-28T11:11:06+00:00"
     },
     {
-      "title": "Dropbox and ChatGPT Team Up to Enhance Campaign Planning with AI Insights",
-      "blurb": "You can now use AI insights from ChatGPT within Dropbox to help you plan your marketing campaigns.",
-      "tag": "Work",
-      "impact": 2,
-      "source": "Small Business Trends",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3BNaUNYWG52QUhCRW9sV3pheGNxdThwdGxkd3hjQkFFblJuVVZqU2lqOVlCNWVhRGZhNTJPVHlBRFVtY3hKeWhXalFIOWVGME5wdlpQWW96SHpSREVzbnh5SGdEX0NRQmpaQ3NGTWtFVVotenFkeDRyUVZaTGp5SFRlMFgwUlRMRWs5SFVQTTZBSzEwQTgtY1FPNVhsYmVyZkU4?oc=5",
-      "published": "2026-12-28T14:42:00+00:00"
-    },
-    {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "blurb": "You should be aware that a major cyberattack involving AI has hit payment systems in China, putting personal data at risk across the Asia-Pacific region.",
       "tag": "Privacy",
@@ -58,22 +67,13 @@
       "published": "2026-12-27T17:00:00+00:00"
     },
     {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "blurb": "You can now use AI to create personalized widgets on your phone that feel tailored to your own space.",
-      "tag": "Phones",
+      "title": "Dropbox and ChatGPT Team Up to Enhance Campaign Planning with AI Insights",
+      "blurb": "You can now use AI insights from ChatGPT within Dropbox to help you plan your marketing campaigns.",
+      "tag": "Work",
       "impact": 2,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "published": "2026-12-27T10:30:00+00:00"
-    },
-    {
-      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-      "blurb": "You should not rely on AI detectors like Pangram to tell if something was written by a person or AI. Testing shows these tools can be easily fooled.",
-      "tag": "School",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-      "published": "2026-12-27T09:50:42+00:00"
+      "source": "Small Business Trends",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3BNaUNYWG52QUhCRW9sV3pheGNxdThwdGxkd3hjQkFFblJuVVZqU2lqOVlCNWVhRGZhNTJPVHlBRFVtY3hKeWhXalFIOWVGME5wdlpQWW96SHpSREVzbnh5SGdEX0NRQmpaQ3NGTWtFVVotenFkeDRyUVZaTGp5SFRlMFgwUlRMRWs5SFVQTTZBSzEwQTgtY1FPNVhsYmVyZkU4?oc=5",
+      "published": "2026-12-28T14:42:00+00:00"
     },
     {
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
@@ -94,31 +94,22 @@
       "published": "2026-12-28T13:00:00+00:00"
     },
     {
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "blurb": "You can now make toys and home items at home using AI and 3D printers instead of relying on overseas factories.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "published": "2026-12-27T11:00:00+00:00"
-    },
-    {
-      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-      "blurb": "You can now turn simple text or pictures into walk-through, editable 3D scenes using this new tool.",
-      "tag": "Creative",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-      "published": "2026-12-27T09:54:10+00:00"
-    },
-    {
-      "title": "The Human Cost Of Artificial Intelligence",
-      "blurb": "This headline suggests there are serious issues regarding AI that could affect you. More details are needed to explain what that means for your daily life.",
+      "title": "Google DeepMind Begins Blocking Gemini From Helping Crack Encryption",
+      "blurb": "Google is adding new safety rules to its AI models to prevent them from being used to break current encryption methods. This is a move to address growing security risks.",
       "tag": "Safety",
       "impact": 1,
-      "source": "Dallas Express",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3dobFZHZlBoVmpHTldpbEdEaTNfTHhCUDF6SjZMQmloVThaS0dJdC02US1mNWswWkpCMzhSeDdUdEszdXFsLUJ4X1RKV1FZZTI0WUxqbWNOcm5vTVhwaVFQRFppV3o2ZEFxeG9mZDhxbHV5S1BNaEhhV1JKTjlmbldqb1g?oc=5",
-      "published": "2026-12-28T13:03:28+00:00"
+      "source": "Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSEZueDRpMld5eFlCcVc5SUtLeXNqMzRNZTIweklhWGM5ZDc0ZFA0UWtGZHhRd0tDdU9Oa1E5Y19UYklPYW1EREtpWF85ZFhEN2NNaGZxWVVnRGZMa0dENkgxX0Q1R1FzQUFjdXo1eGhxa2FFMWJxcWZLNmtkdUpISFp2QjUzNFZJTHF3?oc=5",
+      "published": "2026-12-28T14:24:26+00:00"
+    },
+    {
+      "title": "STC Launches Artificial Intelligence Programs to Meet Growing Industry Demand",
+      "blurb": "This news is about a specific company launching AI programs. It doesn't detail how your daily life will change yet.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "Rio Grande Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNElhXy0tUG5JeFJ1UEpXR1lQazFIbmNJdWNQZm9vczg2SVBqYWEwYjV0eUxyR294WjhMR3dZUFlKMkk1cFVhVVJ2ZE1qQV9UQWF0TEFEb2g1TWdwTU1LYmZIempYcFN0Ym1wWmptdzNzUjZNMkRJaVlsZEN5RGFOdzZUOWREVnV5OU9BN052cGY0NnBkV1BKb2Jqb09nZktWNHZqVTV6YVRjSUVZTHg3a09WZ0o3VzYtLU8zTEVB?oc=5",
+      "published": "2026-12-28T12:17:46+00:00"
     },
     {
       "title": "2026 was the year that AI changed security forever",
@@ -130,22 +121,13 @@
       "published": "2026-12-28T13:00:38+00:00"
     },
     {
-      "title": "ChatGPT Dots Can Follow Meetings: What IT Should Check",
-      "blurb": "This is a technical note for IT staff, so it doesn't directly change anything for you right now.",
-      "tag": "Work",
+      "title": "Your Android phone’s USB-C port is surprisingly handy: 7 clever ways to use it",
+      "blurb": "You can use your phone's USB-C port for more than just charging. Discover seven practical ways to unlock its full capabilities.",
+      "tag": "Phones",
       "impact": 1,
-      "source": "TechRepublic",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzNJbnRDVEV6RV9HZVhoOGdSVFR3RVYwSmVENWhBYU55YWdGNlVBQ194dm9IazVCY2tqSE5sRHlpM0F1TWhLT21NV3MzVWRGVnlNbVdqbDN5bEVTYWxzV3djaVI1eDhJMGxDWm1XUXpKc1hfeENTTVBHcUFtT0hoRVhKRjU1VDd0?oc=5",
-      "published": "2026-12-28T14:02:40+00:00"
-    },
-    {
-      "title": "Compare Claude, Gemini, ChatGPT, and More Side by Side With ChatPlayground AI for Life for $54.97",
-      "blurb": "You can compare different AI tools like Claude, Gemini, and ChatGPT using ChatPlayground AI for a set price.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Entrepreneur",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUVFQVQ0RDNZbEJGeVN6dHloMmRoWVV6QUdkb2VmdzFlZFZGMlYyaEFxcm1iODJxVmc0SzBsTnMwTDVKSzR1MUtvYzBLMHJBR29ON3FNazJvU2lMVVo1SnVFZ3BWMUJZbHdmWVlsdzZBRFdTbUtqVURkWTVFMFVQb2JuOUJManlOa1ZjNDhPNEVJdlNyWGhpN1NDekRlZEY4MTlYVzhFZVphQ3Q4aHlDek9pUHBmakY1ZUV1Zm51bzRlLXVNajRDV2IyQUg4eUs4anYzbEpmTjc?oc=5",
-      "published": "2026-12-28T14:00:00+00:00"
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/",
+      "published": "2026-12-28T16:59:42+00:00"
     },
     {
       "title": "The AI race to where?",
@@ -166,22 +148,40 @@
       "published": "2026-12-28T11:45:23+00:00"
     },
     {
-      "title": "ChatGPT Enterprise",
-      "blurb": "This is about a version of ChatGPT for businesses, so it doesn't directly change your personal phone or apps right now.",
-      "tag": "Work",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "blurb": "You won't see immediate changes to your phone or apps from this decision. This affects international trade rules regarding advanced AI technology.",
+      "tag": "Rules",
       "impact": 1,
-      "source": "PPC Land",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WWERJRDZiUzdBVDBXTFJ4dDdBX0Y3bzZ5V2ZncmgyZ25BdjRHWFlIUjkyWkI3aGxjZ3gzNkJFWExUR19yYU4wZVBTaHI?oc=5",
-      "published": "2026-12-28T13:50:20+00:00"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "published": "2026-12-28T15:13:10+00:00"
     },
     {
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "blurb": "AI is starting to challenge the field of mathematics. This suggests that even complex, abstract areas are becoming subject to AI advancements.",
-      "tag": "Research",
+      "title": "ChatGPT Dots Can Follow Meetings: What IT Should Check",
+      "blurb": "This is a technical note for IT staff, so it doesn't directly change anything for you right now.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "TechRepublic",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzNJbnRDVEV6RV9HZVhoOGdSVFR3RVYwSmVENWhBYU55YWdGNlVBQ194dm9IazVCY2tqSE5sRHlpM0F1TWhLT21NV3MzVWRGVnlNbVdqbDN5bEVTYWxzV3djaVI1eDhJMGxDWm1XUXpKc1hfeENTTVBHcUFtT0hoRVhKRjU1VDd0?oc=5",
+      "published": "2026-12-28T14:02:43+00:00"
+    },
+    {
+      "title": "Compare Claude, Gemini, ChatGPT, and More Side by Side With ChatPlayground AI for Life for $54.97",
+      "blurb": "You can compare different AI tools like Claude, Gemini, and ChatGPT using ChatPlayground AI for a set price.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUVFQVQ0RDNZbEJGeVN6dHloMmRoWVV6QUdkb2VmdzFlZFZGMlYyaEFxcm1iODJxVmc0SzBsTnMwTDVKSzR1MUtvYzBLMHJBR29ON3FNazJvU2lMVVo1SnVFZ3BWMUJZbHdmWVlsdzZBRFdTbUtqVURkWTVFMFVQb2JuOUJManlOa1ZjNDhPNEVJdlNyWGhpN1NDekRlZEY4MTlYVzhFZVphQ3Q4aHlDek9pUHBmakY1ZUV1Zm51bzRlLXVNajRDV2IyQUg4eUs4anYzbEpmTjc?oc=5",
+      "published": "2026-12-28T14:00:00+00:00"
+    },
+    {
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "blurb": "You should be aware of who is making the internet feel more dangerous. This report lists figures who increased online risks.",
+      "tag": "Safety",
       "impact": 1,
       "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-      "published": "2026-12-28T11:00:00+00:00"
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "published": "2026-12-28T10:00:00+00:00"
     }
   ]
 }
