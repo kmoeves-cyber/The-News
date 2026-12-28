@@ -2,24 +2,6 @@
  "version": 1,
  "model": "gemma4:e4b-it-qat",
  "blurbs": {
-  "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": {
-   "blurb": "You can now access data from an investigation into deaths at the US-Mexico border for your own analysis.",
-   "tag": "Research",
-   "impact": 1,
-   "at": "2026-12-24T07:22:38+00:00"
-  },
-  "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/": {
-   "blurb": "You won't see an immediate change to how Grammarly works because of this settlement. The company is paying a large sum to resolve a lawsuit.",
-   "tag": "Apps",
-   "impact": 1,
-   "at": "2026-12-24T07:22:58+00:00"
-  },
-  "https://www.theverge.com/features/1055139/no-human-in-the-loop": {
-   "blurb": "This story discusses a very advanced school concept, but it doesn't detail how it affects you right now.",
-   "tag": "School",
-   "impact": 1,
-   "at": "2026-12-24T07:23:18+00:00"
-  },
   "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": {
    "blurb": "You can now ask AI to create full soundscapes for videos and games just by typing what you want to hear.",
    "tag": "Creative",
@@ -1549,33 +1531,21 @@
    "tag": "Creative",
    "impact": 1,
    "at": "2026-12-28T06:46:22+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcTJCTDU1V3F4VVB2YjhLT0loS3BTVVBHMUVyUmoxOER4SDVEZXhKeXpfQV8yYkxuRXk2bGVXa05OMWYtS2otWG5YdDNlWDlObVJsUElWcVA1TmppT19tdXpqM2paajZ2Qm16TkVYNUJBdS1GYkVmaElfQjVSZzJMRmRIbkRSWnJHWkFaM2I2ZkFqTjhHQ2lOOEEtQlVTSnJtMllwa01xYVFYR0tib3VWeFRTcFA5X1lUVHI5VF9EaWg1WmR1VjFreFdPUG1ERUpNb2hGSnE3by1HeVJ1aEdTY3R6RkdsTU5vT21WX0h4UFpKUQ?oc=5": {
+   "blurb": "This research focuses on how to teach AI to think step-by-step when used in medical training. It is aimed at improving how future doctors use AI.",
+   "tag": "Health",
+   "impact": 1,
+   "at": "2026-12-28T08:49:52+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLXFYdWFuTV9jWUdlOGRta29fLTBKb0xXd20yeUNkUVp1VldaOTh1WmZxR1lESG9HcTJ2d3lUbmZJUG9POHNwUGw4WG5IQkpRYnloUHZkUzhjYW9uRnpOb215NEZzWDNoUU5WNkFKenY2c1daQUgwekhidHpHMGU1TGhDQVR6d3dENGZlRjh4Q2dyTWRjUU1fVXRfSQ?oc=5": {
+   "blurb": "This study looks at how the rise of ChatGPT is changing how people manage things in science. It mainly matters to researchers and academics.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-28T08:50:02+00:00"
   }
  },
  "same": {
-  "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/ | https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/": {
-   "same": false,
-   "at": "2026-12-24T07:21:47+00:00"
-  },
-  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ | https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": {
-   "same": false,
-   "at": "2026-12-24T07:21:53+00:00"
-  },
-  "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss | https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
-   "same": false,
-   "at": "2026-12-24T07:21:59+00:00"
-  },
-  "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss | https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
-   "same": true,
-   "at": "2026-12-24T07:22:05+00:00"
-  },
-  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ | https://www.theverge.com/features/1055139/no-human-in-the-loop": {
-   "same": false,
-   "at": "2026-12-24T07:22:12+00:00"
-  },
-  "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/ | https://www.theverge.com/features/1055139/no-human-in-the-loop": {
-   "same": false,
-   "at": "2026-12-24T07:22:19+00:00"
-  },
   "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/ | https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": {
    "same": false,
    "at": "2026-12-24T08:56:38+00:00"
@@ -5819,6 +5789,38 @@
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5 | https://news.google.com/rss/articles/CBMitAFBVV95cUxQRDFFUm1uNUhmQWF4cC1TNTQ1Y0hYQnNoM2dnVFktemN1Nkl5WTJ0MmZLSkdheFdsbUVzR21kMVNxOWM1ZXllb3BOUUF0NjZOUENzOUdVREdEUHlMQnVhNVNybE83anlZWDEzbjBKazlJd1UtSkxzMUwwQXdVNkVON25IcHpkV052dk9MT2UzMnZyVU5rcENwNjVhUzJaUGtlcm9rZF9TNUUyNmZld3B5c04xQXE?oc=5": {
    "same": false,
    "at": "2026-12-28T06:46:04+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU1ZSQ19jc05MNDRxM0hqenZJVTk4aFNIX3B1T0tFS1lmbmdCNXBIVGxIX25OYnVXNi1pdWdnVEVNcmtmUkNrSkNjdkZRX0VVWDJaS3JhaWREU1oybi1tQ0RoVnZ0VGg2LU5tWERtcjY5R0VrT0VmTEN6MkxWRGdQZ0lJZ0hWbHF5ZFlHWkFmc2FleldEN2RxVXFn?oc=5 | https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": {
+   "same": true,
+   "at": "2026-12-28T08:49:27+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOWdRRHp1UllnQktYOC1ZNkxUWTV1RkFsYUlMdURteUxzLWxLclJBMmktYzVLS0JvSm9idmdMSmFMMkh1R2JjRnVPY20yNmNKd0RaQkQ1M0xzSG1IeEdDcUNPOElvLWRhTVo1ZUg3ZHhIYnZzdUN5TzhIdXk5S2RIZlVubUwtRlV3VG9TTkhIS2lrTjJGV3lsaUtydDBBY0ZJM3FpUE5NeWZMZDRHdlVhaHJjbmptdlBreS1GMVJyTHVVZlh5dVZYTQ?oc=5 | https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": {
+   "same": true,
+   "at": "2026-12-28T08:49:30+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5 | https://news.google.com/rss/articles/CBMimwFBVV95cUxOLXFYdWFuTV9jWUdlOGRta29fLTBKb0xXd20yeUNkUVp1VldaOTh1WmZxR1lESG9HcTJ2d3lUbmZJUG9POHNwUGw4WG5IQkpRYnloUHZkUzhjYW9uRnpOb215NEZzWDNoUU5WNkFKenY2c1daQUgwekhidHpHMGU1TGhDQVR6d3dENGZlRjh4Q2dyTWRjUU1fVXRfSQ?oc=5": {
+   "same": false,
+   "at": "2026-12-28T08:49:32+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzgyTEdDRUZrWFpfMzVnWU5leDVnUktjOFA1dE9xcEFVVExqU2taOGwxX1JsUVcyVVowR3JTcnlwZzF4VGNlYk9DLXJ5enZmc0lOcmRGaGh5Q3hDbDYtUUJ2Sk9DdmFxMHc3MVJNTE5jMy1GcjR0UmZRdTNuYXVod3kxOThfOVJhVFB2Z0t3?oc=5 | https://news.google.com/rss/articles/CBMimwFBVV95cUxOLXFYdWFuTV9jWUdlOGRta29fLTBKb0xXd20yeUNkUVp1VldaOTh1WmZxR1lESG9HcTJ2d3lUbmZJUG9POHNwUGw4WG5IQkpRYnloUHZkUzhjYW9uRnpOb215NEZzWDNoUU5WNkFKenY2c1daQUgwekhidHpHMGU1TGhDQVR6d3dENGZlRjh4Q2dyTWRjUU1fVXRfSQ?oc=5": {
+   "same": false,
+   "at": "2026-12-28T08:49:34+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLXFYdWFuTV9jWUdlOGRta29fLTBKb0xXd20yeUNkUVp1VldaOTh1WmZxR1lESG9HcTJ2d3lUbmZJUG9POHNwUGw4WG5IQkpRYnloUHZkUzhjYW9uRnpOb215NEZzWDNoUU5WNkFKenY2c1daQUgwekhidHpHMGU1TGhDQVR6d3dENGZlRjh4Q2dyTWRjUU1fVXRfSQ?oc=5 | https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": {
+   "same": false,
+   "at": "2026-12-28T08:49:36+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5 | https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": {
+   "same": false,
+   "at": "2026-12-28T08:49:38+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLXFYdWFuTV9jWUdlOGRta29fLTBKb0xXd20yeUNkUVp1VldaOTh1WmZxR1lESG9HcTJ2d3lUbmZJUG9POHNwUGw4WG5IQkpRYnloUHZkUzhjYW9uRnpOb215NEZzWDNoUU5WNkFKenY2c1daQUgwekhidHpHMGU1TGhDQVR6d3dENGZlRjh4Q2dyTWRjUU1fVXRfSQ?oc=5 | https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/": {
+   "same": false,
+   "at": "2026-12-28T08:49:40+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLXFYdWFuTV9jWUdlOGRta29fLTBKb0xXd20yeUNkUVp1VldaOTh1WmZxR1lESG9HcTJ2d3lUbmZJUG9POHNwUGw4WG5IQkpRYnloUHZkUzhjYW9uRnpOb215NEZzWDNoUU5WNkFKenY2c1daQUgwekhidHpHMGU1TGhDQVR6d3dENGZlRjh4Q2dyTWRjUU1fVXRfSQ?oc=5 | https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5": {
+   "same": false,
+   "at": "2026-12-28T08:49:42+00:00"
   }
  }
 }
