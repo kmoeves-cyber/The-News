@@ -1501,6 +1501,66 @@
    "tag": "Rules",
    "impact": 1,
    "at": "2026-12-28T17:25:54+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5": {
+   "blurb": "Google is adding protections to its AI models to stop them from helping hackers break common encryption methods. This is a move to address growing security risks.",
+   "tag": "Safety",
+   "impact": 2,
+   "at": "2026-12-28T19:09:34+00:00"
+  },
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/": {
+   "blurb": "You can now design and test iPhone apps directly on your phone by describing what you want to ChatGPT.",
+   "tag": "Phones",
+   "impact": 3,
+   "at": "2026-12-28T19:09:41+00:00"
+  },
+  "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/": {
+   "blurb": "You will get a new way to check if AI was used to change a photo on your Samsung phone. This feature helps you see the history of your pictures.",
+   "tag": "Phones",
+   "impact": 3,
+   "at": "2026-12-28T19:09:48+00:00"
+  },
+  "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/": {
+   "blurb": "You can use AI tools like ChatGPT to help you research your family history using just a name and hometown.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-28T19:09:55+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXljTzdzcWplU2p3dlFYd2RnZHlqM2pXVFpwcy1iaEF1UUxQMlhHREtTZTVJMGRkc3dRMDcxN1dPMjZoMUl0d0Y3LV95NkFlTTFNeW96RkgxcnhkMld0TXVvNUt4ZHVuVkhuRGpJNDQxRWU3MDNlS3FGN0FlRkp4aDltYmdiWmlWRUZsUFAtN1dFVkltbklWLTJYREt5ZlRmbmc?oc=5": {
+   "blurb": "This article discusses how search engine optimization works with AI, which mainly matters to website owners and marketers.",
+   "tag": "Search",
+   "impact": 1,
+   "at": "2026-12-28T19:10:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yS2s0eDEta1lYc3NrVHBMVjI4X0oxZ3Z5NTNBWTFxbVpZN09xcmtZTjRMYVBDemlzRHNCWUowYlhla0gtdnJMU3VLT200NWt1Smt6Z0JpOEpoX1NrNVFNUnVYTi1zUQ?oc=5": {
+   "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for your whole team for a set price.",
+   "tag": "Work",
+   "impact": 2,
+   "at": "2026-12-28T19:10:08+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNC1COUhKQ21ZcERHNElOeGtLMi1rd0lwOFJrV2k5b2ZoMGJ2Y3N3cm9pUHoxR21Ga2VTcTl0STN0YkFaYUpyM0VjREV6S2xwZzI5dWcwMnRRdzVmQ19iZlBpMzBUQVVyLTJwWGs3eFE5bGRDMmtEalhWN1VMOTZfSHNXTTZFSWxhcDhMOEROM1RYRjRvQ2YwR0YxbUhmRlVKYm5GdWtOYXgzWXU3RHBHWkkyRE9kM1E4ZldBY216R2Q2MWhidmhvOFBqQUhfdw?oc=5": {
+   "blurb": "This news is about a company winning a contract with the Air Force. It doesn't affect you directly yet.",
+   "tag": "Work",
+   "impact": 1,
+   "at": "2026-12-28T19:10:14+00:00"
+  },
+  "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/": {
+   "blurb": "You need to give AI coding tools clearer instructions for them to work well. Vague requests lead to poor results from these programs.",
+   "tag": "Work",
+   "impact": 1,
+   "at": "2026-12-28T19:10:21+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5": {
+   "blurb": "AI is being used to help with cancer, which could change how you or someone you know deals with the disease.",
+   "tag": "Health",
+   "impact": 2,
+   "at": "2026-12-28T19:10:28+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ041LVcyaUh3X2FwSXRJZ2E4dXNjS2dUeEZKa2hneDZpSHVYZ0ZUelpoYzk0czFQa3U4Wl9FOHBCRFFQNmZWQUJtaUtYbTNmVEtPV2l0N2tHNS1CTVo2VkhSaXN1V0ZRalJ2dFRiMm1qczdiRTluWTJRZXZNajg1anhKS1hXRHRKVW9CbWFLWGRZMlZ0M1E?oc=5": {
+   "blurb": "This piece is an opinion about government control of AI, so it doesn't describe a specific change you will see soon.",
+   "tag": "Rules",
+   "impact": 1,
+   "at": "2026-12-28T19:10:34+00:00"
   }
  },
  "same": {
@@ -5415,6 +5475,178 @@
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmZoMG1MOGZKZDVzUTlTTVpDSDc4SlUtelVDSlI3dDhEUC1MZXZUZTk3ZkJWVXRtWVVzMjdFTWhnUlR2QXB5dWZwWk84ZG44Tk5jOEozWjBkN3oyX1lEQWhhUUp5bDlPY0tfdFFMMERrNHhScmZJczNWV25CUlpaajV4SkZNMUNDQVd6TWdCYUU5anZXc1VvNjhDRDg?oc=5 | https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": {
    "same": false,
    "at": "2026-12-28T17:23:35+00:00"
+  },
+  "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/ | https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:22+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NdkIzOTZtZVNKNDNGZHlUN0tUVUFtRHRwaWRrOWU2eHEzeGY4NmNYSUkxMHZocHVsMWxJZEsyWS1ZNEVHN0JaMklwSFg5WUVYYXNYV3gzSVdxcHBZSkVfVTNtVEVudEs1MS02UmpUb3djdUlRdE9iX2pDcE01QQ?oc=5 | https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5": {
+   "same": true,
+   "at": "2026-12-28T19:08:24+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5 | https://news.google.com/rss/articles/CBMipgFBVV95cUxOSVZoUlNzdXpEOG5wa1o2cHVpbXBhQjJaYk1XdHpCV3ByOW1hS0xNcXpHbFJWNEpvamZUWEJwMEtBX3htV0FzNWMtVk1RN2doSWxieEhtMy1aRGFka2dtT01BVXdVbmFUeUduUXN1Z0xDUHI4OWZFTTBBeGRUQVFQdFVvT3VWMkxRcElGSTlsbW50SXpoVXNERDIteWljMlNMSmpDMTB3?oc=5": {
+   "same": true,
+   "at": "2026-12-28T19:08:25+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5 | https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZjJTbkZfZ0RMOUxMTEdMdm5QeGxoVnZjVERwUk9LRDd1dWttYTRPNE92cEhCVGZKTl9mN0NuZ19FUExScjJnWTJtOHpaalZlMEFHNExZek55cWVlWVl5WmJnc2l5Y1RaTnFfalpNOUdac1puYTBJZHZtYnhkSDJEMmlUVjhQTnFIU2JITUJPRkJFSFZiM18wdmxKci1JUUR5VTVwSEhLaE15TU0?oc=5": {
+   "same": true,
+   "at": "2026-12-28T19:08:27+00:00"
+  },
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/ | https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXljTzdzcWplU2p3dlFYd2RnZHlqM2pXVFpwcy1iaEF1UUxQMlhHREtTZTVJMGRkc3dRMDcxN1dPMjZoMUl0d0Y3LV95NkFlTTFNeW96RkgxcnhkMld0TXVvNUt4ZHVuVkhuRGpJNDQxRWU3MDNlS3FGN0FlRkp4aDltYmdiWmlWRUZsUFAtN1dFVkltbklWLTJYREt5ZlRmbmc?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:28+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yS2s0eDEta1lYc3NrVHBMVjI4X0oxZ3Z5NTNBWTFxbVpZN09xcmtZTjRMYVBDemlzRHNCWUowYlhla0gtdnJMU3VLT200NWt1Smt6Z0JpOEpoX1NrNVFNUnVYTi1zUQ?oc=5 | https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/": {
+   "same": false,
+   "at": "2026-12-28T19:08:30+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5 | https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/": {
+   "same": false,
+   "at": "2026-12-28T19:08:32+00:00"
+  },
+  "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/ | https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/": {
+   "same": false,
+   "at": "2026-12-28T19:08:34+00:00"
+  },
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/ | https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmZoMG1MOGZKZDVzUTlTTVpDSDc4SlUtelVDSlI3dDhEUC1MZXZUZTk3ZkJWVXRtWVVzMjdFTWhnUlR2QXB5dWZwWk84ZG44Tk5jOEozWjBkN3oyX1lEQWhhUUp5bDlPY0tfdFFMMERrNHhScmZJczNWV25CUlpaajV4SkZNMUNDQVd6TWdCYUU5anZXc1VvNjhDRDg?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:35+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmZoMG1MOGZKZDVzUTlTTVpDSDc4SlUtelVDSlI3dDhEUC1MZXZUZTk3ZkJWVXRtWVVzMjdFTWhnUlR2QXB5dWZwWk84ZG44Tk5jOEozWjBkN3oyX1lEQWhhUUp5bDlPY0tfdFFMMERrNHhScmZJczNWV25CUlpaajV4SkZNMUNDQVd6TWdCYUU5anZXc1VvNjhDRDg?oc=5 | https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXljTzdzcWplU2p3dlFYd2RnZHlqM2pXVFpwcy1iaEF1UUxQMlhHREtTZTVJMGRkc3dRMDcxN1dPMjZoMUl0d0Y3LV95NkFlTTFNeW96RkgxcnhkMld0TXVvNUt4ZHVuVkhuRGpJNDQxRWU3MDNlS3FGN0FlRkp4aDltYmdiWmlWRUZsUFAtN1dFVkltbklWLTJYREt5ZlRmbmc?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:37+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5 | https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": {
+   "same": false,
+   "at": "2026-12-28T19:08:39+00:00"
+  },
+  "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/ | https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": {
+   "same": false,
+   "at": "2026-12-28T19:08:41+00:00"
+  },
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/ | https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3BNaUNYWG52QUhCRW9sV3pheGNxdThwdGxkd3hjQkFFblJuVVZqU2lqOVlCNWVhRGZhNTJPVHlBRFVtY3hKeWhXalFIOWVGME5wdlpQWW96SHpSREVzbnh5SGdEX0NRQmpaQ3NGTWtFVVotenFkeDRyUVZaTGp5SFRlMFgwUlRMRWs5SFVQTTZBSzEwQTgtY1FPNVhsYmVyZkU4?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:42+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXljTzdzcWplU2p3dlFYd2RnZHlqM2pXVFpwcy1iaEF1UUxQMlhHREtTZTVJMGRkc3dRMDcxN1dPMjZoMUl0d0Y3LV95NkFlTTFNeW96RkgxcnhkMld0TXVvNUt4ZHVuVkhuRGpJNDQxRWU3MDNlS3FGN0FlRkp4aDltYmdiWmlWRUZsUFAtN1dFVkltbklWLTJYREt5ZlRmbmc?oc=5 | https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3BNaUNYWG52QUhCRW9sV3pheGNxdThwdGxkd3hjQkFFblJuVVZqU2lqOVlCNWVhRGZhNTJPVHlBRFVtY3hKeWhXalFIOWVGME5wdlpQWW96SHpSREVzbnh5SGdEX0NRQmpaQ3NGTWtFVVotenFkeDRyUVZaTGp5SFRlMFgwUlRMRWs5SFVQTTZBSzEwQTgtY1FPNVhsYmVyZkU4?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:43+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5 | https://news.google.com/rss/articles/CBMizgFBVV95cUxNNC1COUhKQ21ZcERHNElOeGtLMi1rd0lwOFJrV2k5b2ZoMGJ2Y3N3cm9pUHoxR21Ga2VTcTl0STN0YkFaYUpyM0VjREV6S2xwZzI5dWcwMnRRdzVmQ19iZlBpMzBUQVVyLTJwWGs3eFE5bGRDMmtEalhWN1VMOTZfSHNXTTZFSWxhcDhMOEROM1RYRjRvQ2YwR0YxbUhmRlVKYm5GdWtOYXgzWXU3RHBHWkkyRE9kM1E4ZldBY216R2Q2MWhidmhvOFBqQUhfdw?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:45+00:00"
+  },
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/ | https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzNJbnRDVEV6RV9HZVhoOGdSVFR3RVYwSmVENWhBYU55YWdGNlVBQ194dm9IazVCY2tqSE5sRHlpM0F1TWhLT21NV3MzVWRGVnlNbVdqbDN5bEVTYWxzV3djaVI1eDhJMGxDWm1XUXpKc1hfeENTTVBHcUFtT0hoRVhKRjU1VDd0?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:46+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzNJbnRDVEV6RV9HZVhoOGdSVFR3RVYwSmVENWhBYU55YWdGNlVBQ194dm9IazVCY2tqSE5sRHlpM0F1TWhLT21NV3MzVWRGVnlNbVdqbDN5bEVTYWxzV3djaVI1eDhJMGxDWm1XUXpKc1hfeENTTVBHcUFtT0hoRVhKRjU1VDd0?oc=5 | https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXljTzdzcWplU2p3dlFYd2RnZHlqM2pXVFpwcy1iaEF1UUxQMlhHREtTZTVJMGRkc3dRMDcxN1dPMjZoMUl0d0Y3LV95NkFlTTFNeW96RkgxcnhkMld0TXVvNUt4ZHVuVkhuRGpJNDQxRWU3MDNlS3FGN0FlRkp4aDltYmdiWmlWRUZsUFAtN1dFVkltbklWLTJYREt5ZlRmbmc?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:48+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUVFQVQ0RDNZbEJGeVN6dHloMmRoWVV6QUdkb2VmdzFlZFZGMlYyaEFxcm1iODJxVmc0SzBsTnMwTDVKSzR1MUtvYzBLMHJBR29ON3FNazJvU2lMVVo1SnVFZ3BWMUJZbHdmWVlsdzZBRFdTbUtqVURkWTVFMFVQb2JuOUJManlOa1ZjNDhPNEVJdlNyWGhpN1NDekRlZEY4MTlYVzhFZVphQ3Q4aHlDek9pUHBmakY1ZUV1Zm51bzRlLXVNajRDV2IyQUg4eUs4anYzbEpmTjc?oc=5 | https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yS2s0eDEta1lYc3NrVHBMVjI4X0oxZ3Z5NTNBWTFxbVpZN09xcmtZTjRMYVBDemlzRHNCWUowYlhla0gtdnJMU3VLT200NWt1Smt6Z0JpOEpoX1NrNVFNUnVYTi1zUQ?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:49+00:00"
+  },
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/ | https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:51+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXljTzdzcWplU2p3dlFYd2RnZHlqM2pXVFpwcy1iaEF1UUxQMlhHREtTZTVJMGRkc3dRMDcxN1dPMjZoMUl0d0Y3LV95NkFlTTFNeW96RkgxcnhkMld0TXVvNUt4ZHVuVkhuRGpJNDQxRWU3MDNlS3FGN0FlRkp4aDltYmdiWmlWRUZsUFAtN1dFVkltbklWLTJYREt5ZlRmbmc?oc=5 | https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:52+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmZoMG1MOGZKZDVzUTlTTVpDSDc4SlUtelVDSlI3dDhEUC1MZXZUZTk3ZkJWVXRtWVVzMjdFTWhnUlR2QXB5dWZwWk84ZG44Tk5jOEozWjBkN3oyX1lEQWhhUUp5bDlPY0tfdFFMMERrNHhScmZJczNWV25CUlpaajV4SkZNMUNDQVd6TWdCYUU5anZXc1VvNjhDRDg?oc=5 | https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:53+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3BNaUNYWG52QUhCRW9sV3pheGNxdThwdGxkd3hjQkFFblJuVVZqU2lqOVlCNWVhRGZhNTJPVHlBRFVtY3hKeWhXalFIOWVGME5wdlpQWW96SHpSREVzbnh5SGdEX0NRQmpaQ3NGTWtFVVotenFkeDRyUVZaTGp5SFRlMFgwUlRMRWs5SFVQTTZBSzEwQTgtY1FPNVhsYmVyZkU4?oc=5 | https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:55+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzNJbnRDVEV6RV9HZVhoOGdSVFR3RVYwSmVENWhBYU55YWdGNlVBQ194dm9IazVCY2tqSE5sRHlpM0F1TWhLT21NV3MzVWRGVnlNbVdqbDN5bEVTYWxzV3djaVI1eDhJMGxDWm1XUXpKc1hfeENTTVBHcUFtT0hoRVhKRjU1VDd0?oc=5 | https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:08:56+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5 | https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/": {
+   "same": false,
+   "at": "2026-12-28T19:08:58+00:00"
+  },
+  "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/ | https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/": {
+   "same": false,
+   "at": "2026-12-28T19:09:00+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5 | https://news.google.com/rss/articles/CBMivgFBVV95cUxPNElhXy0tUG5JeFJ1UEpXR1lQazFIbmNJdWNQZm9vczg2SVBqYWEwYjV0eUxyR294WjhMR3dZUFlKMkk1cFVhVVJ2ZE1qQV9UQWF0TEFEb2g1TWdwTU1LYmZIempYcFN0Ym1wWmptdzNzUjZNMkRJaVlsZEN5RGFOdzZUOWREVnV5OU9BN052cGY0NnBkV1BKb2Jqb09nZktWNHZqVTV6YVRjSUVZTHg3a09WZ0o3VzYtLU8zTEVB?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ041LVcyaUh3X2FwSXRJZ2E4dXNjS2dUeEZKa2hneDZpSHVYZ0ZUelpoYzk0czFQa3U4Wl9FOHBCRFFQNmZWQUJtaUtYbTNmVEtPV2l0N2tHNS1CTVo2VkhSaXN1V0ZRalJ2dFRiMm1qczdiRTluWTJRZXZNajg1anhKS1hXRHRKVW9CbWFLWGRZMlZ0M1E?oc=5 | https://news.google.com/rss/articles/CBMizgFBVV95cUxNNC1COUhKQ21ZcERHNElOeGtLMi1rd0lwOFJrV2k5b2ZoMGJ2Y3N3cm9pUHoxR21Ga2VTcTl0STN0YkFaYUpyM0VjREV6S2xwZzI5dWcwMnRRdzVmQ19iZlBpMzBUQVVyLTJwWGs3eFE5bGRDMmtEalhWN1VMOTZfSHNXTTZFSWxhcDhMOEROM1RYRjRvQ2YwR0YxbUhmRlVKYm5GdWtOYXgzWXU3RHBHWkkyRE9kM1E4ZldBY216R2Q2MWhidmhvOFBqQUhfdw?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:02+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ041LVcyaUh3X2FwSXRJZ2E4dXNjS2dUeEZKa2hneDZpSHVYZ0ZUelpoYzk0czFQa3U4Wl9FOHBCRFFQNmZWQUJtaUtYbTNmVEtPV2l0N2tHNS1CTVo2VkhSaXN1V0ZRalJ2dFRiMm1qczdiRTluWTJRZXZNajg1anhKS1hXRHRKVW9CbWFLWGRZMlZ0M1E?oc=5 | https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:03+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ041LVcyaUh3X2FwSXRJZ2E4dXNjS2dUeEZKa2hneDZpSHVYZ0ZUelpoYzk0czFQa3U4Wl9FOHBCRFFQNmZWQUJtaUtYbTNmVEtPV2l0N2tHNS1CTVo2VkhSaXN1V0ZRalJ2dFRiMm1qczdiRTluWTJRZXZNajg1anhKS1hXRHRKVW9CbWFLWGRZMlZ0M1E?oc=5 | https://news.google.com/rss/articles/CBMivgFBVV95cUxPNElhXy0tUG5JeFJ1UEpXR1lQazFIbmNJdWNQZm9vczg2SVBqYWEwYjV0eUxyR294WjhMR3dZUFlKMkk1cFVhVVJ2ZE1qQV9UQWF0TEFEb2g1TWdwTU1LYmZIempYcFN0Ym1wWmptdzNzUjZNMkRJaVlsZEN5RGFOdzZUOWREVnV5OU9BN052cGY0NnBkV1BKb2Jqb09nZktWNHZqVTV6YVRjSUVZTHg3a09WZ0o3VzYtLU8zTEVB?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:05+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5 | https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": {
+   "same": true,
+   "at": "2026-12-28T19:09:06+00:00"
+  },
+  "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/ | https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5": {
+   "same": true,
+   "at": "2026-12-28T19:09:08+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5 | https://news.google.com/rss/articles/CBMirAFBVV95cUxPQTdjdnRSUHdXRkpsNzJaM1lESUhNLXUwVzBKTkN3Y2dHSXJSUHF1NElNRmY5Vk1TSFA0UW5qUTlDU3czenlrSHVURmJFZ2tSM0RvVzR1cUQ2V2VIUFdsVnV0V1dRSHZTMlNoemRfSEtESjlyaUNqTHVPZnRWTlk2c09UTlpSVDJ4b1dDYk95NDY1ZDA1R0J6OTBUVUFNQjFIY1NDTnp6X1cyOS1R?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:10+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ041LVcyaUh3X2FwSXRJZ2E4dXNjS2dUeEZKa2hneDZpSHVYZ0ZUelpoYzk0czFQa3U4Wl9FOHBCRFFQNmZWQUJtaUtYbTNmVEtPV2l0N2tHNS1CTVo2VkhSaXN1V0ZRalJ2dFRiMm1qczdiRTluWTJRZXZNajg1anhKS1hXRHRKVW9CbWFLWGRZMlZ0M1E?oc=5 | https://news.google.com/rss/articles/CBMirAFBVV95cUxPQTdjdnRSUHdXRkpsNzJaM1lESUhNLXUwVzBKTkN3Y2dHSXJSUHF1NElNRmY5Vk1TSFA0UW5qUTlDU3czenlrSHVURmJFZ2tSM0RvVzR1cUQ2V2VIUFdsVnV0V1dRSHZTMlNoemRfSEtESjlyaUNqTHVPZnRWTlk2c09UTlpSVDJ4b1dDYk95NDY1ZDA1R0J6OTBUVUFNQjFIY1NDTnp6X1cyOS1R?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:11+00:00"
+  },
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/ | https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTAxSVdNX0RsZGZfUWlxT09Ua2NoMEpBVnFtMHVqeHJFRkg3T0ItRGJqY0Z5eGZJZXVLSkRSTDFWSE5UTEJZNmp5V0hSM1JwWkpyZVlUWDNqbGlvY0VnNEdtOTI0cE5qQldveFRuQmFRd3JKS2ROTUFLQlBsRW12bUFTOFZkYzl6b3lfaGxFZHVpLTRCZklPSlUwTkJBcTF1RndYcWx2SVI0NTZmaW1nazFVUThfQmRBQzZyYnBiVmY1bWsx?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:12+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXljTzdzcWplU2p3dlFYd2RnZHlqM2pXVFpwcy1iaEF1UUxQMlhHREtTZTVJMGRkc3dRMDcxN1dPMjZoMUl0d0Y3LV95NkFlTTFNeW96RkgxcnhkMld0TXVvNUt4ZHVuVkhuRGpJNDQxRWU3MDNlS3FGN0FlRkp4aDltYmdiWmlWRUZsUFAtN1dFVkltbklWLTJYREt5ZlRmbmc?oc=5 | https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTAxSVdNX0RsZGZfUWlxT09Ua2NoMEpBVnFtMHVqeHJFRkg3T0ItRGJqY0Z5eGZJZXVLSkRSTDFWSE5UTEJZNmp5V0hSM1JwWkpyZVlUWDNqbGlvY0VnNEdtOTI0cE5qQldveFRuQmFRd3JKS2ROTUFLQlBsRW12bUFTOFZkYzl6b3lfaGxFZHVpLTRCZklPSlUwTkJBcTF1RndYcWx2SVI0NTZmaW1nazFVUThfQmRBQzZyYnBiVmY1bWsx?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:14+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5 | https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTAxSVdNX0RsZGZfUWlxT09Ua2NoMEpBVnFtMHVqeHJFRkg3T0ItRGJqY0Z5eGZJZXVLSkRSTDFWSE5UTEJZNmp5V0hSM1JwWkpyZVlUWDNqbGlvY0VnNEdtOTI0cE5qQldveFRuQmFRd3JKS2ROTUFLQlBsRW12bUFTOFZkYzl6b3lfaGxFZHVpLTRCZklPSlUwTkJBcTF1RndYcWx2SVI0NTZmaW1nazFVUThfQmRBQzZyYnBiVmY1bWsx?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:15+00:00"
+  },
+  "https://9to5google.com/2026/12/27/android-2026-year-in-review/ | https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWhkMUtidW42b2NtNjJDb25waFB5N1VpSkdtT182NnVYNmdkbGM2bmhSZC0xN2YyRlFLYjBZeWc1YlpES01tWWttcTVaaTlyV1NOZlprTEZvanFRRzdKbFJBV1d2NG8tUUhXcXU0UF9oTVBnY0JKdGQtMC1zYVc3ME1CRk1CV2s?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:17+00:00"
+  },
+  "https://9to5google.com/2026/12/27/android-2026-year-in-review/ | https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/": {
+   "same": false,
+   "at": "2026-12-28T19:09:19+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5 | https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzVXSjhPdHZMejVzOWhzaUV5VEJBZWcwM25iazV1U2tTaVVRM0pneFMzVllaWlRCX2FUUE9sVjFpUTExQmhRLVI3ZHhpTWFzV09ENnhmaHk2X05lNXJfN3E4ZkVmWkRrYWkySmVLSEhiak5Mdk9aYlhUaHhma28xMzFWNkd5eGlUdE9CMUxqZVRjcE9nWnhGUkNwN2NCeDMzdEo2X0U5amdOR0cxM0dwanVlZjFBVzZqNTFadVJlSDMxMzA4c2haZTNINnE?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:20+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ041LVcyaUh3X2FwSXRJZ2E4dXNjS2dUeEZKa2hneDZpSHVYZ0ZUelpoYzk0czFQa3U4Wl9FOHBCRFFQNmZWQUJtaUtYbTNmVEtPV2l0N2tHNS1CTVo2VkhSaXN1V0ZRalJ2dFRiMm1qczdiRTluWTJRZXZNajg1anhKS1hXRHRKVW9CbWFLWGRZMlZ0M1E?oc=5 | https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzVXSjhPdHZMejVzOWhzaUV5VEJBZWcwM25iazV1U2tTaVVRM0pneFMzVllaWlRCX2FUUE9sVjFpUTExQmhRLVI3ZHhpTWFzV09ENnhmaHk2X05lNXJfN3E4ZkVmWkRrYWkySmVLSEhiak5Mdk9aYlhUaHhma28xMzFWNkd5eGlUdE9CMUxqZVRjcE9nWnhGUkNwN2NCeDMzdEo2X0U5amdOR0cxM0dwanVlZjFBVzZqNTFadVJlSDMxMzA4c2haZTNINnE?oc=5": {
+   "same": false,
+   "at": "2026-12-28T19:09:22+00:00"
+  },
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/ | https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": {
+   "same": false,
+   "at": "2026-12-28T19:09:24+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXljTzdzcWplU2p3dlFYd2RnZHlqM2pXVFpwcy1iaEF1UUxQMlhHREtTZTVJMGRkc3dRMDcxN1dPMjZoMUl0d0Y3LV95NkFlTTFNeW96RkgxcnhkMld0TXVvNUt4ZHVuVkhuRGpJNDQxRWU3MDNlS3FGN0FlRkp4aDltYmdiWmlWRUZsUFAtN1dFVkltbklWLTJYREt5ZlRmbmc?oc=5 | https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": {
+   "same": false,
+   "at": "2026-12-28T19:09:25+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5 | https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": {
+   "same": false,
+   "at": "2026-12-28T19:09:27+00:00"
   }
  }
 }
