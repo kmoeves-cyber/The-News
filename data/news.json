@@ -1,16 +1,43 @@
 {
-  "updated": "2026-12-28T10:59:42+00:00",
-  "next_update": "2026-12-28T12:17:00+00:00",
+  "updated": "2026-12-28T13:09:21+00:00",
+  "next_update": "2026-12-28T14:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "OpenAI explains how ChatGPT search ranks and personalizes results",
-      "blurb": "You will learn how ChatGPT decides what results to show you when you use its search function. This explains the logic behind the personalized answers you receive.",
-      "tag": "Search",
+      "title": "The year AI broke our faith in the written world",
+      "blurb": "You may start seeing AI-generated content in books and news articles, making it harder to tell what is human writing.",
+      "tag": "Creative",
+      "impact": 3,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T12:30:00+00:00"
+    },
+    {
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "blurb": "Right now, AI struggles to coordinate tasks like a human team does. This means your job is safe for the moment, but things could change later.",
+      "tag": "Work",
       "impact": 2,
-      "source": "ContentGrip",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrUE9LZzEybHo1NFhEV2QyZlNzalZCYTJMWmdyZ2tTMHVsUmlXNUpUUUhaellJM1BTOC00YzRjelZzbGp2NDNxZFNwUHdTVk92ZUNNODdjYjZxZ3ctaVN4YnBzdldvU3RrZHFFSzhjNVNmTjlVYWc?oc=5",
-      "published": "2026-12-28T09:09:23+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "published": "2026-12-28T11:11:06+00:00"
+    },
+    {
+      "title": "Gemini Can Now Change Google Ads Budgets From Chat",
+      "blurb": "You can now use Gemini to adjust your Google Ads spending through a chat interface.",
+      "tag": "Money",
+      "impact": 2,
+      "source": "WeRSM",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NdE9qUFZwSE90QzBULXBXbmZGcU1kQWFlM2Z5MUpTQWp1bFJPdnVzRkJnM0dXUzVsTWpUeG13bFVGUi11MWtQMUJkMzlUMkNONERtTmF2V3ZjRWRKZlptR0swR3o1eGM?oc=5",
+      "published": "2026-12-28T12:55:15+00:00"
+    },
+    {
+      "title": "Google Maps Timeline Trend: ChatGPT Prompts to Create Viral Google Maps Timeline in Different Themes",
+      "blurb": "You can use ChatGPT prompts to create unique and themed Google Maps timelines. This is a creative way to look back at your past locations.",
+      "tag": "Creative",
+      "impact": 2,
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeGNOVEZ3OTBEWWpTLTJLNkhjaFAxRFZKeVU4NTRGci1pTUJ6OERlc1QyM0Z3WWpJSENLSFVxSnpiOUc1VmZmN25FaFBlVndJUUFSNm1xOUVMUXlUUU5QQUdLVURsWFVXUkZoYTZlVzBZUS1CNjdmY0dfSndlUnFPTmtfci03THFGVVozM1VueEFSLWZtNkVzNmlRMU5FZml4cGFlTnJ4ZTFvblR6eTM2WEgyaUhKMS1GRWp0UlJlZlgtT3lKVDhfSWtWOE93NXZWSVRSQ290ZVkwbnBPVFhKcFYyUjFfTTFSY1NYZWNn0gH0AUFVX3lxTE9rV2JzLVoxRHVOcU9ISm9FRU1jOTVsSUxhalkzWWVVNmtQS0hYVXQza1FqODBNaW1QaVdFUmozRW1sY0gyNkRaX0d1d1Q1N2ZkZDhSa21lcUpLMlJFaFI4Z3pTcEJyVjR4OXJ5dGhRcWtqTWdxUlNhOENrNkM0dVh2ekxwUlpYUkhwOEJLNDdPa0NNUWlTeWZIbjVyeFVyMjFpZ2Exdzh0eEMzLUswdmw3aHB0YS03ZC1TNkJDemlEMEpoSzdCdnRfSzVkNXV6ekxDeHZZam1tOHZMdl9xXzBWWTlfRDBQVHpHV2pZRHdiODdqYVE?oc=5",
+      "published": "2026-12-28T11:22:52+00:00"
     },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -20,6 +47,15 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "published": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "title": "OpenAI explains how ChatGPT search ranks and personalizes results",
+      "blurb": "You will learn how ChatGPT decides what results to show you when you use its search function. This explains the logic behind the personalized answers you receive.",
+      "tag": "Search",
+      "impact": 2,
+      "source": "ContentGrip",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrUE9LZzEybHo1NFhEV2QyZlNzalZCYTJMWmdyZ2tTMHVsUmlXNUpUUUhaellJM1BTOC00YzRjelZzbGp2NDNxZFNwUHdTVk92ZUNNODdjYjZxZ3ctaVN4YnBzdldvU3RrZHFFSzhjNVNmTjlVYWc?oc=5",
+      "published": "2026-12-28T09:09:23+00:00"
     },
     {
       "title": "It’s Official. I’m a Widget Guy Now",
@@ -40,13 +76,22 @@
       "published": "2026-12-27T09:50:42+00:00"
     },
     {
-      "title": "The Important ChatGPT Security Settings You Should Be Using",
-      "blurb": "You should check your ChatGPT security settings to keep your information safe when using the service.",
-      "tag": "Privacy",
+      "title": "I stopped wasting ChatGPT on everyday tasks after finding a tiny AI model that runs locally and gets them done much faster",
+      "blurb": "You can now use a smaller AI model on your own device instead of relying on big online services for quick tasks.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Engadget",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzgyTEdDRUZrWFpfMzVnWU5leDVnUktjOFA1dE9xcEFVVExqU2taOGwxX1JsUVcyVVowR3JTcnlwZzF4VGNlYk9DLXJ5enZmc0lOcmRGaGh5Q3hDbDYtUUJ2Sk9DdmFxMHc3MVJNTE5jMy1GcjR0UmZRdTNuYXVod3kxOThfOVJhVFB2Z0t3?oc=5",
-      "published": "2026-12-27T18:15:00+00:00"
+      "source": "MakeUseOf",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbktBaE5GNElfQXl4aUhpM1JJMTJEMzZrUkxXZGJLaGJLeXJBcnUzYmZxWkFDd0tQY01JNk45RV9KMl9CMF9TaVNZZDVxY1BlZkxsaHhTUVVIYTkyTWE5TlBWQS1xM2RZQzY1LXNOYU5fUlJHbHdyUUJyV1MyUE9pbEdfUUMwZXhQNElzeXlsRUQ3SXZ4cTh6RkpMT3FhSUFqUVJ2dkVabEg?oc=5",
+      "published": "2026-12-28T11:30:16+00:00"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "blurb": "You might soon have AI handle the constant battle of managing your email inbox for you.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T13:00:00+00:00"
     },
     {
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
@@ -58,24 +103,6 @@
       "published": "2026-12-28T00:20:31+00:00"
     },
     {
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "blurb": "You can now make toys and home items at home using AI and 3D printers instead of relying on overseas factories.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "published": "2026-12-27T11:00:00+00:00"
-    },
-    {
-      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-      "blurb": "You can now turn simple text or pictures into walk-through, editable 3D scenes using this new tool.",
-      "tag": "Creative",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-      "published": "2026-12-27T09:54:10+00:00"
-    },
-    {
       "title": "Google Rolls Out Gemini 4 Safeguards to Prevent AI From Breaking Encryption",
       "blurb": "Google is adding protections to its AI models to stop them from helping hackers break your current encryption. This is a move to address growing security risks.",
       "tag": "Safety",
@@ -85,13 +112,40 @@
       "published": "2026-12-28T10:32:54+00:00"
     },
     {
-      "title": "Google Gemini Is Testing a Chrome-Style Dinosaur Game",
-      "blurb": "Google is testing an AI version of the Chrome dinosaur game. You might see this feature integrated into your web browsing experience.",
-      "tag": "Apps",
+      "title": "STC Launches Artificial Intelligence Programs to Meet Growing Industry Demand",
+      "blurb": "This news is about a specific company launching AI programs. It doesn't detail how your daily life will change yet.",
+      "tag": "Work",
       "impact": 1,
-      "source": "The Mac Observer",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbVZqZHVyYTJ0OUxpaHYxd0tIUERaZi1mM0RyMlV5Y242cVQxRDBKdS1RUlpNaXBISjhPcnozak9Da0lmenp0SW5GTzhwQWNaaWR2WXZzNF9HSEZWdUdzSXd2VXlhWl9xV0xzSTNWTFo3U09BWUwxdDFYOTZ3S3paZlJ6NHBicmhzMFNaTC1HaTE?oc=5",
-      "published": "2026-12-28T10:32:54+00:00"
+      "source": "Rio Grande Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNElhXy0tUG5JeFJ1UEpXR1lQazFIbmNJdWNQZm9vczg2SVBqYWEwYjV0eUxyR294WjhMR3dZUFlKMkk1cFVhVVJ2ZE1qQV9UQWF0TEFEb2g1TWdwTU1LYmZIempYcFN0Ym1wWmptdzNzUjZNMkRJaVlsZEN5RGFOdzZUOWREVnV5OU9BN052cGY0NnBkV1BKb2Jqb09nZktWNHZqVTV6YVRjSUVZTHg3a09WZ0o3VzYtLU8zTEVB?oc=5",
+      "published": "2026-12-28T12:17:46+00:00"
+    },
+    {
+      "title": "The AI race to where?",
+      "blurb": "You are hearing a lot about the fast pace of AI development, but the focus seems to be on speed over careful development.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "published": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "blurb": "If you run ads through Google, AI tools won't be able to manage them automatically after January 2027.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "published": "2026-12-28T11:45:23+00:00"
+    },
+    {
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "blurb": "AI is starting to challenge the field of mathematics. This suggests that even complex, abstract areas are becoming subject to AI advancements.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "published": "2026-12-28T11:00:00+00:00"
     },
     {
       "title": "You tiptoed into ChatGPT. Now kick your marketing up a notch",
@@ -103,6 +157,15 @@
       "published": "2026-12-28T10:06:59+00:00"
     },
     {
+      "title": "What a turbulent year revealed about AI’s promise and risks",
+      "blurb": "This headline suggests you should pay attention to the upsides and potential dangers of AI as the year wraps up.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Deseret News",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGU3UGpDdmxwX0RpMnFEVy1YWEl4QXQ5ZGVFcUpCRXdvOGpnRFdSTWd5elJNRFRZQThnc3hqcFVqbUpncUNPRXNobzFxV253ZjVGMEpUS0RkTmtSQVhOZElERnZtdUNweHNjaFFyaDhadHZLWVdXeEwyRGpvZk9PS0NNd3k0TTI4bmJ5clFXak81VUhZLW1CQjQ2dFhtRTV1aEgzOVhZM05RZzZLX0pkU29YNF9CTVFaSEZoeEpNUXNNV3JsdnR5eVJVLXExZkgzOVkyalJ0eXgtZmh3LTQ1dUg2Zw?oc=5",
+      "published": "2026-12-28T11:00:00+00:00"
+    },
+    {
       "title": "The Most Dangerous People on the Internet in 2026",
       "blurb": "You should be aware of who is making the internet feel more dangerous. This report lists figures who increased online risks.",
       "tag": "Safety",
@@ -112,76 +175,13 @@
       "published": "2026-12-28T10:00:00+00:00"
     },
     {
-      "title": "China unveils landmark draft law on artificial intelligence",
-      "blurb": "China is putting together a major new set of rules for artificial intelligence. You should watch this space for how it affects technology in the country.",
-      "tag": "Rules",
+      "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
+      "blurb": "This article is a general look back at Android updates, so it doesn't detail a specific change you will see soon.",
+      "tag": "Phones",
       "impact": 1,
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1lYdFlzNE9iRE5HN0Y1cXoyWkxFZUZJZzRCN3dBYWgzUWE0Mkszb2p4ZHZnOHhOcVU5cXF5UzVvYTZDZWRfcU5WbTdxN0VzMVNzdTB6Z3ZPSlYtQ0JIUVpPMlJHa0JNa19UVmczWnUyTWJBLXFQaVlfbkMybE05Zk03VjRFY0N0ZlBKb2JqSXZRMjl4dTdKU0JrZTA?oc=5",
-      "published": "2026-12-28T09:52:53+00:00"
-    },
-    {
-      "title": "Teach the Pause, Not Only the Prompt: Sequencing Artificial Intelligence to Protect Clinical Reasoning in Medical Education",
-      "blurb": "This research focuses on how to teach AI to think step-by-step when used in medical training. It is aimed at improving how future doctors use AI.",
-      "tag": "Health",
-      "impact": 1,
-      "source": "Cureus",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcTJCTDU1V3F4VVB2YjhLT0loS3BTVVBHMUVyUmoxOER4SDVEZXhKeXpfQV8yYkxuRXk2bGVXa05OMWYtS2otWG5YdDNlWDlObVJsUElWcVA1TmppT19tdXpqM2paajZ2Qm16TkVYNUJBdS1GYkVmaElfQjVSZzJMRmRIbkRSWnJHWkFaM2I2ZkFqTjhHQ2lOOEEtQlVTSnJtMllwa01xYVFYR0tib3VWeFRTcFA5X1lUVHI5VF9EaWg1WmR1VjFreFdPUG1ERUpNb2hGSnE3by1HeVJ1aEdTY3R6RkdsTU5vT21WX0h4UFpKUQ?oc=5",
-      "published": "2026-12-28T07:49:09+00:00"
-    },
-    {
-      "title": "What Charlotte read about in 2026: Tradwives, friendship and artificial intelligence",
-      "blurb": "This headline suggests a look into how AI might fit into personal life and relationships in the future. More information is needed to know how it affects you.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "WFAE",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPREg5NlQyU29aX296b2Nvc2o0UV9VYkhSZkJhalVYck1TTmUzMkVKd2sxdzFsWEFoYndjbjhYYndaZlkwWS1ncVdqcUZhVlRSRFBXQWJuTGc2RlVhNU5URHFrZU5MRFktcDctWGU0dzFYX0F1azNOcU9icThCaEQyMVQ2b0trdUN5YWRFQ211T0oxRG01dVB5RW5oclpuU3g5TGNVanFtaXpCUktfM0c4TkRGejBpNDVWRHdPenc5cnlrMVRKa0E?oc=5",
-      "published": "2026-12-28T09:00:00+00:00"
-    },
-    {
-      "title": "Artificial intelligence in thoracic imaging for precision lung cancer management: A narrative review",
-      "blurb": "This review looks at how AI is being used to help doctors manage lung cancer through imaging. It mainly matters to medical professionals.",
-      "tag": "Health",
-      "impact": 1,
-      "source": "Baishideng Publishing Group",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zQXlMV3BDMW0zUi1qODc3ZWg3LTZDNjdvSnh3VWx4X09yVXd3OVg4cVpnQ1dOT3BzM0dKUWVsc0FHOUZKNkpCbXNpR1cxVEI0QUJUNnNMNk0zanFRRHdxbXBJbnJOUWtQbTlZ?oc=5",
-      "published": "2026-12-28T08:59:32+00:00"
-    },
-    {
-      "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
-      "blurb": "Google is limiting how it lets researchers study certain types of encryption with its AI. This affects the development of future AI tools.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5",
-      "published": "2026-12-27T19:34:00+00:00"
-    },
-    {
-      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-      "blurb": "You should watch how trade rules around computer chips might affect global tensions and international conflict.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-      "published": "2026-12-28T09:00:37+00:00"
-    },
-    {
-      "title": "OpenAI Misses Revenue Targets: What It Means for ChatGPT and Its IPO Plans",
-      "blurb": "OpenAI missed its money goals, which could affect when you see changes to ChatGPT or its future public offering.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmpMY1A5bV9ZREtWYTdVZ19kM0JLaVpJYXNyUXh2VEo3aV9LSDl3R3lhZDE5NUdxU29sb3Y1dlVnaU9sVFJ1bkM0QXVQOVJOWlB0bjhxTW0zTEJ4ZGp6b2NLS2NVUm5mb1JBWHU3NjJyQ2pTeGRfbEdVdHB2M1V5a1JtTjJOSVF5bmNyNmRVSkJ4UnFsYWlxaUlXRXNOV0JsV3A3RXhSX1B6cWtO?oc=5",
-      "published": "2026-12-28T10:46:29+00:00"
-    },
-    {
-      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-      "blurb": "AI is making scientists use the same statistical methods, which could change how scientific findings are presented to you.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-      "published": "2026-12-28T10:24:36+00:00"
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
+      "published": "2026-12-27T14:00:00+00:00"
     }
   ]
 }
