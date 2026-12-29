@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T14:57:24+00:00",
-  "next_update": "2026-12-29T16:17:00+00:00",
+  "updated": "2026-12-29T17:01:58+00:00",
+  "next_update": "2026-12-29T18:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,31 +13,13 @@
       "published": "2026-12-29T09:35:14+00:00"
     },
     {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
+      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
       "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "published": "2026-12-29T14:02:07+00:00"
-    },
-    {
-      "title": "Google says attacker stole code of two Gemini AI models in testing environment breach",
-      "blurb": "An attacker stole code from two Gemini AI models during testing. You should watch for updates on how Google is securing its AI systems.",
-      "tag": "Safety",
       "impact": 2,
-      "source": "KELO-AM",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTExROW1fc0hVQlRFMDg1T1hlT3JZM1ZNM3JJc0FtTGlZcnBMQ2RONnV5d3B0dXJXUldJTzhLazFROTRhRllHaDNmaHlVVk5lb1NoTHo0LUUtX3B1c0I3OGUtaVRRYVhhem95STBQX0l2N0ZHY2dleVE4VlBzNlJITEJxcVNWOVlKMnBkV1pILV9uWEtjTjFHOHd5Y2ExOHdhWFQ0ZTFMT1V2VmNDam83WkFVMVc?oc=5",
-      "published": "2026-12-29T14:43:49+00:00"
-    },
-    {
-      "title": "Google could soon let you chat with Gemini even when your phone is offline",
-      "blurb": "You might be able to talk to Gemini even when you don't have an internet connection. This could change how you use your phone.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM3FyN2tIdDMxcE9KNjBWcW9uZ1VSZXZPbURGVnZiN3cwUmtPbFVXZVBJbzJmNWFjajZWRFJzUjYzY1dVakZ0U2t3YmE1d21fV04xOUJPOUlOUXdHUUZqcFllYmt2UHhoLUNKUHFDU05NWk5DV1ViZk8ta1BzR2p1TFU0R3dKY2Vk?oc=5",
-      "published": "2026-12-29T12:52:00+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "published": "2026-12-29T16:40:41+00:00"
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -58,15 +40,6 @@
       "published": "2026-12-29T13:00:00+00:00"
     },
     {
-      "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
-      "blurb": "Google is making a commitment to stop its Gemini AI from breaking common security codes. This addresses government concerns about AI and cybersecurity.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
-      "published": "2026-12-29T10:06:37+00:00"
-    },
-    {
       "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
       "blurb": "You will get a new way to check if AI was used to change a photo on your Samsung phone. This feature helps you see the history of your pictures.",
       "tag": "Phones",
@@ -74,15 +47,6 @@
       "source": "9to5Google",
       "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
       "published": "2026-12-28T17:45:00+00:00"
-    },
-    {
-      "title": "How to Save Money for Travel Using ChatGPT",
-      "blurb": "You can use ChatGPT to help you plan and save money for your next trip. It offers ways to organize your travel finances.",
-      "tag": "Money",
-      "impact": 2,
-      "source": "CNET",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0g4RU11anMwNmNaaThtNHlrR0lBRkRWLWZnTEtQbUNzd3AwZnYtdGo2NWZERnpXSEc1bDR1SG5EdXQycDVfQzJ4ekxncGl4MjJJQ2ZiSzZ0bTRDUmdjM0NfZEZpOTZXMVpwaWxEazdVa2FvZG1ocWhiZThtZFlrREdwVQ?oc=5",
-      "published": "2026-12-29T13:00:15+00:00"
     },
     {
       "title": "Amazon's Health AI points out potential security flaws in its own code",
@@ -94,13 +58,13 @@
       "published": "2026-12-29T10:01:39+00:00"
     },
     {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "blurb": "You should watch how Congress moves on its promises regarding Big Tech and AI. The focus is on accountability and costs related to AI data centers.",
-      "tag": "Rules",
+      "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+      "blurb": "Google is making a commitment to stop its Gemini AI from breaking common security codes. This addresses government concerns about AI and cybersecurity.",
+      "tag": "Safety",
       "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "published": "2026-12-29T13:00:00+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+      "published": "2026-12-29T10:06:37+00:00"
     },
     {
       "title": "The Worst Hacks of 2026",
@@ -112,13 +76,13 @@
       "published": "2026-12-29T10:00:00+00:00"
     },
     {
-      "title": "ChatGPT Already Has an Opinion About Your HVAC Company",
-      "blurb": "AI tools are starting to form opinions about local businesses like your HVAC company. Watch how this affects how you find and hire service providers.",
-      "tag": "Home",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "blurb": "You should watch how Congress moves on its promises regarding Big Tech and AI. The focus is on accountability and costs related to AI data centers.",
+      "tag": "Rules",
       "impact": 2,
-      "source": "Contracting Business",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN05HQXFaVFFNRWpiazlqMnhvaVF6a1BqdmFYN1J2OFY0QWgydDloMTdDa0RJR0psbG1TZ2loRW9VSUtWZkpqZ2tOX2tYbXdoQ1FRdjQ5ZzFIRVVudEI4MFZLcDhsQ0oxWkxHVzVuR1VnYjdGZTIwbUpPeTdIelVSTzVteE0tSUpwaEo5QjlSaXJPbVQ3cE8zdEpfYW5OUDZWeVJ0V0trMDNiUjB2S196M3dveEdlaHVVS0hMXzV0M2RsZGJRdTNFak1NcHF2UQ?oc=5",
-      "published": "2026-12-29T12:07:25+00:00"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "published": "2026-12-29T13:00:00+00:00"
     },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -130,6 +94,15 @@
       "published": "2026-12-28T22:30:28+00:00"
     },
     {
+      "title": "Google says attacker stole code of two Gemini AI models in data breach",
+      "blurb": "An attacker stole code from two of Google's Gemini AI models. It is not clear what specific information you might be affected by.",
+      "tag": "Privacy",
+      "impact": 1,
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+      "published": "2026-12-29T15:58:19+00:00"
+    },
+    {
       "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
       "blurb": "AI coding tools might become more efficient and cost less by letting them work without a fixed manager. This affects how software is built.",
       "tag": "Work",
@@ -137,6 +110,33 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
       "published": "2026-12-29T10:16:13+00:00"
+    },
+    {
+      "title": "AI New Year's Resolutions For 2027: ChatGPT, Claude And Gemini",
+      "blurb": "This article discusses future goals for major AI tools. It doesn't provide specific details on what will change for you yet.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORC1PNlBzeHdfVWxXWEJxd1N4ckRfcDBZTmVnLTRCVmI1Nnh0NTUtUjhPYjY1SUZhTGp1VVJmSjEyMEJlLS1xdndIY2ZxWFhkNmRoQ3Q2M0tyNzlnZ05yZ2dqSmtkQ0c3YnlJdldrcFdVdGtwSHVWOVhGRGJKUmk1Tm9IUUwyWXNkSW9PSk1odDlaX0RtWER0UGFpb3RQcXA5WGVjSUlGR3JxYlhPYUZkYm1qTWRpWGFsalQxVmpWVGk?oc=5",
+      "published": "2026-12-29T16:15:35+00:00"
+    },
+    {
+      "title": "Gemini South spots a nearby supernova in NGC 1433",
+      "blurb": "You won't notice this in your daily life. This is a scientific discovery about a star.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Astronomy Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUU1Ld0txXzBlbkFrcF9TWTlrNWtsdjA4SFk5YUhnZVNETUdHVmJicWNzOTU3QnFUMFRRbDlKQzhmN3E2TWo5VDl4VWh1REt0akJqa2dWREFSTllWMUR3VHRwUkR3WTBjeWxzUmdHRGEtMTZ3QzVaQ3U5WEJ0bVhBdFlMZ19VQm1tdENYMQ?oc=5",
+      "published": "2026-12-29T15:54:14+00:00"
+    },
+    {
+      "title": "Editorial: Advancing Medical Education through Integrated Artificial Intelligence and Immersive Virtual Technologies",
+      "blurb": "This research looks at how AI and virtual reality can improve how medical students learn. It mainly matters to those in medical training.",
+      "tag": "Health",
+      "impact": 1,
+      "source": "Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXRoN3Rtck1UbUp2X0NPQlJfaVRfYkYtX25LOTJtUlliVmRRdnJOQTl1OG1nMkltQzZQeFlQVHl2VnhKamtsZ0dURlBCazZHTkJXS2V0Wk52eUJRSE80cVY5NWtCX3ZSdUtIcU9BLVc0bWt5OXFXX2RhdHVLazNmbGNpWFdQV1oxWHJUR0tKV3JneHo1Qjc4?oc=5",
+      "published": "2026-12-29T14:57:50+00:00"
     },
     {
       "title": "My First Time Using the Gemini Agent Was Both Frustrating and Impressive",
@@ -148,40 +148,40 @@
       "published": "2026-12-29T13:30:08+00:00"
     },
     {
-      "title": "Missing Clicks, Traffic, Hallucinations Continue To Concern ChatGPT Advertisers 12/14/2026",
-      "blurb": "Advertisers are still worried about ChatGPT not delivering expected results, like clicks and traffic, and about the AI making things up.",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "blurb": "The cost to run AI will drop, but the cost to create the most advanced AI will rise. This changes how AI companies compete.",
       "tag": "Money",
       "impact": 1,
-      "source": "MediaPost",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkJlN3lFMDBTck04THczdUpJRXVIT0FYQmlFaFRoR0JPRElQbDgyOE1QNmtPTGtxTXgyMjhORXhqUTZpR1VsVE4zcGJ3LUhNNndEQ0ZWSEVuclV1djlEV2xFdXYydmRwa1dJSmVxUlZyTXRPcV9VTU55cnE3Ujd4Wl9ET3VteWE1SXRmcXFfWEUxNHB4U1dQdm5jQTAtOHpoMnRPNzM5OGVwV3hKTmxCeDFYT0Z3VFE?oc=5",
-      "published": "2026-12-29T13:26:34+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published": "2026-12-29T15:45:00+00:00"
     },
     {
-      "title": "Sam Altman’s ChatGPT Predicts a Wild $0.15 Reversal for Dogecoin: Could It Happen?",
-      "blurb": "You are reading about a prediction from ChatGPT regarding Dogecoin's price. This is a speculative financial prediction.",
+      "title": "Get Ready for AI in Your Brain",
+      "blurb": "Researchers are looking into ways to connect human thoughts directly with artificial intelligence using brain-computer interfaces. This is a developing area of science.",
+      "tag": "Health",
+      "impact": 1,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "published": "2026-12-29T11:00:00+00:00"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "blurb": "Nvidia is putting a lot of money into many new AI companies. You will see these investments show up in future technology.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-29T16:05:00+00:00"
+    },
+    {
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "blurb": "You should watch how OpenAI manages its spending and profit as it prepares for a major public stock offering.",
       "tag": "Money",
       "impact": 1,
-      "source": "Cryptonews",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95Rm5YWFZUZHMxaUhON1p4dlViNlhvNDFNSWJTa1UwYTNaTVAyTGtwdFNqQjJOOU02a3FfOFViNkJCb3BwZURCNVljVHBCRUxDUm42Qlh6RzhSaUpRM1ZpZ0JUYzRWYlBTWnlsb0JhalNFZDEtTGZ5Tl90YnNRZw?oc=5",
-      "published": "2026-12-29T10:32:37+00:00"
-    },
-    {
-      "title": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
-      "blurb": "This story is about investing in technology companies, not about changes to your daily life or devices.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM3p0QVBreWhESFlnZE8tRG85cDYzZ1NSWjMtVk5JZDJVVXptZGNVOVdhMDEtcDkwM252QU5iWDc0YTRZUl9FQ20tSHI5V0NPSXIxU25GOUtseXN0dWdOOXFyQTh3a0tZdEFQWkNqWEp0c21GSVZRdkpUdWR5UzNHcndqZEhDTjdQRFg2eGloWWtJQmhaODZrbg?oc=5",
-      "published": "2026-12-29T10:30:00+00:00"
-    },
-    {
-      "title": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat?",
-      "blurb": "This story is about how AI is being used in drug company advertising. It doesn't say how it will affect you directly yet.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "Fierce Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3h4TjBxeGkyeWUtNzBBU1pR?oc=5",
-      "published": "2026-12-29T13:00:00+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "published": "2026-12-29T11:00:10+00:00"
     }
   ]
 }
