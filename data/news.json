@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-29T21:17:12+00:00",
-  "next_update": "2026-12-29T22:17:00+00:00",
+  "updated": "2026-12-29T23:26:53+00:00",
+  "next_update": "2026-12-30T00:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "Google says hacker stole code of two widely available Gemini AI models in data breach",
+      "blurb": "You should be aware that hackers stole code from two of Google's Gemini AI models. Google is asking the AI industry to improve security against these types of attacks.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "New York Post",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0p4T2hDekUzOG1mTXNQUVhDMkpKVWtrY2hZM3U5bUdnRl9PSG9GTHpaQmlTY1FhY0lxRHpILVdENGhISTZlay10WVRXS2hmWEZmc0dvQUZ5bmNSREE5LWl1SjJpWDdnd1BfQTlhRl9CRm50TFY5VndhUng0TE0zcWphc2JWNzNLb2h2a1V3enFoWHpxM2lhRzQ0b0VzVUVzNW5rWS1QdXRSZHh4?oc=5",
+      "published": "2026-12-29T18:09:00+00:00"
+    },
     {
       "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
       "blurb": "You can now test iPhone and iPad app designs right in your web browser without needing special software. This helps developers build and check their apps faster.",
@@ -13,13 +22,22 @@
       "published": "2026-12-29T09:35:14+00:00"
     },
     {
-      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
       "tag": "Privacy",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "published": "2026-12-29T14:02:07+00:00"
+    },
+    {
+      "title": "You can now control your self-hosted Hermes Agent from your iPhone",
+      "blurb": "You can now control your personal, self-hosted AI agent directly from your iPhone or iPad using the new Hermes Mobile app.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
-      "published": "2026-12-29T16:40:41+00:00"
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+      "published": "2026-12-29T23:05:08+00:00"
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -38,6 +56,15 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "published": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "title": "I replaced Google Search with Gemini on Android for a month; the experiment surprised me",
+      "blurb": "You might see how Gemini compares to Google Search when you use it on your Android phone. The headline suggests a personal test of the new AI search experience.",
+      "tag": "Search",
+      "impact": 2,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHJweTgzLUZOYXJZTXphb2ozemkzN3NhbVNwQTBzbnBtQ0RGUFZweE5pYVB4a2hiSGVpVmE0V1U2Qk1ZRVkwTF8tdUNtbzJha0dTQ09LUlJRajBEeWZtd0tPeFRTRFpQWF9HcGtWSHQ5M2IwcGpJVkJNeVNFM3gzR2pIb0FjYWx2M0RNYnFDR1NXYzlLcWQ3V19SaHhPZWNIaWdCcW12enlNUUF5OUxGaGZ1LTk?oc=5",
+      "published": "2026-12-29T22:00:17+00:00"
     },
     {
       "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
@@ -65,15 +92,6 @@
       "source": "Engadget",
       "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
       "published": "2026-12-29T18:23:59+00:00"
-    },
-    {
-      "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
-      "blurb": "Google is making a commitment to stop its Gemini AI from breaking common security codes. This addresses government concerns about AI and cybersecurity.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
-      "published": "2026-12-29T10:06:37+00:00"
     },
     {
       "title": "The Worst Hacks of 2026",
@@ -121,22 +139,13 @@
       "published": "2026-12-28T22:30:28+00:00"
     },
     {
-      "title": "Hacker steals code from two of Google's Gemini AI models",
-      "blurb": "You should be aware that hackers stole code from some of Google's AI models. Google is asking other AI companies to improve their security.",
-      "tag": "Safety",
+      "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+      "blurb": "A top AI leader at Meta made some harsh comments about human intelligence and past AI projects. This is mostly internal commentary.",
+      "tag": "Research",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-      "published": "2026-12-29T17:35:23+00:00"
-    },
-    {
-      "title": "Gemini AI Predicts Stellar’s Price for the Next Six Months",
-      "blurb": "An AI tool is being used to forecast stock prices for the next half-year. This is for investors to watch.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1RqNGQ0TFFoN1o3Rk1xTXZ3NU9mUXFETHh3cVpyS0RzaTV4OGZyamUzckgyMU9SRnZEOGJRQ3B5QWtOZnM4ekdPaDZJOTk5MjItM2lYS3lUdFF6QWdreUFraWZxZEIteFhLYlNIY2RPNm9VTjkxSjFzbktYYVJyU0dSMG54a0NENHN2VFpmOENuN1BoR1poN0Vjb3B4QW5pQUtIVENRdlhsT1FxSE9OYzQ4TlpLbkU?oc=5",
-      "published": "2026-12-29T19:47:00+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "published": "2026-12-29T22:49:58+00:00"
     },
     {
       "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
@@ -157,31 +166,22 @@
       "published": "2026-12-29T10:16:13+00:00"
     },
     {
-      "title": "'AI Pastor' Justin Lester Explains Why Christians Should Embrace Artificial Intelligence, Not Fear It",
-      "blurb": "A religious leader is arguing that you should accept and use artificial intelligence instead of being afraid of it.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Crosswalk.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3U0WVhHZmM5S2lRXzFQM1l3b3FmLUxoa0pKTUt2ckJOV1ZBN3RZM0Y5eE9rcnVlXy1hbFU5a0pZWDVCMTZaWndJWW1NajFoTGM4TFdCWFhfUThNRXlnaEdlMlNrYllLWFJLSkxIZzNaQ0JvMjh2MGZuTTUxSWdMdU54dHJRbXVoNzk3WFU4czJEUEo3NERLSmo2aWo2RXpjTDVTdkh1eE9Ob203MWFKWFZQTE9lSDBGT08xV3hKTzZZN2M2NWNWVE4zNkFsREdl?oc=5",
-      "published": "2026-12-29T19:46:00+00:00"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "blurb": "The company behind XPeng expects its robot business to make more profit than selling cars in the next few years.",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "blurb": "The cost to run AI will drop, but the cost to create the most advanced AI will rise. This changes how AI companies compete.",
       "tag": "Money",
       "impact": 1,
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "published": "2026-12-29T20:15:00+00:00"
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published": "2026-12-29T15:45:00+00:00"
     },
     {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "blurb": "Nvidia is putting a lot of money into many new AI companies. You will see these investments show up in future technology.",
-      "tag": "Research",
+      "title": "Get Ready for AI in Your Brain",
+      "blurb": "Researchers are looking into ways to connect human thoughts directly with artificial intelligence using brain-computer interfaces. This is a developing area of science.",
+      "tag": "Health",
       "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "published": "2026-12-29T16:05:00+00:00"
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "published": "2026-12-29T11:00:00+00:00"
     }
   ]
 }
