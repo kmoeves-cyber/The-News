@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T23:30:03+00:00",
-  "next_update": "2026-12-29T00:17:00+00:00",
+  "updated": "2026-12-29T01:38:04+00:00",
+  "next_update": "2026-12-29T02:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -31,15 +31,6 @@
       "published": "2026-12-28T15:38:17+00:00"
     },
     {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "blurb": "AI is changing programming jobs by reducing some junior roles while increasing the need for cybersecurity experts to protect systems.",
-      "tag": "Work",
-      "impact": 2,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "published": "2026-12-28T22:30:28+00:00"
-    },
-    {
       "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
       "blurb": "You can get access to major AI tools like GPT, Claude, and Gemini for a single lifetime fee before the end of December.",
       "tag": "Apps",
@@ -49,22 +40,13 @@
       "published": "2026-12-28T18:27:18+00:00"
     },
     {
-      "title": "ChatGPT-suggested hiking shortcut reportedly sends solo hiker toward cliff before devastating 30-foot fall",
-      "blurb": "An AI suggestion led a hiker toward a dangerous cliff. You should be cautious about following advice from AI tools when you are outdoors.",
-      "tag": "Safety",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "blurb": "AI is changing programming jobs by reducing some junior roles while increasing the need for cybersecurity experts to protect systems.",
+      "tag": "Work",
       "impact": 2,
-      "source": "Fox News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEtRYlFEeG1BdzFrdkVFb3lQOVQ4Q0t4b0EwLTdMeU9CWTRYUGFfMEN2TjJLWFpyN3JrMWVXYlFtM0F2TktZdEZqbVU5ZUd3enRubTkxRndEUHpCRFUtWFFZZVlyUnVkbmFQdjFoZkVXdWNIMjhaWWlxUFVCSnZuTEs1UGNVNE9RTlE2U2NGZ0hpYndaVUJHNEV6VXZsS2x6SzNIU0ItTWNqcDFw0gGyAUFVX3lxTE1fSVdqcmdmVEFHSmVTdkROYXZIcC1iaWtqdVZvU1paV0tySkt6MWNqWHl0QnZaVVhmNUtYeDBSYVNkeHptczhCNGhOQkZiXy1KQndTSXE3clJXcmRpMGZpUWFkbHV2TFhQZnVZajllVm0yMmFPQms5NG16dWhfNXRfQjRxLS1ycGlTdkFPVmR3RkJiZXlKQnB3ZGJxeVJDdVlERzZISWt5S1hQVTByUlRZbWc?oc=5",
-      "published": "2026-12-28T21:46:31+00:00"
-    },
-    {
-      "title": "The year AI broke our faith in the written world",
-      "blurb": "You may start seeing AI-generated content in books and news articles, making it harder to tell what is human writing.",
-      "tag": "Creative",
-      "impact": 3,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "published": "2026-12-28T12:30:00+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28T22:30:28+00:00"
     },
     {
       "title": "Users could be liable for what AI agents do, even when they have little control over them",
@@ -76,13 +58,13 @@
       "published": "2026-12-28T15:14:57+00:00"
     },
     {
-      "title": "OpenAI Expands ChatGPT’s Financial Tools With GPT-6.3 Astra",
-      "blurb": "OpenAI is adding more financial capabilities to ChatGPT with its new update. Watch for how these tools might change how you manage money.",
-      "tag": "Money",
+      "title": "ChatGPT-suggested hiking shortcut reportedly sends solo hiker toward cliff before devastating 30-foot fall",
+      "blurb": "An AI suggestion led a hiker toward a dangerous cliff. You should be cautious about following advice from AI tools when you are outdoors.",
+      "tag": "Safety",
       "impact": 2,
-      "source": "TechRepublic",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmZoMG1MOGZKZDVzUTlTTVpDSDc4SlUtelVDSlI3dDhEUC1MZXZUZTk3ZkJWVXRtWVVzMjdFTWhnUlR2QXB5dWZwWk84ZG44Tk5jOEozWjBkN3oyX1lEQWhhUUp5bDlPY0tfdFFMMERrNHhScmZJczNWV25CUlpaajV4SkZNMUNDQVd6TWdCYUU5anZXc1VvNjhDRDg?oc=5",
-      "published": "2026-12-28T16:45:04+00:00"
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEtRYlFEeG1BdzFrdkVFb3lQOVQ4Q0t4b0EwLTdMeU9CWTRYUGFfMEN2TjJLWFpyN3JrMWVXYlFtM0F2TktZdEZqbVU5ZUd3enRubTkxRndEUHpCRFUtWFFZZVlyUnVkbmFQdjFoZkVXdWNIMjhaWWlxUFVCSnZuTEs1UGNVNE9RTlE2U2NGZ0hpYndaVUJHNEV6VXZsS2x6SzNIU0ItTWNqcDFw0gGyAUFVX3lxTE1fSVdqcmdmVEFHSmVTdkROYXZIcC1iaWtqdVZvU1paV0tySkt6MWNqWHl0QnZaVVhmNUtYeDBSYVNkeHptczhCNGhOQkZiXy1KQndTSXE3clJXcmRpMGZpUWFkbHV2TFhQZnVZajllVm0yMmFPQms5NG16dWhfNXRfQjRxLS1ycGlTdkFPVmR3RkJiZXlKQnB3ZGJxeVJDdVlERzZISWt5S1hQVTByUlRZbWc?oc=5",
+      "published": "2026-12-28T21:46:31+00:00"
     },
     {
       "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
@@ -100,25 +82,25 @@
       "impact": 2,
       "source": "Cure Today",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5",
-      "published": "2026-12-28T18:12:17+00:00"
+      "published": "2026-12-28T18:26:08+00:00"
     },
     {
-      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-      "blurb": "Google is adding new rules to its Gemini AI to prevent it from helping people break encryption. This is a move to address growing security risks.",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "blurb": "Google is stopping its AI from being used to break encryption, which is a move related to security.",
       "tag": "Safety",
       "impact": 1,
-      "source": "Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYmFyamxMWElkbXN2cE5uZkxDTEZkMTlBLWR1ZmVDSjcxVjk3Z0NzVzJzS1FhS1N2TnlCcnBhUU5wR2ZSRzlGWHJocE45NktCblRPYlpTeDNPN0pvaW95ck12cFlwMzFMTUhTN2NVN1ZhWEpNdHZTQlRpT3ctX1IxbA?oc=5",
-      "published": "2026-12-28T22:12:01+00:00"
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NdkIzOTZtZVNKNDNGZHlUN0tUVUFtRHRwaWRrOWU2eHEzeGY4NmNYSUkxMHZocHVsMWxJZEsyWS1ZNEVHN0JaMklwSFg5WUVYYXNYV3gzSVdxcHBZSkVfVTNtVEVudEs1MS02UmpUb3djdUlRdE9iX2pDcE01QQ?oc=5",
+      "published": "2026-12-28T15:47:00+00:00"
     },
     {
-      "title": "The AI race to where?",
-      "blurb": "You are hearing a lot about the fast pace of AI development, but the focus seems to be on speed over careful development.",
-      "tag": "Safety",
+      "title": "Google Debuts Cryptographic Protections for Gemini AI",
+      "blurb": "Google is adding new security features to its Gemini AI. This is about making sure your conversations and data are protected.",
+      "tag": "Privacy",
       "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "published": "2026-12-28T12:00:00+00:00"
+      "source": "PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZjJTbkZfZ0RMOUxMTEdMdm5QeGxoVnZjVERwUk9LRDd1dWttYTRPNE92cEhCVGZKTl9mN0NuZ19FUExScjJnWTJtOHpaalZlMEFHNExZek55cWVlWVl5WmJnc2l5Y1RaTnFfalpNOUdac1puYTBJZHZtYnhkSDJEMmlUVjhQTnFIU2JITUJPRkJFSFZiM18wdmxKci1JUUR5VTVwSEhLaE15TU0?oc=5",
+      "published": "2026-12-28T15:54:48+00:00"
     },
     {
       "title": "Can a word-guessing game keep AI under control?",
@@ -130,13 +112,13 @@
       "published": "2026-12-28T21:27:00+00:00"
     },
     {
-      "title": "ChatGPT predicts the rest of the Rutgers basketball schedule: NCAA Tournament? NIT?",
-      "blurb": "You can see how AI is being used to predict sports schedules, like for Rutgers basketball.",
+      "title": "How ChatGPT's scheduling function is helping me while I sleep",
+      "blurb": "You can use ChatGPT to help manage your schedule while you sleep. More details on how this works are needed to know what it changes for you.",
       "tag": "Apps",
       "impact": 1,
-      "source": "247Sports",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb29ydWpBNmhzMEpLWkpwZVV0WVRMdVhzVFgzdFoyZVV3SDdEU3VDN01OQjkxWUVfcWxQN0JwaEJYYXEySHg2MGpaZ0dlNUJXNjNQZndLWjlGR0JkYm8xSFlPYzFDU2lhRURNWkFSNmlMTm9RcDJ5X2ZhZTg5UWNwbzk2WEczSXl5N3JEcmd4YVRsckczX1lEXzZaN2ZZRktxQlEwVGNHekktZUo3UzJhcWV2bVM0MUNYQVNqcTNIUWJNRlQ0Rl9IeUpaQ0JWaGhJRVZJ?oc=5",
-      "published": "2026-12-28T21:25:55+00:00"
+      "source": "How-To Geek",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDlzeHdrZ3NPRHBxTHhZWTBRTjRSWVI2UlhEMXZKd0o3YTN1SGNoZkk0b3BfS2x1ZGl3SXpTM2hSeTVQVXlVUTZsWDY5VElmbWpQM0FkWVJsbTZyd19oUGxKUlJiUDB1T2FNdHNlVHlFdE5CRTJzSVZEUUNXX0pzMHFkdExXRVZWQjB4dkNNdlI?oc=5",
+      "published": "2026-12-28T20:31:20+00:00"
     },
     {
       "title": "Apple wins document order against OpenAI, but must narrow its searches",
@@ -157,6 +139,42 @@
       "published": "2026-12-28T18:55:51+00:00"
     },
     {
+      "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
+      "blurb": "This headline is about a specific company's stock performance and future investment potential. It does not describe a change to your daily life.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUdZVllRNk5jY1dqclRwU1R2bkx2V3MxWkZHRFlEbFRBMlNEdmloVzZjblpRa1BaVUpzb2FsQndLTGhYUlR3LW9sVWp2UEo4WGdxNFBqU0xMbEZXMmgtYmZ4UHR2SDJ4MUtYeFNqblNGcExyWC1XbTZEY0dQM2o1Y2N5aXhBVHZGTTdCTVlpZ2UtVFBCcDdZYUNobkQ1RXNid3gzVWlKM040WklPUWc?oc=5",
+      "published": "2026-12-28T20:05:02+00:00"
+    },
+    {
+      "title": "ChatGPT predicts the rest of the Rutgers basketball schedule: NCAA Tournament? NIT?",
+      "blurb": "You can see how AI is being used to predict sports schedules, like for Rutgers basketball.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "247Sports",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb29ydWpBNmhzMEpLWkpwZVV0WVRMdVhzVFgzdFoyZVV3SDdEU3VDN01OQjkxWUVfcWxQN0JwaEJYYXEySHg2MGpaZ0dlNUJXNjNQZndLWjlGR0JkYm8xSFlPYzFDU2lhRURNWkFSNmlMTm9RcDJ5X2ZhZTg5UWNwbzk2WEczSXl5N3JEcmd4YVRsckczX1lEXzZaN2ZZRktxQlEwVGNHekktZUo3UzJhcWV2bVM0MUNYQVNqcTNIUWJNRlQ0Rl9IeUpaQ0JWaGhJRVZJ?oc=5",
+      "published": "2026-12-28T21:24:30+00:00"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "blurb": "This article discusses how AI is changing security. You should watch for how these changes affect your digital safety.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published": "2026-12-28T13:00:38+00:00"
+    },
+    {
+      "title": "New Elon Journal issue explores political communication and artificial intelligence",
+      "blurb": "This journal issue is exploring how AI and politics connect. It mainly matters to researchers and academics.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Elon University",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR2Q2d3ItNzZFeTMwOWN1SzMyOVA4UzlhcG1oZEdia1lRVkQwN2trWVlrb2ZQVEJnU1BfZmFTbmxpYjl6MXdpRWgzTnNZVHhDZUc2akNwTm9WQXVjcHBQZ2ZVVDNJQmdQVTNwbWxndmJrN3FCa1VIOV9IbDA5MDlpZEt5clRTN2VJVE5DbE1WelBSMlhkenNYUWtPd0VyWVVCUXhWRHVGd2Z6VmYyVEF5dkdrNHh1ZjFzcWlPa2Z0SU8?oc=5",
+      "published": "2026-12-28T22:30:00+00:00"
+    },
+    {
       "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services",
       "blurb": "You should watch how Congress is looking at AI rules, especially as they relate to how financial services work.",
       "tag": "Rules",
@@ -164,24 +182,6 @@
       "source": "Consumer Finance Monitor",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
       "published": "2026-12-28T21:25:45+00:00"
-    },
-    {
-      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-      "blurb": "If you run ads through Google, AI tools won't be able to manage them automatically after January 2027.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "published": "2026-12-28T11:45:23+00:00"
-    },
-    {
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "blurb": "You need to give AI coding tools clearer instructions for them to work well. Vague requests lead to poor results from these programs.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "published": "2026-12-28T18:41:12+00:00"
     }
   ]
 }
