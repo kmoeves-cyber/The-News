@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T11:01:01+00:00",
-  "next_update": "2026-12-29T12:17:00+00:00",
+  "updated": "2026-12-29T12:45:59+00:00",
+  "next_update": "2026-12-29T14:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -11,6 +11,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
       "published": "2026-12-29T09:35:14+00:00"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "blurb": "You no longer have to worry about the Claude app secretly scanning your device for information. Anthropic removed the feature after users called it spyware.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "published": "2026-12-29T11:11:29+00:00"
     },
     {
       "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
@@ -31,24 +40,6 @@
       "published": "2026-12-29T10:01:39+00:00"
     },
     {
-      "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
-      "blurb": "You will get a new way to check if AI was used to change a photo on your Samsung phone. This feature helps you see the history of your pictures.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
-      "published": "2026-12-28T17:45:00+00:00"
-    },
-    {
-      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-      "blurb": "You should watch how Anthropic handles user data collection in its apps after a user reported tracking activity.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-      "published": "2026-12-28T15:38:17+00:00"
-    },
-    {
       "title": "The Worst Hacks of 2026",
       "blurb": "You need to be aware of major digital threats targeting infrastructure like water utilities and even your home appliances.",
       "tag": "Safety",
@@ -56,6 +47,15 @@
       "source": "Wired",
       "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
       "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "title": "ChatGPT Already Has an Opinion About Your HVAC Company",
+      "blurb": "AI tools are starting to form opinions about local businesses like your HVAC company. Watch how this affects how you find and hire service providers.",
+      "tag": "Home",
+      "impact": 2,
+      "source": "Contracting Business",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN05HQXFaVFFNRWpiazlqMnhvaVF6a1BqdmFYN1J2OFY0QWgydDloMTdDa0RJR0psbG1TZ2loRW9VSUtWZkpqZ2tOX2tYbXdoQ1FRdjQ5ZzFIRVVudEI4MFZLcDhsQ0oxWkxHVzVuR1VnYjdGZTIwbUpPeTdIelVSTzVteE0tSUpwaEo5QjlSaXJPbVQ3cE8zdEpfYW5OUDZWeVJ0V0trMDNiUjB2S196M3dveEdlaHVVS0hMXzV0M2RsZGJRdTNFak1NcHF2UQ?oc=5",
+      "published": "2026-12-29T12:07:25+00:00"
     },
     {
       "title": "Gemini Can Now Pause Google Ads Campaigns and Edit Budgets",
@@ -67,6 +67,15 @@
       "published": "2026-12-29T10:34:00+00:00"
     },
     {
+      "title": "ChatGPT limits set to reset again: Don't waste a saved one",
+      "blurb": "You need to be careful about how many times you use ChatGPT's free features because the limits are going to reset again soon.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaF85QWJvTXcxQWFveEZydDY1U2VZVlkwR1NrNTBqaTZVXzEyY19kTThYdnlnbW1RYkg0TnRNMHRHS25CRnhLaTN4RUF2a25jb3lPcnV4cnB1WGg4ZkpxbmhyQkE4SDd2WHQwMktfT1ZITDIxU2Voak1wN05sbl91eXc5ZDF0MHYwa0gtc0loNkxTa1IzVHpxWkUyZllWYzUza2dRWA?oc=5",
+      "published": "2026-12-29T07:37:00+00:00"
+    },
+    {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "blurb": "AI is changing programming jobs by reducing some junior roles while increasing the need for cybersecurity experts to protect systems.",
       "tag": "Work",
@@ -76,13 +85,13 @@
       "published": "2026-12-28T22:30:28+00:00"
     },
     {
-      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-      "blurb": "Right now, AI struggles to coordinate tasks like a human team does. This means your job is safe for the moment, but things could change later.",
-      "tag": "Work",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-      "published": "2026-12-28T11:11:06+00:00"
+      "title": "MiniCPM-o 5.5 vs Gemini Omni 1.1 Flash: Different Jobs",
+      "blurb": "You are seeing different AI models compete in the market. This suggests choices are coming for how you use AI.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HQVhKMXM0eXZLMW5Pb0Jvckl4Y25jWkk0TUlNNVJ4ZzhYOTJGWVZYTjVVSnY1X0xZOUpTSkJlOG9GX2YxUUNRSkRBY1dNQl9zendxVzd4U3RZRU5lanFaZFRYWkZtUXlBbEwtUzJKNzVCZlBVX0hZWg?oc=5",
+      "published": "2026-12-29T10:43:16+00:00"
     },
     {
       "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
@@ -94,6 +103,15 @@
       "published": "2026-12-29T10:16:13+00:00"
     },
     {
+      "title": "Why innovation will shape China’s bright artificial intelligence future in a global tech race",
+      "blurb": "This story discusses China's push in the global AI race, focusing on how fast they are developing technology.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Global Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfOVUybkhlaFRwTkQ0ZlFsVzRqTDNYdTBLR1RaemYxdFZFWWwzZXZ5cTZYYmJoSC1za2VqU0dHYjZ2RktKTlRnc0pKTWxQa185aTJVOXlpWmNBUXpHVVdPYmJn?oc=5",
+      "published": "2026-12-29T11:20:00+00:00"
+    },
+    {
       "title": "Whistleblower exposes alleged billing fraud, ChatGPT notes and bonuses at behavioral health clinic",
       "blurb": "A whistleblower is reporting alleged fraud involving ChatGPT notes and bonuses at a behavioral health clinic. This story is about potential misconduct in healthcare settings.",
       "tag": "Health",
@@ -103,13 +121,22 @@
       "published": "2026-12-29T03:00:35+00:00"
     },
     {
-      "title": "KakaoTalk remains S.Korea’s most-used app in 2026 as ChatGPT breaks into top 10",
-      "blurb": "KakaoTalk is still the most used app in South Korea, even as ChatGPT enters the top 10.",
+      "title": "Qwen4 vs Gemini 4 Pro: Three Models, No Pro Tier Exists",
+      "blurb": "You are seeing new AI models compete, but the headline doesn't say how this affects your daily life yet.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rUnM3cXBsY1dHQk5iWkFpeEtjSkdIS21JTnQ5T2RpNzc4MzBESDY0TnQ5S294SjdEVUtCbFZET1d4eVVqVllzcGxsWDN1Qm4yc3M0QU1nM19ua1cxUXRVMGJhUQ?oc=5",
+      "published": "2026-12-29T11:52:46+00:00"
+    },
+    {
+      "title": "AI Ranking 2026: Gemini and Claude Take 13 Points of Market Share From ChatGPT",
+      "blurb": "You might see different AI tools becoming more popular as Gemini and Claude gain market share from ChatGPT.",
       "tag": "Apps",
       "impact": 1,
-      "source": "KED Global",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91ZnlEQWV0QjUwWHNKeHpYTW8tc2txREN2SEJtb0FIVE1YdmNxWUpDNG1vTlltZzJocTFKSVFEd0tWVl93ZDFCS1p4ZWk4RjhaeWlrOG1yb2pqMVprb3BfMzNEM0FCekd3VHVja1ZjQkUtT3YtNW1feEhn?oc=5",
-      "published": "2026-12-29T08:02:59+00:00"
+      "source": "www.trendingtopics.eu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmpudXJfMGNMTzN3V1ZrNVh0bWg3b0p1eVBJMk9qNFZTS2dmblhCSmE3Tk1CT00yMThzeXRmQUdYRXBMMmRmV2tsVl8ydzlIemhuNTVtRjJCZXJzQ3ZhUFVIdEkyc2s4Q0pGUS1mS1REalhHaVJmUlJrVWRYSXBBN19nRDZBblNm?oc=5",
+      "published": "2026-12-29T11:21:06+00:00"
     },
     {
       "title": "Why is Korea spending W250b on free AI when ChatGPT is already free?",
@@ -121,13 +148,13 @@
       "published": "2026-12-29T06:39:46+00:00"
     },
     {
-      "title": "Sam Altman’s ChatGPT Predicts a Wild $0.15 Reversal for Dogecoin: Could It Happen?",
-      "blurb": "You are reading about a prediction from ChatGPT regarding Dogecoin's price. This is a speculative financial prediction.",
-      "tag": "Money",
+      "title": "Get Ready for AI in Your Brain",
+      "blurb": "Researchers are looking into ways to connect human thoughts directly with artificial intelligence using brain-computer interfaces. This is a developing area of science.",
+      "tag": "Health",
       "impact": 1,
-      "source": "Cryptonews",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95Rm5YWFZUZHMxaUhON1p4dlViNlhvNDFNSWJTa1UwYTNaTVAyTGtwdFNqQjJOOU02a3FfOFViNkJCb3BwZURCNVljVHBCRUxDUm42Qlh6RzhSaUpRM1ZpZ0JUYzRWYlBTWnlsb0JhalNFZDEtTGZ5Tl90YnNRZw?oc=5",
-      "published": "2026-12-29T10:32:37+00:00"
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "published": "2026-12-29T11:00:00+00:00"
     },
     {
       "title": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
@@ -148,40 +175,13 @@
       "published": "2026-12-29T08:25:43+00:00"
     },
     {
-      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
-      "blurb": "This update adds security measures to Google's AI models. It mainly matters to those interested in the technical development of AI.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "MarkTechPost",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZRcWY5WGVEMDVfM3JnNEk4U1VtZDhOV1V0THhTcHRKallsLU1qaURteEdiRGVfQmxlclFZVHhjTXdyTXZCWjhzUjJvclZMUUktaUR2d1BaZW1sVjZOWWlCM2xwWlRyQ05Ha1VfaVJjMWQ3UTAwWjV6eHUwRTI5VHJJeHlWVnpSWFY2VENlOVYtd9IBkgFBVV95cUxOU1ZRcWY5WGVEMDVfM3JnNEk4U1VtZDhOV1V0THhTcHRKallsLU1qaURteEdiRGVfQmxlclFZVHhjTXdyTXZCWjhzUjJvclZMUUktaUR2d1BaZW1sVjZOWWlCM2xwWlRyQ05Ha1VfaVJjMWQ3UTAwWjV6eHUwRTI5VHJJeHlWVnpSWFY2VENlOVYtdw?oc=5",
-      "published": "2026-12-29T03:48:13+00:00"
-    },
-    {
-      "title": "The AI race to where?",
-      "blurb": "You are hearing a lot about the fast pace of AI development, but the focus seems to be on speed over careful development.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "published": "2026-12-28T12:00:00+00:00"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "blurb": "You can now test how well the most advanced AI models perform, but measuring their true limits is complicated.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "published": "2026-12-28T21:27:00+00:00"
-    },
-    {
-      "title": "Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026",
-      "blurb": "This report looks at how AI has actually changed the way things get made and moved around. It focuses on the real-world results for businesses.",
+      "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
+      "blurb": "This episode discusses how a company is using new tools to manage and set up Apple devices for its employees.",
       "tag": "Work",
       "impact": 1,
-      "source": "ARC Advisory",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFRwWElQVFk1ZDZ0YVhMRE5JTllLdjBNSjFyZ19zb0YyVkxHVUVUa1AzNF83eDZabHE0bXZJcFBKTkEtc3Nwd2c3VEhEdV9hRlp4M0k4MXQ3T0RkTVJiQlRCLTh6RGt1cUo4T1l2eldacDhQcXUzSTVaX3I1X2lGdnB0NlN1dmt3MnNmOXNoMXhFdGsyUHY3MHh0WS13cG9LazdoaXpXMG5WUQ?oc=5",
-      "published": "2026-12-29T08:20:02+00:00"
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
+      "published": "2026-12-29T11:00:00+00:00"
     }
   ]
 }
