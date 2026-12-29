@@ -1705,6 +1705,48 @@
    "tag": "Money",
    "impact": 1,
    "at": "2026-12-29T17:01:58+00:00"
+  },
+  "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/": {
+   "blurb": "You should be aware that hackers stole code from some of Google's AI models. Google is asking other AI companies to improve their security.",
+   "tag": "Safety",
+   "impact": 1,
+   "at": "2026-12-29T19:16:34+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWlQ0Q0hSMVpPdlNWeFNDSS1WbnlaSUE5RUdiLURkRWktNjZKdmZNc254OHphUUpjelpxYUtnNjhZQndnalEtQTR4X0N0d2hTUGktVWVQNW5xcUJ6YTZWeXJxbzFQZ2pYUUpCOS1ieEdiME44bkhkT05uRjRYUWFGdlVqZnJpbnA3V2VPek1RdXJ1YUZSLTU0Y3RkcFhxMXpfNWJWaURpRHBWQjZ1M0ctX2tJMGxqU3ZUUWxiQmVsQURSYUliWVdtcHliMmhGem0xaWVsak1TWFl5XzJlZmpfc3ZQSkRfOTlpUWxrMm5mbU1UYy1VZmpyX2ZuTmNKS0p1WEVSdzJ0ZnF3TjNvVXc?oc=5": {
+   "blurb": "You are reading about personal habits regarding AI use, not a specific product change. This story is opinion and does not detail a functional update.",
+   "tag": "Work",
+   "impact": 1,
+   "at": "2026-12-29T19:16:53+00:00"
+  },
+  "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/": {
+   "blurb": "You might hear about a major mathematical breakthrough assisted by AI. This is currently a theoretical development in advanced math.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-29T19:17:13+00:00"
+  },
+  "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/": {
+   "blurb": "You will hear top tech leaders discuss AI safety in Congress. This means more government attention on how AI is developed.",
+   "tag": "Rules",
+   "impact": 2,
+   "at": "2026-12-29T19:17:31+00:00"
+  },
+  "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/": {
+   "blurb": "You can use free tools already on your Windows PC to back up your files. This helps you recover your data if something goes wrong.",
+   "tag": "Home",
+   "impact": 2,
+   "at": "2026-12-29T19:17:51+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVdJcHZVMzBBT1lsaDlvTnVFaEpCcjdqUnZJUnowNmJOSDg1RTZJb29mVnRQR3V5b1BrUVA5SXhqUHZ3MERqcWx1QUl5ajZXTFkyQVJyWnJMRXh1S1RBcm10b0hONFpBLXRhZmloczdRMzBlYU5wa3pYaXpKZllpNHRGRkUtREZ3aEpDeVR1NXJuRUU?oc=5": {
+   "blurb": "You can now have an AI tool handle a portion of your follow-up tasks after meetings.",
+   "tag": "Work",
+   "impact": 2,
+   "at": "2026-12-29T19:18:08+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHBPZW8xZ010cEpodDZSWHY3SFlST1hXbC1RR3hyLU9oWl9icU9sTWQwbDFYX0Q2aHhyT0R5VkFfSVhuYnNQZVdVNzVTQUVXUlZNeWNLMWlSNGNSb1hfQ2JsLXJKdVdWeHhvLV9IdGUwYUV5bWhiemZLQWlKQXRqZHptd3pnX3ptbC10dzBwZkYzaDV0NkNN?oc=5": {
+   "blurb": "A venture capital fund bought shares in Gemini. This news mainly matters to investors and the tech industry.",
+   "tag": "Money",
+   "impact": 1,
+   "at": "2026-12-29T19:18:26+00:00"
   }
  },
  "same": {
@@ -6135,6 +6177,74 @@
   "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents | https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/": {
    "same": false,
    "at": "2026-12-29T17:01:02+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWlQ0Q0hSMVpPdlNWeFNDSS1WbnlaSUE5RUdiLURkRWktNjZKdmZNc254OHphUUpjelpxYUtnNjhZQndnalEtQTR4X0N0d2hTUGktVWVQNW5xcUJ6YTZWeXJxbzFQZ2pYUUpCOS1ieEdiME44bkhkT05uRjRYUWFGdlVqZnJpbnA3V2VPek1RdXJ1YUZSLTU0Y3RkcFhxMXpfNWJWaURpRHBWQjZ1M0ctX2tJMGxqU3ZUUWxiQmVsQURSYUliWVdtcHliMmhGem0xaWVsak1TWFl5XzJlZmpfc3ZQSkRfOTlpUWxrMm5mbU1UYy1VZmpyX2ZuTmNKS0p1WEVSdzJ0ZnF3TjNvVXc?oc=5 | https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/": {
+   "same": false,
+   "at": "2026-12-29T19:14:42+00:00"
+  },
+  "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/ | https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/": {
+   "same": false,
+   "at": "2026-12-29T19:14:48+00:00"
+  },
+  "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/ | https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/": {
+   "same": false,
+   "at": "2026-12-29T19:14:54+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVdJcHZVMzBBT1lsaDlvTnVFaEpCcjdqUnZJUnowNmJOSDg1RTZJb29mVnRQR3V5b1BrUVA5SXhqUHZ3MERqcWx1QUl5ajZXTFkyQVJyWnJMRXh1S1RBcm10b0hONFpBLXRhZmloczdRMzBlYU5wa3pYaXpKZllpNHRGRkUtREZ3aEpDeVR1NXJuRUU?oc=5 | https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/": {
+   "same": false,
+   "at": "2026-12-29T19:15:00+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVdJcHZVMzBBT1lsaDlvTnVFaEpCcjdqUnZJUnowNmJOSDg1RTZJb29mVnRQR3V5b1BrUVA5SXhqUHZ3MERqcWx1QUl5ajZXTFkyQVJyWnJMRXh1S1RBcm10b0hONFpBLXRhZmloczdRMzBlYU5wa3pYaXpKZllpNHRGRkUtREZ3aEpDeVR1NXJuRUU?oc=5 | https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/": {
+   "same": false,
+   "at": "2026-12-29T19:15:04+00:00"
+  },
+  "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/ | https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/": {
+   "same": false,
+   "at": "2026-12-29T19:15:11+00:00"
+  },
+  "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/ | https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVdJcHZVMzBBT1lsaDlvTnVFaEpCcjdqUnZJUnowNmJOSDg1RTZJb29mVnRQR3V5b1BrUVA5SXhqUHZ3MERqcWx1QUl5ajZXTFkyQVJyWnJMRXh1S1RBcm10b0hONFpBLXRhZmloczdRMzBlYU5wa3pYaXpKZllpNHRGRkUtREZ3aEpDeVR1NXJuRUU?oc=5": {
+   "same": false,
+   "at": "2026-12-29T19:15:17+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHBPZW8xZ010cEpodDZSWHY3SFlST1hXbC1RR3hyLU9oWl9icU9sTWQwbDFYX0Q2aHhyT0R5VkFfSVhuYnNQZVdVNzVTQUVXUlZNeWNLMWlSNGNSb1hfQ2JsLXJKdVdWeHhvLV9IdGUwYUV5bWhiemZLQWlKQXRqZHptd3pnX3ptbC10dzBwZkYzaDV0NkNN?oc=5 | https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/": {
+   "same": false,
+   "at": "2026-12-29T19:15:22+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHBPZW8xZ010cEpodDZSWHY3SFlST1hXbC1RR3hyLU9oWl9icU9sTWQwbDFYX0Q2aHhyT0R5VkFfSVhuYnNQZVdVNzVTQUVXUlZNeWNLMWlSNGNSb1hfQ2JsLXJKdVdWeHhvLV9IdGUwYUV5bWhiemZLQWlKQXRqZHptd3pnX3ptbC10dzBwZkYzaDV0NkNN?oc=5 | https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/": {
+   "same": false,
+   "at": "2026-12-29T19:15:27+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVdJcHZVMzBBT1lsaDlvTnVFaEpCcjdqUnZJUnowNmJOSDg1RTZJb29mVnRQR3V5b1BrUVA5SXhqUHZ3MERqcWx1QUl5ajZXTFkyQVJyWnJMRXh1S1RBcm10b0hONFpBLXRhZmloczdRMzBlYU5wa3pYaXpKZllpNHRGRkUtREZ3aEpDeVR1NXJuRUU?oc=5 | https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHBPZW8xZ010cEpodDZSWHY3SFlST1hXbC1RR3hyLU9oWl9icU9sTWQwbDFYX0Q2aHhyT0R5VkFfSVhuYnNQZVdVNzVTQUVXUlZNeWNLMWlSNGNSb1hfQ2JsLXJKdVdWeHhvLV9IdGUwYUV5bWhiemZLQWlKQXRqZHptd3pnX3ptbC10dzBwZkYzaDV0NkNN?oc=5": {
+   "same": false,
+   "at": "2026-12-29T19:15:31+00:00"
+  },
+  "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/ | https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHBPZW8xZ010cEpodDZSWHY3SFlST1hXbC1RR3hyLU9oWl9icU9sTWQwbDFYX0Q2aHhyT0R5VkFfSVhuYnNQZVdVNzVTQUVXUlZNeWNLMWlSNGNSb1hfQ2JsLXJKdVdWeHhvLV9IdGUwYUV5bWhiemZLQWlKQXRqZHptd3pnX3ptbC10dzBwZkYzaDV0NkNN?oc=5": {
+   "same": false,
+   "at": "2026-12-29T19:15:37+00:00"
+  },
+  "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/ | https://news.google.com/rss/articles/CBMijgJBVV95cUxNWlQ0Q0hSMVpPdlNWeFNDSS1WbnlaSUE5RUdiLURkRWktNjZKdmZNc254OHphUUpjelpxYUtnNjhZQndnalEtQTR4X0N0d2hTUGktVWVQNW5xcUJ6YTZWeXJxbzFQZ2pYUUpCOS1ieEdiME44bkhkT05uRjRYUWFGdlVqZnJpbnA3V2VPek1RdXJ1YUZSLTU0Y3RkcFhxMXpfNWJWaURpRHBWQjZ1M0ctX2tJMGxqU3ZUUWxiQmVsQURSYUliWVdtcHliMmhGem0xaWVsak1TWFl5XzJlZmpfc3ZQSkRfOTlpUWxrMm5mbU1UYy1VZmpyX2ZuTmNKS0p1WEVSdzJ0ZnF3TjNvVXc?oc=5": {
+   "same": false,
+   "at": "2026-12-29T19:15:43+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWlQ0Q0hSMVpPdlNWeFNDSS1WbnlaSUE5RUdiLURkRWktNjZKdmZNc254OHphUUpjelpxYUtnNjhZQndnalEtQTR4X0N0d2hTUGktVWVQNW5xcUJ6YTZWeXJxbzFQZ2pYUUpCOS1ieEdiME44bkhkT05uRjRYUWFGdlVqZnJpbnA3V2VPek1RdXJ1YUZSLTU0Y3RkcFhxMXpfNWJWaURpRHBWQjZ1M0ctX2tJMGxqU3ZUUWxiQmVsQURSYUliWVdtcHliMmhGem0xaWVsak1TWFl5XzJlZmpfc3ZQSkRfOTlpUWxrMm5mbU1UYy1VZmpyX2ZuTmNKS0p1WEVSdzJ0ZnF3TjNvVXc?oc=5 | https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/": {
+   "same": false,
+   "at": "2026-12-29T19:15:49+00:00"
+  },
+  "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/ | https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/": {
+   "same": false,
+   "at": "2026-12-29T19:15:55+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVdJcHZVMzBBT1lsaDlvTnVFaEpCcjdqUnZJUnowNmJOSDg1RTZJb29mVnRQR3V5b1BrUVA5SXhqUHZ3MERqcWx1QUl5ajZXTFkyQVJyWnJMRXh1S1RBcm10b0hONFpBLXRhZmloczdRMzBlYU5wa3pYaXpKZllpNHRGRkUtREZ3aEpDeVR1NXJuRUU?oc=5 | https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/": {
+   "same": false,
+   "at": "2026-12-29T19:16:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHBPZW8xZ010cEpodDZSWHY3SFlST1hXbC1RR3hyLU9oWl9icU9sTWQwbDFYX0Q2aHhyT0R5VkFfSVhuYnNQZVdVNzVTQUVXUlZNeWNLMWlSNGNSb1hfQ2JsLXJKdVdWeHhvLV9IdGUwYUV5bWhiemZLQWlKQXRqZHptd3pnX3ptbC10dzBwZkYzaDV0NkNN?oc=5 | https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/": {
+   "same": false,
+   "at": "2026-12-29T19:16:06+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWlQ0Q0hSMVpPdlNWeFNDSS1WbnlaSUE5RUdiLURkRWktNjZKdmZNc254OHphUUpjelpxYUtnNjhZQndnalEtQTR4X0N0d2hTUGktVWVQNW5xcUJ6YTZWeXJxbzFQZ2pYUUpCOS1ieEdiME44bkhkT05uRjRYUWFGdlVqZnJpbnA3V2VPek1RdXJ1YUZSLTU0Y3RkcFhxMXpfNWJWaURpRHBWQjZ1M0ctX2tJMGxqU3ZUUWxiQmVsQURSYUliWVdtcHliMmhGem0xaWVsak1TWFl5XzJlZmpfc3ZQSkRfOTlpUWxrMm5mbU1UYy1VZmpyX2ZuTmNKS0p1WEVSdzJ0ZnF3TjNvVXc?oc=5 | https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": {
+   "same": false,
+   "at": "2026-12-29T19:16:12+00:00"
   }
  }
 }

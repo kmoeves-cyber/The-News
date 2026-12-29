@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-29T17:01:58+00:00",
-  "next_update": "2026-12-29T18:17:00+00:00",
+  "updated": "2026-12-29T19:18:26+00:00",
+  "next_update": "2026-12-29T20:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "published": "2026-12-29T14:02:07+00:00"
+    },
     {
       "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
       "blurb": "You can now test iPhone and iPad app designs right in your web browser without needing special software. This helps developers build and check their apps faster.",
@@ -11,15 +20,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
       "published": "2026-12-29T09:35:14+00:00"
-    },
-    {
-      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
-      "tag": "Privacy",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
-      "published": "2026-12-29T16:40:41+00:00"
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -49,6 +49,15 @@
       "published": "2026-12-28T17:45:00+00:00"
     },
     {
+      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "blurb": "You will hear top tech leaders discuss AI safety in Congress. This means more government attention on how AI is developed.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "published": "2026-12-29T18:23:59+00:00"
+    },
+    {
       "title": "Amazon's Health AI points out potential security flaws in its own code",
       "blurb": "You should know that security experts found a potential risk in Amazon's health AI code that could affect patient data. Amazon disagrees with the severity of the finding.",
       "tag": "Health",
@@ -76,6 +85,15 @@
       "published": "2026-12-29T10:00:00+00:00"
     },
     {
+      "title": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
+      "blurb": "You can use free tools already on your Windows PC to back up your files. This helps you recover your data if something goes wrong.",
+      "tag": "Home",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/",
+      "published": "2026-12-29T17:19:05+00:00"
+    },
+    {
       "title": "A guide to Congress’ big plans for Big Tech",
       "blurb": "You should watch how Congress moves on its promises regarding Big Tech and AI. The focus is on accountability and costs related to AI data centers.",
       "tag": "Rules",
@@ -83,6 +101,15 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "published": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "title": "I connected Gemini to my meeting notes; now it does half my follow-up work",
+      "blurb": "You can now have an AI tool handle a portion of your follow-up tasks after meetings.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVdJcHZVMzBBT1lsaDlvTnVFaEpCcjdqUnZJUnowNmJOSDg1RTZJb29mVnRQR3V5b1BrUVA5SXhqUHZ3MERqcWx1QUl5ajZXTFkyQVJyWnJMRXh1S1RBcm10b0hONFpBLXRhZmloczdRMzBlYU5wa3pYaXpKZllpNHRGRkUtREZ3aEpDeVR1NXJuRUU?oc=5",
+      "published": "2026-12-29T18:45:18+00:00"
     },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -94,13 +121,31 @@
       "published": "2026-12-28T22:30:28+00:00"
     },
     {
-      "title": "Google says attacker stole code of two Gemini AI models in data breach",
-      "blurb": "An attacker stole code from two of Google's Gemini AI models. It is not clear what specific information you might be affected by.",
-      "tag": "Privacy",
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "blurb": "You should be aware that hackers stole code from some of Google's AI models. Google is asking other AI companies to improve their security.",
+      "tag": "Safety",
       "impact": 1,
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "published": "2026-12-29T15:58:19+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "published": "2026-12-29T17:35:23+00:00"
+    },
+    {
+      "title": "AI was supposed to give us more free time, not tell us how to spend it — 5 ChatGPT habits I’m ditching in 2027",
+      "blurb": "You are reading about personal habits regarding AI use, not a specific product change. This story is opinion and does not detail a functional update.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWlQ0Q0hSMVpPdlNWeFNDSS1WbnlaSUE5RUdiLURkRWktNjZKdmZNc254OHphUUpjelpxYUtnNjhZQndnalEtQTR4X0N0d2hTUGktVWVQNW5xcUJ6YTZWeXJxbzFQZ2pYUUpCOS1ieEdiME44bkhkT05uRjRYUWFGdlVqZnJpbnA3V2VPek1RdXJ1YUZSLTU0Y3RkcFhxMXpfNWJWaURpRHBWQjZ1M0ctX2tJMGxqU3ZUUWxiQmVsQURSYUliWVdtcHliMmhGem0xaWVsak1TWFl5XzJlZmpfc3ZQSkRfOTlpUWxrMm5mbU1UYy1VZmpyX2ZuTmNKS0p1WEVSdzJ0ZnF3TjNvVXc?oc=5",
+      "published": "2026-12-29T18:00:00+00:00"
+    },
+    {
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "blurb": "You might hear about a major mathematical breakthrough assisted by AI. This is currently a theoretical development in advanced math.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "published": "2026-12-29T19:06:07+00:00"
     },
     {
       "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
@@ -110,42 +155,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
       "published": "2026-12-29T10:16:13+00:00"
-    },
-    {
-      "title": "AI New Year's Resolutions For 2027: ChatGPT, Claude And Gemini",
-      "blurb": "This article discusses future goals for major AI tools. It doesn't provide specific details on what will change for you yet.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORC1PNlBzeHdfVWxXWEJxd1N4ckRfcDBZTmVnLTRCVmI1Nnh0NTUtUjhPYjY1SUZhTGp1VVJmSjEyMEJlLS1xdndIY2ZxWFhkNmRoQ3Q2M0tyNzlnZ05yZ2dqSmtkQ0c3YnlJdldrcFdVdGtwSHVWOVhGRGJKUmk1Tm9IUUwyWXNkSW9PSk1odDlaX0RtWER0UGFpb3RQcXA5WGVjSUlGR3JxYlhPYUZkYm1qTWRpWGFsalQxVmpWVGk?oc=5",
-      "published": "2026-12-29T16:15:35+00:00"
-    },
-    {
-      "title": "Gemini South spots a nearby supernova in NGC 1433",
-      "blurb": "You won't notice this in your daily life. This is a scientific discovery about a star.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Astronomy Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUU1Ld0txXzBlbkFrcF9TWTlrNWtsdjA4SFk5YUhnZVNETUdHVmJicWNzOTU3QnFUMFRRbDlKQzhmN3E2TWo5VDl4VWh1REt0akJqa2dWREFSTllWMUR3VHRwUkR3WTBjeWxzUmdHRGEtMTZ3QzVaQ3U5WEJ0bVhBdFlMZ19VQm1tdENYMQ?oc=5",
-      "published": "2026-12-29T15:54:14+00:00"
-    },
-    {
-      "title": "Editorial: Advancing Medical Education through Integrated Artificial Intelligence and Immersive Virtual Technologies",
-      "blurb": "This research looks at how AI and virtual reality can improve how medical students learn. It mainly matters to those in medical training.",
-      "tag": "Health",
-      "impact": 1,
-      "source": "Frontiers",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXRoN3Rtck1UbUp2X0NPQlJfaVRfYkYtX25LOTJtUlliVmRRdnJOQTl1OG1nMkltQzZQeFlQVHl2VnhKamtsZ0dURlBCazZHTkJXS2V0Wk52eUJRSE80cVY5NWtCX3ZSdUtIcU9BLVc0bWt5OXFXX2RhdHVLazNmbGNpWFdQV1oxWHJUR0tKV3JneHo1Qjc4?oc=5",
-      "published": "2026-12-29T14:57:50+00:00"
-    },
-    {
-      "title": "My First Time Using the Gemini Agent Was Both Frustrating and Impressive",
-      "blurb": "You might find using the Gemini Agent frustrating or impressive depending on your experience. More information is needed to say how this affects you.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "CNET",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamxWVVF6QkZxdGRMTERXTy1faTktU1RNXy1DQTJhWEF1d3B5aS1DSEExb1FkQ1I1TF81dWtrbEx1NVdoQ3Q1dHJMSmhqbzQybGVBWmVlVnVDVEUybV85bXl6aE90TVExaUJnRTd6NEI4OTlsaE8zUmFvX2l0U1FUYjB1UURJWFVWY1cyNXl0V0YzVVYyLWQxMEM5a01QQzdOYjVsRGZocHhJUDNE?oc=5",
-      "published": "2026-12-29T13:30:08+00:00"
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -166,22 +175,13 @@
       "published": "2026-12-29T11:00:00+00:00"
     },
     {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "blurb": "Nvidia is putting a lot of money into many new AI companies. You will see these investments show up in future technology.",
-      "tag": "Research",
+      "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
+      "blurb": "This episode discusses how a company is using new tools to manage and set up Apple devices for its employees.",
+      "tag": "Work",
       "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "published": "2026-12-29T16:05:00+00:00"
-    },
-    {
-      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-      "blurb": "You should watch how OpenAI manages its spending and profit as it prepares for a major public stock offering.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-      "published": "2026-12-29T11:00:10+00:00"
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
+      "published": "2026-12-29T11:00:00+00:00"
     }
   ]
 }
