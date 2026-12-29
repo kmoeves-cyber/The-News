@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-29T19:18:26+00:00",
-  "next_update": "2026-12-29T20:17:00+00:00",
+  "updated": "2026-12-29T21:17:12+00:00",
+  "next_update": "2026-12-29T22:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
-    {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "published": "2026-12-29T14:02:07+00:00"
-    },
     {
       "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
       "blurb": "You can now test iPhone and iPad app designs right in your web browser without needing special software. This helps developers build and check their apps faster.",
@@ -20,6 +11,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
       "published": "2026-12-29T09:35:14+00:00"
+    },
+    {
+      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "published": "2026-12-29T16:40:41+00:00"
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -49,15 +49,6 @@
       "published": "2026-12-28T17:45:00+00:00"
     },
     {
-      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-      "blurb": "You will hear top tech leaders discuss AI safety in Congress. This means more government attention on how AI is developed.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-      "published": "2026-12-29T18:23:59+00:00"
-    },
-    {
       "title": "Amazon's Health AI points out potential security flaws in its own code",
       "blurb": "You should know that security experts found a potential risk in Amazon's health AI code that could affect patient data. Amazon disagrees with the severity of the finding.",
       "tag": "Health",
@@ -65,6 +56,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
       "published": "2026-12-29T10:01:39+00:00"
+    },
+    {
+      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "blurb": "You will hear top tech leaders discuss AI safety in Congress. This means more government attention on how AI is developed.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "published": "2026-12-29T18:23:59+00:00"
     },
     {
       "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
@@ -85,15 +85,6 @@
       "published": "2026-12-29T10:00:00+00:00"
     },
     {
-      "title": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
-      "blurb": "You can use free tools already on your Windows PC to back up your files. This helps you recover your data if something goes wrong.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/",
-      "published": "2026-12-29T17:19:05+00:00"
-    },
-    {
       "title": "A guide to Congress’ big plans for Big Tech",
       "blurb": "You should watch how Congress moves on its promises regarding Big Tech and AI. The focus is on accountability and costs related to AI data centers.",
       "tag": "Rules",
@@ -101,6 +92,15 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "published": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "title": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
+      "blurb": "You can use free tools already on your Windows PC to back up your files. This helps you recover your data if something goes wrong.",
+      "tag": "Home",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/",
+      "published": "2026-12-29T17:19:05+00:00"
     },
     {
       "title": "I connected Gemini to my meeting notes; now it does half my follow-up work",
@@ -130,13 +130,13 @@
       "published": "2026-12-29T17:35:23+00:00"
     },
     {
-      "title": "AI was supposed to give us more free time, not tell us how to spend it — 5 ChatGPT habits I’m ditching in 2027",
-      "blurb": "You are reading about personal habits regarding AI use, not a specific product change. This story is opinion and does not detail a functional update.",
-      "tag": "Work",
+      "title": "Gemini AI Predicts Stellar’s Price for the Next Six Months",
+      "blurb": "An AI tool is being used to forecast stock prices for the next half-year. This is for investors to watch.",
+      "tag": "Money",
       "impact": 1,
-      "source": "TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWlQ0Q0hSMVpPdlNWeFNDSS1WbnlaSUE5RUdiLURkRWktNjZKdmZNc254OHphUUpjelpxYUtnNjhZQndnalEtQTR4X0N0d2hTUGktVWVQNW5xcUJ6YTZWeXJxbzFQZ2pYUUpCOS1ieEdiME44bkhkT05uRjRYUWFGdlVqZnJpbnA3V2VPek1RdXJ1YUZSLTU0Y3RkcFhxMXpfNWJWaURpRHBWQjZ1M0ctX2tJMGxqU3ZUUWxiQmVsQURSYUliWVdtcHliMmhGem0xaWVsak1TWFl5XzJlZmpfc3ZQSkRfOTlpUWxrMm5mbU1UYy1VZmpyX2ZuTmNKS0p1WEVSdzJ0ZnF3TjNvVXc?oc=5",
-      "published": "2026-12-29T18:00:00+00:00"
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1RqNGQ0TFFoN1o3Rk1xTXZ3NU9mUXFETHh3cVpyS0RzaTV4OGZyamUzckgyMU9SRnZEOGJRQ3B5QWtOZnM4ekdPaDZJOTk5MjItM2lYS3lUdFF6QWdreUFraWZxZEIteFhLYlNIY2RPNm9VTjkxSjFzbktYYVJyU0dSMG54a0NENHN2VFpmOENuN1BoR1poN0Vjb3B4QW5pQUtIVENRdlhsT1FxSE9OYzQ4TlpLbkU?oc=5",
+      "published": "2026-12-29T19:47:00+00:00"
     },
     {
       "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
@@ -157,31 +157,31 @@
       "published": "2026-12-29T10:16:13+00:00"
     },
     {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "blurb": "The cost to run AI will drop, but the cost to create the most advanced AI will rise. This changes how AI companies compete.",
+      "title": "'AI Pastor' Justin Lester Explains Why Christians Should Embrace Artificial Intelligence, Not Fear It",
+      "blurb": "A religious leader is arguing that you should accept and use artificial intelligence instead of being afraid of it.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Crosswalk.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3U0WVhHZmM5S2lRXzFQM1l3b3FmLUxoa0pKTUt2ckJOV1ZBN3RZM0Y5eE9rcnVlXy1hbFU5a0pZWDVCMTZaWndJWW1NajFoTGM4TFdCWFhfUThNRXlnaEdlMlNrYllLWFJLSkxIZzNaQ0JvMjh2MGZuTTUxSWdMdU54dHJRbXVoNzk3WFU4czJEUEo3NERLSmo2aWo2RXpjTDVTdkh1eE9Ob203MWFKWFZQTE9lSDBGT08xV3hKTzZZN2M2NWNWVE4zNkFsREdl?oc=5",
+      "published": "2026-12-29T19:46:00+00:00"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "blurb": "The company behind XPeng expects its robot business to make more profit than selling cars in the next few years.",
       "tag": "Money",
       "impact": 1,
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "published": "2026-12-29T15:45:00+00:00"
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-29T20:15:00+00:00"
     },
     {
-      "title": "Get Ready for AI in Your Brain",
-      "blurb": "Researchers are looking into ways to connect human thoughts directly with artificial intelligence using brain-computer interfaces. This is a developing area of science.",
-      "tag": "Health",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "blurb": "Nvidia is putting a lot of money into many new AI companies. You will see these investments show up in future technology.",
+      "tag": "Research",
       "impact": 1,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "published": "2026-12-29T11:00:00+00:00"
-    },
-    {
-      "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
-      "blurb": "This episode discusses how a company is using new tools to manage and set up Apple devices for its employees.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
-      "published": "2026-12-29T11:00:00+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-29T16:05:00+00:00"
     }
   ]
 }
