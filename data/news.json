@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T12:45:59+00:00",
-  "next_update": "2026-12-29T14:17:00+00:00",
+  "updated": "2026-12-29T14:57:24+00:00",
+  "next_update": "2026-12-29T16:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,13 +13,49 @@
       "published": "2026-12-29T09:35:14+00:00"
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "blurb": "You no longer have to worry about the Claude app secretly scanning your device for information. Anthropic removed the feature after users called it spyware.",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "published": "2026-12-29T14:02:07+00:00"
+    },
+    {
+      "title": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+      "blurb": "An attacker stole code from two Gemini AI models during testing. You should watch for updates on how Google is securing its AI systems.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "KELO-AM",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTExROW1fc0hVQlRFMDg1T1hlT3JZM1ZNM3JJc0FtTGlZcnBMQ2RONnV5d3B0dXJXUldJTzhLazFROTRhRllHaDNmaHlVVk5lb1NoTHo0LUUtX3B1c0I3OGUtaVRRYVhhem95STBQX0l2N0ZHY2dleVE4VlBzNlJITEJxcVNWOVlKMnBkV1pILV9uWEtjTjFHOHd5Y2ExOHdhWFQ0ZTFMT1V2VmNDam83WkFVMVc?oc=5",
+      "published": "2026-12-29T14:43:49+00:00"
+    },
+    {
+      "title": "Google could soon let you chat with Gemini even when your phone is offline",
+      "blurb": "You might be able to talk to Gemini even when you don't have an internet connection. This could change how you use your phone.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM3FyN2tIdDMxcE9KNjBWcW9uZ1VSZXZPbURGVnZiN3cwUmtPbFVXZVBJbzJmNWFjajZWRFJzUjYzY1dVakZ0U2t3YmE1d21fV04xOUJPOUlOUXdHUUZqcFllYmt2UHhoLUNKUHFDU05NWk5DV1ViZk8ta1BzR2p1TFU0R3dKY2Vk?oc=5",
+      "published": "2026-12-29T12:52:00+00:00"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "blurb": "Sony may have used your PlayStation account data to train its AI without telling you until recently. Check your privacy settings to see what data is being used.",
       "tag": "Privacy",
       "impact": 3,
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "published": "2026-12-29T11:11:29+00:00"
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published": "2026-12-29T13:57:14+00:00"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "blurb": "You can now build and share documents directly within Claude, the AI chatbot you use for work.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "published": "2026-12-29T13:00:00+00:00"
     },
     {
       "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
@@ -31,6 +67,24 @@
       "published": "2026-12-29T10:06:37+00:00"
     },
     {
+      "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
+      "blurb": "You will get a new way to check if AI was used to change a photo on your Samsung phone. This feature helps you see the history of your pictures.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
+      "published": "2026-12-28T17:45:00+00:00"
+    },
+    {
+      "title": "How to Save Money for Travel Using ChatGPT",
+      "blurb": "You can use ChatGPT to help you plan and save money for your next trip. It offers ways to organize your travel finances.",
+      "tag": "Money",
+      "impact": 2,
+      "source": "CNET",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0g4RU11anMwNmNaaThtNHlrR0lBRkRWLWZnTEtQbUNzd3AwZnYtdGo2NWZERnpXSEc1bDR1SG5EdXQycDVfQzJ4ekxncGl4MjJJQ2ZiSzZ0bTRDUmdjM0NfZEZpOTZXMVpwaWxEazdVa2FvZG1ocWhiZThtZFlrREdwVQ?oc=5",
+      "published": "2026-12-29T13:00:15+00:00"
+    },
+    {
       "title": "Amazon's Health AI points out potential security flaws in its own code",
       "blurb": "You should know that security experts found a potential risk in Amazon's health AI code that could affect patient data. Amazon disagrees with the severity of the finding.",
       "tag": "Health",
@@ -38,6 +92,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
       "published": "2026-12-29T10:01:39+00:00"
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "blurb": "You should watch how Congress moves on its promises regarding Big Tech and AI. The focus is on accountability and costs related to AI data centers.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "published": "2026-12-29T13:00:00+00:00"
     },
     {
       "title": "The Worst Hacks of 2026",
@@ -58,24 +121,6 @@
       "published": "2026-12-29T12:07:25+00:00"
     },
     {
-      "title": "Gemini Can Now Pause Google Ads Campaigns and Edit Budgets",
-      "blurb": "You can now use Gemini to stop or change your Google Ads spending directly. This gives you more control over your online advertising.",
-      "tag": "Money",
-      "impact": 2,
-      "source": "https://www.thekeyword.co/",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Xa2l2aWtIcXhTWmV3b0U1a3JVVm9HSEsybmp4eFpGLTBTMmRTOTdjeWFiSk93c2hVN2YycXlhVkpkZ2U3c3J2Wm42VTFlOE9xSXJkVDRUMExDaTd2bWdEVkc0cUE3XzQ2VXN5MUhEVEZfMlk?oc=5",
-      "published": "2026-12-29T10:34:00+00:00"
-    },
-    {
-      "title": "ChatGPT limits set to reset again: Don't waste a saved one",
-      "blurb": "You need to be careful about how many times you use ChatGPT's free features because the limits are going to reset again soon.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaF85QWJvTXcxQWFveEZydDY1U2VZVlkwR1NrNTBqaTZVXzEyY19kTThYdnlnbW1RYkg0TnRNMHRHS25CRnhLaTN4RUF2a25jb3lPcnV4cnB1WGg4ZkpxbmhyQkE4SDd2WHQwMktfT1ZITDIxU2Voak1wN05sbl91eXc5ZDF0MHYwa0gtc0loNkxTa1IzVHpxWkUyZllWYzUza2dRWA?oc=5",
-      "published": "2026-12-29T07:37:00+00:00"
-    },
-    {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "blurb": "AI is changing programming jobs by reducing some junior roles while increasing the need for cybersecurity experts to protect systems.",
       "tag": "Work",
@@ -83,15 +128,6 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "published": "2026-12-28T22:30:28+00:00"
-    },
-    {
-      "title": "MiniCPM-o 5.5 vs Gemini Omni 1.1 Flash: Different Jobs",
-      "blurb": "You are seeing different AI models compete in the market. This suggests choices are coming for how you use AI.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HQVhKMXM0eXZLMW5Pb0Jvckl4Y25jWkk0TUlNNVJ4ZzhYOTJGWVZYTjVVSnY1X0xZOUpTSkJlOG9GX2YxUUNRSkRBY1dNQl9zendxVzd4U3RZRU5lanFaZFRYWkZtUXlBbEwtUzJKNzVCZlBVX0hZWg?oc=5",
-      "published": "2026-12-29T10:43:16+00:00"
     },
     {
       "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
@@ -103,85 +139,49 @@
       "published": "2026-12-29T10:16:13+00:00"
     },
     {
-      "title": "Why innovation will shape China’s bright artificial intelligence future in a global tech race",
-      "blurb": "This story discusses China's push in the global AI race, focusing on how fast they are developing technology.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Global Times",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfOVUybkhlaFRwTkQ0ZlFsVzRqTDNYdTBLR1RaemYxdFZFWWwzZXZ5cTZYYmJoSC1za2VqU0dHYjZ2RktKTlRnc0pKTWxQa185aTJVOXlpWmNBUXpHVVdPYmJn?oc=5",
-      "published": "2026-12-29T11:20:00+00:00"
-    },
-    {
-      "title": "Whistleblower exposes alleged billing fraud, ChatGPT notes and bonuses at behavioral health clinic",
-      "blurb": "A whistleblower is reporting alleged fraud involving ChatGPT notes and bonuses at a behavioral health clinic. This story is about potential misconduct in healthcare settings.",
-      "tag": "Health",
-      "impact": 1,
-      "source": "FOX 10 Phoenix",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVk83dG1sY1J3VW1qcEcwYXEyNGk4dVpzcFI0ZnFTc192bTl1MlhWNkFuWmZSVDFXMWs3bWsxdWFuV202MVNpVWNod3pXdWhsaExxQW9vaFJpSTQwaTNtTTJYNE5WaUZBSl9JSHJBM3R0R3VOMnRCelJYNFpMOEJRWFNRRF96TXRMdTVGRmd4bzItN0Z0SG9ZakRWWG15al9vRkl5TzRfS0w0eG1YQ0ZMbWZ1d0FaQXNtaVQydmhQb19EUdIBxwFBVV95cUxNZzZycmhYd201dEhBQUZxMVFCalFBY3Z6cjNYcmh5VUJtck4zX2o0YXpGRVFSUmFwVEI4bV9sU01fM1ZZa3hWUVZwMFR2aWJtbVlTY185WVVrU1h2T2lHYmVaMHEzOUFPRkN4Sko1YldnZlNTWEh3TktuVlZialFWQS1QNXZWYVhkOG42cDF4R2Z6ZE5TNmRDQWl2N1B1MkFDQmYxZ1RfanNrdmJqZTh0T2ZJd21GQzR5b18tQy1YSEZ5cmF5XzI0?oc=5",
-      "published": "2026-12-29T03:00:35+00:00"
-    },
-    {
-      "title": "Qwen4 vs Gemini 4 Pro: Three Models, No Pro Tier Exists",
-      "blurb": "You are seeing new AI models compete, but the headline doesn't say how this affects your daily life yet.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rUnM3cXBsY1dHQk5iWkFpeEtjSkdIS21JTnQ5T2RpNzc4MzBESDY0TnQ5S294SjdEVUtCbFZET1d4eVVqVllzcGxsWDN1Qm4yc3M0QU1nM19ua1cxUXRVMGJhUQ?oc=5",
-      "published": "2026-12-29T11:52:46+00:00"
-    },
-    {
-      "title": "AI Ranking 2026: Gemini and Claude Take 13 Points of Market Share From ChatGPT",
-      "blurb": "You might see different AI tools becoming more popular as Gemini and Claude gain market share from ChatGPT.",
+      "title": "My First Time Using the Gemini Agent Was Both Frustrating and Impressive",
+      "blurb": "You might find using the Gemini Agent frustrating or impressive depending on your experience. More information is needed to say how this affects you.",
       "tag": "Apps",
       "impact": 1,
-      "source": "www.trendingtopics.eu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmpudXJfMGNMTzN3V1ZrNVh0bWg3b0p1eVBJMk9qNFZTS2dmblhCSmE3Tk1CT00yMThzeXRmQUdYRXBMMmRmV2tsVl8ydzlIemhuNTVtRjJCZXJzQ3ZhUFVIdEkyc2s4Q0pGUS1mS1REalhHaVJmUlJrVWRYSXBBN19nRDZBblNm?oc=5",
-      "published": "2026-12-29T11:21:06+00:00"
+      "source": "CNET",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamxWVVF6QkZxdGRMTERXTy1faTktU1RNXy1DQTJhWEF1d3B5aS1DSEExb1FkQ1I1TF81dWtrbEx1NVdoQ3Q1dHJMSmhqbzQybGVBWmVlVnVDVEUybV85bXl6aE90TVExaUJnRTd6NEI4OTlsaE8zUmFvX2l0U1FUYjB1UURJWFVWY1cyNXl0V0YzVVYyLWQxMEM5a01QQzdOYjVsRGZocHhJUDNE?oc=5",
+      "published": "2026-12-29T13:30:08+00:00"
     },
     {
-      "title": "Why is Korea spending W250b on free AI when ChatGPT is already free?",
-      "blurb": "South Korea is investing a large amount of money into free AI services. This shows the government's focus on making AI accessible to everyone.",
-      "tag": "Rules",
+      "title": "Missing Clicks, Traffic, Hallucinations Continue To Concern ChatGPT Advertisers 12/14/2026",
+      "blurb": "Advertisers are still worried about ChatGPT not delivering expected results, like clicks and traffic, and about the AI making things up.",
+      "tag": "Money",
       "impact": 1,
-      "source": "The Korea Herald",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUdXZTSFZTZmtnV1lGLXk5UHIyeDhGcVBxeVBhR25Bd2MyNmpBY09xZi1EWFpJaVF6aGllcnQwVHNRLVNNRy1oeHI2V2tJbmNGN2I2cFpQSQ?oc=5",
-      "published": "2026-12-29T06:39:46+00:00"
+      "source": "MediaPost",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkJlN3lFMDBTck04THczdUpJRXVIT0FYQmlFaFRoR0JPRElQbDgyOE1QNmtPTGtxTXgyMjhORXhqUTZpR1VsVE4zcGJ3LUhNNndEQ0ZWSEVuclV1djlEV2xFdXYydmRwa1dJSmVxUlZyTXRPcV9VTU55cnE3Ujd4Wl9ET3VteWE1SXRmcXFfWEUxNHB4U1dQdm5jQTAtOHpoMnRPNzM5OGVwV3hKTmxCeDFYT0Z3VFE?oc=5",
+      "published": "2026-12-29T13:26:34+00:00"
     },
     {
-      "title": "Get Ready for AI in Your Brain",
-      "blurb": "Researchers are looking into ways to connect human thoughts directly with artificial intelligence using brain-computer interfaces. This is a developing area of science.",
-      "tag": "Health",
+      "title": "Sam Altman’s ChatGPT Predicts a Wild $0.15 Reversal for Dogecoin: Could It Happen?",
+      "blurb": "You are reading about a prediction from ChatGPT regarding Dogecoin's price. This is a speculative financial prediction.",
+      "tag": "Money",
       "impact": 1,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "published": "2026-12-29T11:00:00+00:00"
+      "source": "Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95Rm5YWFZUZHMxaUhON1p4dlViNlhvNDFNSWJTa1UwYTNaTVAyTGtwdFNqQjJOOU02a3FfOFViNkJCb3BwZURCNVljVHBCRUxDUm42Qlh6RzhSaUpRM1ZpZ0JUYzRWYlBTWnlsb0JhalNFZDEtTGZ5Tl90YnNRZw?oc=5",
+      "published": "2026-12-29T10:32:37+00:00"
     },
     {
       "title": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
-      "blurb": "This story is about investing in AI hardware, not about changes to your daily life right now. It mainly matters to people interested in the stock market.",
+      "blurb": "This story is about investing in technology companies, not about changes to your daily life or devices.",
       "tag": "Money",
       "impact": 1,
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkxHNnhkMHdHUFVieFBIVDJjTnlpb0hxdVctVG45Y29lSFB5eXlrUmN3aFJoZDBkeDdFd3hINDY2NGU5YXRxSUVIRnlYeDRtc2tVLTV1OWxyMEtpRWE5MmxCVS1TSmNvampRSzFZSDlVWmxsVmFHcDBGQlV0S2ZsTWFBR0wwQklTeEhRblNNdTQyQ1JjdkwtT1RCNHJlRWR2elE?oc=5",
-      "published": "2026-12-29T10:30:02+00:00"
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM3p0QVBreWhESFlnZE8tRG85cDYzZ1NSWjMtVk5JZDJVVXptZGNVOVdhMDEtcDkwM252QU5iWDc0YTRZUl9FQ20tSHI5V0NPSXIxU25GOUtseXN0dWdOOXFyQTh3a0tZdEFQWkNqWEp0c21GSVZRdkpUdWR5UzNHcndqZEhDTjdQRFg2eGloWWtJQmhaODZrbg?oc=5",
+      "published": "2026-12-29T10:30:00+00:00"
     },
     {
-      "title": "Test prompts on GPT, Claude, and Gemini side by side for $27.97 for life",
-      "blurb": "You can test three major AI models, GPT, Claude, and Gemini, for a one-time fee. This gives you access to compare their abilities.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "PCWorld",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUUhFYWN0Qnk2VTB5UkIzU3ZfNXFGcTVNZUxBSlNMd2s1LTJ4TnQ2VTFzOW5mQUhDUWNOeU16U2Q4amlncTdDdHhFYVlneTdra2ZZeXFTUWMzbFVMWFVFUWRNWTBhdVZQMXA2ekN0WHFhWVdCLUpvZVFXLWhDcGlLR1pLWVVXZE44U3ExS2FOY2hfMmpCcVRxTDR5SnA3LUY2WG9RQ05NSHFqWkNLWWNvX0V6X1U?oc=5",
-      "published": "2026-12-29T08:25:43+00:00"
-    },
-    {
-      "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
-      "blurb": "This episode discusses how a company is using new tools to manage and set up Apple devices for its employees.",
+      "title": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat?",
+      "blurb": "This story is about how AI is being used in drug company advertising. It doesn't say how it will affect you directly yet.",
       "tag": "Work",
       "impact": 1,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
-      "published": "2026-12-29T11:00:00+00:00"
+      "source": "Fierce Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3h4TjBxeGkyeWUtNzBBU1pR?oc=5",
+      "published": "2026-12-29T13:00:00+00:00"
     }
   ]
 }
