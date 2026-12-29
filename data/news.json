@@ -1,16 +1,34 @@
 {
-  "updated": "2026-12-29T08:35:59+00:00",
-  "next_update": "2026-12-29T10:17:00+00:00",
+  "updated": "2026-12-29T11:01:01+00:00",
+  "next_update": "2026-12-29T12:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "ChatGPT now lets you build iPhone apps right from your iPhone",
-      "blurb": "You can now design and test iPhone apps just by describing them to ChatGPT on your phone, without needing a Mac.",
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "blurb": "You can now test iPhone and iPad app designs right in your web browser without needing special software. This helps developers build and check their apps faster.",
       "tag": "Apps",
-      "impact": 3,
-      "source": "Cult of Mac",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wdWppcEdqREZxd184Um9uS0RsV2NoalptcnhTQ09kTzJabUUtNURsVVRaUnBiSkMyQ0JHcTM5b3lBcUZ3alRYRUVvQ0VnUHlqb0tUa3NKdWZjWDIyTWhMMTZkS2VqVnlCeVlSalhsYmVlVXlZa1FxR0pKa2ZaQzg?oc=5",
-      "published": "2026-12-29T07:05:11+00:00"
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "published": "2026-12-29T09:35:14+00:00"
+    },
+    {
+      "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+      "blurb": "Google is making a commitment to stop its Gemini AI from breaking common security codes. This addresses government concerns about AI and cybersecurity.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+      "published": "2026-12-29T10:06:37+00:00"
+    },
+    {
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "blurb": "You should know that security experts found a potential risk in Amazon's health AI code that could affect patient data. Amazon disagrees with the severity of the finding.",
+      "tag": "Health",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+      "published": "2026-12-29T10:01:39+00:00"
     },
     {
       "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
@@ -31,6 +49,24 @@
       "published": "2026-12-28T15:38:17+00:00"
     },
     {
+      "title": "The Worst Hacks of 2026",
+      "blurb": "You need to be aware of major digital threats targeting infrastructure like water utilities and even your home appliances.",
+      "tag": "Safety",
+      "impact": 3,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "title": "Gemini Can Now Pause Google Ads Campaigns and Edit Budgets",
+      "blurb": "You can now use Gemini to stop or change your Google Ads spending directly. This gives you more control over your online advertising.",
+      "tag": "Money",
+      "impact": 2,
+      "source": "https://www.thekeyword.co/",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Xa2l2aWtIcXhTWmV3b0U1a3JVVm9HSEsybmp4eFpGLTBTMmRTOTdjeWFiSk93c2hVN2YycXlhVkpkZ2U3c3J2Wm42VTFlOE9xSXJkVDRUMExDaTd2bWdEVkc0cUE3XzQ2VXN5MUhEVEZfMlk?oc=5",
+      "published": "2026-12-29T10:34:00+00:00"
+    },
+    {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "blurb": "AI is changing programming jobs by reducing some junior roles while increasing the need for cybersecurity experts to protect systems.",
       "tag": "Work",
@@ -38,15 +74,6 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "published": "2026-12-28T22:30:28+00:00"
-    },
-    {
-      "title": "Users could be liable for what AI agents do, even when they have little control over them",
-      "blurb": "You could be held responsible for mistakes made by AI agents, even if you didn't control them. Experts say the current system puts the blame on users.",
-      "tag": "Rules",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-      "published": "2026-12-28T15:14:57+00:00"
     },
     {
       "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
@@ -58,22 +85,13 @@
       "published": "2026-12-28T11:11:06+00:00"
     },
     {
-      "title": "Google tells Gemini not to pick the internet's locks. The rule comes later",
-      "blurb": "Google is setting a rule for Gemini regarding accessing the internet. This means you should watch for updates on how the AI interacts with online information.",
-      "tag": "Rules",
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "blurb": "AI coding tools might become more efficient and cost less by letting them work without a fixed manager. This affects how software is built.",
+      "tag": "Work",
       "impact": 1,
-      "source": "PPC Land",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1hGLV9tY24wMkZwelRQc2htQ0E0LXQ2MTdRMGpRYWJ2MzNodzlHbjdhSjlUMVBpaVVZanVnd3dsZUFFUjg2bGpEU203a0xaRFNDMGYtNnZFUW5PMVY2Y3hrenFoUTNoSkIwWllFMUxuUUZuV1pSWng5TEVZbzZOcGkwTFoxcnhIYlVoR1FUZ1Z6ZDdn?oc=5",
-      "published": "2026-12-29T07:32:51+00:00"
-    },
-    {
-      "title": "KakaoTalk remains S.Korea’s most-used app in 2026 as ChatGPT breaks into top 10",
-      "blurb": "KakaoTalk is still the most used app in South Korea, even as ChatGPT enters the top 10.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "KED Global",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91ZnlEQWV0QjUwWHNKeHpYTW8tc2txREN2SEJtb0FIVE1YdmNxWUpDNG1vTlltZzJocTFKSVFEd0tWVl93ZDFCS1p4ZWk4RjhaeWlrOG1yb2pqMVprb3BfMzNEM0FCekd3VHVja1ZjQkUtT3YtNW1feEhn?oc=5",
-      "published": "2026-12-29T08:02:59+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "published": "2026-12-29T10:16:13+00:00"
     },
     {
       "title": "Whistleblower exposes alleged billing fraud, ChatGPT notes and bonuses at behavioral health clinic",
@@ -85,6 +103,15 @@
       "published": "2026-12-29T03:00:35+00:00"
     },
     {
+      "title": "KakaoTalk remains S.Korea’s most-used app in 2026 as ChatGPT breaks into top 10",
+      "blurb": "KakaoTalk is still the most used app in South Korea, even as ChatGPT enters the top 10.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "KED Global",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91ZnlEQWV0QjUwWHNKeHpYTW8tc2txREN2SEJtb0FIVE1YdmNxWUpDNG1vTlltZzJocTFKSVFEd0tWVl93ZDFCS1p4ZWk4RjhaeWlrOG1yb2pqMVprb3BfMzNEM0FCekd3VHVja1ZjQkUtT3YtNW1feEhn?oc=5",
+      "published": "2026-12-29T08:02:59+00:00"
+    },
+    {
       "title": "Why is Korea spending W250b on free AI when ChatGPT is already free?",
       "blurb": "South Korea is investing a large amount of money into free AI services. This shows the government's focus on making AI accessible to everyone.",
       "tag": "Rules",
@@ -92,6 +119,24 @@
       "source": "The Korea Herald",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUdXZTSFZTZmtnV1lGLXk5UHIyeDhGcVBxeVBhR25Bd2MyNmpBY09xZi1EWFpJaVF6aGllcnQwVHNRLVNNRy1oeHI2V2tJbmNGN2I2cFpQSQ?oc=5",
       "published": "2026-12-29T06:39:46+00:00"
+    },
+    {
+      "title": "Sam Altman’s ChatGPT Predicts a Wild $0.15 Reversal for Dogecoin: Could It Happen?",
+      "blurb": "You are reading about a prediction from ChatGPT regarding Dogecoin's price. This is a speculative financial prediction.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95Rm5YWFZUZHMxaUhON1p4dlViNlhvNDFNSWJTa1UwYTNaTVAyTGtwdFNqQjJOOU02a3FfOFViNkJCb3BwZURCNVljVHBCRUxDUm42Qlh6RzhSaUpRM1ZpZ0JUYzRWYlBTWnlsb0JhalNFZDEtTGZ5Tl90YnNRZw?oc=5",
+      "published": "2026-12-29T10:32:37+00:00"
+    },
+    {
+      "title": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
+      "blurb": "This story is about investing in AI hardware, not about changes to your daily life right now. It mainly matters to people interested in the stock market.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkxHNnhkMHdHUFVieFBIVDJjTnlpb0hxdVctVG45Y29lSFB5eXlrUmN3aFJoZDBkeDdFd3hINDY2NGU5YXRxSUVIRnlYeDRtc2tVLTV1OWxyMEtpRWE5MmxCVS1TSmNvampRSzFZSDlVWmxsVmFHcDBGQlV0S2ZsTWFBR0wwQklTeEhRblNNdTQyQ1JjdkwtT1RCNHJlRWR2elE?oc=5",
+      "published": "2026-12-29T10:30:02+00:00"
     },
     {
       "title": "Test prompts on GPT, Claude, and Gemini side by side for $27.97 for life",
@@ -112,22 +157,13 @@
       "published": "2026-12-29T03:48:13+00:00"
     },
     {
-      "title": "Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026",
-      "blurb": "This report looks at how AI has actually changed the way things get made and moved around. It focuses on the real-world results for businesses.",
-      "tag": "Work",
+      "title": "The AI race to where?",
+      "blurb": "You are hearing a lot about the fast pace of AI development, but the focus seems to be on speed over careful development.",
+      "tag": "Safety",
       "impact": 1,
-      "source": "ARC Advisory",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFRwWElQVFk1ZDZ0YVhMRE5JTllLdjBNSjFyZ19zb0YyVkxHVUVUa1AzNF83eDZabHE0bXZJcFBKTkEtc3Nwd2c3VEhEdV9hRlp4M0k4MXQ3T0RkTVJiQlRCLTh6RGt1cUo4T1l2eldacDhQcXUzSTVaX3I1X2lGdnB0NlN1dmt3MnNmOXNoMXhFdGsyUHY3MHh0WS13cG9LazdoaXpXMG5WUQ?oc=5",
-      "published": "2026-12-29T08:20:02+00:00"
-    },
-    {
-      "title": "Apple wins document order against OpenAI, but must narrow its searches",
-      "blurb": "You are watching a legal battle over trade secrets between Apple and OpenAI. The court is managing what information both sides can access.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
-      "published": "2026-12-28T19:29:00+00:00"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "published": "2026-12-28T12:00:00+00:00"
     },
     {
       "title": "Can a word-guessing game keep AI under control?",
@@ -139,49 +175,13 @@
       "published": "2026-12-28T21:27:00+00:00"
     },
     {
-      "title": "Using my Mac to research family history",
-      "blurb": "You can use AI tools like ChatGPT to help you research your family history using just a name and hometown.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
-      "published": "2026-12-28T18:55:51+00:00"
-    },
-    {
-      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-      "blurb": "If you run ads through Google, AI tools won't be able to manage them automatically after January 2027.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "published": "2026-12-28T11:45:23+00:00"
-    },
-    {
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "blurb": "You need to give AI coding tools clearer instructions for them to work well. Vague requests lead to poor results from these programs.",
+      "title": "Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026",
+      "blurb": "This report looks at how AI has actually changed the way things get made and moved around. It focuses on the real-world results for businesses.",
       "tag": "Work",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "published": "2026-12-28T18:41:12+00:00"
-    },
-    {
-      "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services",
-      "blurb": "You should watch how Congress is looking at AI rules, especially as they relate to how financial services work.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Consumer Finance Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
-      "published": "2026-12-28T21:46:05+00:00"
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "blurb": "This article discusses how AI is changing security. You should watch for how these changes affect your digital safety.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "published": "2026-12-28T13:00:38+00:00"
+      "source": "ARC Advisory",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFRwWElQVFk1ZDZ0YVhMRE5JTllLdjBNSjFyZ19zb0YyVkxHVUVUa1AzNF83eDZabHE0bXZJcFBKTkEtc3Nwd2c3VEhEdV9hRlp4M0k4MXQ3T0RkTVJiQlRCLTh6RGt1cUo4T1l2eldacDhQcXUzSTVaX3I1X2lGdnB0NlN1dmt3MnNmOXNoMXhFdGsyUHY3MHh0WS13cG9LazdoaXpXMG5WUQ?oc=5",
+      "published": "2026-12-29T08:20:02+00:00"
     }
   ]
 }
