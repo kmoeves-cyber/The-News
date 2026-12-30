@@ -2,36 +2,6 @@
  "version": 1,
  "model": "gemma4:e4b-it-qat",
  "blurbs": {
-  "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss": {
-   "blurb": "You should watch how AI might replace voice actors in the future. This concerns the future of creative jobs.",
-   "tag": "Work",
-   "impact": 2,
-   "at": "2026-12-26T02:17:55+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5": {
-   "blurb": "You can check if ChatGPT can turn spoken words into text. This article discusses the limits and best times to use such a tool.",
-   "tag": "Apps",
-   "impact": 2,
-   "at": "2026-12-26T02:18:05+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5": {
-   "blurb": "You should be aware that banks are seeing more cyberattacks using artificial intelligence. This means your money and personal accounts need extra protection.",
-   "tag": "Safety",
-   "impact": 3,
-   "at": "2026-12-26T02:18:15+00:00"
-  },
-  "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": {
-   "blurb": "You now have a faster, open-source tool that lets AI run computer tasks without needing special training. This could change how AI interacts with your digital life.",
-   "tag": "Apps",
-   "impact": 2,
-   "at": "2026-12-26T02:18:27+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CRDNIWFI2c2tqMUdCdS1mQ1YtNFBJdkVqa3dHRl92LWI4Z0NQRVFrYmlEVkFaMnM3TlA0Rmd2bkdyYjk2Q2EyTldQRDNfeXVHSGJyVzF6T1cyOTVFRkY5eGZQclBPQ3Zubm1iYVRreGs?oc=5": {
-   "blurb": "You can't replace professional music software like Logic Pro with apps on your Android phone right now.",
-   "tag": "Apps",
-   "impact": 1,
-   "at": "2026-12-26T02:18:37+00:00"
-  },
   "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5": {
    "blurb": "A religious leader is warning about the potential dangers of artificial intelligence. This is a general caution about the technology.",
    "tag": "Safety",
@@ -1681,65 +1651,15 @@
    "tag": "Research",
    "impact": 1,
    "at": "2026-12-30T02:02:07+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQellhNGVIVmVNRWRmOUQ1d0FnODNQYWNfMDBwdFo1UDVmRXNKVWNRLU5QeEJNdnNoZmdfZDdYUFVBeGJ5ZGZlTGttT29kNHN4cXBscEZHU0NCc0NUbFFWSlNkLXd1a1d2UDhhdWpnOTl4VTJSc2NVSHRhR1lKODBOcFk2Z2NrR0FCVkdKQUZNTXVWYUpQQWZXWWN3SnVVb01XZExHRWNYMks4M1RvNDdrbVlhS3NCZFhaOW1mOXQ0ekpIcTNta1JPUkh4U2hSeVQ2SHdITDhlalAwZw?oc=5": {
+   "blurb": "Hackers accessed copies of the Gemini AI model code at Google. We don't know exactly what information they took.",
+   "tag": "Safety",
+   "impact": 1,
+   "at": "2026-12-30T04:41:46+00:00"
   }
  },
  "same": {
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5 | https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/": {
-   "same": false,
-   "at": "2026-12-26T02:17:18+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5 | https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpTbk1FWldSYWxsM2Z3U0g4bVRGajJMRjFKbjNwY0ZONmRBR1ZhcXY2bHlqNzZfVHBrZFRiQTFubTJZaDh0X0czVDlnUzBoVW1CbUp6QTBtY0F2NFFlNTE0T3htZFBDaHFGZ0VOUmtGT3lBbVNpSGZxV1dLS09oYQ?oc=5": {
-   "same": false,
-   "at": "2026-12-26T02:17:20+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHNJa2xHYTQ5MWlvbkdHUUFISENkQ3pQTWFaMHJtRlprRFhFOVZnQUpqZkJuTV9PeEoyRHlBNmJ6T3dQRTlTSmJNNUF4ODVvaG5FN3p4NjY2ZDRvTnlHcmJ0dUdOWTM2T1lySDVKcnZOQi1UTGZZZ3Atc1RkNGpqX1lNRlRzeGsyQml0dTVXRFJJMzNhQzJRY0x6RnNmdHU3eFB5T3ZSc1BTTGdxYkdhN2FmTE52UHFxRWVTWDlXcTBNUlRxbTk2VTQ3X1BPWXdCUXVXWXI0alFkcllVNktPUlZhTHhaM0kyQmxZZDFRd3RWaTg?oc=5 | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5": {
-   "same": false,
-   "at": "2026-12-26T02:17:22+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5 | https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": {
-   "same": false,
-   "at": "2026-12-26T02:17:25+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CRDNIWFI2c2tqMUdCdS1mQ1YtNFBJdkVqa3dHRl92LWI4Z0NQRVFrYmlEVkFaMnM3TlA0Rmd2bkdyYjk2Q2EyTldQRDNfeXVHSGJyVzF6T1cyOTVFRkY5eGZQclBPQ3Zubm1iYVRreGs?oc=5 | https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXV2ZEI1OThuYnpBUDV6eEpENnA3NHFLWkE4bzlfY1o2WDltVTRzRGhHaTRkSGtKQmQzQk9fbnZZQmhmSERsOGt4Ry1wTWNpTG9fMlpyVFY4ZXVnVlAtM3RBOGswd1pvNUpCMzJtbTlLbnBJREE3ZThmckx2eG5ieA?oc=5": {
-   "same": false,
-   "at": "2026-12-26T02:17:27+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5 | https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/": {
-   "same": false,
-   "at": "2026-12-26T02:17:29+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sd1J4cEFnSHQyd2stVXY5SFZKbUhUSlM2cTNiQlpNcXZCNzktRXFpanRYUkRNRlVZRkVJT1VoaFItYmxVbGhFcVc0ZjZ6S29ta3l2b0Z1a3JrNjQxT05iZWhmNFBfZGFVbzZlc3ZkR2hnTHdzVTFoaTNR0gF_QVVfeXFMUHlYRHlOcXFfSGl6LTkyeUxuczRhSzVhTkVSM1lOVGFWd0djN2ZyRDBELWhCX2xZQzE2RU83VzdtSE9rYnpQTU1Ldk11STJ6U25sa2ZyLWxiVTJ2NnhIWDQ0TGItaXNvcTgycFpMY0ZzTmJnNVRUUGluRDBzdDZrYw?oc=5 | https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5": {
-   "same": false,
-   "at": "2026-12-26T02:17:31+00:00"
-  },
-  "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/ | https://news.google.com/rss/articles/CBMicEFVX3lxTE9CRDNIWFI2c2tqMUdCdS1mQ1YtNFBJdkVqa3dHRl92LWI4Z0NQRVFrYmlEVkFaMnM3TlA0Rmd2bkdyYjk2Q2EyTldQRDNfeXVHSGJyVzF6T1cyOTVFRkY5eGZQclBPQ3Zubm1iYVRreGs?oc=5": {
-   "same": false,
-   "at": "2026-12-26T02:17:33+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5 | https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5": {
-   "same": false,
-   "at": "2026-12-26T02:17:35+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hZFNEVVgydU1ldHg5N010Y0wyWjNCSUJQRVFUWncxVEZYbXRxQ0o3Z05MWHJwSTBEcXpadFFJeW5nX3hYSGU5RFR6TGEtSGlITXIyOXJRci03ZUxmVVNhNjFzZEU?oc=5 | https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5": {
-   "same": false,
-   "at": "2026-12-26T02:17:37+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzl0N0dpbXFFWEFyN1NjRDZQLWNtWUNkNDgxU0tmQWZXbUkteTdWZ1N3UkpOSC13aXJPQlZUcEstZ0JJa3Z2aURkSWpVZ3RPRkFCSjJjbk5YRTA1Ujc2YWY3UnFia3ZKR0FqelNvcFZOS1ZzdjVXSDBVa01DYzI5aDZvb3pTWUtpTEdGQWU5VkdmdDQtcGtjMXdJVHUyMklaOTE2WFdFekloeXByYXVuX3JhREtnRWlSZkxPV1dNVERJSjNJNm5KRl9UYmtfY09sWkFLTDF0SmFKRV9HZURzVy1BVDVXMmFwcFRuUTk5UDVjVWNfNzlBbjQ4MHZ4cWg0NU9WSUU0SHV4NFk?oc=5 | https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVZUVTZDVVhsaXEzVUh2UkVTTmJRRDdOZEVfMS1WT2pyNHpEQ0dhZ0plZlIwT29Pd2tGdzZ3MGRfaE90Qk53YldlUHpYbU8xWWJhakcxNC12dUdHcU52d2hkVVV2d2JEX05NRjF0WHNUYl8yNElzSEhLT0FrYnlOQUQ3cE1uZlRVTWRQajBRU2x5MnVa?oc=5": {
-   "same": false,
-   "at": "2026-12-26T02:17:39+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CRDNIWFI2c2tqMUdCdS1mQ1YtNFBJdkVqa3dHRl92LWI4Z0NQRVFrYmlEVkFaMnM3TlA0Rmd2bkdyYjk2Q2EyTldQRDNfeXVHSGJyVzF6T1cyOTVFRkY5eGZQclBPQ3Zubm1iYVRreGs?oc=5 | https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/": {
-   "same": false,
-   "at": "2026-12-26T02:17:42+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nUHFUdktCYnpJUWNSZEp2WkhoaWxVM0p1T0hCZFdmVVJkTmk0YUpIbDBvdUNDcUMtMVViYWh1NWR5LUdUcmZ2aHNvUXNxTzhpR1BhLXZ5cXhMZmpkYXdoUEYwOA?oc=5 | https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTFsSnNZeGVWQS1EazU0UHIxejJzZERWODM3UEtWSG95ekk3SWFCUV9yUXo4elQzbHZuMU05Y25UV2hVS05EeU52cEdkV2kzcFJpQnpEck5JcGQ4N3VPaXRNRGdLU2Fqa2ZaTUtkNjdacmt3VXgxTXpjbXRGNDRVWWJzNDEwQ3dMNloxOEJ2Ry0zYm84TDhzNXc0NWs5V1dPeUpHTnVyQzBVQTdHODJqOGxXTFVxTXZ3UVV3RHZ4TQ?oc=5": {
-   "same": false,
-   "at": "2026-12-26T02:17:43+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CRDNIWFI2c2tqMUdCdS1mQ1YtNFBJdkVqa3dHRl92LWI4Z0NQRVFrYmlEVkFaMnM3TlA0Rmd2bkdyYjk2Q2EyTldQRDNfeXVHSGJyVzF6T1cyOTVFRkY5eGZQclBPQ3Zubm1iYVRreGs?oc=5 | https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5": {
-   "same": false,
-   "at": "2026-12-26T02:17:45+00:00"
-  },
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZzlJcHY3RDY4X2ZVOS16Y1NENkVBenhqMEJrdl85NF9sOWZPNEE1R2QzVFlULXpjZ1JvY3ZuYWFFWFV1dHZBVm1NajJrRmJPLV9SZlRBOWhZUWg2YzhoUFIyUkJieGhTLVFabG1jZ25PNjJOanRyTHRQWFhEa2dkUnpCQ05IUWYtcWs3ZE93eWJ3V0pSV19VX3daYzBvdHRPb2hER0pZckltX3V3UmtXMWFySnNIdnEydmNJV28yaGhrNVFQcDdwbUpXQjhkRTdObGFnLVJxZkJjTkJoMmc?oc=5 | https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/": {
    "same": false,
    "at": "2026-12-26T04:46:22+00:00"
@@ -5835,6 +5755,18 @@
   "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/ | https://www.wired.com/story/the-worst-hacks-of-2026/": {
    "same": false,
    "at": "2026-12-30T02:01:53+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbExXLVBkV01QSnU4TnoyUGJidW1kZ0hLMl9oTFRPaVJuQkpSZ3NDT2FsdjJFOUR6aEdoaENKdHhnSUIwYmlSVFZ4ZWF6eThvM2wwaUJsdjY5c1BjSEVpcUpqMzQ1T1IySE1uY0Y3Z244RFVtOTJDREx4Y2NneVhHbGZyaklnM2NaaHBic1NtOGlJYXN4NEQ2MnV2cS1ZRnRReEQwam14Q2hDUDZnTDBKdTVmcW9MZw?oc=5 | https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/": {
+   "same": true,
+   "at": "2026-12-30T04:41:21+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQellhNGVIVmVNRWRmOUQ1d0FnODNQYWNfMDBwdFo1UDVmRXNKVWNRLU5QeEJNdnNoZmdfZDdYUFVBeGJ5ZGZlTGttT29kNHN4cXBscEZHU0NCc0NUbFFWSlNkLXd1a1d2UDhhdWpnOTl4VTJSc2NVSHRhR1lKODBOcFk2Z2NrR0FCVkdKQUZNTXVWYUpQQWZXWWN3SnVVb01XZExHRWNYMks4M1RvNDdrbVlhS3NCZFhaOW1mOXQ0ekpIcTNta1JPUkh4U2hSeVQ2SHdITDhlalAwZw?oc=5 | https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHJweTgzLUZOYXJZTXphb2ozemkzN3NhbVNwQTBzbnBtQ0RGUFZweE5pYVB4a2hiSGVpVmE0V1U2Qk1ZRVkwTF8tdUNtbzJha0dTQ09LUlJRajBEeWZtd0tPeFRTRFpQWF9HcGtWSHQ5M2IwcGpJVkJNeVNFM3gzR2pIb0FjYWx2M0RNYnFDR1NXYzlLcWQ3V19SaHhPZWNIaWdCcW12enlNUUF5OUxGaGZ1LTk?oc=5": {
+   "same": false,
+   "at": "2026-12-30T04:41:25+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQellhNGVIVmVNRWRmOUQ1d0FnODNQYWNfMDBwdFo1UDVmRXNKVWNRLU5QeEJNdnNoZmdfZDdYUFVBeGJ5ZGZlTGttT29kNHN4cXBscEZHU0NCc0NUbFFWSlNkLXd1a1d2UDhhdWpnOTl4VTJSc2NVSHRhR1lKODBOcFk2Z2NrR0FCVkdKQUZNTXVWYUpQQWZXWWN3SnVVb01XZExHRWNYMks4M1RvNDdrbVlhS3NCZFhaOW1mOXQ0ekpIcTNta1JPUkh4U2hSeVQ2SHdITDhlalAwZw?oc=5 | https://www.wired.com/story/the-worst-hacks-of-2026/": {
+   "same": false,
+   "at": "2026-12-30T04:41:29+00:00"
   }
  }
 }
