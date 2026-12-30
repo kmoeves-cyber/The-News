@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T18:11:42+00:00",
-  "next_update": "2026-12-30T18:17:00+00:00",
+  "updated": "2026-12-30T20:45:20+00:00",
+  "next_update": "2026-12-30T22:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -31,15 +31,6 @@
       "published": "2026-12-30T11:00:00+00:00"
     },
     {
-      "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
-      "blurb": "You can get access to several major AI tools in one subscription for a set price. This changes how you use different AI services.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2hCWHhLRnZIZGlGalZZV0lhZGRMUVVvM3BiUlUxMXl0X1FtbDNDLWhSdFdVM3dtRTlNZWVqd0ZHOVlBb1JUdVphRkd3U3ViUi1RZEp2WUpxOFpWcno1bHlJZzI2aE1HUEpGeGxxY09kdUdNVFRjR1VkUm5kazA0MlFqek13OGoweXkzXw?oc=5",
-      "published": "2026-12-30T14:34:08+00:00"
-    },
-    {
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "blurb": "The photo coaching feature on your Pixel phone is being removed. You will no longer get automated tips to help you take better pictures with your camera.",
       "tag": "Phones",
@@ -47,6 +38,15 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "published": "2026-12-30T11:00:48+00:00"
+    },
+    {
+      "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
+      "blurb": "You can get access to several major AI tools in one subscription for a set price. This changes how you use different AI services.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2hCWHhLRnZIZGlGalZZV0lhZGRMUVVvM3BiUlUxMXl0X1FtbDNDLWhSdFdVM3dtRTlNZWVqd0ZHOVlBb1JUdVphRkd3U3ViUi1RZEp2WUpxOFpWcno1bHlJZzI2aE1HUEpGeGxxY09kdUdNVFRjR1VkUm5kazA0MlFqek13OGoweXkzXw?oc=5",
+      "published": "2026-12-30T14:34:08+00:00"
     },
     {
       "title": "When AI agents call, South Korea says it's OK to hang up",
@@ -85,15 +85,6 @@
       "published": "2026-12-30T11:21:33+00:00"
     },
     {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "published": "2026-12-29T14:02:07+00:00"
-    },
-    {
       "title": "The year AI hacked it all",
       "blurb": "You should watch for constant news about AI security problems because there have been many recent security issues with AI.",
       "tag": "Safety",
@@ -121,15 +112,6 @@
       "published": "2026-12-30T13:26:54+00:00"
     },
     {
-      "title": "Get access to Claude, ChatGPT, and over 320 AI models for life with this $60 deal",
-      "blurb": "You can get access to many different AI models for a one-time fee. This changes how you can use AI tools.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWU04cHNTajlsRExCLW9sY1h6dzF6VmN1eGpCMXpLRTZLMVZDd2R2U3U5bkhoSzE0Rld4TDhSWHZjbjg5REpmcHJPTVlUMjNfSnFnc1d4bHk1TzBKSmtseS0zTGpGUDJ6ckdyLVJ6a3JaQUJSU0tfX3pXWGttWWM5NGgxT2RfZw?oc=5",
-      "published": "2026-12-30T16:14:13+00:00"
-    },
-    {
       "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
       "blurb": "You can use your Oura Ring for more than just sleep tracking. You can track things like illness, nutrition, and jet lag.",
       "tag": "Health",
@@ -139,22 +121,40 @@
       "published": "2026-12-30T15:00:13+00:00"
     },
     {
-      "title": "Watch Cybersecurity Stocks Lift Tech After Google Gemini Hack",
-      "blurb": "You should be aware that more cyber-attacks are happening alongside new AI systems. This is making cybersecurity stocks rise.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0hKRTZMc2VwanhObnVUcktWSkFkYXkyaFJNdHJhSWRzQmdEZm4xTktRWHNZMi1OYmFCa1BiMTFlTVkwejRNN2VSR2VCal8tZ0dOWnpBVnFRTVdqSU9NWUwzQng0cnZ4anNjS1JLVlBIMlRnLXpaSURLN2RTWnJNdVJqNHJjN055OWZYclFkQmFUdw?oc=5",
-      "published": "2026-12-30T16:55:26+00:00"
+      "title": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs",
+      "blurb": "You can run a full operating system on a very old or low-powered computer using this small, fast version of Linux.",
+      "tag": "Home",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
+      "published": "2026-12-30T19:00:03+00:00"
     },
     {
-      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-      "blurb": "You heard a top AI leader discuss a scenario where AI could take over the economy. This was presented as a thought experiment.",
+      "title": "Get access to Claude, ChatGPT, and over 320 AI models for life with this $60 deal",
+      "blurb": "You can get access to many different AI models for a one-time fee. This changes how you can use AI tools.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWU04cHNTajlsRExCLW9sY1h6dzF6VmN1eGpCMXpLRTZLMVZDd2R2U3U5bkhoSzE0Rld4TDhSWHZjbjg5REpmcHJPTVlUMjNfSnFnc1d4bHk1TzBKSmtseS0zTGpGUDJ6ckdyLVJ6a3JaQUJSU0tfX3pXWGttWWM5NGgxT2RfZw?oc=5",
+      "published": "2026-12-30T16:14:13+00:00"
+    },
+    {
+      "title": "Google’s Gemini AI code stolen in hack experts say is ‘chilling’",
+      "blurb": "Your data might be at risk because Google's AI code was stolen in a cyber-attack. Watch for increased security concerns.",
+      "tag": "Privacy",
+      "impact": 1,
+      "source": "Global News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TUE92VmM3cW1XRTlrVFlIMGh3QTlyVVE4WWJRWnhzbnJncnFjOFRLejZFUmRiLWNXUDdqYlJjSzc5OWVmNjJtTDZLdDNzZ2tHQkRjNTVBaHpOWXBBZFNtODBFclNrd0ZhbWpReExlVDhidw?oc=5",
+      "published": "2026-12-30T18:46:58+00:00"
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "blurb": "You should know that a high-level AI leader apologized for offensive language in a leaked recording. This is about workplace conduct.",
       "tag": "Work",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-      "published": "2026-12-30T09:41:34+00:00"
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T15:32:19+00:00"
     },
     {
       "title": "2026 Apple year in review",
@@ -166,22 +166,22 @@
       "published": "2026-12-30T16:46:44+00:00"
     },
     {
-      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-      "blurb": "You should watch for how this affects the future development of AI chatbots like Grok. The story is about how SpaceX used another company's AI to train its own.",
-      "tag": "Apps",
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "blurb": "You should watch for any official comment from Anthropic regarding this report.",
+      "tag": "Research",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-      "published": "2026-12-30T17:35:15+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "published": "2026-12-30T18:56:55+00:00"
     },
     {
-      "title": "Claude beats ChatGPT in spending despite fewer paying customers, Israeli card data shows",
-      "blurb": "This suggests a new AI competitor is gaining ground financially, even with fewer paying users than ChatGPT.",
-      "tag": "Money",
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "blurb": "When you read medical research, AI will start doing some of the initial checks instead of human reviewers. This is a change to how scientific papers are reviewed.",
+      "tag": "Research",
       "impact": 1,
-      "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVTd5R0ZfbU83TXR3aExMWTNEV3pyc0J4LWtUdmozTUptMGJnT0JPZG12OGViQzdSd2llS2FGQkVBdnoxdUlNaVZBb2I5WDNfUlpqRUl3cG5TVjFsYWRkLVoxSEQ5Vy1wcjhzUkZLMHJyeUlaNmJEMGVEOFJRQzNESERNaEs3Zw?oc=5",
-      "published": "2026-12-30T13:32:04+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "published": "2026-12-30T18:17:47+00:00"
     }
   ]
 }
