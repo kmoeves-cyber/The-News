@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T13:41:30+00:00",
-  "next_update": "2026-12-30T14:17:00+00:00",
+  "updated": "2026-12-30T15:57:48+00:00",
+  "next_update": "2026-12-30T16:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,13 +13,13 @@
       "published": "2026-12-30T12:15:00+00:00"
     },
     {
-      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-      "blurb": "You should watch for how other AI companies respond to this code theft incident. Google is urging the industry to improve security against similar attacks.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-      "published": "2026-12-30T10:08:23+00:00"
+      "title": "Google is updating devices as far back as Android 12 to improve security",
+      "blurb": "You will get security updates for older Android phones, even those running Android 12, to protect against new threats.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/",
+      "published": "2026-12-30T15:05:00+00:00"
     },
     {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -40,22 +40,22 @@
       "published": "2026-12-30T11:00:48+00:00"
     },
     {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "published": "2026-12-29T14:02:07+00:00"
+      "title": "Google’s Gemini Breach Shows Why AI Security Can’t Stop at Login",
+      "blurb": "A security flaw in Google's AI shows that logging in isn't enough to keep your data safe from AI risks.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "Clearance Jobs",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQamlwQjVXU3ZkWDR4VkxuTjFZb0d6cGMtSTh3MU9sMGlNZzZZSTFyLWJlcExQM0xmLV9PY2UzTmxMTnY5TnpwRFlNUVZhbjhmNDNDcTNWc1JQeXJVbFJkQ1lpTlplTHFqaEtleVpCTERCeE1IWTlublUybmtPVlFBQmRxNnBNM3ZwbWI0bzZzS0tPZU5ZdGd1MDhLSm8wbi1YWnVZdE9xaHE?oc=5",
+      "published": "2026-12-30T12:30:32+00:00"
     },
     {
-      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-      "blurb": "You can now test iPhone and iPad app designs right in your web browser without needing special software. This helps developers build and check their apps faster.",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "blurb": "You can turn off the AI suggestions that pop up in your Google Docs if you find them annoying. Follow these steps to manage those features.",
       "tag": "Apps",
       "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-      "published": "2026-12-29T09:35:14+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published": "2026-12-30T15:27:00+00:00"
     },
     {
       "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
@@ -65,6 +65,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
       "published": "2026-12-30T11:21:33+00:00"
+    },
+    {
+      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "published": "2026-12-29T16:40:41+00:00"
     },
     {
       "title": "The year AI hacked it all",
@@ -112,6 +121,15 @@
       "published": "2026-12-29T13:00:00+00:00"
     },
     {
+      "title": "New Oura Ring? Enable these 7 settings for the best tracking results",
+      "blurb": "You can use your Oura Ring for more than just sleep tracking. You can track things like illness, nutrition, and jet lag.",
+      "tag": "Health",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
+      "published": "2026-12-30T15:00:13+00:00"
+    },
+    {
       "title": "Amazon's Health AI points out potential security flaws in its own code",
       "blurb": "You should know that security experts found a potential risk in Amazon's health AI code that could affect patient data. Amazon disagrees with the severity of the finding.",
       "tag": "Health",
@@ -119,15 +137,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
       "published": "2026-12-29T10:01:39+00:00"
-    },
-    {
-      "title": "The Worst Hacks of 2026",
-      "blurb": "You need to be aware of major digital threats targeting infrastructure like water utilities and even your home appliances.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "published": "2026-12-29T10:00:00+00:00"
     },
     {
       "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
@@ -139,49 +148,40 @@
       "published": "2026-12-29T18:23:59+00:00"
     },
     {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "blurb": "You should watch how Congress moves on its promises regarding Big Tech and AI. The focus is on accountability and costs related to AI data centers.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "published": "2026-12-29T13:00:00+00:00"
+      "title": "'Code\" for Google's Gemini 4 Carbon and Gemini 4 Hydrogen stolen in Christmas cyberattack",
+      "blurb": "The underlying code for some of Google's AI models was stolen in a recent cyberattack. This affects the security of the technology.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1A5dG05bzVCRDZ5VFdwT0IwRnQxX0w4MFRBWUxmLW1JZk5Tb19Jbm80R183UWRjQW1VTFEwbE54UEZlMnNJYzRFSzdqTXc4Yi0yVXd6T0d5OE1qN2dsZDNQT3ZaajhFN0VOSXpldlpxTFJvQTRBZUllM2pIZTREbEhrWWJWc0EyWk1WLXI1c2x1QzJzenF3SE01TnllOW9KRDc4TDdyZ2s?oc=5",
+      "published": "2026-12-30T15:47:00+00:00"
     },
     {
-      "title": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
-      "blurb": "You can use free tools already on your Windows PC to back up your files. This helps you recover your data if something goes wrong.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/",
-      "published": "2026-12-29T17:19:05+00:00"
-    },
-    {
-      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-      "blurb": "You heard a top AI leader discuss a scenario where AI could take over the economy. This was presented as a thought experiment.",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "blurb": "You should know that a high-level AI leader apologized for offensive language in a leaked recording. This is about workplace conduct.",
       "tag": "Work",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-      "published": "2026-12-30T09:41:34+00:00"
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T15:32:19+00:00"
     },
     {
-      "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-      "blurb": "Your AI tools, Gemini 4 Carbon and Hydrogen, had their code stolen in a cyberattack on Google. This affects the underlying technology you use.",
-      "tag": "Apps",
+      "title": "Claude beats ChatGPT in spending despite fewer paying customers, Israeli card data shows",
+      "blurb": "This suggests a new AI competitor is gaining ground financially, even with fewer paying users than ChatGPT.",
+      "tag": "Money",
       "impact": 1,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
-      "published": "2026-12-29T15:57:12+00:00"
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVTd5R0ZfbU83TXR3aExMWTNEV3pyc0J4LWtUdmozTUptMGJnT0JPZG12OGViQzdSd2llS2FGQkVBdnoxdUlNaVZBb2I5WDNfUlpqRUl3cG5TVjFsYWRkLVoxSEQ5Vy1wcjhzUkZLMHJyeUlaNmJEMGVEOFJRQzNESERNaEs3Zw?oc=5",
+      "published": "2026-12-30T13:32:04+00:00"
     },
     {
-      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-      "blurb": "You might hear about a major mathematical breakthrough assisted by AI. This is currently a theoretical development in advanced math.",
-      "tag": "Research",
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "blurb": "You can't use this yet, but it shows a new way to build complex, interactive digital environments using AI.",
+      "tag": "Creative",
       "impact": 1,
       "source": "The Decoder",
-      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-      "published": "2026-12-29T19:06:07+00:00"
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "published": "2026-12-30T14:46:24+00:00"
     }
   ]
 }
