@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-29T23:26:53+00:00",
-  "next_update": "2026-12-30T00:17:00+00:00",
+  "updated": "2026-12-30T02:02:07+00:00",
+  "next_update": "2026-12-30T02:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
-    {
-      "title": "Google says hacker stole code of two widely available Gemini AI models in data breach",
-      "blurb": "You should be aware that hackers stole code from two of Google's Gemini AI models. Google is asking the AI industry to improve security against these types of attacks.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "New York Post",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0p4T2hDekUzOG1mTXNQUVhDMkpKVWtrY2hZM3U5bUdnRl9PSG9GTHpaQmlTY1FhY0lxRHpILVdENGhISTZlay10WVRXS2hmWEZmc0dvQUZ5bmNSREE5LWl1SjJpWDdnd1BfQTlhRl9CRm50TFY5VndhUng0TE0zcWphc2JWNzNLb2h2a1V3enFoWHpxM2lhRzQ0b0VzVUVzNW5rWS1QdXRSZHh4?oc=5",
-      "published": "2026-12-29T18:09:00+00:00"
-    },
     {
       "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
       "blurb": "You can now test iPhone and iPad app designs right in your web browser without needing special software. This helps developers build and check their apps faster.",
@@ -22,13 +13,13 @@
       "published": "2026-12-29T09:35:14+00:00"
     },
     {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
+      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
       "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "published": "2026-12-29T14:02:07+00:00"
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "published": "2026-12-29T16:40:41+00:00"
     },
     {
       "title": "You can now control your self-hosted Hermes Agent from your iPhone",
@@ -56,24 +47,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "published": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "title": "I replaced Google Search with Gemini on Android for a month; the experiment surprised me",
-      "blurb": "You might see how Gemini compares to Google Search when you use it on your Android phone. The headline suggests a personal test of the new AI search experience.",
-      "tag": "Search",
-      "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHJweTgzLUZOYXJZTXphb2ozemkzN3NhbVNwQTBzbnBtQ0RGUFZweE5pYVB4a2hiSGVpVmE0V1U2Qk1ZRVkwTF8tdUNtbzJha0dTQ09LUlJRajBEeWZtd0tPeFRTRFpQWF9HcGtWSHQ5M2IwcGpJVkJNeVNFM3gzR2pIb0FjYWx2M0RNYnFDR1NXYzlLcWQ3V19SaHhPZWNIaWdCcW12enlNUUF5OUxGaGZ1LTk?oc=5",
-      "published": "2026-12-29T22:00:17+00:00"
-    },
-    {
-      "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
-      "blurb": "You will get a new way to check if AI was used to change a photo on your Samsung phone. This feature helps you see the history of your pictures.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
-      "published": "2026-12-28T17:45:00+00:00"
     },
     {
       "title": "Amazon's Health AI points out potential security flaws in its own code",
@@ -121,15 +94,6 @@
       "published": "2026-12-29T17:19:05+00:00"
     },
     {
-      "title": "I connected Gemini to my meeting notes; now it does half my follow-up work",
-      "blurb": "You can now have an AI tool handle a portion of your follow-up tasks after meetings.",
-      "tag": "Work",
-      "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVdJcHZVMzBBT1lsaDlvTnVFaEpCcjdqUnZJUnowNmJOSDg1RTZJb29mVnRQR3V5b1BrUVA5SXhqUHZ3MERqcWx1QUl5ajZXTFkyQVJyWnJMRXh1S1RBcm10b0hONFpBLXRhZmloczdRMzBlYU5wa3pYaXpKZllpNHRGRkUtREZ3aEpDeVR1NXJuRUU?oc=5",
-      "published": "2026-12-29T18:45:18+00:00"
-    },
-    {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "blurb": "AI is changing programming jobs by reducing some junior roles while increasing the need for cybersecurity experts to protect systems.",
       "tag": "Work",
@@ -137,6 +101,15 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "published": "2026-12-28T22:30:28+00:00"
+    },
+    {
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "blurb": "You should be aware that hackers stole code from some of Google's AI models. Google is asking other AI companies to improve their security.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "published": "2026-12-29T17:35:23+00:00"
     },
     {
       "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
@@ -166,6 +139,33 @@
       "published": "2026-12-29T10:16:13+00:00"
     },
     {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "blurb": "The company behind XPeng expects its robot business to make more profit than selling cars in the next few years.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "title": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
+      "blurb": "You can now submit nominations to ZDNET to help judge the official Best of CES 2027 awards for innovative tech.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
+      "published": "2026-12-29T21:01:49+00:00"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "blurb": "Nvidia is putting a lot of money into many new AI companies. You will see these investments show up in future technology.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-29T16:05:00+00:00"
+    },
+    {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "blurb": "The cost to run AI will drop, but the cost to create the most advanced AI will rise. This changes how AI companies compete.",
       "tag": "Money",
@@ -175,13 +175,13 @@
       "published": "2026-12-29T15:45:00+00:00"
     },
     {
-      "title": "Get Ready for AI in Your Brain",
-      "blurb": "Researchers are looking into ways to connect human thoughts directly with artificial intelligence using brain-computer interfaces. This is a developing area of science.",
-      "tag": "Health",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "blurb": "You can read a roundup of the biggest stories from 2026 across tech areas like AI, defense, and climate.",
+      "tag": "Research",
       "impact": 1,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "published": "2026-12-29T11:00:00+00:00"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "2026-12-29T23:23:56+00:00"
     }
   ]
 }
