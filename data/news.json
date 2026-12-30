@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T15:57:48+00:00",
-  "next_update": "2026-12-30T16:17:00+00:00",
+  "updated": "2026-12-30T18:11:42+00:00",
+  "next_update": "2026-12-30T18:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -31,6 +31,15 @@
       "published": "2026-12-30T11:00:00+00:00"
     },
     {
+      "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
+      "blurb": "You can get access to several major AI tools in one subscription for a set price. This changes how you use different AI services.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2hCWHhLRnZIZGlGalZZV0lhZGRMUVVvM3BiUlUxMXl0X1FtbDNDLWhSdFdVM3dtRTlNZWVqd0ZHOVlBb1JUdVphRkd3U3ViUi1RZEp2WUpxOFpWcno1bHlJZzI2aE1HUEpGeGxxY09kdUdNVFRjR1VkUm5kazA0MlFqek13OGoweXkzXw?oc=5",
+      "published": "2026-12-30T14:34:08+00:00"
+    },
+    {
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "blurb": "The photo coaching feature on your Pixel phone is being removed. You will no longer get automated tips to help you take better pictures with your camera.",
       "tag": "Phones",
@@ -40,13 +49,22 @@
       "published": "2026-12-30T11:00:48+00:00"
     },
     {
-      "title": "Google’s Gemini Breach Shows Why AI Security Can’t Stop at Login",
-      "blurb": "A security flaw in Google's AI shows that logging in isn't enough to keep your data safe from AI risks.",
-      "tag": "Safety",
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "blurb": "If you are a government employee in South Korea, you now have the authority to end calls from AI agents. This rule comes as the use of these AI calling apps grows rapidly.",
+      "tag": "Rules",
       "impact": 2,
-      "source": "Clearance Jobs",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQamlwQjVXU3ZkWDR4VkxuTjFZb0d6cGMtSTh3MU9sMGlNZzZZSTFyLWJlcExQM0xmLV9PY2UzTmxMTnY5TnpwRFlNUVZhbjhmNDNDcTNWc1JQeXJVbFJkQ1lpTlplTHFqaEtleVpCTERCeE1IWTlublUybmtPVlFBQmRxNnBNM3ZwbWI0bzZzS0tPZU5ZdGd1MDhLSm8wbi1YWnVZdE9xaHE?oc=5",
-      "published": "2026-12-30T12:30:32+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "published": "2026-12-30T16:38:56+00:00"
+    },
+    {
+      "title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
+      "blurb": "You can still benefit from useful features on older Google phones. These features have been available for a while, not just on the newest models.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
+      "published": "2026-12-30T16:26:12+00:00"
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -67,13 +85,13 @@
       "published": "2026-12-30T11:21:33+00:00"
     },
     {
-      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
       "tag": "Privacy",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
-      "published": "2026-12-29T16:40:41+00:00"
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "published": "2026-12-29T14:02:07+00:00"
     },
     {
       "title": "The year AI hacked it all",
@@ -103,25 +121,16 @@
       "published": "2026-12-30T13:26:54+00:00"
     },
     {
-      "title": "PlayStation has been training AI on your personal data for months",
-      "blurb": "Sony may have used your PlayStation account data to train its AI without telling you until recently. Check your privacy settings to see what data is being used.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "published": "2026-12-29T13:57:14+00:00"
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "blurb": "You can now build and share documents directly within Claude, the AI chatbot you use for work.",
-      "tag": "Work",
+      "title": "Get access to Claude, ChatGPT, and over 320 AI models for life with this $60 deal",
+      "blurb": "You can get access to many different AI models for a one-time fee. This changes how you can use AI tools.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "published": "2026-12-29T13:00:00+00:00"
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWU04cHNTajlsRExCLW9sY1h6dzF6VmN1eGpCMXpLRTZLMVZDd2R2U3U5bkhoSzE0Rld4TDhSWHZjbjg5REpmcHJPTVlUMjNfSnFnc1d4bHk1TzBKSmtseS0zTGpGUDJ6ckdyLVJ6a3JaQUJSU0tfX3pXWGttWWM5NGgxT2RfZw?oc=5",
+      "published": "2026-12-30T16:14:13+00:00"
     },
     {
-      "title": "New Oura Ring? Enable these 7 settings for the best tracking results",
+      "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
       "blurb": "You can use your Oura Ring for more than just sleep tracking. You can track things like illness, nutrition, and jet lag.",
       "tag": "Health",
       "impact": 2,
@@ -130,40 +139,40 @@
       "published": "2026-12-30T15:00:13+00:00"
     },
     {
-      "title": "Amazon's Health AI points out potential security flaws in its own code",
-      "blurb": "You should know that security experts found a potential risk in Amazon's health AI code that could affect patient data. Amazon disagrees with the severity of the finding.",
-      "tag": "Health",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-      "published": "2026-12-29T10:01:39+00:00"
-    },
-    {
-      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-      "blurb": "You will hear top tech leaders discuss AI safety in Congress. This means more government attention on how AI is developed.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-      "published": "2026-12-29T18:23:59+00:00"
-    },
-    {
-      "title": "'Code\" for Google's Gemini 4 Carbon and Gemini 4 Hydrogen stolen in Christmas cyberattack",
-      "blurb": "The underlying code for some of Google's AI models was stolen in a recent cyberattack. This affects the security of the technology.",
+      "title": "Watch Cybersecurity Stocks Lift Tech After Google Gemini Hack",
+      "blurb": "You should be aware that more cyber-attacks are happening alongside new AI systems. This is making cybersecurity stocks rise.",
       "tag": "Safety",
       "impact": 1,
-      "source": "Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1A5dG05bzVCRDZ5VFdwT0IwRnQxX0w4MFRBWUxmLW1JZk5Tb19Jbm80R183UWRjQW1VTFEwbE54UEZlMnNJYzRFSzdqTXc4Yi0yVXd6T0d5OE1qN2dsZDNQT3ZaajhFN0VOSXpldlpxTFJvQTRBZUllM2pIZTREbEhrWWJWc0EyWk1WLXI1c2x1QzJzenF3SE01TnllOW9KRDc4TDdyZ2s?oc=5",
-      "published": "2026-12-30T15:47:00+00:00"
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0hKRTZMc2VwanhObnVUcktWSkFkYXkyaFJNdHJhSWRzQmdEZm4xTktRWHNZMi1OYmFCa1BiMTFlTVkwejRNN2VSR2VCal8tZ0dOWnpBVnFRTVdqSU9NWUwzQng0cnZ4anNjS1JLVlBIMlRnLXpaSURLN2RTWnJNdVJqNHJjN055OWZYclFkQmFUdw?oc=5",
+      "published": "2026-12-30T16:55:26+00:00"
     },
     {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "blurb": "You should know that a high-level AI leader apologized for offensive language in a leaked recording. This is about workplace conduct.",
+      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+      "blurb": "You heard a top AI leader discuss a scenario where AI could take over the economy. This was presented as a thought experiment.",
       "tag": "Work",
       "impact": 1,
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T15:32:19+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+      "published": "2026-12-30T09:41:34+00:00"
+    },
+    {
+      "title": "2026 Apple year in review",
+      "blurb": "You can read a review of major Apple updates from 2026, including new phone and computer models, and learn about price changes.",
+      "tag": "Phones",
+      "impact": 1,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/30/happy-hour-623/",
+      "published": "2026-12-30T16:46:44+00:00"
+    },
+    {
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "blurb": "You should watch for how this affects the future development of AI chatbots like Grok. The story is about how SpaceX used another company's AI to train its own.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "published": "2026-12-30T17:35:15+00:00"
     },
     {
       "title": "Claude beats ChatGPT in spending despite fewer paying customers, Israeli card data shows",
@@ -173,15 +182,6 @@
       "source": "The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVTd5R0ZfbU83TXR3aExMWTNEV3pyc0J4LWtUdmozTUptMGJnT0JPZG12OGViQzdSd2llS2FGQkVBdnoxdUlNaVZBb2I5WDNfUlpqRUl3cG5TVjFsYWRkLVoxSEQ5Vy1wcjhzUkZLMHJyeUlaNmJEMGVEOFJRQzNESERNaEs3Zw?oc=5",
       "published": "2026-12-30T13:32:04+00:00"
-    },
-    {
-      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-      "blurb": "You can't use this yet, but it shows a new way to build complex, interactive digital environments using AI.",
-      "tag": "Creative",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-      "published": "2026-12-30T14:46:24+00:00"
     }
   ]
 }
