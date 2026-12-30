@@ -1,16 +1,25 @@
 {
-  "updated": "2026-12-30T07:07:55+00:00",
-  "next_update": "2026-12-30T08:17:00+00:00",
+  "updated": "2026-12-30T09:24:40+00:00",
+  "next_update": "2026-12-30T10:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Five ChatGPT settings you should change right now to protect your privacy",
-      "blurb": "You should check these five settings in ChatGPT to keep your personal information safer.",
+      "title": "Google says hacker stole code of two widely available Gemini AI models in data breach",
+      "blurb": "You should be aware that hackers stole code from two of Google's Gemini AI models. Google is asking the AI industry to improve security against these types of attacks.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "New York Post",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0p4T2hDekUzOG1mTXNQUVhDMkpKVWtrY2hZM3U5bUdnRl9PSG9GTHpaQmlTY1FhY0lxRHpILVdENGhISTZlay10WVRXS2hmWEZmc0dvQUZ5bmNSREE5LWl1SjJpWDdnd1BfQTlhRl9CRm50TFY5VndhUng0TE0zcWphc2JWNzNLb2h2a1V3enFoWHpxM2lhRzQ0b0VzVUVzNW5rWS1QdXRSZHh4?oc=5",
+      "published": "2026-12-29T18:09:00+00:00"
+    },
+    {
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
       "tag": "Privacy",
       "impact": 3,
-      "source": "Tom's Guide",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VNOERReHBVVzJVY0haNVd1d1Q5QzAxa1dzZXkySEpOanQydUhlM2ZCelp3dGtpVXRacGdfd2JqR2FudmMtNGJybWl1b3FRZmpwRTRTMWY4R29TVHlxNkc3c2RNRnBHMURvQ1Y3bm1fZlREYkoyelFrcDQzRjMySVV5TnN2ZEpSU0daYlBNNW5jbFRYazEzYlVwSUdmZGZZUHp4T3Eyc3JOR1VzdjRz?oc=5",
-      "published": "2026-12-30T05:15:00+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "published": "2026-12-29T14:02:07+00:00"
     },
     {
       "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
@@ -22,13 +31,13 @@
       "published": "2026-12-29T09:35:14+00:00"
     },
     {
-      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
+      "title": "Five ChatGPT settings you should change right now to protect your privacy",
+      "blurb": "You should check these five settings in ChatGPT to keep your personal information safer.",
       "tag": "Privacy",
-      "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
-      "published": "2026-12-29T16:40:41+00:00"
+      "impact": 3,
+      "source": "Tom's Guide",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VNOERReHBVVzJVY0haNVd1d1Q5QzAxa1dzZXkySEpOanQydUhlM2ZCelp3dGtpVXRacGdfd2JqR2FudmMtNGJybWl1b3FRZmpwRTRTMWY4R29TVHlxNkc3c2RNRnBHMURvQ1Y3bm1fZlREYkoyelFrcDQzRjMySVV5TnN2ZEpSU0daYlBNNW5jbFRYazEzYlVwSUdmZGZZUHp4T3Eyc3JOR1VzdjRz?oc=5",
+      "published": "2026-12-30T05:18:58+00:00"
     },
     {
       "title": "You can now control your self-hosted Hermes Agent from your iPhone",
@@ -38,6 +47,24 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
       "published": "2026-12-29T23:05:08+00:00"
+    },
+    {
+      "title": "Ditch the dealership: I used ChatGPT to help me buy a car and it saved me thousands — here's how",
+      "blurb": "You can use AI tools to help you buy a car and potentially save a lot of money. See how this works before you go to a dealership.",
+      "tag": "Money",
+      "impact": 3,
+      "source": "moneywise.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PQmVNV1dCRXViXy1KT3JJRUMyd2xGcHYydlNSOE1YNDlPZ3diamdtZ2ZhSVl0U3d4aHVkNnIyN1BOaS1WbG10ZFRza1FqRVRaMWozZmx4Z0pBaHcwNV9tMUp1YVpvVk5XalI4blJJMkpRXzA?oc=5",
+      "published": "2026-12-30T09:00:10+00:00"
+    },
+    {
+      "title": "ChatGPT limits reset again: OpenAI calls it the last for now",
+      "blurb": "You can expect changes to how often you can use ChatGPT's features. OpenAI has announced limits on its service for the time being.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0U5M05jNXJhUjF1VXNzc0NSNlhFOUdPUXduZXBXZEVUaFR5Y1ZYX3BCRnBRSDVtVzItUnVldC1rcGEtdENUeW8wdkFsREVTUFRmdUZvVlpwc3puYnNyOFZTaWdacXVvRG5oelZKX1pwYlVmbTRDR0tpdTk1N3VNc1RWYVh1MVczX0NEUl9EckFCZU9RYzFCaU5zRXF5V2FVRVpLbmpfbw?oc=5",
+      "published": "2026-12-30T07:34:57+00:00"
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -103,15 +130,6 @@
       "published": "2026-12-29T17:19:05+00:00"
     },
     {
-      "title": "Hacker steals code from two of Google's Gemini AI models",
-      "blurb": "You should be aware that hackers stole code from some of Google's AI models. Google is asking other AI companies to improve their security.",
-      "tag": "Safety",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-      "published": "2026-12-29T17:35:23+00:00"
-    },
-    {
       "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
       "blurb": "A top AI leader at Meta made some harsh comments about human intelligence and past AI projects. This is mostly internal commentary.",
       "tag": "Research",
@@ -121,13 +139,13 @@
       "published": "2026-12-29T22:49:58+00:00"
     },
     {
-      "title": "OPINIONS: Artificial intelligence misses the human connection in local reporting",
-      "blurb": "This piece suggests that AI isn't capturing the human side of local news. You should watch how local news outlets use AI in the future.",
-      "tag": "Apps",
+      "title": "Meta AI chief says artificial intelligence will outperform humans at building businesses",
+      "blurb": "A leader at Meta says AI will eventually be better than people at creating businesses. This suggests a big shift in how companies operate.",
+      "tag": "Work",
       "impact": 1,
-      "source": "The Dahlonega Nugget",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGR4UUZIYWRMbTI1M0p3VUozZTctRjZqMFg2M21EMVUzalZRR0xnS3RaTGlZNWR5VTAzdkdPdVlQdkotb200dnFDZUo4TS1MMlBRdHFNeHZUQUZjS01jaGZCMi1LVVVZR3YwMjlHNjZvcnN4NnZsVTFlTHNfN0tjc0xoUDRFWkZqZHAyM0RDbVdaNjV3RVhua2lpYWk5NDk2R25YUXlQQ1VXRk9rSEVKNXZneDN0VDdfYWRIZ0tsaEVhbE9H?oc=5",
-      "published": "2026-12-30T05:30:07+00:00"
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeGJpcS1JcnBnMlpqMHp0bEV1MDlzWldKQURTMWo2MXptZEJoMUxiMHlFcVZOXzdDTWNNVHRNYWxOMGM2YV9JWnN5WlI1ZC1MY1o5ajU1VklweVpPRlRXaU90b0ZMZ1lWbUpsYUVva1QyVDNIZUQ0ZERzcVVOVS11NTNoZVlnSVNucjVZRG9Ed2I5OTRBRjZ4cG1WbUZMel9DZzUxRXNodnVxZjk2azFfd0cwYzJlWDVESTc0bFBpRWRnSXAweWR2R1VzZGlMRmJQdlBmOXRzQWY?oc=5",
+      "published": "2026-12-30T08:30:44+00:00"
     },
     {
       "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
@@ -148,13 +166,13 @@
       "published": "2026-12-29T10:16:13+00:00"
     },
     {
-      "title": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
-      "blurb": "You can now submit nominations to ZDNET to help judge the official Best of CES 2027 awards for innovative tech.",
-      "tag": "Rules",
+      "title": "Get Ready for AI in Your Brain",
+      "blurb": "Researchers are looking into ways to connect human thoughts directly with artificial intelligence using brain-computer interfaces. This is a developing area of science.",
+      "tag": "Health",
       "impact": 1,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
-      "published": "2026-12-29T21:01:49+00:00"
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "published": "2026-12-29T11:00:00+00:00"
     },
     {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -164,24 +182,6 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "published": "2026-12-29T20:15:00+00:00"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "blurb": "Nvidia is putting a lot of money into many new AI companies. You will see these investments show up in future technology.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "published": "2026-12-29T16:05:00+00:00"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "blurb": "The cost to run AI will drop, but the cost to create the most advanced AI will rise. This changes how AI companies compete.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "published": "2026-12-29T15:45:00+00:00"
     }
   ]
 }
