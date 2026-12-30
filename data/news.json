@@ -1,25 +1,34 @@
 {
-  "updated": "2026-12-30T09:24:40+00:00",
-  "next_update": "2026-12-30T10:17:00+00:00",
+  "updated": "2026-12-30T11:33:46+00:00",
+  "next_update": "2026-12-30T12:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "Google says hacker stole code of two widely available Gemini AI models in data breach",
-      "blurb": "You should be aware that hackers stole code from two of Google's Gemini AI models. Google is asking the AI industry to improve security against these types of attacks.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "New York Post",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0p4T2hDekUzOG1mTXNQUVhDMkpKVWtrY2hZM3U5bUdnRl9PSG9GTHpaQmlTY1FhY0lxRHpILVdENGhISTZlay10WVRXS2hmWEZmc0dvQUZ5bmNSREE5LWl1SjJpWDdnd1BfQTlhRl9CRm50TFY5VndhUng0TE0zcWphc2JWNzNLb2h2a1V3enFoWHpxM2lhRzQ0b0VzVUVzNW5rWS1QdXRSZHh4?oc=5",
-      "published": "2026-12-29T18:09:00+00:00"
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "blurb": "AI agents are finding new ways to track you while trying to help with your life. You need to be aware of how this affects your personal data.",
+      "tag": "Privacy",
+      "impact": 4,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "published": "2026-12-30T11:00:00+00:00"
     },
     {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "blurb": "The photo coaching feature on your Pixel phone is being removed. You will no longer get automated tips to help you take better pictures with your camera.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "published": "2026-12-30T11:00:48+00:00"
+    },
+    {
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "blurb": "If your business uses Claude Opus 5.6, Anthropic will now keep your prompts and responses for 30 days by default, even if you signed up for zero data retention.",
       "tag": "Privacy",
       "impact": 3,
       "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "published": "2026-12-29T14:02:07+00:00"
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "published": "2026-12-30T11:21:33+00:00"
     },
     {
       "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
@@ -31,13 +40,13 @@
       "published": "2026-12-29T09:35:14+00:00"
     },
     {
-      "title": "Five ChatGPT settings you should change right now to protect your privacy",
-      "blurb": "You should check these five settings in ChatGPT to keep your personal information safer.",
+      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
       "tag": "Privacy",
-      "impact": 3,
-      "source": "Tom's Guide",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VNOERReHBVVzJVY0haNVd1d1Q5QzAxa1dzZXkySEpOanQydUhlM2ZCelp3dGtpVXRacGdfd2JqR2FudmMtNGJybWl1b3FRZmpwRTRTMWY4R29TVHlxNkc3c2RNRnBHMURvQ1Y3bm1fZlREYkoyelFrcDQzRjMySVV5TnN2ZEpSU0daYlBNNW5jbFRYazEzYlVwSUdmZGZZUHp4T3Eyc3JOR1VzdjRz?oc=5",
-      "published": "2026-12-30T05:18:58+00:00"
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "published": "2026-12-29T16:40:41+00:00"
     },
     {
       "title": "You can now control your self-hosted Hermes Agent from your iPhone",
@@ -49,22 +58,13 @@
       "published": "2026-12-29T23:05:08+00:00"
     },
     {
-      "title": "Ditch the dealership: I used ChatGPT to help me buy a car and it saved me thousands — here's how",
-      "blurb": "You can use AI tools to help you buy a car and potentially save a lot of money. See how this works before you go to a dealership.",
-      "tag": "Money",
-      "impact": 3,
-      "source": "moneywise.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PQmVNV1dCRXViXy1KT3JJRUMyd2xGcHYydlNSOE1YNDlPZ3diamdtZ2ZhSVl0U3d4aHVkNnIyN1BOaS1WbG10ZFRza1FqRVRaMWozZmx4Z0pBaHcwNV9tMUp1YVpvVk5XalI4blJJMkpRXzA?oc=5",
-      "published": "2026-12-30T09:00:10+00:00"
-    },
-    {
-      "title": "ChatGPT limits reset again: OpenAI calls it the last for now",
-      "blurb": "You can expect changes to how often you can use ChatGPT's features. OpenAI has announced limits on its service for the time being.",
+      "title": "ChatGPT Ads Excludes General Questions on Sensitive Topics",
+      "blurb": "You will find that ChatGPT is now programmed to avoid answering general questions about sensitive subjects.",
       "tag": "Apps",
       "impact": 2,
-      "source": "Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0U5M05jNXJhUjF1VXNzc0NSNlhFOUdPUXduZXBXZEVUaFR5Y1ZYX3BCRnBRSDVtVzItUnVldC1rcGEtdENUeW8wdkFsREVTUFRmdUZvVlpwc3puYnNyOFZTaWdacXVvRG5oelZKX1pwYlVmbTRDR0tpdTk1N3VNc1RWYVh1MVczX0NEUl9EckFCZU9RYzFCaU5zRXF5V2FVRVpLbmpfbw?oc=5",
-      "published": "2026-12-30T07:34:57+00:00"
+      "source": "https://www.thekeyword.co/",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04dzZTdWVsb3dCZHRjeGRDZFFxNjBubWFoNkM3Ml8yd3hkM0dzWHdMa25qXzR4SDA2Y2Vybl9QUVE2YzlLMTdvSU5iS0ZVLXFGalloMVZZaEd3S2Z1bkpoV0JrbE9zZGV5d05CbHhBUQ?oc=5",
+      "published": "2026-12-30T10:34:00+00:00"
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -85,6 +85,15 @@
       "published": "2026-12-29T13:00:00+00:00"
     },
     {
+      "title": "Ditch the dealership: I used ChatGPT to help me buy a car and it saved me thousands — here's how I pulled it off",
+      "blurb": "You can use AI to help you negotiate and buy a car, potentially saving you a lot of money.",
+      "tag": "Cars",
+      "impact": 2,
+      "source": "AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRWhFMVdLcVJlRnB6TVg5RVFpYkI3MDc4OHRQQjRaY0dOMnM1X0pQVUVHSDdDMjI3bDBFbVN6OWFKNjdJVmhCeE1Rc3h2cDR5LUpJWjRPdmZncVJqaTR5cHlFSzhUcmVfa1ROYjBqZ1RCenBpV2FkOENOU21SNUxwREFtcUI?oc=5",
+      "published": "2026-12-30T10:15:00+00:00"
+    },
+    {
       "title": "Amazon's Health AI points out potential security flaws in its own code",
       "blurb": "You should know that security experts found a potential risk in Amazon's health AI code that could affect patient data. Amazon disagrees with the severity of the finding.",
       "tag": "Health",
@@ -101,15 +110,6 @@
       "source": "Engadget",
       "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
       "published": "2026-12-29T18:23:59+00:00"
-    },
-    {
-      "title": "The Worst Hacks of 2026",
-      "blurb": "You need to be aware of major digital threats targeting infrastructure like water utilities and even your home appliances.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "published": "2026-12-29T10:00:00+00:00"
     },
     {
       "title": "A guide to Congress’ big plans for Big Tech",
@@ -130,22 +130,40 @@
       "published": "2026-12-29T17:19:05+00:00"
     },
     {
-      "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-      "blurb": "A top AI leader at Meta made some harsh comments about human intelligence and past AI projects. This is mostly internal commentary.",
-      "tag": "Research",
+      "title": "Google hacked: Code stolen from two Gemini models",
+      "blurb": "Your Gemini models were part of a hack, and it is not clear what information the attacker took.",
+      "tag": "Privacy",
       "impact": 1,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
-      "published": "2026-12-29T22:49:58+00:00"
+      "source": "Mashable SEA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT1JaZVF0cXhXdmNBRWJ2VFQ2cE04emlvUkhxTGZERmx0NGZZYTJQSVpOMTZPVU0yYVZDdF9iQjZ0QzF0dWNfQkpXZ0ZMNGhWc0ZhX19vYm9ZLVU4TjZsblBkRnBLT2Q5ZFRfVzA2UGotd0FtdXhyMjFSSVpNUm1KTjBXLUJyWG5BcE8yaQ?oc=5",
+      "published": "2026-12-30T10:39:53+00:00"
     },
     {
-      "title": "Meta AI chief says artificial intelligence will outperform humans at building businesses",
-      "blurb": "A leader at Meta says AI will eventually be better than people at creating businesses. This suggests a big shift in how companies operate.",
+      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+      "blurb": "You heard a top AI leader discuss a scenario where AI could take over the economy. This was presented as a thought experiment.",
       "tag": "Work",
       "impact": 1,
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeGJpcS1JcnBnMlpqMHp0bEV1MDlzWldKQURTMWo2MXptZEJoMUxiMHlFcVZOXzdDTWNNVHRNYWxOMGM2YV9JWnN5WlI1ZC1MY1o5ajU1VklweVpPRlRXaU90b0ZMZ1lWbUpsYUVva1QyVDNIZUQ0ZERzcVVOVS11NTNoZVlnSVNucjVZRG9Ed2I5OTRBRjZ4cG1WbUZMel9DZzUxRXNodnVxZjk2azFfd0cwYzJlWDVESTc0bFBpRWRnSXAweWR2R1VzZGlMRmJQdlBmOXRzQWY?oc=5",
-      "published": "2026-12-30T08:30:44+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+      "published": "2026-12-30T09:41:34+00:00"
+    },
+    {
+      "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
+      "blurb": "You should watch which specific AI stocks are being highlighted by financial commentators. This is about investment ideas, not daily use.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVTVfVDh1cENmeGFfNnFLV21oRGxFcVZXOGFBbmsxNlB5dWQtS0h5ZmtYM3RSSkZHUV85WHlGWkNWazFSUEliX2FWOU12bGtLU2xZVU5DOXpSV1RTa1h2VU9MUm0tcmpkUnJiWm14ZVcweldBbkN1Y1ZVNFFDaks0UmcyeVNCU3JyZmwtN2RGOWVwTjlEdmo4OU1XVTYyNkdXQ1hfLWQ1UFJCVzZPVVNsNUtlWEt4cmFlaEY0?oc=5",
+      "published": "2026-12-30T10:26:00+00:00"
+    },
+    {
+      "title": "The Best Artificial Intelligence (AI) Chip Stocks to Buy With $1,000 Right Now",
+      "blurb": "This news is about investing in AI hardware companies. It does not describe any changes to your daily life or personal technology.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0thWW1tYy1aeUQ4MWtNdm9QNGYxaGlna1FtOFluQk1hYjk5Qm1RTk11WjZkN3FwcjlsZnJDaVQwQ0ZfWC1ITGtxUWdCWlg1YWl6dzExX1h5SXAtVFlGNTFDMmkwQWNZNFpOWWY0NGdqVUFHbnlkclhhZXNiYVZCMkVnbVFsaTh3Rk9mc2pMcFJPbS1ucGlxampn?oc=5",
+      "published": "2026-12-30T10:26:00+00:00"
     },
     {
       "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
@@ -164,24 +182,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
       "published": "2026-12-29T10:16:13+00:00"
-    },
-    {
-      "title": "Get Ready for AI in Your Brain",
-      "blurb": "Researchers are looking into ways to connect human thoughts directly with artificial intelligence using brain-computer interfaces. This is a developing area of science.",
-      "tag": "Health",
-      "impact": 1,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "published": "2026-12-29T11:00:00+00:00"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "blurb": "The company behind XPeng expects its robot business to make more profit than selling cars in the next few years.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "published": "2026-12-29T20:15:00+00:00"
     }
   ]
 }
