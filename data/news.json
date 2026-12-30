@@ -1,8 +1,26 @@
 {
-  "updated": "2026-12-30T11:33:46+00:00",
-  "next_update": "2026-12-30T12:17:00+00:00",
+  "updated": "2026-12-30T13:41:30+00:00",
+  "next_update": "2026-12-30T14:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
+      "blurb": "You can now find a dedicated Siri app on your iPhone's Home Screen if you choose to enable the new AI features.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/",
+      "published": "2026-12-30T12:15:00+00:00"
+    },
+    {
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "blurb": "You should watch for how other AI companies respond to this code theft incident. Google is urging the industry to improve security against similar attacks.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "published": "2026-12-30T10:08:23+00:00"
+    },
     {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "blurb": "AI agents are finding new ways to track you while trying to help with your life. You need to be aware of how this affects your personal data.",
@@ -22,13 +40,13 @@
       "published": "2026-12-30T11:00:48+00:00"
     },
     {
-      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-      "blurb": "If your business uses Claude Opus 5.6, Anthropic will now keep your prompts and responses for 30 days by default, even if you signed up for zero data retention.",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
       "tag": "Privacy",
       "impact": 3,
       "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-      "published": "2026-12-30T11:21:33+00:00"
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "published": "2026-12-29T14:02:07+00:00"
     },
     {
       "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
@@ -40,13 +58,22 @@
       "published": "2026-12-29T09:35:14+00:00"
     },
     {
-      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "blurb": "If your business uses Claude Opus 5.6, Anthropic will now keep your prompts and responses for 30 days by default, even if you signed up for zero data retention.",
       "tag": "Privacy",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "published": "2026-12-30T11:21:33+00:00"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "blurb": "You should watch for constant news about AI security problems because there have been many recent security issues with AI.",
+      "tag": "Safety",
       "impact": 2,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
-      "published": "2026-12-29T16:40:41+00:00"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "published": "2026-12-30T12:00:00+00:00"
     },
     {
       "title": "You can now control your self-hosted Hermes Agent from your iPhone",
@@ -58,13 +85,13 @@
       "published": "2026-12-29T23:05:08+00:00"
     },
     {
-      "title": "ChatGPT Ads Excludes General Questions on Sensitive Topics",
-      "blurb": "You will find that ChatGPT is now programmed to avoid answering general questions about sensitive subjects.",
-      "tag": "Apps",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "blurb": "You can now use a new AI model that lets you change and edit images many times while keeping the original details intact.",
+      "tag": "Creative",
       "impact": 2,
-      "source": "https://www.thekeyword.co/",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04dzZTdWVsb3dCZHRjeGRDZFFxNjBubWFoNkM3Ml8yd3hkM0dzWHdMa25qXzR4SDA2Y2Vybl9QUVE2YzlLMTdvSU5iS0ZVLXFGalloMVZZaEd3S2Z1bkpoV0JrbE9zZGV5d05CbHhBUQ?oc=5",
-      "published": "2026-12-30T10:34:00+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "published": "2026-12-30T13:26:54+00:00"
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -85,15 +112,6 @@
       "published": "2026-12-29T13:00:00+00:00"
     },
     {
-      "title": "Ditch the dealership: I used ChatGPT to help me buy a car and it saved me thousands — here's how I pulled it off",
-      "blurb": "You can use AI to help you negotiate and buy a car, potentially saving you a lot of money.",
-      "tag": "Cars",
-      "impact": 2,
-      "source": "AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRWhFMVdLcVJlRnB6TVg5RVFpYkI3MDc4OHRQQjRaY0dOMnM1X0pQVUVHSDdDMjI3bDBFbVN6OWFKNjdJVmhCeE1Rc3h2cDR5LUpJWjRPdmZncVJqaTR5cHlFSzhUcmVfa1ROYjBqZ1RCenBpV2FkOENOU21SNUxwREFtcUI?oc=5",
-      "published": "2026-12-30T10:15:00+00:00"
-    },
-    {
       "title": "Amazon's Health AI points out potential security flaws in its own code",
       "blurb": "You should know that security experts found a potential risk in Amazon's health AI code that could affect patient data. Amazon disagrees with the severity of the finding.",
       "tag": "Health",
@@ -101,6 +119,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
       "published": "2026-12-29T10:01:39+00:00"
+    },
+    {
+      "title": "The Worst Hacks of 2026",
+      "blurb": "You need to be aware of major digital threats targeting infrastructure like water utilities and even your home appliances.",
+      "tag": "Safety",
+      "impact": 3,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "published": "2026-12-29T10:00:00+00:00"
     },
     {
       "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
@@ -130,15 +157,6 @@
       "published": "2026-12-29T17:19:05+00:00"
     },
     {
-      "title": "Google hacked: Code stolen from two Gemini models",
-      "blurb": "Your Gemini models were part of a hack, and it is not clear what information the attacker took.",
-      "tag": "Privacy",
-      "impact": 1,
-      "source": "Mashable SEA",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT1JaZVF0cXhXdmNBRWJ2VFQ2cE04emlvUkhxTGZERmx0NGZZYTJQSVpOMTZPVU0yYVZDdF9iQjZ0QzF0dWNfQkpXZ0ZMNGhWc0ZhX19vYm9ZLVU4TjZsblBkRnBLT2Q5ZFRfVzA2UGotd0FtdXhyMjFSSVpNUm1KTjBXLUJyWG5BcE8yaQ?oc=5",
-      "published": "2026-12-30T10:39:53+00:00"
-    },
-    {
       "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
       "blurb": "You heard a top AI leader discuss a scenario where AI could take over the economy. This was presented as a thought experiment.",
       "tag": "Work",
@@ -148,22 +166,13 @@
       "published": "2026-12-30T09:41:34+00:00"
     },
     {
-      "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
-      "blurb": "You should watch which specific AI stocks are being highlighted by financial commentators. This is about investment ideas, not daily use.",
-      "tag": "Money",
+      "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+      "blurb": "Your AI tools, Gemini 4 Carbon and Hydrogen, had their code stolen in a cyberattack on Google. This affects the underlying technology you use.",
+      "tag": "Apps",
       "impact": 1,
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVTVfVDh1cENmeGFfNnFLV21oRGxFcVZXOGFBbmsxNlB5dWQtS0h5ZmtYM3RSSkZHUV85WHlGWkNWazFSUEliX2FWOU12bGtLU2xZVU5DOXpSV1RTa1h2VU9MUm0tcmpkUnJiWm14ZVcweldBbkN1Y1ZVNFFDaks0UmcyeVNCU3JyZmwtN2RGOWVwTjlEdmo4OU1XVTYyNkdXQ1hfLWQ1UFJCVzZPVVNsNUtlWEt4cmFlaEY0?oc=5",
-      "published": "2026-12-30T10:26:00+00:00"
-    },
-    {
-      "title": "The Best Artificial Intelligence (AI) Chip Stocks to Buy With $1,000 Right Now",
-      "blurb": "This news is about investing in AI hardware companies. It does not describe any changes to your daily life or personal technology.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0thWW1tYy1aeUQ4MWtNdm9QNGYxaGlna1FtOFluQk1hYjk5Qm1RTk11WjZkN3FwcjlsZnJDaVQwQ0ZfWC1ITGtxUWdCWlg1YWl6dzExX1h5SXAtVFlGNTFDMmkwQWNZNFpOWWY0NGdqVUFHbnlkclhhZXNiYVZCMkVnbVFsaTh3Rk9mc2pMcFJPbS1ucGlxampn?oc=5",
-      "published": "2026-12-30T10:26:00+00:00"
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+      "published": "2026-12-29T15:57:12+00:00"
     },
     {
       "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
@@ -173,15 +182,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
       "published": "2026-12-29T19:06:07+00:00"
-    },
-    {
-      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-      "blurb": "AI coding tools might become more efficient and cost less by letting them work without a fixed manager. This affects how software is built.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-      "published": "2026-12-29T10:16:13+00:00"
     }
   ]
 }
