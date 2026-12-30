@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-30T04:41:46+00:00",
-  "next_update": "2026-12-30T06:17:00+00:00",
+  "updated": "2026-12-30T07:07:55+00:00",
+  "next_update": "2026-12-30T08:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "Five ChatGPT settings you should change right now to protect your privacy",
+      "blurb": "You should check these five settings in ChatGPT to keep your personal information safer.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "Tom's Guide",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VNOERReHBVVzJVY0haNVd1d1Q5QzAxa1dzZXkySEpOanQydUhlM2ZCelp3dGtpVXRacGdfd2JqR2FudmMtNGJybWl1b3FRZmpwRTRTMWY4R29TVHlxNkc3c2RNRnBHMURvQ1Y3bm1fZlREYkoyelFrcDQzRjMySVV5TnN2ZEpSU0daYlBNNW5jbFRYazEzYlVwSUdmZGZZUHp4T3Eyc3JOR1VzdjRz?oc=5",
+      "published": "2026-12-30T05:15:00+00:00"
+    },
     {
       "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
       "blurb": "You can now test iPhone and iPad app designs right in your web browser without needing special software. This helps developers build and check their apps faster.",
@@ -13,13 +22,13 @@
       "published": "2026-12-29T09:35:14+00:00"
     },
     {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "blurb": "You should know Anthropic is deleting device data it secretly collected from Claude users after facing criticism. They are promising stricter internal reviews to regain user trust.",
+      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "blurb": "You can expect less tracking when using Claude apps because the company removed code that identified your device after public complaints.",
       "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "published": "2026-12-29T14:02:07+00:00"
+      "impact": 2,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "published": "2026-12-29T16:40:41+00:00"
     },
     {
       "title": "You can now control your self-hosted Hermes Agent from your iPhone",
@@ -47,15 +56,6 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "published": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "title": "I replaced Google Search with Gemini on Android for a month; the experiment surprised me",
-      "blurb": "You might see how Gemini compares to Google Search when you use it on your Android phone. The headline suggests a personal test of the new AI search experience.",
-      "tag": "Search",
-      "impact": 2,
-      "source": "Android Police",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHJweTgzLUZOYXJZTXphb2ozemkzN3NhbVNwQTBzbnBtQ0RGUFZweE5pYVB4a2hiSGVpVmE0V1U2Qk1ZRVkwTF8tdUNtbzJha0dTQ09LUlJRajBEeWZtd0tPeFRTRFpQWF9HcGtWSHQ5M2IwcGpJVkJNeVNFM3gzR2pIb0FjYWx2M0RNYnFDR1NXYzlLcWQ3V19SaHhPZWNIaWdCcW12enlNUUF5OUxGaGZ1LTk?oc=5",
-      "published": "2026-12-29T22:00:17+00:00"
     },
     {
       "title": "Amazon's Health AI points out potential security flaws in its own code",
@@ -103,13 +103,13 @@
       "published": "2026-12-29T17:19:05+00:00"
     },
     {
-      "title": "Google Reports Christmas Eve Hack Involving Copies of Gemini AI Model Code",
-      "blurb": "Hackers accessed copies of the Gemini AI model code at Google. We don't know exactly what information they took.",
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "blurb": "You should be aware that hackers stole code from some of Google's AI models. Google is asking other AI companies to improve their security.",
       "tag": "Safety",
       "impact": 1,
-      "source": "NBC Palm Springs",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQellhNGVIVmVNRWRmOUQ1d0FnODNQYWNfMDBwdFo1UDVmRXNKVWNRLU5QeEJNdnNoZmdfZDdYUFVBeGJ5ZGZlTGttT29kNHN4cXBscEZHU0NCc0NUbFFWSlNkLXd1a1d2UDhhdWpnOTl4VTJSc2NVSHRhR1lKODBOcFk2Z2NrR0FCVkdKQUZNTXVWYUpQQWZXWWN3SnVVb01XZExHRWNYMks4M1RvNDdrbVlhS3NCZFhaOW1mOXQ0ekpIcTNta1JPUkh4U2hSeVQ2SHdITDhlalAwZw?oc=5",
-      "published": "2026-12-30T02:25:00+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "published": "2026-12-29T17:35:23+00:00"
     },
     {
       "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
@@ -119,6 +119,15 @@
       "source": "Engadget",
       "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
       "published": "2026-12-29T22:49:58+00:00"
+    },
+    {
+      "title": "OPINIONS: Artificial intelligence misses the human connection in local reporting",
+      "blurb": "This piece suggests that AI isn't capturing the human side of local news. You should watch how local news outlets use AI in the future.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "The Dahlonega Nugget",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGR4UUZIYWRMbTI1M0p3VUozZTctRjZqMFg2M21EMVUzalZRR0xnS3RaTGlZNWR5VTAzdkdPdVlQdkotb200dnFDZUo4TS1MMlBRdHFNeHZUQUZjS01jaGZCMi1LVVVZR3YwMjlHNjZvcnN4NnZsVTFlTHNfN0tjc0xoUDRFWkZqZHAyM0RDbVdaNjV3RVhua2lpYWk5NDk2R25YUXlQQ1VXRk9rSEVKNXZneDN0VDdfYWRIZ0tsaEVhbE9H?oc=5",
+      "published": "2026-12-30T05:30:07+00:00"
     },
     {
       "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
@@ -139,13 +148,13 @@
       "published": "2026-12-29T10:16:13+00:00"
     },
     {
-      "title": "Get Ready for AI in Your Brain",
-      "blurb": "Researchers are looking into ways to connect human thoughts directly with artificial intelligence using brain-computer interfaces. This is a developing area of science.",
-      "tag": "Health",
+      "title": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
+      "blurb": "You can now submit nominations to ZDNET to help judge the official Best of CES 2027 awards for innovative tech.",
+      "tag": "Rules",
       "impact": 1,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "published": "2026-12-29T11:00:00+00:00"
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
+      "published": "2026-12-29T21:01:49+00:00"
     },
     {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -157,6 +166,15 @@
       "published": "2026-12-29T20:15:00+00:00"
     },
     {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "blurb": "Nvidia is putting a lot of money into many new AI companies. You will see these investments show up in future technology.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-29T16:05:00+00:00"
+    },
+    {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "blurb": "The cost to run AI will drop, but the cost to create the most advanced AI will rise. This changes how AI companies compete.",
       "tag": "Money",
@@ -164,24 +182,6 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "published": "2026-12-29T15:45:00+00:00"
-    },
-    {
-      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-      "blurb": "You should watch how OpenAI manages its spending and profit as it prepares for a major public stock offering.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-      "published": "2026-12-29T11:00:10+00:00"
-    },
-    {
-      "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
-      "blurb": "This episode discusses how a company is using new tools to manage and set up Apple devices for its employees.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
-      "published": "2026-12-29T11:00:00+00:00"
     }
   ]
 }
