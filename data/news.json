@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-31T05:33:12+00:00",
-  "next_update": "2026-12-31T06:17:00+00:00",
+  "updated": "2026-12-31T07:44:48+00:00",
+  "next_update": "2026-12-31T08:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "Google hacked: Code stolen from two Gemini models",
+      "blurb": "Your data might be at risk because code from Google's Gemini AI models was stolen in a cyber-attack.",
+      "tag": "Privacy",
+      "impact": 2,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
+      "published": "2026-12-30T22:29:53+00:00"
+    },
     {
       "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
       "blurb": "You can now find a dedicated Siri app on your iPhone's Home Screen if you choose to enable the new AI features.",
@@ -13,15 +22,6 @@
       "published": "2026-12-30T12:15:00+00:00"
     },
     {
-      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-      "blurb": "You should watch for how other AI companies respond to this code theft incident. Google is urging the industry to improve security against similar attacks.",
-      "tag": "Safety",
-      "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-      "published": "2026-12-30T10:08:23+00:00"
-    },
-    {
       "title": "Google is updating devices as far back as Android 12 to improve security",
       "blurb": "You will get security updates for older Android phones, even those running Android 12, to protect against new threats.",
       "tag": "Phones",
@@ -29,6 +29,24 @@
       "source": "9to5Google",
       "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/",
       "published": "2026-12-30T15:05:00+00:00"
+    },
+    {
+      "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
+      "blurb": "You can get access to several major AI tools in one subscription for a set price. This changes how you use different AI services.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2hCWHhLRnZIZGlGalZZV0lhZGRMUVVvM3BiUlUxMXl0X1FtbDNDLWhSdFdVM3dtRTlNZWVqd0ZHOVlBb1JUdVphRkd3U3ViUi1RZEp2WUpxOFpWcno1bHlJZzI2aE1HUEpGeGxxY09kdUdNVFRjR1VkUm5kazA0MlFqek13OGoweXkzXw?oc=5",
+      "published": "2026-12-30T19:29:31+00:00"
+    },
+    {
+      "title": "New Year 2027: Best AI Prompts to Create Themed Images on ChatGPT and Gemini for Free",
+      "blurb": "You can learn specific prompts to make themed images using ChatGPT and Gemini without paying. This is a guide for you to try.",
+      "tag": "Creative",
+      "impact": 2,
+      "source": "Mashable India",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV0VaZnJiYzV6SC1XU1J2N1NRSmRLWjJuRzBtLUdaT1lmbTNtNDVNa2JvRVBaeG84UWtJa3BZMEpSVjdSejJkY2h0blo0aHhYLXZnYzE1S3Q4blZzakRSX2ZTa2lqZGZDbnR6cHJIa0U2RXFOdmxDc3k3WkcxNGh6aUNUTFhMbkNneTVDLWdhOVljMlV1bG0xZVRxdXlxMHpDSWpuWmpQMzh1dE5MazdyLTh0UW96MlpjbzdCdw?oc=5",
+      "published": "2026-12-31T04:31:45+00:00"
     },
     {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -47,6 +65,15 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "published": "2026-12-30T11:00:48+00:00"
+    },
+    {
+      "title": "Connect Your AI Tools to Facebook: ChatGPT & Claude MCP Guide",
+      "blurb": "You can now link your AI tools like ChatGPT and Claude to Facebook. This lets you use AI features within that platform.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Metricool",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95NlBfQ1Zna2pWR040XzRjNzIyTXhQQjl6SWtaMWNYcUk0S3VtYnpXRk5JVWpSeGQ2T19ULVZuNEIxVkVUSlJvV1FvTkVfZFFLWVBWQ04zZDNqSU1hU3BZ?oc=5",
+      "published": "2026-12-31T04:16:14+00:00"
     },
     {
       "title": "When AI agents call, South Korea says it's OK to hang up",
@@ -103,24 +130,6 @@
       "published": "2026-12-30T13:26:54+00:00"
     },
     {
-      "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
-      "blurb": "You can use your Oura Ring for more than just sleep tracking. You can track things like illness, nutrition, and jet lag.",
-      "tag": "Health",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
-      "published": "2026-12-30T15:00:13+00:00"
-    },
-    {
-      "title": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs",
-      "blurb": "You can run a full operating system on a very old or low-powered computer using this small, fast version of Linux.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
-      "published": "2026-12-30T19:00:03+00:00"
-    },
-    {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "blurb": "You can turn off the AI suggestions that pop up in your Google Docs if you find them annoying. Follow these steps to manage those features.",
       "tag": "Apps",
@@ -130,22 +139,31 @@
       "published": "2026-12-30T15:27:00+00:00"
     },
     {
-      "title": "How to use your Android phone one-handed: 6 settings that make it easier",
-      "blurb": "You can make using your Android phone with one hand easier by adjusting six specific settings on your device.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
-      "published": "2026-12-30T22:00:14+00:00"
+      "title": "ChatGPT, Google, and Perplexity don't give the same answers. Here's why.",
+      "blurb": "You should know that different AI tools like ChatGPT and Google give different answers. This means you need to check multiple sources when getting information.",
+      "tag": "Search",
+      "impact": 1,
+      "source": "ABC17NEWS",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1FreXVFS01PY3NMU2RSYTVYWkstdjU2S19HajlyeXE0ZnJMQ244bVhQRjUtTVJyNTc3UWE5Z0xvdDVkZUxGb2x4OHBiS2VBXzN1a0tLQWZVUzBFOG5ZUHBtWW0xMzM2X0lqZEwyR19TaDJEZExDSG1TVGlOSnR3VDROcHkzbjMzTGttLUY5aVZtT3pjQnVlSXg4UnNuQ3Y2dG9Ub053Z2dWUE9xZDRWag?oc=5",
+      "published": "2026-12-31T05:58:13+00:00"
     },
     {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "blurb": "You should know that a high-level AI leader apologized for offensive language in a leaked recording. This is about workplace conduct.",
+      "title": "Anthropic foils break-in attempts amid Google Gemini code theft",
+      "blurb": "Anthropic successfully defended its code against attempts to steal it from Google Gemini. This is mainly news for the companies involved.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzkycEM1Y05LeVVJNUZEcGx3YUViVkQwT1Rfek5sRnVucVk2SXBUckh6NjN5WDI0V0lGQ21FN3Y2dnp1ZFVaMkZBN015TFlMT1B3SkxyeHpyX1J3WnN3cW53Ulo4SS11TFNMcFo1NUUxNlBfM3pXaHBZMzRmZmNleDJOa0J6UFJyZHBpdWFwZUptSnQzdnFwcG52NnB6QQ?oc=5",
+      "published": "2026-12-31T05:25:55+00:00"
+    },
+    {
+      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+      "blurb": "You heard a top AI leader discuss a scenario where AI could take over the economy. This was presented as a thought experiment.",
       "tag": "Work",
       "impact": 1,
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T15:32:19+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+      "published": "2026-12-30T09:41:34+00:00"
     },
     {
       "title": "2026 Apple year in review",
@@ -157,31 +175,13 @@
       "published": "2026-12-30T16:46:44+00:00"
     },
     {
-      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "blurb": "You should watch for any official comment from Anthropic regarding this report.",
-      "tag": "Research",
+      "title": "2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence",
+      "blurb": "This headline suggests that AI will be a major factor alongside global conflicts in 2027. The specific impact on your daily life is not detailed.",
+      "tag": "Rules",
       "impact": 1,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "published": "2026-12-30T18:56:55+00:00"
-    },
-    {
-      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-      "blurb": "When you read medical research, AI will start doing some of the initial checks instead of human reviewers. This is a change to how scientific papers are reviewed.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "published": "2026-12-30T18:17:47+00:00"
-    },
-    {
-      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-      "blurb": "You should watch for how this affects the future development of AI chatbots like Grok. The story is about how SpaceX used another company's AI to train its own.",
-      "tag": "Apps",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-      "published": "2026-12-30T17:35:15+00:00"
+      "source": "Atalayar",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVh1LWZaLXRsXy1aNkhCQ2xKeS1YTGF5SkJ0Nzk4VzFyQVV1bE1VQjBaX3FOVkd4ZzZMQTFLOTNWeGdJaEw0a2RvTmtqUl9SODB4cl9iQ1BpY1ZlTTFRd3RQNjdHMTItS05MbzdyYktUbmJSeVMxSEVYbUd3ZFZNLWo1QndvZ3FjVDFNdzNrRmVIdEtRZE1RcDdfOERGM1dOaEZxNHF0S3U2SmFVZVBvaW8ycmx0WHduSlBGclhqQ2dxVEwtSkhPcGZQd2R6eXFxQ2xINENkTzlVWVZGRzdnZzU2NzdLdG1GVHc?oc=5",
+      "published": "2026-12-31T07:30:00+00:00"
     }
   ]
 }
