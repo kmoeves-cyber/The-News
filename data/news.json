@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T07:44:48+00:00",
-  "next_update": "2026-12-31T08:17:00+00:00",
+  "updated": "2026-12-31T09:32:17+00:00",
+  "next_update": "2026-12-31T10:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -31,6 +31,15 @@
       "published": "2026-12-30T15:05:00+00:00"
     },
     {
+      "title": "ChatGPT, Google, and Perplexity don't give the same answers. Here's why.",
+      "blurb": "You should know that different AI tools like ChatGPT and Google give different answers. This means you need to check multiple sources when using them.",
+      "tag": "Search",
+      "impact": 2,
+      "source": "KVIA",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1B3cC0yNmRtQzR6WlhDNUNfUjF1TUNHN21hREZfSkxnTUlPME5rOUd2aE0zYnRuRkRfY1l3WFhJcEVEZGhnRXpaX2ROdTVwNWNPSDZJY2VjRF9NRVpSOWpaZUhTdGJNTGdVYkRVQ2JhNmxMbGRYUU9sbGY0ZkxFZkx5MkZFbDJyaGJMSVdMX2RCVzBVcjJpZy1UVWdfNjBoMS1fcWF5ajBNdw?oc=5",
+      "published": "2026-12-31T09:26:50+00:00"
+    },
+    {
       "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
       "blurb": "You can get access to several major AI tools in one subscription for a set price. This changes how you use different AI services.",
       "tag": "Apps",
@@ -38,15 +47,6 @@
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2hCWHhLRnZIZGlGalZZV0lhZGRMUVVvM3BiUlUxMXl0X1FtbDNDLWhSdFdVM3dtRTlNZWVqd0ZHOVlBb1JUdVphRkd3U3ViUi1RZEp2WUpxOFpWcno1bHlJZzI2aE1HUEpGeGxxY09kdUdNVFRjR1VkUm5kazA0MlFqek13OGoweXkzXw?oc=5",
       "published": "2026-12-30T19:29:31+00:00"
-    },
-    {
-      "title": "New Year 2027: Best AI Prompts to Create Themed Images on ChatGPT and Gemini for Free",
-      "blurb": "You can learn specific prompts to make themed images using ChatGPT and Gemini without paying. This is a guide for you to try.",
-      "tag": "Creative",
-      "impact": 2,
-      "source": "Mashable India",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV0VaZnJiYzV6SC1XU1J2N1NRSmRLWjJuRzBtLUdaT1lmbTNtNDVNa2JvRVBaeG84UWtJa3BZMEpSVjdSejJkY2h0blo0aHhYLXZnYzE1S3Q4blZzakRSX2ZTa2lqZGZDbnR6cHJIa0U2RXFOdmxDc3k3WkcxNGh6aUNUTFhMbkNneTVDLWdhOVljMlV1bG0xZVRxdXlxMHpDSWpuWmpQMzh1dE5MazdyLTh0UW96MlpjbzdCdw?oc=5",
-      "published": "2026-12-31T04:31:45+00:00"
     },
     {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -58,6 +58,15 @@
       "published": "2026-12-30T11:00:00+00:00"
     },
     {
+      "title": "New Year 2027: Best AI Prompts to Create Themed Images on ChatGPT and Gemini for Free",
+      "blurb": "You can learn specific prompts to make themed images using ChatGPT and Gemini without paying. This is a guide for you to try.",
+      "tag": "Creative",
+      "impact": 2,
+      "source": "Mashable India",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV0VaZnJiYzV6SC1XU1J2N1NRSmRLWjJuRzBtLUdaT1lmbTNtNDVNa2JvRVBaeG84UWtJa3BZMEpSVjdSejJkY2h0blo0aHhYLXZnYzE1S3Q4blZzakRSX2ZTa2lqZGZDbnR6cHJIa0U2RXFOdmxDc3k3WkcxNGh6aUNUTFhMbkNneTVDLWdhOVljMlV1bG0xZVRxdXlxMHpDSWpuWmpQMzh1dE5MazdyLTh0UW96MlpjbzdCdw?oc=5",
+      "published": "2026-12-31T04:31:45+00:00"
+    },
+    {
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "blurb": "The photo coaching feature on your Pixel phone is being removed. You will no longer get automated tips to help you take better pictures with your camera.",
       "tag": "Phones",
@@ -67,15 +76,6 @@
       "published": "2026-12-30T11:00:48+00:00"
     },
     {
-      "title": "Connect Your AI Tools to Facebook: ChatGPT & Claude MCP Guide",
-      "blurb": "You can now link your AI tools like ChatGPT and Claude to Facebook. This lets you use AI features within that platform.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Metricool",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95NlBfQ1Zna2pWR040XzRjNzIyTXhQQjl6SWtaMWNYcUk0S3VtYnpXRk5JVWpSeGQ2T19ULVZuNEIxVkVUSlJvV1FvTkVfZFFLWVBWQ04zZDNqSU1hU3BZ?oc=5",
-      "published": "2026-12-31T04:16:14+00:00"
-    },
-    {
       "title": "When AI agents call, South Korea says it's OK to hang up",
       "blurb": "If you are a government employee in South Korea, you now have the authority to end calls from AI agents. This rule comes as the use of these AI calling apps grows rapidly.",
       "tag": "Rules",
@@ -83,6 +83,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
       "published": "2026-12-30T16:38:56+00:00"
+    },
+    {
+      "title": "Connect Your AI Tools to Facebook: ChatGPT & Claude MCP Guide",
+      "blurb": "You can now link your AI tools like ChatGPT and Claude to Facebook. This lets you use AI features within that platform.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "Metricool",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95NlBfQ1Zna2pWR040XzRjNzIyTXhQQjl6SWtaMWNYcUk0S3VtYnpXRk5JVWpSeGQ2T19ULVZuNEIxVkVUSlJvV1FvTkVfZFFLWVBWQ04zZDNqSU1hU3BZ?oc=5",
+      "published": "2026-12-31T04:16:14+00:00"
     },
     {
       "title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
@@ -121,6 +130,15 @@
       "published": "2026-12-30T12:00:00+00:00"
     },
     {
+      "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
+      "blurb": "You can use your Oura Ring for more than just sleep tracking. You can track things like illness, nutrition, and jet lag.",
+      "tag": "Health",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
+      "published": "2026-12-30T15:00:13+00:00"
+    },
+    {
       "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
       "blurb": "You can now use a new AI model that lets you change and edit images many times while keeping the original details intact.",
       "tag": "Creative",
@@ -139,31 +157,22 @@
       "published": "2026-12-30T15:27:00+00:00"
     },
     {
-      "title": "ChatGPT, Google, and Perplexity don't give the same answers. Here's why.",
-      "blurb": "You should know that different AI tools like ChatGPT and Google give different answers. This means you need to check multiple sources when getting information.",
-      "tag": "Search",
+      "title": "From a new Pro to ChatGPT: What's in store for Samsung Galaxy in 2027",
+      "blurb": "You should watch for what new AI features Samsung might bring to your phone in the future. This headline suggests big updates are coming for Samsung devices.",
+      "tag": "Phones",
       "impact": 1,
-      "source": "ABC17NEWS",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1FreXVFS01PY3NMU2RSYTVYWkstdjU2S19HajlyeXE0ZnJMQ244bVhQRjUtTVJyNTc3UWE5Z0xvdDVkZUxGb2x4OHBiS2VBXzN1a0tLQWZVUzBFOG5ZUHBtWW0xMzM2X0lqZEwyR19TaDJEZExDSG1TVGlOSnR3VDROcHkzbjMzTGttLUY5aVZtT3pjQnVlSXg4UnNuQ3Y2dG9Ub053Z2dWUE9xZDRWag?oc=5",
-      "published": "2026-12-31T05:58:13+00:00"
+      "source": "Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDl1Rm12VUFGZXA1SjZONk1MOW1VNmtjSHpjRUFuRFFFb3NuamRDSGJGNm1wcnpaVV9HODQtMWtFT0dnakJxT05Dbnh4RUdUaU5mbGlteFJ0UGN3OWxYQTYwbnpHR2R3VTBXMEh5MzJZU19xWWhBNlA1bm5RR196WldNNEVaV0I5Z0otbEdoU1UwNHBfNTl4OXBDN3FxRE15U2l3djVQanR1WW1nNmZTUGtmU2thZXNnQnYteA?oc=5",
+      "published": "2026-12-31T08:00:00+00:00"
     },
     {
-      "title": "Anthropic foils break-in attempts amid Google Gemini code theft",
-      "blurb": "Anthropic successfully defended its code against attempts to steal it from Google Gemini. This is mainly news for the companies involved.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzkycEM1Y05LeVVJNUZEcGx3YUViVkQwT1Rfek5sRnVucVk2SXBUckh6NjN5WDI0V0lGQ21FN3Y2dnp1ZFVaMkZBN015TFlMT1B3SkxyeHpyX1J3WnN3cW53Ulo4SS11TFNMcFo1NUUxNlBfM3pXaHBZMzRmZmNleDJOa0J6UFJyZHBpdWFwZUptSnQzdnFwcG52NnB6QQ?oc=5",
-      "published": "2026-12-31T05:25:55+00:00"
-    },
-    {
-      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-      "blurb": "You heard a top AI leader discuss a scenario where AI could take over the economy. This was presented as a thought experiment.",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "blurb": "You should know that a high-level AI leader apologized for offensive language in a leaked recording. This is about workplace conduct.",
       "tag": "Work",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-      "published": "2026-12-30T09:41:34+00:00"
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T15:32:19+00:00"
     },
     {
       "title": "2026 Apple year in review",
@@ -173,15 +182,6 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/30/happy-hour-623/",
       "published": "2026-12-30T16:46:44+00:00"
-    },
-    {
-      "title": "2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence",
-      "blurb": "This headline suggests that AI will be a major factor alongside global conflicts in 2027. The specific impact on your daily life is not detailed.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Atalayar",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVh1LWZaLXRsXy1aNkhCQ2xKeS1YTGF5SkJ0Nzk4VzFyQVV1bE1VQjBaX3FOVkd4ZzZMQTFLOTNWeGdJaEw0a2RvTmtqUl9SODB4cl9iQ1BpY1ZlTTFRd3RQNjdHMTItS05MbzdyYktUbmJSeVMxSEVYbUd3ZFZNLWo1QndvZ3FjVDFNdzNrRmVIdEtRZE1RcDdfOERGM1dOaEZxNHF0S3U2SmFVZVBvaW8ycmx0WHduSlBGclhqQ2dxVEwtSkhPcGZQd2R6eXFxQ2xINENkTzlVWVZGRzdnZzU2NzdLdG1GVHc?oc=5",
-      "published": "2026-12-31T07:30:00+00:00"
     }
   ]
 }
