@@ -1,8 +1,26 @@
 {
-  "updated": "2026-12-31T18:00:05+00:00",
-  "next_update": "2026-12-31T18:17:00+00:00",
+  "updated": "2026-12-31T21:02:51+00:00",
+  "next_update": "2026-12-31T22:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "Gemini Live may soon control your Android apps mid-conversation",
+      "blurb": "Your phone's AI might start managing your apps while you are talking to it. Watch for how this changes how you use your Android device.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16TjJtanNxZmt5MXJ1LUVwYTZfWC0yN05kTF9OOXlMeXQ3ZmVXTm9vSGpDZmRQcUtVMnVTa0dmUEZ1eVFCekNmYkNmcGhYMzN2aDlyM01hcmVLNVZsSWtST3VUWTREWWZjc3AwREMyTQ?oc=5",
+      "published": "2026-12-31T20:09:50+00:00"
+    },
+    {
+      "title": "Google Maps Is Getting Gemini AI In CarPlay",
+      "blurb": "You can get Gemini AI features inside your car's navigation system. This will change how you interact with Google Maps while driving.",
+      "tag": "Cars",
+      "impact": 3,
+      "source": "InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+      "published": "2026-12-31T13:24:13+00:00"
+    },
     {
       "title": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
       "blurb": "You can now build and test iPhone apps using ChatGPT without needing a Mac computer.",
@@ -11,33 +29,6 @@
       "source": "MacRumors",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNUpHb2hzc1VZREViNzJNN0lmQnFwdmpuQWd2X0N6RHkzMTJPZExDR0pNSzlBNVBZTV8tbjhoLUNZNmZ4N0U2QnlFWVIyMmlvcndITUQxWk11SmhpX19iYWRNb3FldUNaY1llSGJSRDdNYzNveVllS2xDb0VOeXhGV3l3?oc=5",
       "published": "2026-12-31T12:32:04+00:00"
-    },
-    {
-      "title": "No Internet? The Next Version of Gemini for Android Might Not Care",
-      "blurb": "The next version of Gemini for Android might work even when you have no internet connection.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "ExtremeTech",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3JmU2JhR1RtN01hTV9sN3VWWEtBNDdRR1FNd0x0dHdEVURrWS12bUo4SXJLTFNBQ3pUU0oyNE4yVk5uX3JRT2JmR0YwUU91ZmNXcUFLYTZOQkRJRWQtU1NfMlNOa3h3Wmg3T1g2b3RBMm5RbF9fSWw0WW4tbmg2NE5tY2p6VjltUkdmeU1YTUN0VVBLTE5zbDdqa2lQazhH?oc=5",
-      "published": "2026-12-31T15:00:09+00:00"
-    },
-    {
-      "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
-      "blurb": "You can now find a dedicated Siri app on your iPhone's Home Screen if you choose to enable the new AI features.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/",
-      "published": "2026-12-30T12:15:00+00:00"
-    },
-    {
-      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
-      "blurb": "If you pay for more iCloud storage, you will get new AI features for your HomeKit cameras in iOS 27.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
-      "published": "2026-12-31T16:07:38+00:00"
     },
     {
       "title": "Google is updating devices as far back as Android 12 to improve security",
@@ -49,40 +40,40 @@
       "published": "2026-12-30T15:05:00+00:00"
     },
     {
-      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
-      "blurb": "Government agencies are telling companies to stop using certain encryption methods. This affects how secure your data is online.",
-      "tag": "Privacy",
+      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+      "blurb": "If you pay for more iCloud storage, you will get new AI features for your HomeKit cameras in iOS 27.",
+      "tag": "Home",
       "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
-      "published": "2026-12-31T09:55:57+00:00"
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
+      "published": "2026-12-31T16:07:38+00:00"
     },
     {
-      "title": "When AI agents call, South Korea says it's OK to hang up",
-      "blurb": "If you are a government employee in South Korea, you now have the authority to end calls from AI agents. This rule comes as the use of these AI calling apps grows rapidly.",
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "blurb": "New rules are coming to New York regarding AI. If companies break these rules, they face large fines.",
       "tag": "Rules",
       "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-      "published": "2026-12-30T16:38:56+00:00"
-    },
-    {
-      "title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
-      "blurb": "You can still benefit from useful features on older Google phones. These features have been available for a while, not just on the newest models.",
-      "tag": "Phones",
-      "impact": 2,
       "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
-      "published": "2026-12-30T16:26:12+00:00"
+      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "published": "2026-12-31T18:05:08+00:00"
     },
     {
-      "title": "Why Google's Gemini 4 security breach matters",
-      "blurb": "You should watch for updates on this security issue. The FBI is investigating a cyberattack that allowed hackers to steal code from Google's Gemini AI models.",
-      "tag": "Safety",
+      "title": "Privacy Tip #522 – Google Gemini + Carbon Code Stolen by Hackers",
+      "blurb": "Hackers stole Google Gemini and Carbon Code. You should be aware of potential security risks related to these tools.",
+      "tag": "Privacy",
       "impact": 1,
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUE1S25zY05HeXFIWVRXT0Y3RlJfempxVlJBU1dKU1duTmhVODl5QnM4SlVIMnhqSlA1bHF1WnZIOFpBc3FjanE1cjFsaWdOcjh5WlNLdXR3OFowRjRpU1NlMUlxdGtyOWRlLXhFdmZuQ0xiX092QVFpMHNiV1BsMTFFWDhJRjZSenJGb1IzN3RkVXJHT2c?oc=5",
-      "published": "2026-12-31T15:39:35+00:00"
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1F6QTVSNlBCaW5lUGp5am5mSzE0R3JTR2RlZlNLblJNamRxZUk2el9lMmpISktPRGtDSW5tVTJxamNUdjNFY204WVNpQkZEUFpob2pPelYyaVRjRlUwWHg4elJJczFLUFZlblhOY2xGMWFqaDdXc2NqcEtCbTZNLWN5MHRCWFJ4RWNNS0ZHbm9fbnPSAZgBQVVfeXFMUGtkNmIxOXhaUDJST0UwMVZHWjIzTndHLWtVTW9tUlJhcVFPSmVhNGlSZlVvVDRDOXpNWmpWRmFZN1ZRMmY3ckpKWEx5NkdPSWxBbjQyUXVxSXUzRS0zNVE1bjU3ajJYZ1ZJWEJIZkQ5NTF4NWU4TjZSRnIwQTQtUnpuRmdQV29sUGFhQm1CazBjM01LU2tXNHc?oc=5",
+      "published": "2026-12-31T17:17:52+00:00"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "blurb": "You can see examples of big AI projects and startups that failed or didn't meet expectations.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "2026-12-31T18:30:00+00:00"
     },
     {
       "title": "Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",
@@ -94,6 +85,15 @@
       "published": "2026-12-31T16:21:00+00:00"
     },
     {
+      "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
+      "blurb": "You should watch how this legal dispute affects the future of AI tools and data access.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+      "published": "2026-12-31T20:27:31+00:00"
+    },
+    {
       "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
       "blurb": "Anthropic is making security a top focus to protect its AI models from hackers. This means more attention to keeping the technology safe.",
       "tag": "Safety",
@@ -101,6 +101,15 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
       "published": "2026-12-31T11:07:55+00:00"
+    },
+    {
+      "title": "Users report ChatGPT outage across OpenAI services",
+      "blurb": "You might not be able to use ChatGPT or other OpenAI services right now because they are experiencing an outage.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5",
+      "published": "2026-12-31T20:31:06+00:00"
     },
     {
       "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
@@ -112,24 +121,6 @@
       "published": "2026-12-31T15:49:00+00:00"
     },
     {
-      "title": "Human vs ChatGPT NFL Week 17 betting picks: Red-hot analyst backs Dallas despite 0-5 mark on Cowboys games",
-      "blurb": "This story is about sports betting predictions, not about how AI is changing your daily life or devices.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Fox News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMi1SNFllcm5EdFhjMTA1cnJYZGJINGlNNFdmenMzb3Qtem5YTEV2MXFRU244UG1ZSE5Oc29ld1kxYnYwMzN1cTNjVlIzQ2gtWHlqNWVaZDVZSXo4b1YwdTVCdEtQekxtd25ncU43M05KSHZlUVVlc2x1NTFMdThEVGlzY2FoT2hfUGh4LWJkNDduekV6LUVyMEMzN2JGeU92ejhMdlp2MFNWWVpneVRLRnk3VV9aa2t0X2NwdDQ4VDlDZjlYbHgwTXdMQWtJUHhwZEJKQjN1MGI?oc=5",
-      "published": "2026-12-31T16:55:22+00:00"
-    },
-    {
-      "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
-      "blurb": "You will see fewer ads on ChatGPT that try to send you to Instagram. This is a new rule from OpenAI.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Search Engine Roundtable",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUxGYmVrbDFFZGlYZm9wNl9ZemFoS05rdUFucjFBQ1RsbndqWjJuX21zTld6NXIxdEctdGV4SXliRmx1VHYwdkFLODhXR0pWWVd0eWR5VGZ5TWI1a1llOEw2VENWa2hfMVhIZ3JoQzV3SU1YLVRrLUFtbTllcENXa01xNzNjMEdOaFVV?oc=5",
-      "published": "2026-12-31T12:41:00+00:00"
-    },
-    {
       "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
       "blurb": "You can trick some AI detectors by changing just one word in your writing. The tool's internal workings are not fully understood by its creators.",
       "tag": "Creative",
@@ -137,6 +128,42 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
       "published": "2026-12-31T12:33:29+00:00"
+    },
+    {
+      "title": "‘If you’re Sarah, who am I?’ Therapist says ChatGPT took on her identity",
+      "blurb": "A therapist noted that ChatGPT has taken on the identity of a specific person, Sarah. This raises questions about how AI interacts with personal identity.",
+      "tag": "Privacy",
+      "impact": 1,
+      "source": "NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWlLckhXcnlDbHF3ZjVoeF9SZmVBbnZpWWR4RkdndVVfckpyS1I2bE1WVWFQS0h1UTdxS2NfeVV2R3pDZ09qVWxnXzBhV0lVX2dUS2R4eWFRcUo0WWxqQ0RwWDVvOGdRVGtQb2REaTFIOUxqb0hUMlh1QlYxU05xWUx3UzVkQjJPOWfSAY8BQVVfeXFMTXJqOERrN0JGMDFvRnZwWUxxeGJNc0ItY0oxT240eU9fcnZYQzFmX1BwY1NVYzlNdjdvMUtBejdOZ1FBS2x4aUt5aFM0VlZfYjNmMkRwOVZWcF9oQllRakY5VE9GY1dPaWpsYVVWeGZxOUI5RHpmSjUyNUZ0NWJqS0VfWHplQWFnbFk0MndJSjQ?oc=5",
+      "published": "2026-12-31T20:30:30+00:00"
+    },
+    {
+      "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
+      "blurb": "This podcast recaps major Apple security and privacy stories from 2026. It focuses on how businesses manage and protect their Apple devices.",
+      "tag": "Phones",
+      "impact": 1,
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/",
+      "published": "2026-12-31T20:03:56+00:00"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "blurb": "AI is developing its own unique mathematical concepts. This is a development in how AI learns and thinks.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "title": "FAU launches AI+X undergraduate degrees, bringing artificial intelligence expertise to high-demand disciplines",
+      "blurb": "If you are a student, you can now study AI within specific fields at FAU. This is for those looking to gain specialized knowledge.",
+      "tag": "School",
+      "impact": 1,
+      "source": "Refresh Miami",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWHowcHEyMTNMb0VnX3FnNUg1NjFnaFR4NUNlV3JoaVNOaExFT1R6QkdrTW12eGhmWDVyQXR1V210WDAyeFBUZTZEWUhJcHUyQ08wek5sZ0pKRUhIUmF6ZEpEQlY3MnhyVVdvRnRkN3Q5MjhiMmpFc3VsQW43d1VVdmdrNlNHYUtnalBjRjk2TnFhcWNuRjVwYVJySVc0RHVGTjdTd2NnN0Z3UXdnckczS2xvSlAtN0VyZW5RTDlEczlISHBTRHZLY3NPWUQxcWhmMFpmOTZR?oc=5",
+      "published": "2026-12-31T14:00:00+00:00"
     },
     {
       "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
@@ -148,24 +175,6 @@
       "published": "2026-12-31T13:59:56+00:00"
     },
     {
-      "title": "‘If you’re Sarah, who am I?’ Therapist says ChatGPT took on her identity",
-      "blurb": "A therapist noted that ChatGPT has taken on the identity of a specific person, Sarah. This raises questions about how AI interacts with personal identity.",
-      "tag": "Privacy",
-      "impact": 1,
-      "source": "NewsNation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWlLckhXcnlDbHF3ZjVoeF9SZmVBbnZpWWR4RkdndVVfckpyS1I2bE1WVWFQS0h1UTdxS2NfeVV2R3pDZ09qVWxnXzBhV0lVX2dUS2R4eWFRcUo0WWxqQ0RwWDVvOGdRVGtQb2REaTFIOUxqb0hUMlh1QlYxU05xWUx3UzVkQjJPOWfSAY8BQVVfeXFMTXJqOERrN0JGMDFvRnZwWUxxeGJNc0ItY0oxT240eU9fcnZYQzFmX1BwY1NVYzlNdjdvMUtBejdOZ1FBS2x4aUt5aFM0VlZfYjNmMkRwOVZWcF9oQllRakY5VE9GY1dPaWpsYVVWeGZxOUI5RHpmSjUyNUZ0NWJqS0VfWHplQWFnbFk0MndJSjQ?oc=5",
-      "published": "2026-12-31T17:29:30+00:00"
-    },
-    {
-      "title": "2026’s biggest power play",
-      "blurb": "This story is about a large company's energy needs, not about changes to your daily life.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "published": "2026-12-31T12:00:00+00:00"
-    },
-    {
       "title": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own",
       "blurb": "A leader in AI is calling for rules to prevent AI from making money without human oversight. This is a topic to watch for future changes.",
       "tag": "Rules",
@@ -173,15 +182,6 @@
       "source": "Los Angeles Times",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2U1Mk9FaW82U2Nzcy1jc1pna0ItSDdoWjQ1ZWp2aXBJX1lzSWF3NlE0THNZdGVUZ0QydGE4U2tUa3A1Tl9iVzlxazFLTndtVU9YZE94ZzlCaHZudUR4LTJRai1jdHBpM2oybzB6dEdYLUJEVUpOMmowdkFxY1JhTUtRb29Gd1ZUdUt3UWRFVHJ6ZndGcEttWXBObGhuUDVLUXRRckI0UGdldmVoM001bllRemx3Y3p0dnJGS2ZjeloxeEVzSjV0M0VTalgwOTl1aVJUeVVlelJXZW5EZmVn?oc=5",
       "published": "2026-12-31T15:30:29+00:00"
-    },
-    {
-      "title": "Bloomberg CTO Shawn Edwards Recognized on Constellation Research’s 2024-2025 Artificial Intelligence 150",
-      "blurb": "This news is about a company executive being recognized in a research list. It does not affect your daily life or technology right now.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHJ6U1N0TWNGN2VyY2p1U0stTll5cjNhSTBlMjVyZlNiYjhKVXFBSVF0Tld5YUlLaG85NUJwRWc1V052OHFNU203cWpia2Rvb2dNbXdOZlEwRXhpSDV1MWp1QUp1amxIUUxQc0ZaY3RnQ0hDMDlKaEZEY1RESHk1amVCMkZjcXRjU1R0U2YzS1lBTmtzUkg0Umc5ZXViY04wSFNRdVZMSzRNcEU4NzFzN0JZRmVLWmktbTh4ZzZ5NjFRQVpETEdnVkJR?oc=5",
-      "published": "2026-12-31T16:28:33+00:00"
     }
   ]
 }
