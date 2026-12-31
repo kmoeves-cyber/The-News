@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T23:00:03+00:00",
-  "next_update": "2026-12-31T00:17:00+00:00",
+  "updated": "2026-12-31T01:07:04+00:00",
+  "next_update": "2026-12-31T02:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -121,24 +121,6 @@
       "published": "2026-12-30T13:26:54+00:00"
     },
     {
-      "title": "Get access to Claude, ChatGPT, and over 320 AI models for life with this $60 deal",
-      "blurb": "You can get access to many different AI models for a one-time fee. This changes how you can use AI tools.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWU04cHNTajlsRExCLW9sY1h6dzF6VmN1eGpCMXpLRTZLMVZDd2R2U3U5bkhoSzE0Rld4TDhSWHZjbjg5REpmcHJPTVlUMjNfSnFnc1d4bHk1TzBKSmtseS0zTGpGUDJ6ckdyLVJ6a3JaQUJSU0tfX3pXWGttWWM5NGgxT2RfZw?oc=5",
-      "published": "2026-12-30T19:13:28+00:00"
-    },
-    {
-      "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
-      "blurb": "You can use your Oura Ring for more than just sleep tracking. You can track things like illness, nutrition, and jet lag.",
-      "tag": "Health",
-      "impact": 2,
-      "source": "ZDNET",
-      "url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
-      "published": "2026-12-30T15:00:13+00:00"
-    },
-    {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "blurb": "You can turn off the AI suggestions that pop up in your Google Docs if you find them annoying. Follow these steps to manage those features.",
       "tag": "Apps",
@@ -148,13 +130,13 @@
       "published": "2026-12-30T15:27:00+00:00"
     },
     {
-      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-      "blurb": "You heard a top AI leader discuss a scenario where AI could take over the economy. This was presented as a thought experiment.",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "blurb": "You should know that a high-level AI leader apologized for offensive language in a leaked recording. This is about workplace conduct.",
       "tag": "Work",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-      "published": "2026-12-30T09:41:34+00:00"
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T15:32:19+00:00"
     },
     {
       "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions",
@@ -175,13 +157,31 @@
       "published": "2026-12-30T16:46:44+00:00"
     },
     {
-      "title": "Chainlink or Dogecoin: ChatGPT Predicts Which Could Gain More by 2031",
-      "blurb": "You are seeing AI being used to predict which cryptocurrencies might grow more by 2031. This is a financial prediction, not a guaranteed outcome.",
-      "tag": "Money",
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "blurb": "You should watch for any official comment from Anthropic regarding this report.",
+      "tag": "Research",
       "impact": 1,
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORGd4LXFhSDd4R2JmLWV5SnBNUjUxeEtIMDFwZWVudDQ3OGpjRHh5WjdhSUlIR2gybkd5UW10V1VmSUYya1JxVVJORFB4Wkdaa0xkYXdoTjAxSldCRUdmT1l3UFZZMWZVSWszdy1NVWdVYWdnaFNISmtCdzdQRzJuNXFpRDNfVVMxMkp3dFVRRDBUdEs3ZWk0eVlIRlpuanBYNTRWMUgxTVltY1RVQWFoS0Y1cmxsdlUxMDNBblhkZ0VNQXNwYUE?oc=5",
-      "published": "2026-12-30T22:18:00+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "published": "2026-12-30T18:56:55+00:00"
+    },
+    {
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "blurb": "When you read medical research, AI will start doing some of the initial checks instead of human reviewers. This is a change to how scientific papers are reviewed.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "published": "2026-12-30T18:17:47+00:00"
+    },
+    {
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "blurb": "You should watch for how this affects the future development of AI chatbots like Grok. The story is about how SpaceX used another company's AI to train its own.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "published": "2026-12-30T17:35:15+00:00"
     }
   ]
 }
