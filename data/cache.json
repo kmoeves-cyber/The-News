@@ -1633,6 +1633,42 @@
    "tag": "Rules",
    "impact": 2,
    "at": "2026-12-31T21:02:51+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/": {
+   "blurb": "You can expect to hear about new Apple products like the iPhone Duo and M5 MacBook Air, along with updates on AI features in Final Cut Pro and Siri's future.",
+   "tag": "Phones",
+   "impact": 2,
+   "at": "2026-12-31T23:09:16+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/grok-5-beta-access/": {
+   "blurb": "If you have Ultra subscribers, you can try Grok 5 beta now, which responds about 60% faster than before.",
+   "tag": "Apps",
+   "impact": 2,
+   "at": "2026-12-31T23:09:23+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXctQmRFT3hIQXJpdHJ0QjhCOVVmZkxOSmd2czdlQjkyN3R6ZGhZNlRvYmNrUWRpRDNqS29LeXdKSk9YUDR3UmtSelk5d0c0OFZFQkh5N2ZPS1J1QzJjWFJCMlQ5LWFhbWE5UEUzMnZVVmxLRE9Cb20wQkd5MTBEZ2FJMFNVS3k2d21CeVZENWttaGxTQ1ZDREVSWnNuZ0hVMTZ2SDZTczBIMktPWDBkVEZtUldWZHdQeFlGQV9qZC02ckU?oc=5": {
+   "blurb": "You can see what an AI predicts about the future price of a specific cryptocurrency. This is a prediction about investment trends.",
+   "tag": "Money",
+   "impact": 1,
+   "at": "2026-12-31T23:09:30+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU2RWQnBsbDZ2QXdKdnZhLUQzVVd3SzV4MTctUFh3X0szUDJuU0szZkdSZWJ6NHlGc0ZISmpodHBLOXJzWUMtVl9RSVFuUlJaQ3ktVTdVdWwyY3gwcm44Z3ZBRmRBQm1yWFRRVW9oZEJHbk5vRlFDRTJXaVFsYmM2ZkR3aEtjV3N1RkZqeWJHcHM3QUdlNlg2dHNScjdLY0MzVDMzUEl3R0tyb0JJUTM5V0E0ZVNqd19rZFFfNDlrVWptbDVKNnRFb2dNTFdOZw?oc=5": {
+   "blurb": "AI is being used to predict the winner of a future sports league. This is a development in sports analysis.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-31T23:09:37+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/": {
+   "blurb": "Apple's stock performed well in 2026 despite challenges like AI issues and regulations. This is news for investors watching the company's financial health.",
+   "tag": "Money",
+   "impact": 1,
+   "at": "2026-12-31T23:09:44+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kdzMzWW9JWFQySnBKaHpDZGJHMENvbFY3aEtZenJGNGhmbERJclduSzE5bHpHUHROUUxxbm44YTNxOGh2X0w2UFA2U3R0OGFNTkwwcE9nWHFuX0pwRzh6TVM4ZDdZYkFIX0JV?oc=5": {
+   "blurb": "You might get an AI assistant that understands you better the first time you ask something.",
+   "tag": "Apps",
+   "impact": 2,
+   "at": "2026-12-31T23:09:50+00:00"
   }
  },
  "same": {
@@ -5367,6 +5403,114 @@
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5 | https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/": {
    "same": false,
    "at": "2026-12-31T20:59:39+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5 | https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1F6QTVSNlBCaW5lUGp5am5mSzE0R3JTR2RlZlNLblJNamRxZUk2el9lMmpISktPRGtDSW5tVTJxamNUdjNFY204WVNpQkZEUFpob2pPelYyaVRjRlUwWHg4elJJczFLUFZlblhOY2xGMWFqaDdXc2NqcEtCbTZNLWN5MHRCWFJ4RWNNS0ZHbm9fbnPSAZgBQVVfeXFMUGtkNmIxOXhaUDJST0UwMVZHWjIzTndHLWtVTW9tUlJhcVFPSmVhNGlSZlVvVDRDOXpNWmpWRmFZN1ZRMmY3ckpKWEx5NkdPSWxBbjQyUXVxSXUzRS0zNVE1bjU3ajJYZ1ZJWEJIZkQ5NTF4NWU4TjZSRnIwQTQtUnpuRmdQV29sUGFhQm1CazBjM01LU2tXNHc?oc=5": {
+   "same": true,
+   "at": "2026-12-31T23:08:25+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZzFUU3pzc1FfWHpiNkI3bXBSZTFMS1hrc3Vla1JxN0lBVUtGeFd5bWJiUzVNWVVxT254Q1J1azdXT0JWdy0tQzNOQ1Q3LVpubGFxMkUwTVdoczhBdVZkZ2ZfSGFuYnh6QXBsVFd3YWNwXzFKYVZ4VW5CdVdOVjVkc0Zld2tGWDk0UDB4X19vaHAxdElsbHBTU0poNnE5S2s1RTZtU194bV9PV2VKLUd1dDJDR2E1MjlSaVRISVoxU013YlpWeHNXWnJlTXZMS19Ld0FKeUNqRV9jMER0dUZCZFZsYVRYMldOYl9J?oc=5 | https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5": {
+   "same": true,
+   "at": "2026-12-31T23:08:27+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNUpHb2hzc1VZREViNzJNN0lmQnFwdmpuQWd2X0N6RHkzMTJPZExDR0pNSzlBNVBZTV8tbjhoLUNZNmZ4N0U2QnlFWVIyMmlvcndITUQxWk11SmhpX19iYWRNb3FldUNaY1llSGJSRDdNYzNveVllS2xDb0VOeXhGV3l3?oc=5 | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXctQmRFT3hIQXJpdHJ0QjhCOVVmZkxOSmd2czdlQjkyN3R6ZGhZNlRvYmNrUWRpRDNqS29LeXdKSk9YUDR3UmtSelk5d0c0OFZFQkh5N2ZPS1J1QzJjWFJCMlQ5LWFhbWE5UEUzMnZVVmxLRE9Cb20wQkd5MTBEZ2FJMFNVS3k2d21CeVZENWttaGxTQ1ZDREVSWnNuZ0hVMTZ2SDZTczBIMktPWDBkVEZtUldWZHdQeFlGQV9qZC02ckU?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:28+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlhnWFpMSDZJS1NRcV9uMlNpVnN2dGFMaDlKS0xZY25ZNE50UEVhSGJ3TG5pdEluUHdxWkticWI3bGZMZC1GQjJBSV8xUVlyMFhJbTBlX0ZuY3UyaUR5ekFPdHp5Z3ZOWkFnWW82R0JVYWtKZjdzV3lPN1l0bmxYc2wyQ3RrNm9POFozbUVEenlqZHB4b2RTYjJkNUVZM1FQeEg3clhR?oc=5 | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXctQmRFT3hIQXJpdHJ0QjhCOVVmZkxOSmd2czdlQjkyN3R6ZGhZNlRvYmNrUWRpRDNqS29LeXdKSk9YUDR3UmtSelk5d0c0OFZFQkh5N2ZPS1J1QzJjWFJCMlQ5LWFhbWE5UEUzMnZVVmxLRE9Cb20wQkd5MTBEZ2FJMFNVS3k2d21CeVZENWttaGxTQ1ZDREVSWnNuZ0hVMTZ2SDZTczBIMktPWDBkVEZtUldWZHdQeFlGQV9qZC02ckU?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:30+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/ | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXctQmRFT3hIQXJpdHJ0QjhCOVVmZkxOSmd2czdlQjkyN3R6ZGhZNlRvYmNrUWRpRDNqS29LeXdKSk9YUDR3UmtSelk5d0c0OFZFQkh5N2ZPS1J1QzJjWFJCMlQ5LWFhbWE5UEUzMnZVVmxLRE9Cb20wQkd5MTBEZ2FJMFNVS3k2d21CeVZENWttaGxTQ1ZDREVSWnNuZ0hVMTZ2SDZTczBIMktPWDBkVEZtUldWZHdQeFlGQV9qZC02ckU?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:31+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5 | https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkJ5Mmg1ODg5QVphTzF4aEoxczZBWTVzYkgwOWhMeXp4TnZIakkxREJjRVdsZGNEUkxiUUNybHRmWkpDa2RxbEVzLXZvajBBQm9BWnhQSjFfS19YVlEyLTNRNEdjbUw3anh1UVNvYUFFWS01eWZJeVJDM2xsakVya09PRkVqM05wbTlCTnl6T3hpLTdCTk05d3owd2ctX0RlOE9QbA?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:33+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMi1SNFllcm5EdFhjMTA1cnJYZGJINGlNNFdmenMzb3Qtem5YTEV2MXFRU244UG1ZSE5Oc29ld1kxYnYwMzN1cTNjVlIzQ2gtWHlqNWVaZDVZSXo4b1YwdTVCdEtQekxtd25ncU43M05KSHZlUVVlc2x1NTFMdThEVGlzY2FoT2hfUGh4LWJkNDduekV6LUVyMEMzN2JGeU92ejhMdlp2MFNWWVpneVRLRnk3VV9aa2t0X2NwdDQ4VDlDZjlYbHgwTXdMQWtJUHhwZEJKQjN1MGI?oc=5 | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXctQmRFT3hIQXJpdHJ0QjhCOVVmZkxOSmd2czdlQjkyN3R6ZGhZNlRvYmNrUWRpRDNqS29LeXdKSk9YUDR3UmtSelk5d0c0OFZFQkh5N2ZPS1J1QzJjWFJCMlQ5LWFhbWE5UEUzMnZVVmxLRE9Cb20wQkd5MTBEZ2FJMFNVS3k2d21CeVZENWttaGxTQ1ZDREVSWnNuZ0hVMTZ2SDZTczBIMktPWDBkVEZtUldWZHdQeFlGQV9qZC02ckU?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:34+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/ | https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMi1SNFllcm5EdFhjMTA1cnJYZGJINGlNNFdmenMzb3Qtem5YTEV2MXFRU244UG1ZSE5Oc29ld1kxYnYwMzN1cTNjVlIzQ2gtWHlqNWVaZDVZSXo4b1YwdTVCdEtQekxtd25ncU43M05KSHZlUVVlc2x1NTFMdThEVGlzY2FoT2hfUGh4LWJkNDduekV6LUVyMEMzN2JGeU92ejhMdlp2MFNWWVpneVRLRnk3VV9aa2t0X2NwdDQ4VDlDZjlYbHgwTXdMQWtJUHhwZEJKQjN1MGI?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:36+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5 | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXctQmRFT3hIQXJpdHJ0QjhCOVVmZkxOSmd2czdlQjkyN3R6ZGhZNlRvYmNrUWRpRDNqS29LeXdKSk9YUDR3UmtSelk5d0c0OFZFQkh5N2ZPS1J1QzJjWFJCMlQ5LWFhbWE5UEUzMnZVVmxLRE9Cb20wQkd5MTBEZ2FJMFNVS3k2d21CeVZENWttaGxTQ1ZDREVSWnNuZ0hVMTZ2SDZTczBIMktPWDBkVEZtUldWZHdQeFlGQV9qZC02ckU?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:37+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMi1SNFllcm5EdFhjMTA1cnJYZGJINGlNNFdmenMzb3Qtem5YTEV2MXFRU244UG1ZSE5Oc29ld1kxYnYwMzN1cTNjVlIzQ2gtWHlqNWVaZDVZSXo4b1YwdTVCdEtQekxtd25ncU43M05KSHZlUVVlc2x1NTFMdThEVGlzY2FoT2hfUGh4LWJkNDduekV6LUVyMEMzN2JGeU92ejhMdlp2MFNWWVpneVRLRnk3VV9aa2t0X2NwdDQ4VDlDZjlYbHgwTXdMQWtJUHhwZEJKQjN1MGI?oc=5 | https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:39+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWlLckhXcnlDbHF3ZjVoeF9SZmVBbnZpWWR4RkdndVVfckpyS1I2bE1WVWFQS0h1UTdxS2NfeVV2R3pDZ09qVWxnXzBhV0lVX2dUS2R4eWFRcUo0WWxqQ0RwWDVvOGdRVGtQb2REaTFIOUxqb0hUMlh1QlYxU05xWUx3UzVkQjJPOWfSAY8BQVVfeXFMTXJqOERrN0JGMDFvRnZwWUxxeGJNc0ItY0oxT240eU9fcnZYQzFmX1BwY1NVYzlNdjdvMUtBejdOZ1FBS2x4aUt5aFM0VlZfYjNmMkRwOVZWcF9oQllRakY5VE9GY1dPaWpsYVVWeGZxOUI5RHpmSjUyNUZ0NWJqS0VfWHplQWFnbFk0MndJSjQ?oc=5 | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXctQmRFT3hIQXJpdHJ0QjhCOVVmZkxOSmd2czdlQjkyN3R6ZGhZNlRvYmNrUWRpRDNqS29LeXdKSk9YUDR3UmtSelk5d0c0OFZFQkh5N2ZPS1J1QzJjWFJCMlQ5LWFhbWE5UEUzMnZVVmxLRE9Cb20wQkd5MTBEZ2FJMFNVS3k2d21CeVZENWttaGxTQ1ZDREVSWnNuZ0hVMTZ2SDZTczBIMktPWDBkVEZtUldWZHdQeFlGQV9qZC02ckU?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:40+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/ | https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/": {
+   "same": false,
+   "at": "2026-12-31T23:08:42+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVDNneGdaMTdOZWdSOFg2ektVclBMOXppNjR6LURPSURGeTlmS0NIRlJtUjdjZ1JDbUIyekdvNHhQQVdwUVJYcktJbnQydERTLUlURElFYWtjLVVrcU50RmtkcS1CVDQ1X3dhSjREdXdoWm56RU9pSHE4ZXRkaDQ5cExmWV9rUEhGUWZEZGJPYWI0ZGo4R2tId2kyeTJkR1U?oc=5 | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXctQmRFT3hIQXJpdHJ0QjhCOVVmZkxOSmd2czdlQjkyN3R6ZGhZNlRvYmNrUWRpRDNqS29LeXdKSk9YUDR3UmtSelk5d0c0OFZFQkh5N2ZPS1J1QzJjWFJCMlQ5LWFhbWE5UEUzMnZVVmxLRE9Cb20wQkd5MTBEZ2FJMFNVS3k2d21CeVZENWttaGxTQ1ZDREVSWnNuZ0hVMTZ2SDZTczBIMktPWDBkVEZtUldWZHdQeFlGQV9qZC02ckU?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:44+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMi1SNFllcm5EdFhjMTA1cnJYZGJINGlNNFdmenMzb3Qtem5YTEV2MXFRU244UG1ZSE5Oc29ld1kxYnYwMzN1cTNjVlIzQ2gtWHlqNWVaZDVZSXo4b1YwdTVCdEtQekxtd25ncU43M05KSHZlUVVlc2x1NTFMdThEVGlzY2FoT2hfUGh4LWJkNDduekV6LUVyMEMzN2JGeU92ejhMdlp2MFNWWVpneVRLRnk3VV9aa2t0X2NwdDQ4VDlDZjlYbHgwTXdMQWtJUHhwZEJKQjN1MGI?oc=5 | https://news.google.com/rss/articles/CBMinwFBVV95cUxQVDNneGdaMTdOZWdSOFg2ektVclBMOXppNjR6LURPSURGeTlmS0NIRlJtUjdjZ1JDbUIyekdvNHhQQVdwUVJYcktJbnQydERTLUlURElFYWtjLVVrcU50RmtkcS1CVDQ1X3dhSjREdXdoWm56RU9pSHE4ZXRkaDQ5cExmWV9rUEhGUWZEZGJPYWI0ZGo4R2tId2kyeTJkR1U?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:45+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5 | https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:47+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5 | https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMDhIZ3g5SW9RdmFCSHBWTFFPZ1k5dTlSUHBGVFR2VWc4bXhHRUpISUg3TDZjc2VWeWllNVlPeVA5b3RaaDRKOWRIV29pdXlyVlJRcWNzaVNmQXhYckhEVWFVY0h5YlNKYkJrVDZzNFpRVTBxUGdXRXBFRQ?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:48+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5 | https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMDhIZ3g5SW9RdmFCSHBWTFFPZ1k5dTlSUHBGVFR2VWc4bXhHRUpISUg3TDZjc2VWeWllNVlPeVA5b3RaaDRKOWRIV29pdXlyVlJRcWNzaVNmQXhYckhEVWFVY0h5YlNKYkJrVDZzNFpRVTBxUGdXRXBFRQ?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:08:49+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/ | https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/": {
+   "same": false,
+   "at": "2026-12-31T23:08:52+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/ | https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/": {
+   "same": false,
+   "at": "2026-12-31T23:08:54+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/ | https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/": {
+   "same": false,
+   "at": "2026-12-31T23:08:56+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/ | https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/": {
+   "same": false,
+   "at": "2026-12-31T23:08:58+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5 | https://news.google.com/rss/articles/CBMia0FVX3lxTE5kdzMzWW9JWFQySnBKaHpDZGJHMENvbFY3aEtZenJGNGhmbERJclduSzE5bHpHUHROUUxxbm44YTNxOGh2X0w2UFA2U3R0OGFNTkwwcE9nWHFuX0pwRzh6TVM4ZDdZYkFIX0JV?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:09:00+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kdzMzWW9JWFQySnBKaHpDZGJHMENvbFY3aEtZenJGNGhmbERJclduSzE5bHpHUHROUUxxbm44YTNxOGh2X0w2UFA2U3R0OGFNTkwwcE9nWHFuX0pwRzh6TVM4ZDdZYkFIX0JV?oc=5 | https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkJ5Mmg1ODg5QVphTzF4aEoxczZBWTVzYkgwOWhMeXp4TnZIakkxREJjRVdsZGNEUkxiUUNybHRmWkpDa2RxbEVzLXZvajBBQm9BWnhQSjFfS19YVlEyLTNRNEdjbUw3anh1UVNvYUFFWS01eWZJeVJDM2xsakVya09PRkVqM05wbTlCTnl6T3hpLTdCTk05d3owd2ctX0RlOE9QbA?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:09:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kdzMzWW9JWFQySnBKaHpDZGJHMENvbFY3aEtZenJGNGhmbERJclduSzE5bHpHUHROUUxxbm44YTNxOGh2X0w2UFA2U3R0OGFNTkwwcE9nWHFuX0pwRzh6TVM4ZDdZYkFIX0JV?oc=5 | https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:09:03+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5MT2lKUXdMNXpDTHFZNHZwcTVSclhLcHNQaVRUdkpyME1WQlA4cWp5aXNRWnNLYTVxa1RDSVNrbWNaUHlDcGFIbm1JUjlsYWRYTUltZ2JLeFNJN1IxLTc5ZWZoVnpNTnBtUkZSbVhzbFNULW11N0tKT0U0a3J6RVgtQms0ZFFsd0cyTnc1Mm9IVEQ0SW94WEpmY0ppZkk?oc=5 | https://news.google.com/rss/articles/CBMizgFBVV95cUxQU2RWQnBsbDZ2QXdKdnZhLUQzVVd3SzV4MTctUFh3X0szUDJuU0szZkdSZWJ6NHlGc0ZISmpodHBLOXJzWUMtVl9RSVFuUlJaQ3ktVTdVdWwyY3gwcm44Z3ZBRmRBQm1yWFRRVW9oZEJHbk5vRlFDRTJXaVFsYmM2ZkR3aEtjV3N1RkZqeWJHcHM3QUdlNlg2dHNScjdLY0MzVDMzUEl3R0tyb0JJUTM5V0E0ZVNqd19rZFFfNDlrVWptbDVKNnRFb2dNTFdOZw?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:09:04+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2xVNGx5cHR1eWdmR2t3Mkx0WHJJa3RwX1pfYnJocG14TDNuUGNuVnF6dlBuR3o0Y1VwbHR1N3hsV2VEMXphbnZ6NUlfRFJnMnFzVVJoRE0tN0pCXzJrck95azYyanpnVWdMVm9tZU9fZUFqRjBXd2lpTUtXUEJ1S1pLS2FRVGlCRWt5aXp3UDQwV2xlWjNrWA?oc=5 | https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXctQmRFT3hIQXJpdHJ0QjhCOVVmZkxOSmd2czdlQjkyN3R6ZGhZNlRvYmNrUWRpRDNqS29LeXdKSk9YUDR3UmtSelk5d0c0OFZFQkh5N2ZPS1J1QzJjWFJCMlQ5LWFhbWE5UEUzMnZVVmxLRE9Cb20wQkd5MTBEZ2FJMFNVS3k2d21CeVZENWttaGxTQ1ZDREVSWnNuZ0hVMTZ2SDZTczBIMktPWDBkVEZtUldWZHdQeFlGQV9qZC02ckU?oc=5": {
+   "same": false,
+   "at": "2026-12-31T23:09:06+00:00"
+  },
+  "https://9to5mac.com/2026/12/31/grok-5-beta-access/ | https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/": {
+   "same": false,
+   "at": "2026-12-31T23:09:08+00:00"
   }
  }
 }
