@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-31T03:24:08+00:00",
-  "next_update": "2026-12-31T04:17:00+00:00",
+  "updated": "2026-12-31T05:33:12+00:00",
+  "next_update": "2026-12-31T06:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
-    {
-      "title": "Google hacked: Code stolen from two Gemini models",
-      "blurb": "Your data might be at risk because code from Google's Gemini AI models was stolen in a cyber-attack.",
-      "tag": "Privacy",
-      "impact": 2,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
-      "published": "2026-12-30T22:29:53+00:00"
-    },
     {
       "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
       "blurb": "You can now find a dedicated Siri app on your iPhone's Home Screen if you choose to enable the new AI features.",
@@ -22,6 +13,15 @@
       "published": "2026-12-30T12:15:00+00:00"
     },
     {
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "blurb": "You should watch for how other AI companies respond to this code theft incident. Google is urging the industry to improve security against similar attacks.",
+      "tag": "Safety",
+      "impact": 2,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "published": "2026-12-30T10:08:23+00:00"
+    },
+    {
       "title": "Google is updating devices as far back as Android 12 to improve security",
       "blurb": "You will get security updates for older Android phones, even those running Android 12, to protect against new threats.",
       "tag": "Phones",
@@ -29,15 +29,6 @@
       "source": "9to5Google",
       "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/",
       "published": "2026-12-30T15:05:00+00:00"
-    },
-    {
-      "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
-      "blurb": "You can get access to several major AI tools in one subscription for a set price. This changes how you use different AI services.",
-      "tag": "Apps",
-      "impact": 3,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2hCWHhLRnZIZGlGalZZV0lhZGRMUVVvM3BiUlUxMXl0X1FtbDNDLWhSdFdVM3dtRTlNZWVqd0ZHOVlBb1JUdVphRkd3U3ViUi1RZEp2WUpxOFpWcno1bHlJZzI2aE1HUEpGeGxxY09kdUdNVFRjR1VkUm5kazA0MlFqek13OGoweXkzXw?oc=5",
-      "published": "2026-12-30T19:29:31+00:00"
     },
     {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -85,15 +76,6 @@
       "published": "2026-12-30T11:21:33+00:00"
     },
     {
-      "title": "Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules",
-      "blurb": "Governors are calling for coordinated rules around AI. This means you should watch for new guidelines coming to how AI is used.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "6abc Philadelphia",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkY4ZlVZMW1mU0hEM3k0QjY1ZFlQSkFCS2VINjUwcVBGbUl0V01memF6TThBV3h3anlLWGhycnlJTDFDVFZaMlZpYWloVVdRWHEyQnhIX0hHeHZtOVhodnFZUE9INW1VRHlRSGVibndKVmdHSURGaVdqQUxIYWh5a0lYalRQd1pHWnZSTXMyMDdCOGx3OTd5QXNzWmZsa016OGtYV3FvVHM1cXlxUUln0gG0AUFVX3lxTE1jWkVLNFJWQzh6S19xSUsyMWtiMExzYUoydTByMW95MmdHbzJPa2x2U3dKRDJxNjE0Nnk5eHNDcEx6ZkJCYnk4WUlQNzhnamtPUFpyTFdfMTZvUHZyNWlPSGlWam5zYTZwMzEtRE5pNkc3X3F1bXpsTXJweUY0TXVQSDB1RmZqaDEzbXdzeFo1aWplX2VwSHp4ZHh3a3ZUcXJyUmVRM3d5M09IVFp1NlVMYmpuTw?oc=5",
-      "published": "2026-12-30T21:37:28+00:00"
-    },
-    {
       "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
       "blurb": "Government agencies are pushing for changes to the security codes that help verify your iMessage. This could affect how your phone secures messages in the future.",
       "tag": "Phones",
@@ -112,22 +94,13 @@
       "published": "2026-12-30T12:00:00+00:00"
     },
     {
-      "title": "You can now control your self-hosted Hermes Agent from your iPhone",
-      "blurb": "You can now control your personal, self-hosted AI agent directly from your iPhone or iPad using the new Hermes Mobile app.",
-      "tag": "Apps",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "blurb": "You can now use a new AI model that lets you change and edit images many times while keeping the original details intact.",
+      "tag": "Creative",
       "impact": 2,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
-      "published": "2026-12-29T23:05:08+00:00"
-    },
-    {
-      "title": "Get access to Claude, ChatGPT, and over 320 AI models for life with this $60 deal",
-      "blurb": "You can get access to many different AI models for a one-time fee. This changes how you can use AI tools.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWU04cHNTajlsRExCLW9sY1h6dzF6VmN1eGpCMXpLRTZLMVZDd2R2U3U5bkhoSzE0Rld4TDhSWHZjbjg5REpmcHJPTVlUMjNfSnFnc1d4bHk1TzBKSmtseS0zTGpGUDJ6ckdyLVJ6a3JaQUJSU0tfX3pXWGttWWM5NGgxT2RfZw?oc=5",
-      "published": "2026-12-30T19:13:28+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "published": "2026-12-30T13:26:54+00:00"
     },
     {
       "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
@@ -139,13 +112,13 @@
       "published": "2026-12-30T15:00:13+00:00"
     },
     {
-      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
-      "blurb": "You can now use a new AI model that lets you change and edit images many times while keeping the original details intact.",
-      "tag": "Creative",
+      "title": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs",
+      "blurb": "You can run a full operating system on a very old or low-powered computer using this small, fast version of Linux.",
+      "tag": "Home",
       "impact": 2,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-      "published": "2026-12-30T13:26:54+00:00"
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
+      "published": "2026-12-30T19:00:03+00:00"
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -157,22 +130,22 @@
       "published": "2026-12-30T15:27:00+00:00"
     },
     {
-      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-      "blurb": "You heard a top AI leader discuss a scenario where AI could take over the economy. This was presented as a thought experiment.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-      "published": "2026-12-30T09:41:34+00:00"
+      "title": "How to use your Android phone one-handed: 6 settings that make it easier",
+      "blurb": "You can make using your Android phone with one hand easier by adjusting six specific settings on your device.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "ZDNET",
+      "url": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
+      "published": "2026-12-30T22:00:14+00:00"
     },
     {
-      "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions",
-      "blurb": "Experienced users are relying on ChatGPT and Gemini for financial advice. Watch how these tools are being used for money decisions.",
-      "tag": "Money",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "blurb": "You should know that a high-level AI leader apologized for offensive language in a leaked recording. This is about workplace conduct.",
+      "tag": "Work",
       "impact": 1,
-      "source": "PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG5jOFA1SEVZX2FkeWhsNnRKVmN6MWlQZ1A1ejNraEJOa1lvU3ZYWmRMLUhSWVh0NTl0OGdJWUhIWjJGdi1pdjdtWWY3QkpZekpsMmhVaDR2VlNZQzQxQUp5T2M4a2lKa00yR21GZ0pwVzlkNVJLYlZIRlBiNjRtS3RqaWlFb2RURUgzMDZNdkpleGZpMnJxY013SS1HMlYyM2wwVTZVbi1IOUg0MnUwNXRwSmVQb3lTTlUySw?oc=5",
-      "published": "2026-12-30T22:04:53+00:00"
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T15:32:19+00:00"
     },
     {
       "title": "2026 Apple year in review",
@@ -182,6 +155,33 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/30/happy-hour-623/",
       "published": "2026-12-30T16:46:44+00:00"
+    },
+    {
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "blurb": "You should watch for any official comment from Anthropic regarding this report.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "published": "2026-12-30T18:56:55+00:00"
+    },
+    {
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "blurb": "When you read medical research, AI will start doing some of the initial checks instead of human reviewers. This is a change to how scientific papers are reviewed.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "published": "2026-12-30T18:17:47+00:00"
+    },
+    {
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "blurb": "You should watch for how this affects the future development of AI chatbots like Grok. The story is about how SpaceX used another company's AI to train its own.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "published": "2026-12-30T17:35:15+00:00"
     }
   ]
 }
