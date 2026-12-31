@@ -1609,6 +1609,78 @@
    "tag": "Search",
    "impact": 2,
    "at": "2026-12-31T09:32:17+00:00"
+  },
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": {
+   "blurb": "Anthropic is making security a top focus to protect its AI models from hackers. This means more attention to keeping the technology safe.",
+   "tag": "Safety",
+   "impact": 1,
+   "at": "2026-12-31T11:41:31+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUN1RUxlV2ZlOXdkZ1c5QmxNQzZaWWk0Mnd2TFVJRGd6anY5cS03Nkk5S0FTTjZjVDJkejUxVkMxZk16TEFheGdYV2szdU1Fak1ldEhkYThsZTZMcjNiU08zaXRqdjlfdnFhUmNMZHpQU2l5Vi1EYU51Njk4U0JBUmFURkg?oc=5": {
+   "blurb": "You might see different performance levels between ChatGPT and Gemini when using them on your Android phone.",
+   "tag": "Apps",
+   "impact": 2,
+   "at": "2026-12-31T11:41:48+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVRGbmcxd19lREIxTko3TTFxNzV3YmZ4OE1FX2p0V2ZrbkpuYlhoaVJxTENLUkd4djNwb0dYYUdqdVc5U3ZmWE43b1VvOGYtSkpNMzFWM19TcWxCZkgxSVEzVTVwT1czbThSNkl4N1RkejJCb29IVGcwV3dfM3JJOTZxZFJsSDAtV1FUXzFic2o2djZvMzFDRWpCdEYxTWo2Ujg3MmVaTWREa193S1VHRHp0TDJZcFZQQVI0QUEtejNHQdIBygFBVV95cUxQVVI1VVVLdm1WOHYwR2JPbi1uZEdKNy1Pb1BDaUhTbG1zQy1KOHc3NnNjbE45YkYxMXNyVjR1ZnhKYXFtb3V5OE9DMlZ0UVU2NTY4RnhnckVKXzkwU01LZlNZM0dNSUVuSVhKY0NvUHJBcFZYSFhGdjllMTFmbG9reFZmWWFCdzA0ak9lMHcwME5sVEk1OXhsTTkxejdtZUxCUHZrYXc1M0tidlZCdGVFTjRQVXc3Y1VLXzU3QkZ3ZHRaVFkwYU9ONTJn?oc=5": {
+   "blurb": "You can use ready-made prompts to create AI images for the new year using Gemini, ChatGPT, and Meta AI on WhatsApp.",
+   "tag": "Creative",
+   "impact": 2,
+   "at": "2026-12-31T11:42:07+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5": {
+   "blurb": "A hacker stole code from Gemini 4 AI during a Christmas intrusion. You should watch for any official statements from Google about this security incident.",
+   "tag": "Safety",
+   "impact": 1,
+   "at": "2026-12-31T11:42:25+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUcyQU02ZV85NUhzYUJyVUZ0ZGZGS09mekF5WDE1MzR1VG1XYTBsZFgwR0FjYU9DUU1YSGZqcjZrdW9YTXhWdGNDbnFYMjlwcnI2ZkRUdWxhcUhfTEtZVzNJVmVZNDBPRjRyOEVBWENieGtmSTJwV3FmaWF0R0p3aXBGRHJNT0pqakJxT3VmWFg2R3JLdFliTUlCRGRqc1ZtSF9uTjNKR1luUQ?oc=5": {
+   "blurb": "You can now use advanced AI models to solve complex visual puzzles from photos. This shows how far AI has come in understanding images.",
+   "tag": "Creative",
+   "impact": 1,
+   "at": "2026-12-31T11:42:44+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzVuX3BLdUM5RDNxM1RuSzZHb2lFcjl1NW1lN0R2Sm9pNlVILTFJTi1JOE1hSmVIM05vQVJZWkFjRWdUeFZ1UmlmRFVnV3MyeWZpMkVoS3dOOC12cWRHem9UNi1hT0hIaTk1dUQ0dnVLZEEzdHNCSFk3Sm03dEs1YVpWYjJKSFQ4RWozNlNMd3g1UFQtQXFJUW1SN3p2Y29tR3FyeDBuRFA2dHdEWmNyMjV3?oc=5": {
+   "blurb": "You should know that different AI tools like ChatGPT and Google give different answers. This means you need to check multiple sources when using them.",
+   "tag": "Search",
+   "impact": 2,
+   "at": "2026-12-31T11:43:03+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWlLckhXcnlDbHF3ZjVoeF9SZmVBbnZpWWR4RkdndVVfckpyS1I2bE1WVWFQS0h1UTdxS2NfeVV2R3pDZ09qVWxnXzBhV0lVX2dUS2R4eWFRcUo0WWxqQ0RwWDVvOGdRVGtQb2REaTFIOUxqb0hUMlh1QlYxU05xWUx3UzVkQjJPOWfSAY8BQVVfeXFMTXJqOERrN0JGMDFvRnZwWUxxeGJNc0ItY0oxT240eU9fcnZYQzFmX1BwY1NVYzlNdjdvMUtBejdOZ1FBS2x4aUt5aFM0VlZfYjNmMkRwOVZWcF9oQllRakY5VE9GY1dPaWpsYVVWeGZxOUI5RHpmSjUyNUZ0NWJqS0VfWHplQWFnbFk0MndJSjQ?oc=5": {
+   "blurb": "A therapist noted that ChatGPT has taken on the identity of a specific person, Sarah. This raises questions about how AI interacts with personal identity.",
+   "tag": "Privacy",
+   "impact": 1,
+   "at": "2026-12-31T11:43:21+00:00"
+  },
+  "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/": {
+   "blurb": "The US is warning that AI could break important digital security rules. This means you should be aware of potential risks to your online safety.",
+   "tag": "Safety",
+   "impact": 1,
+   "at": "2026-12-31T11:43:40+00:00"
+  },
+  "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/": {
+   "blurb": "Government agencies are telling companies to stop using certain encryption methods. This affects how secure your data is online.",
+   "tag": "Privacy",
+   "impact": 2,
+   "at": "2026-12-31T11:44:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHg5NkxhNERCRWZTdTcxVGZ5d2ppN3J5Z0VoeHFaU09TckJ4R29mdm1xYkpkZndaUUdzREppcGFIUHFFVjJHZEJYVWQ5SlRaXzRaaFkxV1VyUTFZV3hPVkVnaEtGV0hGazVhZjR1VXlkWmgtbjBaQWtGOFF6VzRkTmR2Vmx2SVFNbTJv?oc=5": {
+   "blurb": "This headline suggests big changes are coming to how AI controls things, who is in charge, and what is real. Watch for shifts in how AI operates.",
+   "tag": "Rules",
+   "impact": 1,
+   "at": "2026-12-31T11:44:20+00:00"
+  },
+  "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/": {
+   "blurb": "An AI might be recording your doctor's visit to take notes. You should know about the benefits, risks, and your rights when this happens.",
+   "tag": "Health",
+   "impact": 3,
+   "at": "2026-12-31T11:44:40+00:00"
+  },
+  "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/": {
+   "blurb": "You can test how much you kept up with the chaotic tech news from the past year by taking this quiz.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2026-12-31T11:44:58+00:00"
   }
  },
  "same": {
@@ -5263,6 +5335,162 @@
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRTNDQ3NsTXkwWTJ5a3lxNjc3UkEtT0lpMi1uMkZEdnU2bjdDTmVmMW1SZW9xemZvRTVLTm5lN2twZlBBa190V0xMOF9OZDhjeTFFYWFheE52SFRjNGpHaUtJUzNyX3BxT2VRRFlySTIydnMzTGkwOS1hUUFCVWo1NHBwNDVRcW91YkEyZw?oc=5 | https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDl1Rm12VUFGZXA1SjZONk1MOW1VNmtjSHpjRUFuRFFFb3NuamRDSGJGNm1wcnpaVV9HODQtMWtFT0dnakJxT05Dbnh4RUdUaU5mbGlteFJ0UGN3OWxYQTYwbnpHR2R3VTBXMEh5MzJZU19xWWhBNlA1bm5RR196WldNNEVaV0I5Z0otbEdoU1UwNHBfNTl4OXBDN3FxRE15U2l3djVQanR1WW1nNmZTUGtmU2thZXNnQnYteA?oc=5": {
    "same": false,
    "at": "2026-12-31T09:31:56+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5 | https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": {
+   "same": false,
+   "at": "2026-12-31T11:37:53+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUN1RUxlV2ZlOXdkZ1c5QmxNQzZaWWk0Mnd2TFVJRGd6anY5cS03Nkk5S0FTTjZjVDJkejUxVkMxZk16TEFheGdYV2szdU1Fak1ldEhkYThsZTZMcjNiU08zaXRqdjlfdnFhUmNMZHpQU2l5Vi1EYU51Njk4U0JBUmFURkg?oc=5 | https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVRGbmcxd19lREIxTko3TTFxNzV3YmZ4OE1FX2p0V2ZrbkpuYlhoaVJxTENLUkd4djNwb0dYYUdqdVc5U3ZmWE43b1VvOGYtSkpNMzFWM19TcWxCZkgxSVEzVTVwT1czbThSNkl4N1RkejJCb29IVGcwV3dfM3JJOTZxZFJsSDAtV1FUXzFic2o2djZvMzFDRWpCdEYxTWo2Ujg3MmVaTWREa193S1VHRHp0TDJZcFZQQVI0QUEtejNHQdIBygFBVV95cUxQVVI1VVVLdm1WOHYwR2JPbi1uZEdKNy1Pb1BDaUhTbG1zQy1KOHc3NnNjbE45YkYxMXNyVjR1ZnhKYXFtb3V5OE9DMlZ0UVU2NTY4RnhnckVKXzkwU01LZlNZM0dNSUVuSVhKY0NvUHJBcFZYSFhGdjllMTFmbG9reFZmWWFCdzA0ak9lMHcwME5sVEk1OXhsTTkxejdtZUxCUHZrYXc1M0tidlZCdGVFTjRQVXc3Y1VLXzU3QkZ3ZHRaVFkwYU9ONTJn?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:37:57+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5 | https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVRGbmcxd19lREIxTko3TTFxNzV3YmZ4OE1FX2p0V2ZrbkpuYlhoaVJxTENLUkd4djNwb0dYYUdqdVc5U3ZmWE43b1VvOGYtSkpNMzFWM19TcWxCZkgxSVEzVTVwT1czbThSNkl4N1RkejJCb29IVGcwV3dfM3JJOTZxZFJsSDAtV1FUXzFic2o2djZvMzFDRWpCdEYxTWo2Ujg3MmVaTWREa193S1VHRHp0TDJZcFZQQVI0QUEtejNHQdIBygFBVV95cUxQVVI1VVVLdm1WOHYwR2JPbi1uZEdKNy1Pb1BDaUhTbG1zQy1KOHc3NnNjbE45YkYxMXNyVjR1ZnhKYXFtb3V5OE9DMlZ0UVU2NTY4RnhnckVKXzkwU01LZlNZM0dNSUVuSVhKY0NvUHJBcFZYSFhGdjllMTFmbG9reFZmWWFCdzA0ak9lMHcwME5sVEk1OXhsTTkxejdtZUxCUHZrYXc1M0tidlZCdGVFTjRQVXc3Y1VLXzU3QkZ3ZHRaVFkwYU9ONTJn?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:38:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5 | https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": {
+   "same": false,
+   "at": "2026-12-31T11:38:07+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5 | https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:38:11+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5 | https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVRGbmcxd19lREIxTko3TTFxNzV3YmZ4OE1FX2p0V2ZrbkpuYlhoaVJxTENLUkd4djNwb0dYYUdqdVc5U3ZmWE43b1VvOGYtSkpNMzFWM19TcWxCZkgxSVEzVTVwT1czbThSNkl4N1RkejJCb29IVGcwV3dfM3JJOTZxZFJsSDAtV1FUXzFic2o2djZvMzFDRWpCdEYxTWo2Ujg3MmVaTWREa193S1VHRHp0TDJZcFZQQVI0QUEtejNHQdIBygFBVV95cUxQVVI1VVVLdm1WOHYwR2JPbi1uZEdKNy1Pb1BDaUhTbG1zQy1KOHc3NnNjbE45YkYxMXNyVjR1ZnhKYXFtb3V5OE9DMlZ0UVU2NTY4RnhnckVKXzkwU01LZlNZM0dNSUVuSVhKY0NvUHJBcFZYSFhGdjllMTFmbG9reFZmWWFCdzA0ak9lMHcwME5sVEk1OXhsTTkxejdtZUxCUHZrYXc1M0tidlZCdGVFTjRQVXc3Y1VLXzU3QkZ3ZHRaVFkwYU9ONTJn?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:38:16+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUN1RUxlV2ZlOXdkZ1c5QmxNQzZaWWk0Mnd2TFVJRGd6anY5cS03Nkk5S0FTTjZjVDJkejUxVkMxZk16TEFheGdYV2szdU1Fak1ldEhkYThsZTZMcjNiU08zaXRqdjlfdnFhUmNMZHpQU2l5Vi1EYU51Njk4U0JBUmFURkg?oc=5 | https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUcyQU02ZV85NUhzYUJyVUZ0ZGZGS09mekF5WDE1MzR1VG1XYTBsZFgwR0FjYU9DUU1YSGZqcjZrdW9YTXhWdGNDbnFYMjlwcnI2ZkRUdWxhcUhfTEtZVzNJVmVZNDBPRjRyOEVBWENieGtmSTJwV3FmaWF0R0p3aXBGRHJNT0pqakJxT3VmWFg2R3JLdFliTUlCRGRqc1ZtSF9uTjNKR1luUQ?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:38:20+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUN1RUxlV2ZlOXdkZ1c5QmxNQzZaWWk0Mnd2TFVJRGd6anY5cS03Nkk5S0FTTjZjVDJkejUxVkMxZk16TEFheGdYV2szdU1Fak1ldEhkYThsZTZMcjNiU08zaXRqdjlfdnFhUmNMZHpQU2l5Vi1EYU51Njk4U0JBUmFURkg?oc=5 | https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzVuX3BLdUM5RDNxM1RuSzZHb2lFcjl1NW1lN0R2Sm9pNlVILTFJTi1JOE1hSmVIM05vQVJZWkFjRWdUeFZ1UmlmRFVnV3MyeWZpMkVoS3dOOC12cWRHem9UNi1hT0hIaTk1dUQ0dnVLZEEzdHNCSFk3Sm03dEs1YVpWYjJKSFQ4RWozNlNMd3g1UFQtQXFJUW1SN3p2Y29tR3FyeDBuRFA2dHdEWmNyMjV3?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:38:24+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUcyQU02ZV85NUhzYUJyVUZ0ZGZGS09mekF5WDE1MzR1VG1XYTBsZFgwR0FjYU9DUU1YSGZqcjZrdW9YTXhWdGNDbnFYMjlwcnI2ZkRUdWxhcUhfTEtZVzNJVmVZNDBPRjRyOEVBWENieGtmSTJwV3FmaWF0R0p3aXBGRHJNT0pqakJxT3VmWFg2R3JLdFliTUlCRGRqc1ZtSF9uTjNKR1luUQ?oc=5 | https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzVuX3BLdUM5RDNxM1RuSzZHb2lFcjl1NW1lN0R2Sm9pNlVILTFJTi1JOE1hSmVIM05vQVJZWkFjRWdUeFZ1UmlmRFVnV3MyeWZpMkVoS3dOOC12cWRHem9UNi1hT0hIaTk1dUQ0dnVLZEEzdHNCSFk3Sm03dEs1YVpWYjJKSFQ4RWozNlNMd3g1UFQtQXFJUW1SN3p2Y29tR3FyeDBuRFA2dHdEWmNyMjV3?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:38:29+00:00"
+  },
+  "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/ | https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": {
+   "same": false,
+   "at": "2026-12-31T11:38:36+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUN1RUxlV2ZlOXdkZ1c5QmxNQzZaWWk0Mnd2TFVJRGd6anY5cS03Nkk5S0FTTjZjVDJkejUxVkMxZk16TEFheGdYV2szdU1Fak1ldEhkYThsZTZMcjNiU08zaXRqdjlfdnFhUmNMZHpQU2l5Vi1EYU51Njk4U0JBUmFURkg?oc=5 | https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWlLckhXcnlDbHF3ZjVoeF9SZmVBbnZpWWR4RkdndVVfckpyS1I2bE1WVWFQS0h1UTdxS2NfeVV2R3pDZ09qVWxnXzBhV0lVX2dUS2R4eWFRcUo0WWxqQ0RwWDVvOGdRVGtQb2REaTFIOUxqb0hUMlh1QlYxU05xWUx3UzVkQjJPOWfSAY8BQVVfeXFMTXJqOERrN0JGMDFvRnZwWUxxeGJNc0ItY0oxT240eU9fcnZYQzFmX1BwY1NVYzlNdjdvMUtBejdOZ1FBS2x4aUt5aFM0VlZfYjNmMkRwOVZWcF9oQllRakY5VE9GY1dPaWpsYVVWeGZxOUI5RHpmSjUyNUZ0NWJqS0VfWHplQWFnbFk0MndJSjQ?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:38:40+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWlLckhXcnlDbHF3ZjVoeF9SZmVBbnZpWWR4RkdndVVfckpyS1I2bE1WVWFQS0h1UTdxS2NfeVV2R3pDZ09qVWxnXzBhV0lVX2dUS2R4eWFRcUo0WWxqQ0RwWDVvOGdRVGtQb2REaTFIOUxqb0hUMlh1QlYxU05xWUx3UzVkQjJPOWfSAY8BQVVfeXFMTXJqOERrN0JGMDFvRnZwWUxxeGJNc0ItY0oxT240eU9fcnZYQzFmX1BwY1NVYzlNdjdvMUtBejdOZ1FBS2x4aUt5aFM0VlZfYjNmMkRwOVZWcF9oQllRakY5VE9GY1dPaWpsYVVWeGZxOUI5RHpmSjUyNUZ0NWJqS0VfWHplQWFnbFk0MndJSjQ?oc=5 | https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUcyQU02ZV85NUhzYUJyVUZ0ZGZGS09mekF5WDE1MzR1VG1XYTBsZFgwR0FjYU9DUU1YSGZqcjZrdW9YTXhWdGNDbnFYMjlwcnI2ZkRUdWxhcUhfTEtZVzNJVmVZNDBPRjRyOEVBWENieGtmSTJwV3FmaWF0R0p3aXBGRHJNT0pqakJxT3VmWFg2R3JLdFliTUlCRGRqc1ZtSF9uTjNKR1luUQ?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:38:45+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWlLckhXcnlDbHF3ZjVoeF9SZmVBbnZpWWR4RkdndVVfckpyS1I2bE1WVWFQS0h1UTdxS2NfeVV2R3pDZ09qVWxnXzBhV0lVX2dUS2R4eWFRcUo0WWxqQ0RwWDVvOGdRVGtQb2REaTFIOUxqb0hUMlh1QlYxU05xWUx3UzVkQjJPOWfSAY8BQVVfeXFMTXJqOERrN0JGMDFvRnZwWUxxeGJNc0ItY0oxT240eU9fcnZYQzFmX1BwY1NVYzlNdjdvMUtBejdOZ1FBS2x4aUt5aFM0VlZfYjNmMkRwOVZWcF9oQllRakY5VE9GY1dPaWpsYVVWeGZxOUI5RHpmSjUyNUZ0NWJqS0VfWHplQWFnbFk0MndJSjQ?oc=5 | https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzVuX3BLdUM5RDNxM1RuSzZHb2lFcjl1NW1lN0R2Sm9pNlVILTFJTi1JOE1hSmVIM05vQVJZWkFjRWdUeFZ1UmlmRFVnV3MyeWZpMkVoS3dOOC12cWRHem9UNi1hT0hIaTk1dUQ0dnVLZEEzdHNCSFk3Sm03dEs1YVpWYjJKSFQ4RWozNlNMd3g1UFQtQXFJUW1SN3p2Y29tR3FyeDBuRFA2dHdEWmNyMjV3?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:38:50+00:00"
+  },
+  "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/ | https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVRGbmcxd19lREIxTko3TTFxNzV3YmZ4OE1FX2p0V2ZrbkpuYlhoaVJxTENLUkd4djNwb0dYYUdqdVc5U3ZmWE43b1VvOGYtSkpNMzFWM19TcWxCZkgxSVEzVTVwT1czbThSNkl4N1RkejJCb29IVGcwV3dfM3JJOTZxZFJsSDAtV1FUXzFic2o2djZvMzFDRWpCdEYxTWo2Ujg3MmVaTWREa193S1VHRHp0TDJZcFZQQVI0QUEtejNHQdIBygFBVV95cUxQVVI1VVVLdm1WOHYwR2JPbi1uZEdKNy1Pb1BDaUhTbG1zQy1KOHc3NnNjbE45YkYxMXNyVjR1ZnhKYXFtb3V5OE9DMlZ0UVU2NTY4RnhnckVKXzkwU01LZlNZM0dNSUVuSVhKY0NvUHJBcFZYSFhGdjllMTFmbG9reFZmWWFCdzA0ak9lMHcwME5sVEk1OXhsTTkxejdtZUxCUHZrYXc1M0tidlZCdGVFTjRQVXc3Y1VLXzU3QkZ3ZHRaVFkwYU9ONTJn?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:38:55+00:00"
+  },
+  "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/ | https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:39:01+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVRGbmcxd19lREIxTko3TTFxNzV3YmZ4OE1FX2p0V2ZrbkpuYlhoaVJxTENLUkd4djNwb0dYYUdqdVc5U3ZmWE43b1VvOGYtSkpNMzFWM19TcWxCZkgxSVEzVTVwT1czbThSNkl4N1RkejJCb29IVGcwV3dfM3JJOTZxZFJsSDAtV1FUXzFic2o2djZvMzFDRWpCdEYxTWo2Ujg3MmVaTWREa193S1VHRHp0TDJZcFZQQVI0QUEtejNHQdIBygFBVV95cUxQVVI1VVVLdm1WOHYwR2JPbi1uZEdKNy1Pb1BDaUhTbG1zQy1KOHc3NnNjbE45YkYxMXNyVjR1ZnhKYXFtb3V5OE9DMlZ0UVU2NTY4RnhnckVKXzkwU01LZlNZM0dNSUVuSVhKY0NvUHJBcFZYSFhGdjllMTFmbG9reFZmWWFCdzA0ak9lMHcwME5sVEk1OXhsTTkxejdtZUxCUHZrYXc1M0tidlZCdGVFTjRQVXc3Y1VLXzU3QkZ3ZHRaVFkwYU9ONTJn?oc=5 | https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
+   "same": false,
+   "at": "2026-12-31T11:39:07+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5 | https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
+   "same": false,
+   "at": "2026-12-31T11:39:12+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3N4Qm5YUzN1YWt5M2k4S0xqLVFfTW5zaE5MX1hTLWM4ZGd0dl9tSzhtOG5HZi0za29Pbm9hM3hBUFZidlNsOUpJR3hRSzhxd2RSdS1SVEpsUFlFRm1vcGd6ZDZDeDlXdkpIQWROWmxhVDAta1FlZlBZMEZib2xvdXdKUVNEOG5xQTJKY1FhUUYzSzAtbm8wYTVsZw?oc=5 | https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": {
+   "same": false,
+   "at": "2026-12-31T11:39:18+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnZtSzNpYjdRMEpVd0VTSjlKaGlxR2xzYjFJX1dQYXFnN1Nwcy04Q1BFaW9aZ2VDWkNkREJwSFNDZ3U1NG5aT3F3Z1VWMWRjLTd3TmFtdHJkeWVLMl9XM0JTblF4NEpaMm5zQlpTQUNSQVNwWVNjU0l5VWppR2FPc29qY2xmbEFmdFpLcHlUdzNlWGRWU0JYWnFQb9IBoAFBVV95cUxPMVktdUdyS2RUbG9USjlUMDd5SW9hd1o0My0zZ2NscUN2bVBGLWdic2VTekJFbnp6aE9zVnBaSHozM1U0YjBPdXc2Z1JJbFJpeExGNTRMa2xZRUdqSFhCNGdjajJCMUlkNWdyYnE1ZGFoV0phX0trd2lqaHhMaUlCNDNITi12VUFqanYwZWdWZEhia1drMm1tdm5MQTh2c3gw?oc=5 | https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": {
+   "same": false,
+   "at": "2026-12-31T11:39:23+00:00"
+  },
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/ | https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
+   "same": false,
+   "at": "2026-12-31T11:39:30+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5 | https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzFualE2czRXU25yT29qbkRGWG1taGk0bkVOV0w2akIzR21IaWpDcld1dk1YYVJvTEhPeW9QM3ZqNGhTczdwSDlKU0paOTQ3MGNEWU93bFdHWmNCUnZMTW5FWW9tRnRpSHNpZjR3X095M0JoMG84djhUb3lsZVdrcFE4TXFNUFZQWjZ2QmlORjUyTGs?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:39:35+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzFualE2czRXU25yT29qbkRGWG1taGk0bkVOV0w2akIzR21IaWpDcld1dk1YYVJvTEhPeW9QM3ZqNGhTczdwSDlKU0paOTQ3MGNEWU93bFdHWmNCUnZMTW5FWW9tRnRpSHNpZjR3X095M0JoMG84djhUb3lsZVdrcFE4TXFNUFZQWjZ2QmlORjUyTGs?oc=5 | https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVRGbmcxd19lREIxTko3TTFxNzV3YmZ4OE1FX2p0V2ZrbkpuYlhoaVJxTENLUkd4djNwb0dYYUdqdVc5U3ZmWE43b1VvOGYtSkpNMzFWM19TcWxCZkgxSVEzVTVwT1czbThSNkl4N1RkejJCb29IVGcwV3dfM3JJOTZxZFJsSDAtV1FUXzFic2o2djZvMzFDRWpCdEYxTWo2Ujg3MmVaTWREa193S1VHRHp0TDJZcFZQQVI0QUEtejNHQdIBygFBVV95cUxQVVI1VVVLdm1WOHYwR2JPbi1uZEdKNy1Pb1BDaUhTbG1zQy1KOHc3NnNjbE45YkYxMXNyVjR1ZnhKYXFtb3V5OE9DMlZ0UVU2NTY4RnhnckVKXzkwU01LZlNZM0dNSUVuSVhKY0NvUHJBcFZYSFhGdjllMTFmbG9reFZmWWFCdzA0ak9lMHcwME5sVEk1OXhsTTkxejdtZUxCUHZrYXc1M0tidlZCdGVFTjRQVXc3Y1VLXzU3QkZ3ZHRaVFkwYU9ONTJn?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:39:40+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5 | https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzFualE2czRXU25yT29qbkRGWG1taGk0bkVOV0w2akIzR21IaWpDcld1dk1YYVJvTEhPeW9QM3ZqNGhTczdwSDlKU0paOTQ3MGNEWU93bFdHWmNCUnZMTW5FWW9tRnRpSHNpZjR3X095M0JoMG84djhUb3lsZVdrcFE4TXFNUFZQWjZ2QmlORjUyTGs?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:39:44+00:00"
+  },
+  "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/ | https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzFualE2czRXU25yT29qbkRGWG1taGk0bkVOV0w2akIzR21IaWpDcld1dk1YYVJvTEhPeW9QM3ZqNGhTczdwSDlKU0paOTQ3MGNEWU93bFdHWmNCUnZMTW5FWW9tRnRpSHNpZjR3X095M0JoMG84djhUb3lsZVdrcFE4TXFNUFZQWjZ2QmlORjUyTGs?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:39:49+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzFualE2czRXU25yT29qbkRGWG1taGk0bkVOV0w2akIzR21IaWpDcld1dk1YYVJvTEhPeW9QM3ZqNGhTczdwSDlKU0paOTQ3MGNEWU93bFdHWmNCUnZMTW5FWW9tRnRpSHNpZjR3X095M0JoMG84djhUb3lsZVdrcFE4TXFNUFZQWjZ2QmlORjUyTGs?oc=5 | https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
+   "same": false,
+   "at": "2026-12-31T11:39:55+00:00"
+  },
+  "https://9to5mac.com/2026/12/30/happy-hour-623/ | https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHg5NkxhNERCRWZTdTcxVGZ5d2ppN3J5Z0VoeHFaU09TckJ4R29mdm1xYkpkZndaUUdzREppcGFIUHFFVjJHZEJYVWQ5SlRaXzRaaFkxV1VyUTFZV3hPVkVnaEtGV0hGazVhZjR1VXlkWmgtbjBaQWtGOFF6VzRkTmR2Vmx2SVFNbTJv?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:40:00+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5 | https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": {
+   "same": true,
+   "at": "2026-12-31T11:40:06+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVh1LWZaLXRsXy1aNkhCQ2xKeS1YTGF5SkJ0Nzk4VzFyQVV1bE1VQjBaX3FOVkd4ZzZMQTFLOTNWeGdJaEw0a2RvTmtqUl9SODB4cl9iQ1BpY1ZlTTFRd3RQNjdHMTItS05MbzdyYktUbmJSeVMxSEVYbUd3ZFZNLWo1QndvZ3FjVDFNdzNrRmVIdEtRZE1RcDdfOERGM1dOaEZxNHF0S3U2SmFVZVBvaW8ycmx0WHduSlBGclhqQ2dxVEwtSkhPcGZQd2R6eXFxQ2xINENkTzlVWVZGRzdnZzU2NzdLdG1GVHc?oc=5 | https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHg5NkxhNERCRWZTdTcxVGZ5d2ppN3J5Z0VoeHFaU09TckJ4R29mdm1xYkpkZndaUUdzREppcGFIUHFFVjJHZEJYVWQ5SlRaXzRaaFkxV1VyUTFZV3hPVkVnaEtGV0hGazVhZjR1VXlkWmgtbjBaQWtGOFF6VzRkTmR2Vmx2SVFNbTJv?oc=5": {
+   "same": false,
+   "at": "2026-12-31T11:40:11+00:00"
+  },
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/ | https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/": {
+   "same": false,
+   "at": "2026-12-31T11:40:17+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVRGbmcxd19lREIxTko3TTFxNzV3YmZ4OE1FX2p0V2ZrbkpuYlhoaVJxTENLUkd4djNwb0dYYUdqdVc5U3ZmWE43b1VvOGYtSkpNMzFWM19TcWxCZkgxSVEzVTVwT1czbThSNkl4N1RkejJCb29IVGcwV3dfM3JJOTZxZFJsSDAtV1FUXzFic2o2djZvMzFDRWpCdEYxTWo2Ujg3MmVaTWREa193S1VHRHp0TDJZcFZQQVI0QUEtejNHQdIBygFBVV95cUxQVVI1VVVLdm1WOHYwR2JPbi1uZEdKNy1Pb1BDaUhTbG1zQy1KOHc3NnNjbE45YkYxMXNyVjR1ZnhKYXFtb3V5OE9DMlZ0UVU2NTY4RnhnckVKXzkwU01LZlNZM0dNSUVuSVhKY0NvUHJBcFZYSFhGdjllMTFmbG9reFZmWWFCdzA0ak9lMHcwME5sVEk1OXhsTTkxejdtZUxCUHZrYXc1M0tidlZCdGVFTjRQVXc3Y1VLXzU3QkZ3ZHRaVFkwYU9ONTJn?oc=5 | https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/": {
+   "same": false,
+   "at": "2026-12-31T11:40:22+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5 | https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/": {
+   "same": false,
+   "at": "2026-12-31T11:40:27+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzFualE2czRXU25yT29qbkRGWG1taGk0bkVOV0w2akIzR21IaWpDcld1dk1YYVJvTEhPeW9QM3ZqNGhTczdwSDlKU0paOTQ3MGNEWU93bFdHWmNCUnZMTW5FWW9tRnRpSHNpZjR3X095M0JoMG84djhUb3lsZVdrcFE4TXFNUFZQWjZ2QmlORjUyTGs?oc=5 | https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/": {
+   "same": false,
+   "at": "2026-12-31T11:40:32+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVRGbmcxd19lREIxTko3TTFxNzV3YmZ4OE1FX2p0V2ZrbkpuYlhoaVJxTENLUkd4djNwb0dYYUdqdVc5U3ZmWE43b1VvOGYtSkpNMzFWM19TcWxCZkgxSVEzVTVwT1czbThSNkl4N1RkejJCb29IVGcwV3dfM3JJOTZxZFJsSDAtV1FUXzFic2o2djZvMzFDRWpCdEYxTWo2Ujg3MmVaTWREa193S1VHRHp0TDJZcFZQQVI0QUEtejNHQdIBygFBVV95cUxQVVI1VVVLdm1WOHYwR2JPbi1uZEdKNy1Pb1BDaUhTbG1zQy1KOHc3NnNjbE45YkYxMXNyVjR1ZnhKYXFtb3V5OE9DMlZ0UVU2NTY4RnhnckVKXzkwU01LZlNZM0dNSUVuSVhKY0NvUHJBcFZYSFhGdjllMTFmbG9reFZmWWFCdzA0ak9lMHcwME5sVEk1OXhsTTkxejdtZUxCUHZrYXc1M0tidlZCdGVFTjRQVXc3Y1VLXzU3QkZ3ZHRaVFkwYU9ONTJn?oc=5 | https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": {
+   "same": false,
+   "at": "2026-12-31T11:40:38+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5 | https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": {
+   "same": false,
+   "at": "2026-12-31T11:40:43+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzFualE2czRXU25yT29qbkRGWG1taGk0bkVOV0w2akIzR21IaWpDcld1dk1YYVJvTEhPeW9QM3ZqNGhTczdwSDlKU0paOTQ3MGNEWU93bFdHWmNCUnZMTW5FWW9tRnRpSHNpZjR3X095M0JoMG84djhUb3lsZVdrcFE4TXFNUFZQWjZ2QmlORjUyTGs?oc=5 | https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": {
+   "same": false,
+   "at": "2026-12-31T11:40:48+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5 | https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": {
+   "same": true,
+   "at": "2026-12-31T11:40:53+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVRGbmcxd19lREIxTko3TTFxNzV3YmZ4OE1FX2p0V2ZrbkpuYlhoaVJxTENLUkd4djNwb0dYYUdqdVc5U3ZmWE43b1VvOGYtSkpNMzFWM19TcWxCZkgxSVEzVTVwT1czbThSNkl4N1RkejJCb29IVGcwV3dfM3JJOTZxZFJsSDAtV1FUXzFic2o2djZvMzFDRWpCdEYxTWo2Ujg3MmVaTWREa193S1VHRHp0TDJZcFZQQVI0QUEtejNHQdIBygFBVV95cUxQVVI1VVVLdm1WOHYwR2JPbi1uZEdKNy1Pb1BDaUhTbG1zQy1KOHc3NnNjbE45YkYxMXNyVjR1ZnhKYXFtb3V5OE9DMlZ0UVU2NTY4RnhnckVKXzkwU01LZlNZM0dNSUVuSVhKY0NvUHJBcFZYSFhGdjllMTFmbG9reFZmWWFCdzA0ak9lMHcwME5sVEk1OXhsTTkxejdtZUxCUHZrYXc1M0tidlZCdGVFTjRQVXc3Y1VLXzU3QkZ3ZHRaVFkwYU9ONTJn?oc=5 | https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/": {
+   "same": false,
+   "at": "2026-12-31T11:40:59+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5 | https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/": {
+   "same": false,
+   "at": "2026-12-31T11:41:05+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzFualE2czRXU25yT29qbkRGWG1taGk0bkVOV0w2akIzR21IaWpDcld1dk1YYVJvTEhPeW9QM3ZqNGhTczdwSDlKU0paOTQ3MGNEWU93bFdHWmNCUnZMTW5FWW9tRnRpSHNpZjR3X095M0JoMG84djhUb3lsZVdrcFE4TXFNUFZQWjZ2QmlORjUyTGs?oc=5 | https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/": {
+   "same": false,
+   "at": "2026-12-31T11:41:10+00:00"
   }
  }
 }
