@@ -1,16 +1,25 @@
 {
-  "updated": "2027-01-01T12:45:31+00:00",
-  "next_update": "2027-01-01T14:17:00+00:00",
+  "updated": "2027-01-01T15:01:09+00:00",
+  "next_update": "2027-01-01T16:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "blurb": "You were sending your local code and project files to OpenAI's servers even when you tried to opt out of data collection.",
+      "title": "ChatGPT Mac app sent local code to OpenAI even with privacy settings switched off",
+      "blurb": "Your local code and project files were being sent to OpenAI's servers even when you tried to keep things private. They have since turned off this feature.",
       "tag": "Privacy",
       "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
-      "published": "2027-01-01T09:01:47+00:00"
+      "source": "Arageek",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLWxtdnh6SUVsRHk1bElNVW5LRHdwSWowaFdURy1YWTRIOWFjWnZNbkFEU1MxUEk1RTNybDFBN3FFdXpnNXpPU2pRdkpSVzJoQXRHVHZZcXhnd0kyRk9JclRrX0gtc0hYbXNJcDQtREIyWHVINTVaQXBjZmdkemlqbFVnQUpGaUNMWlBacVZBdTBrdXFmU0sxamgtR3lGZjluckd4Qzk1Sm9VaW44?oc=5",
+      "published": "2027-01-01T11:25:08+00:00"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "blurb": "New rules are coming to limit online mental health risks, deepfakes, and how AI companies operate. You should watch for changes to social media and AI tools.",
+      "tag": "Rules",
+      "impact": 3,
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "published": "2027-01-01T13:00:00+00:00"
     },
     {
       "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
@@ -22,13 +31,13 @@
       "published": "2027-01-01T08:01:11+00:00"
     },
     {
-      "title": "Google hacked: Code stolen from two Gemini models",
-      "blurb": "Your data might be at risk because code from Google's Gemini AI models was stolen in a cyber-attack.",
-      "tag": "Privacy",
+      "title": "Man Turns to ChatGPT for Help as Traffickers Attempt to Sell Him for $15,000",
+      "blurb": "You can use AI tools like ChatGPT for help when you are in danger. This shows how people are using AI in real-life situations.",
+      "tag": "Safety",
       "impact": 2,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
-      "published": "2026-12-31T20:08:40+00:00"
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ0pIb3g4XzJMdDRoalVuOHVCTS1FVzlHZFU3NjNEMVYwSER3akpBRnhkVFNIOTEwN3dWQ2pKdW1jYXVvTFpMaG5lNEFoclZqZ2l5VlpvQkxOa2lvRUUxejhRMVBFSkJSWHlNN0E0STFHVW54cXdaOUw1Qko4WnVuZHVIbXBNYVpISXZwcjlkR29WYlhFVEE?oc=5",
+      "published": "2027-01-01T13:00:43+00:00"
     },
     {
       "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
@@ -40,22 +49,22 @@
       "published": "2026-12-31T22:05:48+00:00"
     },
     {
-      "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
-      "blurb": "If you have Ultra subscribers, you can try Grok 5 beta now, which responds about 60% faster than before.",
-      "tag": "Apps",
+      "title": "Google hacked: Code stolen from two Gemini models",
+      "blurb": "Your data might be at risk because code from Google's Gemini AI models was stolen in a cyber-attack.",
+      "tag": "Privacy",
       "impact": 2,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
-      "published": "2026-12-31T20:58:52+00:00"
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
+      "published": "2026-12-31T20:08:40+00:00"
     },
     {
-      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
-      "blurb": "If you pay for more iCloud storage, you will get new AI features for your HomeKit cameras in iOS 27.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
-      "published": "2026-12-31T16:07:38+00:00"
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "blurb": "You can test a new AI model, Grok 5, which is being used for coding and engineering tasks on SpaceX's platform.",
+      "tag": "Work",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "published": "2027-01-01T13:23:51+00:00"
     },
     {
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
@@ -67,15 +76,6 @@
       "published": "2027-01-01T12:00:59+00:00"
     },
     {
-      "title": "Krewe of Gemini to kick off Mardi Gras with 12th Night Celebration",
-      "blurb": "This news is about a local event and does not affect your daily life or technology.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "KTALnews.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlBOYU5tMkd6UGdBb2xEX1laMWF4azJuLThVTVNDNnBnSEJiS2tiTjZ6VU1pUE52dW1iQnZFTHZpLTdyRHVUNGE2QVUxWDA3VEtMODFyTDhVVk1iR2ZDMlpMZzFQNTJrSG5PVElXV094VG5UeE1zcmRnSEFyNTNqaFYxV1BGaTJjM0dULUVMWlM1Yk9WVENJ0gGcAUFVX3lxTFBuU1RFLS04aUc4MUNLNWpZTlBrSGd3QXFTTTRaYzY2a0pvU1ZMVkphNFhMbUt3Sm0wMVUzeG1UMUpjem93dTBqVGRNZHN4TXlHdE1Xc2thREY3bGlCREpSY05ZeGtNNUdkLXZnSGJZOUhWbzJYdnFhRm4wZ21pMlFac3ZDeDJhMkFpbzI5dWZZeThGd0JHTGR2cWE2Uw?oc=5",
-      "published": "2027-01-01T12:00:00+00:00"
-    },
-    {
       "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft",
       "blurb": "You should know that Anthropic is making security a top focus after hackers tried to steal its AI code. This means they are prioritizing protection for their systems.",
       "tag": "Safety",
@@ -83,6 +83,24 @@
       "source": "CyberSecurityNews",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5T0VIT3VKODEtcDNuajRKZmZubDFHZ19ERVJBQVVUdFBSSnFmMGVrcmp1V2RUTVpITGVqNUgyR09QM0MzTVB2QjZPSk94YlRtaUlZWGYtakVBeUtfTllWRzA1cFAxVzBH0gFuQVVfeXFMUFFmMkRIWlJLYUpyUEUydU8wSUo5SmhJV2w1VlVuWXdmOGFfNG1EaU1mMDNRb2ZpMER4eXRsTkJSRWx6QllVekp0SnB0ZENWeGpRSXR4QjNJQTR1Z2UycHQzQ01QQXpta1R5OGs1RlE?oc=5",
       "published": "2027-01-01T04:33:49+00:00"
+    },
+    {
+      "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
+      "blurb": "The headline raises questions about the risks involved in stealing Google's most advanced AI. It doesn't detail any immediate changes for you.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUZ3LXB5TjhPSXFkcnVNaFpxQ2FoZUo0VGJpVlN1YmJ4bkVLUjdtMVlGd2F6US1WWXloaDZZeEN4Vmt0U1Y1RXZtcHoxVHhoMkJIcmhkSzRIRW05a21BU04wZVVSMXRUQVEzTC0xamRvMHF3X1FMX0dxNzdaUTBjZ1U3VTlSRXljUWNEcXp2cGxrTi1HRWNvbjVtZkN2Ny1qVXI5ZFZxMkRjWEw5aXd4dldfVDg3UQ?oc=5",
+      "published": "2027-01-01T14:33:31+00:00"
+    },
+    {
+      "title": "Krewe of Gemini to kick off Mardi Gras with 12th Night Celebration",
+      "blurb": "This news is about a local event and does not affect your daily life or technology.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "KTALnews.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlBOYU5tMkd6UGdBb2xEX1laMWF4azJuLThVTVNDNnBnSEJiS2tiTjZ6VU1pUE52dW1iQnZFTHZpLTdyRHVUNGE2QVUxWDA3VEtMODFyTDhVVk1iR2ZDMlpMZzFQNTJrSG5PVElXV094VG5UeE1zcmRnSEFyNTNqaFYxV1BGaTJjM0dULUVMWlM1Yk9WVENJ0gGcAUFVX3lxTFBuU1RFLS04aUc4MUNLNWpZTlBrSGd3QXFTTTRaYzY2a0pvU1ZMVkphNFhMbUt3Sm0wMVUzeG1UMUpjem93dTBqVGRNZHN4TXlHdE1Xc2thREY3bGlCREpSY05ZeGtNNUdkLXZnSGJZOUhWbzJYdnFhRm4wZ21pMlFac3ZDeDJhMkFpbzI5dWZZeThGd0JHTGR2cWE2Uw?oc=5",
+      "published": "2027-01-01T12:00:00+00:00"
     },
     {
       "title": "FCC grants second approval for an orbital AI data center",
@@ -94,15 +112,6 @@
       "published": "2027-01-01T03:39:33+00:00"
     },
     {
-      "title": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027",
-      "blurb": "New rules about AI are coming to Colorado rideshare companies, but these changes won't affect you until 2027.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Colorado Newsline",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdXpnMlVXRHR4S3Y0ajMtSlhIR0NDc2NaUDRtZWpqNWxBcU1KQ3N2WDhDdk9YUEt1UmZjYUdSZGtJTUVISmh6UG01WUp0ekFzVHc3aVBuZEF5MmtxWDV3djRuMUxKOXhENUZtcmNlMmk?oc=5",
-      "published": "2027-01-01T11:07:17+00:00"
-    },
-    {
       "title": "ChatGPT, Gemini, Claude: How to make your limit last",
       "blurb": "You can learn tips on how to get the most out of your current usage limits for AI tools like ChatGPT, Gemini, and Claude.",
       "tag": "Apps",
@@ -112,22 +121,31 @@
       "published": "2027-01-01T09:10:00+00:00"
     },
     {
-      "title": "What the global economy will look like in 2027, the year of reckoning for artificial intelligence",
-      "blurb": "You should watch how AI is expected to change the global economy by 2027. This suggests big shifts are coming for how things work.",
-      "tag": "Money",
+      "title": "This little-known warning kept me from ruining my wet Pixel",
+      "blurb": "You might learn a specific tip to protect your wet Pixel phone. The headline doesn't give details on how this affects you.",
+      "tag": "Phones",
       "impact": 1,
-      "source": "EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWi04R0lpbnYzMXlQRy1RV2dETEk3VEVKa1VtanFiR05VVXlYdkIybHRQR0dMUjd6RTI5YzlsSHlYX01HQXNDOTh1Q19EemRkVC1Oc19vN0RJcXF2d0lFTndGMlRrWmdOT3A2ejV6Zi1IYXp6c05oRTdSR2pScm43OHdEYTFYMGJQakxLb3haV29UZ2tJM2NJTDRqYi1uamtoTGdVRzBYVWl1cGd1NVViZVZDakJkVHNQNHZpZkE2dWwtZTlSM1pEVS1TNkRORHlyZzh5T01XV21rTVlDckQ1NEswdm50Z1F6ZGpSZTRSRVl6QdIBhgJBVV95cUxPRDZ0R2xJRXNaRF8yTGZybV9QOTRMWHluTVllOVg3Tm1WUGhLbDlVZUJWOUgtdnNZQXIwbllxN0g0cXhPUFZFUTkyQVNZQWZ4dDJUcGhWb1lnV2l0aWFDT2lTNEtJVWFpOEx0OWxSQnJsdW9WRlBRWEhveHA1c2J0SndHT0FQWElVdzNFelRMRHVvdHhFN2dDNV9fVTdVTmxNQ1RPMkoyWXZ1TnIxbk4tSVQ5MjdQbDY1YzFBRTF5LTVkT0lmVEhyNXY1LTJvY1dac3JmV2pxX0lPNm5yZ2NNaWdYaXBIdGVGel9ScklqOWVCYl9qczBUSm5vakRZWTU0RVExXzRn?oc=5",
-      "published": "2027-01-01T11:17:26+00:00"
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUExpajlfWlNvVGJFSGpLTGlTSWFKQWhVWnVFTDlqQndvZW9JbGdOSFFrc05MV0daa1dWNmwxOGJuSXB1UmE1Ykd0djhwTXc0ZVRyeGRGM3BXV2lJV1lsN0UzTFFaTFVDMTVidGZpLVJsQU9EaVVNdnpQVTFsdm00eFJUdHo4NUxpUHdqZllHUl92X0pD?oc=5",
+      "published": "2027-01-01T13:00:17+00:00"
     },
     {
-      "title": "Data Science, Analytics, and Artificial Intelligence",
-      "blurb": "This headline is too general to tell you what changes for you right now.",
-      "tag": "Research",
+      "title": "AI Agents in 2027: How Artificial Intelligence Could Handle Everyday Tasks For You",
+      "blurb": "In the future, AI agents might handle your daily tasks for you. This suggests a shift in how you manage your everyday life.",
+      "tag": "Home",
       "impact": 1,
-      "source": "JPT Homepage",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5",
-      "published": "2027-01-01T06:05:06+00:00"
+      "source": "Mashable India",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTlDSTJaZTJGdkhDTmQ2cUFFa1QyaGYwLXhjWkIwb3ZXUTQ0M256dmNsLWlkZl8wTVFZeGpybnZjRmFtOFNpcGp0VUNGRjZzYzFWVmxqTHo5YzI3Tkk0QTNDalBiNkhvdVUxaW8zLTVfQ2F3STFvRm1TM1BzQmlGQ1I1WkJxb0JXOEk4b1FDZjFoSWp2Mldxa2taNW9kVUN1M1VORVphMkw5QnZ3TUFVYW15QVVOdGRn?oc=5",
+      "published": "2027-01-01T12:25:34+00:00"
+    },
+    {
+      "title": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027",
+      "blurb": "New rules about AI are coming to Colorado rideshare companies, but these changes won't affect you until 2027.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Colorado Newsline",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdXpnMlVXRHR4S3Y0ajMtSlhIR0NDc2NaUDRtZWpqNWxBcU1KQ3N2WDhDdk9YUEt1UmZjYUdSZGtJTUVISmh6UG01WUp0ekFzVHc3aVBuZEF5MmtxWDV3djRuMUxKOXhENUZtcmNlMmk?oc=5",
+      "published": "2027-01-01T11:07:45+00:00"
     },
     {
       "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence",
@@ -139,31 +157,22 @@
       "published": "2027-01-01T10:00:00+00:00"
     },
     {
-      "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
-      "blurb": "You should watch how this legal dispute affects the future of AI tools and data access.",
-      "tag": "Rules",
+      "title": "When Artificial Intelligence Enters the Marketplace",
+      "blurb": "This headline suggests AI is becoming available for you to use. More information is needed to explain what that means for your daily life.",
+      "tag": "Research",
       "impact": 1,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
-      "published": "2026-12-31T20:27:31+00:00"
+      "source": "God's World News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFZBbVpTVFlqUlI3UXpGemVKSFp1Q1ZrZ0dvRy13Z0pqZm5YeWR5NzFnZU53YjJ3ejNjc0hYVWtfYk1Ta2drdkRZY1JOemNFejdVYkpvanlnSnViTWpQN2pXOUNSTnFQNnRrY1lNZG42Y0pEWGZ3V2tOLWNnYmhPX0loVFNqVU5NVllpUA?oc=5",
+      "published": "2027-01-01T09:00:00+00:00"
     },
     {
-      "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
-      "blurb": "You might find that AI tools are being used in unexpected ways, even in dangerous situations.",
-      "tag": "Safety",
+      "title": "What the global economy will look like in 2027, the year of reckoning for artificial intelligence",
+      "blurb": "You should watch how AI is expected to change the global economy by 2027. This suggests big shifts are coming for how things work.",
+      "tag": "Money",
       "impact": 1,
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlhnWFpMSDZJS1NRcV9uMlNpVnN2dGFMaDlKS0xZY25ZNE50UEVhSGJ3TG5pdEluUHdxWkticWI3bGZMZC1GQjJBSV8xUVlyMFhJbTBlX0ZuY3UyaUR5ekFPdHp5Z3ZOWkFnWW82R0JVYWtKZjdzV3lPN1l0bmxYc2wyQ3RrNm9POFozbUVEenlqZHB4b2RTYjJkNUVZM1FQeEg3clhR?oc=5",
-      "published": "2026-12-31T20:27:00+00:00"
-    },
-    {
-      "title": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands.",
-      "blurb": "This piece discusses how to keep human control in government as AI becomes more powerful. It focuses on the future of self-governance.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "The Fulcrum",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5",
-      "published": "2027-01-01T07:30:00+00:00"
+      "source": "EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWi04R0lpbnYzMXlQRy1RV2dETEk3VEVKa1VtanFiR05VVXlYdkIybHRQR0dMUjd6RTI5YzlsSHlYX01HQXNDOTh1Q19EemRkVC1Oc19vN0RJcXF2d0lFTndGMlRrWmdOT3A2ejV6Zi1IYXp6c05oRTdSR2pScm43OHdEYTFYMGJQakxLb3haV29UZ2tJM2NJTDRqYi1uamtoTGdVRzBYVWl1cGd1NVViZVZDakJkVHNQNHZpZkE2dWwtZTlSM1pEVS1TNkRORHlyZzh5T01XV21rTVlDckQ1NEswdm50Z1F6ZGpSZTRSRVl6QdIBhgJBVV95cUxPRDZ0R2xJRXNaRF8yTGZybV9QOTRMWHluTVllOVg3Tm1WUGhLbDlVZUJWOUgtdnNZQXIwbllxN0g0cXhPUFZFUTkyQVNZQWZ4dDJUcGhWb1lnV2l0aWFDT2lTNEtJVWFpOEx0OWxSQnJsdW9WRlBRWEhveHA1c2J0SndHT0FQWElVdzNFelRMRHVvdHhFN2dDNV9fVTdVTmxNQ1RPMkoyWXZ1TnIxbk4tSVQ5MjdQbDY1YzFBRTF5LTVkT0lmVEhyNXY1LTJvY1dac3JmV2pxX0lPNm5yZ2NNaWdYaXBIdGVGel9ScklqOWVCYl9qczBUSm5vakRZWTU0RVExXzRn?oc=5",
+      "published": "2027-01-01T11:17:26+00:00"
     },
     {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -173,15 +182,6 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "published": "2026-12-31T18:30:00+00:00"
-    },
-    {
-      "title": "Opinion: Artificial Education (AE), Not Artificial Intelligence (AI)",
-      "blurb": "This piece suggests a specific way to think about AI in learning. It offers a viewpoint on how education might evolve.",
-      "tag": "School",
-      "impact": 1,
-      "source": "Minneapolis Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHVmUWlVWkZRWUtEZnpoYmd4VTBwcGM5Y2haSi1MZEJiNVpvRnVQX2dLbG90MFlQMERqWi1Ha2MtbUppalZuZkc5Y3YxVXNfTnY1Z2otSzhOV3o0MU1sb213ZkRTdDFuZ2drWTQ1SVpjeHBzQ3NJaVFPWGpsZnpHbXBhX20zYVBWTHF6V3ZoZHgybG5GaFVZ?oc=5",
-      "published": "2027-01-01T10:00:07+00:00"
     }
   ]
 }
