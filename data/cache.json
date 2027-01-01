@@ -2,60 +2,6 @@
  "version": 1,
  "model": "gemma4:e4b-it-qat",
  "blurbs": {
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYjB2N1o1aTFLOUR5MTE3MTMteXUwNlRqU1lOVVljUmd1RmdiNGE0REFPUFhKZzRWek1KZV9hU01kRUJ5RThmejJLd21QazNMajNuMUhpNHZtalduX19uYm9TUkRYRGdaOVRHd05XYWNrVG9LSTdtMVVZRXlKN19yOUxSd0ZuTVZyeHc?oc=5": {
-   "blurb": "Google is adding new protections to its AI models to stop them from helping hackers break common encryption methods.",
-   "tag": "Safety",
-   "impact": 1,
-   "at": "2026-12-28T00:02:15+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnpKaWc4Qk1OdU9ZM18zaE9CRE00V1FkYjVLNUYxbVJpbkdtSFdNYVYwQUp4alhDR2RGU1d2NWRZdFhfRzZ0ZmVCZXVZVTM0RHFackV4aTNpd0IzZmtTczYzNjZOMDVWQlZrNW1iT201cTZ3Qk5uSWs4NnZ0a285NjBQcEdEdDZ0NzZ6ZkdUVlhyaXRVN0JvVmtjaVNONmc?oc=5": {
-   "blurb": "This article shares how to manage different AI tools like Claude, ChatGPT, and Gemini while keeping your conversation history organized.",
-   "tag": "Apps",
-   "impact": 1,
-   "at": "2026-12-28T00:02:33+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5": {
-   "blurb": "You can now control 32 functions in the Polestar 4 using hands-free commands from Google Gemini.",
-   "tag": "Cars",
-   "impact": 2,
-   "at": "2026-12-28T00:02:51+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVJRlRPOUFNcmdmZk0xT0tqWjhXazRLV2UyRFluWHdvYkRSUW5oTVgtUmtXZmdXR2RqTmcySGhvNGhGR1ZFR1dSRGx6NG5ISGo4Z0pDUGN4ak5JRzZ0a2syN2FyRkpFbkkxb1FlUXJ3SWstYWpyalFuWko2X1MyNElpd3BpVUZseGM4RWZ4dUJ0VFp5bDhDTVEtamJSTUFYOVZXR2lR?oc=5": {
-   "blurb": "This suggests that some jobs vulnerable to AI might already be in decline before tools like ChatGPT became widely available.",
-   "tag": "Work",
-   "impact": 2,
-   "at": "2026-12-28T00:03:08+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdklJS0oxZHhVbW1qVTg1MXhUbW1XYnI0cHZ6MXQ5cWZoeDY1R1NudW9hMVdHQXE4blZiaUZBcUhuRXV4NWc4ZGZmUERYNHBDdjJVdGhsTDVBYmZzSzJna2JWQlVMNlN5a1hYV19qS0IyandrWmxQTnltR1htQ1NudzJ0S1pkY1VUUTVEaWVzdEVmaWNUdk9jS202a1UwdkwtWkNQRzJxaTAtZVFuMDJRWlRzS2JHWGFPRGQ3M1gwaTJ3cXVVOEpZ?oc=5": {
-   "blurb": "You can now use a team workspace for AI agents within ChatGPT and Claude. This is a new tool for organizing AI work.",
-   "tag": "Work",
-   "impact": 1,
-   "at": "2026-12-28T00:03:27+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5": {
-   "blurb": "You might get a music player built right into ChatGPT soon. This could change how you use the app.",
-   "tag": "Apps",
-   "impact": 2,
-   "at": "2026-12-28T00:03:44+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5": {
-   "blurb": "You should watch how AI tools might change the legal profession and the value of a college education.",
-   "tag": "Work",
-   "impact": 2,
-   "at": "2026-12-28T00:04:02+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSTE2aE5LZ2k0WGhZZThwcUZkM1A4OXlOQWJWeGVIc2dpVXo3QXYycUdlSnc0UkVrLVNEcGVtRlpCRkdVOEdQMl80WkVoT0NfbEg2Y21kQ2lCbm1jWFl3cUIzbWNUQi1CRGowemdSZnFrOWhwLXFlN0ZPUXBvQQ?oc=5": {
-   "blurb": "You might find that a different AI assistant, Claude, is more direct in its responses compared to ChatGPT. This could change how you interact with AI tools.",
-   "tag": "Apps",
-   "impact": 2,
-   "at": "2026-12-28T00:04:21+00:00"
-  },
-  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": {
-   "blurb": "You should watch how trade rules affect global tensions regarding computer chips and Taiwan.",
-   "tag": "Rules",
-   "impact": 1,
-   "at": "2026-12-28T00:04:39+00:00"
-  },
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzgyTEdDRUZrWFpfMzVnWU5leDVnUktjOFA1dE9xcEFVVExqU2taOGwxX1JsUVcyVVowR3JTcnlwZzF4VGNlYk9DLXJ5enZmc0lOcmRGaGh5Q3hDbDYtUUJ2Sk9DdmFxMHc3MVJNTE5jMy1GcjR0UmZRdTNuYXVod3kxOThfOVJhVFB2Z0t3?oc=5": {
    "blurb": "You should check your ChatGPT security settings to keep your information safe when using the service.",
    "tag": "Privacy",
@@ -1669,133 +1615,21 @@
    "tag": "Apps",
    "impact": 2,
    "at": "2026-12-31T23:09:50+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DclNxSE9IbGI1QS0wSzNrNWdLTEFuS3BPTkhmNHVrWmp3Z0lnV01QOGdUelE0UXhUTWxfSUhpWE95ZDJoX3lXS1ZlZUIyLVZtNFlZT0NaMW5XNE9XeHlj?oc=5": {
+   "blurb": "If you use AI tools built on Google's Gemini Flash, your monthly costs could increase significantly.",
+   "tag": "Money",
+   "impact": 1,
+   "at": "2027-01-01T01:15:18+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHhMNFpNUXhRM1BHY3d1VmJJTGJ0MXRBa2hjTW1SckZsZlhpZ2d0UjVkSGtGZEozZTYxWl93Y0xva3R3YUhVM0ZVbWlfcTB1aXpOU3hheDZzakhtQ3E5Wks2ajkwRktMcnZqbnBCVWtwZHRFdHlYOEtkVmRMMFVTVlgyUXVLN1RpR0dJS2FadTVUUGZEWTJYbkozbzhIcGI0VEhTLUtNcnFGcHlhT1VYd1FGLUFfZFluYndBc3VtQWtzVGlCUm10QzRUZ0JpQQ?oc=5": {
+   "blurb": "AI is being used to predict the winner of a specific sports league in 2027. This doesn't change anything for you right now.",
+   "tag": "Research",
+   "impact": 1,
+   "at": "2027-01-01T01:15:38+00:00"
   }
  },
  "same": {
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5 | https://news.google.com/rss/articles/CBMiigFBVV95cUxNYjB2N1o1aTFLOUR5MTE3MTMteXUwNlRqU1lOVVljUmd1RmdiNGE0REFPUFhKZzRWek1KZV9hU01kRUJ5RThmejJLd21QazNMajNuMUhpNHZtalduX19uYm9TUkRYRGdaOVRHd05XYWNrVG9LSTdtMVVZRXlKN19yOUxSd0ZuTVZyeHc?oc=5": {
-   "same": false,
-   "at": "2026-12-27T23:59:27+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVJRlRPOUFNcmdmZk0xT0tqWjhXazRLV2UyRFluWHdvYkRSUW5oTVgtUmtXZmdXR2RqTmcySGhvNGhGR1ZFR1dSRGx6NG5ISGo4Z0pDUGN4ak5JRzZ0a2syN2FyRkpFbkkxb1FlUXJ3SWstYWpyalFuWko2X1MyNElpd3BpVUZseGM4RWZ4dUJ0VFp5bDhDTVEtamJSTUFYOVZXR2lR?oc=5 | https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/": {
-   "same": false,
-   "at": "2026-12-27T23:59:32+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdklJS0oxZHhVbW1qVTg1MXhUbW1XYnI0cHZ6MXQ5cWZoeDY1R1NudW9hMVdHQXE4blZiaUZBcUhuRXV4NWc4ZGZmUERYNHBDdjJVdGhsTDVBYmZzSzJna2JWQlVMNlN5a1hYV19qS0IyandrWmxQTnltR1htQ1NudzJ0S1pkY1VUUTVEaWVzdEVmaWNUdk9jS202a1UwdkwtWkNQRzJxaTAtZVFuMDJRWlRzS2JHWGFPRGQ3M1gwaTJ3cXVVOEpZ?oc=5 | https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/": {
-   "same": false,
-   "at": "2026-12-27T23:59:37+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVJRlRPOUFNcmdmZk0xT0tqWjhXazRLV2UyRFluWHdvYkRSUW5oTVgtUmtXZmdXR2RqTmcySGhvNGhGR1ZFR1dSRGx6NG5ISGo4Z0pDUGN4ak5JRzZ0a2syN2FyRkpFbkkxb1FlUXJ3SWstYWpyalFuWko2X1MyNElpd3BpVUZseGM4RWZ4dUJ0VFp5bDhDTVEtamJSTUFYOVZXR2lR?oc=5 | https://news.google.com/rss/articles/CBMixwFBVV95cUxOdklJS0oxZHhVbW1qVTg1MXhUbW1XYnI0cHZ6MXQ5cWZoeDY1R1NudW9hMVdHQXE4blZiaUZBcUhuRXV4NWc4ZGZmUERYNHBDdjJVdGhsTDVBYmZzSzJna2JWQlVMNlN5a1hYV19qS0IyandrWmxQTnltR1htQ1NudzJ0S1pkY1VUUTVEaWVzdEVmaWNUdk9jS202a1UwdkwtWkNQRzJxaTAtZVFuMDJRWlRzS2JHWGFPRGQ3M1gwaTJ3cXVVOEpZ?oc=5": {
-   "same": false,
-   "at": "2026-12-27T23:59:41+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5 | https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/": {
-   "same": false,
-   "at": "2026-12-27T23:59:46+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5 | https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVJRlRPOUFNcmdmZk0xT0tqWjhXazRLV2UyRFluWHdvYkRSUW5oTVgtUmtXZmdXR2RqTmcySGhvNGhGR1ZFR1dSRGx6NG5ISGo4Z0pDUGN4ak5JRzZ0a2syN2FyRkpFbkkxb1FlUXJ3SWstYWpyalFuWko2X1MyNElpd3BpVUZseGM4RWZ4dUJ0VFp5bDhDTVEtamJSTUFYOVZXR2lR?oc=5": {
-   "same": false,
-   "at": "2026-12-27T23:59:51+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5 | https://news.google.com/rss/articles/CBMixwFBVV95cUxOdklJS0oxZHhVbW1qVTg1MXhUbW1XYnI0cHZ6MXQ5cWZoeDY1R1NudW9hMVdHQXE4blZiaUZBcUhuRXV4NWc4ZGZmUERYNHBDdjJVdGhsTDVBYmZzSzJna2JWQlVMNlN5a1hYV19qS0IyandrWmxQTnltR1htQ1NudzJ0S1pkY1VUUTVEaWVzdEVmaWNUdk9jS202a1UwdkwtWkNQRzJxaTAtZVFuMDJRWlRzS2JHWGFPRGQ3M1gwaTJ3cXVVOEpZ?oc=5": {
-   "same": false,
-   "at": "2026-12-27T23:59:55+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5 | https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/": {
-   "same": false,
-   "at": "2026-12-28T00:00:00+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5 | https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVJRlRPOUFNcmdmZk0xT0tqWjhXazRLV2UyRFluWHdvYkRSUW5oTVgtUmtXZmdXR2RqTmcySGhvNGhGR1ZFR1dSRGx6NG5ISGo4Z0pDUGN4ak5JRzZ0a2syN2FyRkpFbkkxb1FlUXJ3SWstYWpyalFuWko2X1MyNElpd3BpVUZseGM4RWZ4dUJ0VFp5bDhDTVEtamJSTUFYOVZXR2lR?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:00:04+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5 | https://news.google.com/rss/articles/CBMixwFBVV95cUxOdklJS0oxZHhVbW1qVTg1MXhUbW1XYnI0cHZ6MXQ5cWZoeDY1R1NudW9hMVdHQXE4blZiaUZBcUhuRXV4NWc4ZGZmUERYNHBDdjJVdGhsTDVBYmZzSzJna2JWQlVMNlN5a1hYV19qS0IyandrWmxQTnltR1htQ1NudzJ0S1pkY1VUUTVEaWVzdEVmaWNUdk9jS202a1UwdkwtWkNQRzJxaTAtZVFuMDJRWlRzS2JHWGFPRGQ3M1gwaTJ3cXVVOEpZ?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:00:09+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5 | https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:00:13+00:00"
-  },
-  "https://9to5google.com/2026/12/27/android-2026-year-in-review/ | https://news.google.com/rss/articles/CBMiigFBVV95cUxNYjB2N1o1aTFLOUR5MTE3MTMteXUwNlRqU1lOVVljUmd1RmdiNGE0REFPUFhKZzRWek1KZV9hU01kRUJ5RThmejJLd21QazNMajNuMUhpNHZtalduX19uYm9TUkRYRGdaOVRHd05XYWNrVG9LSTdtMVVZRXlKN19yOUxSd0ZuTVZyeHc?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:00:20+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSTE2aE5LZ2k0WGhZZThwcUZkM1A4OXlOQWJWeGVIc2dpVXo3QXYycUdlSnc0UkVrLVNEcGVtRlpCRkdVOEdQMl80WkVoT0NfbEg2Y21kQ2lCbm1jWFl3cUIzbWNUQi1CRGowemdSZnFrOWhwLXFlN0ZPUXBvQQ?oc=5 | https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnpKaWc4Qk1OdU9ZM18zaE9CRE00V1FkYjVLNUYxbVJpbkdtSFdNYVYwQUp4alhDR2RGU1d2NWRZdFhfRzZ0ZmVCZXVZVTM0RHFackV4aTNpd0IzZmtTczYzNjZOMDVWQlZrNW1iT201cTZ3Qk5uSWs4NnZ0a285NjBQcEdEdDZ0NzZ6ZkdUVlhyaXRVN0JvVmtjaVNONmc?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:00:24+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVJRlRPOUFNcmdmZk0xT0tqWjhXazRLV2UyRFluWHdvYkRSUW5oTVgtUmtXZmdXR2RqTmcySGhvNGhGR1ZFR1dSRGx6NG5ISGo4Z0pDUGN4ak5JRzZ0a2syN2FyRkpFbkkxb1FlUXJ3SWstYWpyalFuWko2X1MyNElpd3BpVUZseGM4RWZ4dUJ0VFp5bDhDTVEtamJSTUFYOVZXR2lR?oc=5 | https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": {
-   "same": false,
-   "at": "2026-12-28T00:00:30+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdklJS0oxZHhVbW1qVTg1MXhUbW1XYnI0cHZ6MXQ5cWZoeDY1R1NudW9hMVdHQXE4blZiaUZBcUhuRXV4NWc4ZGZmUERYNHBDdjJVdGhsTDVBYmZzSzJna2JWQlVMNlN5a1hYV19qS0IyandrWmxQTnltR1htQ1NudzJ0S1pkY1VUUTVEaWVzdEVmaWNUdk9jS202a1UwdkwtWkNQRzJxaTAtZVFuMDJRWlRzS2JHWGFPRGQ3M1gwaTJ3cXVVOEpZ?oc=5 | https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": {
-   "same": false,
-   "at": "2026-12-28T00:00:36+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5 | https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": {
-   "same": false,
-   "at": "2026-12-28T00:00:41+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5 | https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": {
-   "same": false,
-   "at": "2026-12-28T00:00:47+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wdFdUcXFMYjRfcE83b0wwS2lSbW9ndzFPQmQ4NXNscjE3RWdzZjBpRF9hX1YtSUVDYWh3bEdpLTByNjUtWnllZTkyUWUzTGdGYm1JVEdKblhtVTV5SmVfYWZULU9PODdwNnp4RWl3djE4bEtRV1I5OHhrMTA?oc=5 | https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnpKaWc4Qk1OdU9ZM18zaE9CRE00V1FkYjVLNUYxbVJpbkdtSFdNYVYwQUp4alhDR2RGU1d2NWRZdFhfRzZ0ZmVCZXVZVTM0RHFackV4aTNpd0IzZmtTczYzNjZOMDVWQlZrNW1iT201cTZ3Qk5uSWs4NnZ0a285NjBQcEdEdDZ0NzZ6ZkdUVlhyaXRVN0JvVmtjaVNONmc?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:00:51+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wdFdUcXFMYjRfcE83b0wwS2lSbW9ndzFPQmQ4NXNscjE3RWdzZjBpRF9hX1YtSUVDYWh3bEdpLTByNjUtWnllZTkyUWUzTGdGYm1JVEdKblhtVTV5SmVfYWZULU9PODdwNnp4RWl3djE4bEtRV1I5OHhrMTA?oc=5 | https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSTE2aE5LZ2k0WGhZZThwcUZkM1A4OXlOQWJWeGVIc2dpVXo3QXYycUdlSnc0UkVrLVNEcGVtRlpCRkdVOEdQMl80WkVoT0NfbEg2Y21kQ2lCbm1jWFl3cUIzbWNUQi1CRGowemdSZnFrOWhwLXFlN0ZPUXBvQQ?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:00:55+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVJRlRPOUFNcmdmZk0xT0tqWjhXazRLV2UyRFluWHdvYkRSUW5oTVgtUmtXZmdXR2RqTmcySGhvNGhGR1ZFR1dSRGx6NG5ISGo4Z0pDUGN4ak5JRzZ0a2syN2FyRkpFbkkxb1FlUXJ3SWstYWpyalFuWko2X1MyNElpd3BpVUZseGM4RWZ4dUJ0VFp5bDhDTVEtamJSTUFYOVZXR2lR?oc=5 | https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/": {
-   "same": false,
-   "at": "2026-12-28T00:01:01+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdklJS0oxZHhVbW1qVTg1MXhUbW1XYnI0cHZ6MXQ5cWZoeDY1R1NudW9hMVdHQXE4blZiaUZBcUhuRXV4NWc4ZGZmUERYNHBDdjJVdGhsTDVBYmZzSzJna2JWQlVMNlN5a1hYV19qS0IyandrWmxQTnltR1htQ1NudzJ0S1pkY1VUUTVEaWVzdEVmaWNUdk9jS202a1UwdkwtWkNQRzJxaTAtZVFuMDJRWlRzS2JHWGFPRGQ3M1gwaTJ3cXVVOEpZ?oc=5 | https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/": {
-   "same": false,
-   "at": "2026-12-28T00:01:06+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5 | https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/": {
-   "same": false,
-   "at": "2026-12-28T00:01:11+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5 | https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/": {
-   "same": false,
-   "at": "2026-12-28T00:01:17+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnpKaWc4Qk1OdU9ZM18zaE9CRE00V1FkYjVLNUYxbVJpbkdtSFdNYVYwQUp4alhDR2RGU1d2NWRZdFhfRzZ0ZmVCZXVZVTM0RHFackV4aTNpd0IzZmtTczYzNjZOMDVWQlZrNW1iT201cTZ3Qk5uSWs4NnZ0a285NjBQcEdEdDZ0NzZ6ZkdUVlhyaXRVN0JvVmtjaVNONmc?oc=5 | https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": {
-   "same": false,
-   "at": "2026-12-28T00:01:22+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSTE2aE5LZ2k0WGhZZThwcUZkM1A4OXlOQWJWeGVIc2dpVXo3QXYycUdlSnc0UkVrLVNEcGVtRlpCRkdVOEdQMl80WkVoT0NfbEg2Y21kQ2lCbm1jWFl3cUIzbWNUQi1CRGowemdSZnFrOWhwLXFlN0ZPUXBvQQ?oc=5 | https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": {
-   "same": false,
-   "at": "2026-12-28T00:01:28+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnpKaWc4Qk1OdU9ZM18zaE9CRE00V1FkYjVLNUYxbVJpbkdtSFdNYVYwQUp4alhDR2RGU1d2NWRZdFhfRzZ0ZmVCZXVZVTM0RHFackV4aTNpd0IzZmtTczYzNjZOMDVWQlZrNW1iT201cTZ3Qk5uSWs4NnZ0a285NjBQcEdEdDZ0NzZ6ZkdUVlhyaXRVN0JvVmtjaVNONmc?oc=5 | https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:01:32+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVJRlRPOUFNcmdmZk0xT0tqWjhXazRLV2UyRFluWHdvYkRSUW5oTVgtUmtXZmdXR2RqTmcySGhvNGhGR1ZFR1dSRGx6NG5ISGo4Z0pDUGN4ak5JRzZ0a2syN2FyRkpFbkkxb1FlUXJ3SWstYWpyalFuWko2X1MyNElpd3BpVUZseGM4RWZ4dUJ0VFp5bDhDTVEtamJSTUFYOVZXR2lR?oc=5 | https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:01:37+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5 | https://news.google.com/rss/articles/CBMixwFBVV95cUxOdklJS0oxZHhVbW1qVTg1MXhUbW1XYnI0cHZ6MXQ5cWZoeDY1R1NudW9hMVdHQXE4blZiaUZBcUhuRXV4NWc4ZGZmUERYNHBDdjJVdGhsTDVBYmZzSzJna2JWQlVMNlN5a1hYV19qS0IyandrWmxQTnltR1htQ1NudzJ0S1pkY1VUUTVEaWVzdEVmaWNUdk9jS202a1UwdkwtWkNQRzJxaTAtZVFuMDJRWlRzS2JHWGFPRGQ3M1gwaTJ3cXVVOEpZ?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:01:41+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5 | https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:01:45+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5 | https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:01:50+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYjB2N1o1aTFLOUR5MTE3MTMteXUwNlRqU1lOVVljUmd1RmdiNGE0REFPUFhKZzRWek1KZV9hU01kRUJ5RThmejJLd21QazNMajNuMUhpNHZtalduX19uYm9TUkRYRGdaOVRHd05XYWNrVG9LSTdtMVVZRXlKN19yOUxSd0ZuTVZyeHc?oc=5 | https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFdYNDFsRWFlOHdDaWlYRFpvLW5LSWV3Z1FkTGtDQnZ6RXlOcjJKaVMwVmxkSHpWV20wTVFmUjA2a01lM2F5anRjNnZWM09EME9iWUlrcEVhY1VpNHJYbmdWMjdXdHAxeFROdFdZOWlkbHRMNkJOVmx0M29Gc1E2RHU1Tko5UXFxZDJOem16VnlhNXYyTkE?oc=5": {
-   "same": false,
-   "at": "2026-12-28T00:01:55+00:00"
-  },
   "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/ | https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": {
    "same": true,
    "at": "2026-12-28T02:24:49+00:00"
@@ -5511,6 +5345,58 @@
   "https://9to5mac.com/2026/12/31/grok-5-beta-access/ | https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/": {
    "same": false,
    "at": "2026-12-31T23:09:08+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DclNxSE9IbGI1QS0wSzNrNWdLTEFuS3BPTkhmNHVrWmp3Z0lnV01QOGdUelE0UXhUTWxfSUhpWE95ZDJoX3lXS1ZlZUIyLVZtNFlZT0NaMW5XNE9XeHlj?oc=5 | https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1F6QTVSNlBCaW5lUGp5am5mSzE0R3JTR2RlZlNLblJNamRxZUk2el9lMmpISktPRGtDSW5tVTJxamNUdjNFY204WVNpQkZEUFpob2pPelYyaVRjRlUwWHg4elJJczFLUFZlblhOY2xGMWFqaDdXc2NqcEtCbTZNLWN5MHRCWFJ4RWNNS0ZHbm9fbnPSAZgBQVVfeXFMUGtkNmIxOXhaUDJST0UwMVZHWjIzTndHLWtVTW9tUlJhcVFPSmVhNGlSZlVvVDRDOXpNWmpWRmFZN1ZRMmY3ckpKWEx5NkdPSWxBbjQyUXVxSXUzRS0zNVE1bjU3ajJYZ1ZJWEJIZkQ5NTF4NWU4TjZSRnIwQTQtUnpuRmdQV29sUGFhQm1CazBjM01LU2tXNHc?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:14:12+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DclNxSE9IbGI1QS0wSzNrNWdLTEFuS3BPTkhmNHVrWmp3Z0lnV01QOGdUelE0UXhUTWxfSUhpWE95ZDJoX3lXS1ZlZUIyLVZtNFlZT0NaMW5XNE9XeHlj?oc=5 | https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkJ5Mmg1ODg5QVphTzF4aEoxczZBWTVzYkgwOWhMeXp4TnZIakkxREJjRVdsZGNEUkxiUUNybHRmWkpDa2RxbEVzLXZvajBBQm9BWnhQSjFfS19YVlEyLTNRNEdjbUw3anh1UVNvYUFFWS01eWZJeVJDM2xsakVya09PRkVqM05wbTlCTnl6T3hpLTdCTk05d3owd2ctX0RlOE9QbA?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:14:16+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DclNxSE9IbGI1QS0wSzNrNWdLTEFuS3BPTkhmNHVrWmp3Z0lnV01QOGdUelE0UXhUTWxfSUhpWE95ZDJoX3lXS1ZlZUIyLVZtNFlZT0NaMW5XNE9XeHlj?oc=5 | https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:14:20+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMDhIZ3g5SW9RdmFCSHBWTFFPZ1k5dTlSUHBGVFR2VWc4bXhHRUpISUg3TDZjc2VWeWllNVlPeVA5b3RaaDRKOWRIV29pdXlyVlJRcWNzaVNmQXhYckhEVWFVY0h5YlNKYkJrVDZzNFpRVTBxUGdXRXBFRQ?oc=5 | https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1F6QTVSNlBCaW5lUGp5am5mSzE0R3JTR2RlZlNLblJNamRxZUk2el9lMmpISktPRGtDSW5tVTJxamNUdjNFY204WVNpQkZEUFpob2pPelYyaVRjRlUwWHg4elJJczFLUFZlblhOY2xGMWFqaDdXc2NqcEtCbTZNLWN5MHRCWFJ4RWNNS0ZHbm9fbnPSAZgBQVVfeXFMUGtkNmIxOXhaUDJST0UwMVZHWjIzTndHLWtVTW9tUlJhcVFPSmVhNGlSZlVvVDRDOXpNWmpWRmFZN1ZRMmY3ckpKWEx5NkdPSWxBbjQyUXVxSXUzRS0zNVE1bjU3ajJYZ1ZJWEJIZkQ5NTF4NWU4TjZSRnIwQTQtUnpuRmdQV29sUGFhQm1CazBjM01LU2tXNHc?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:14:24+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kdzMzWW9JWFQySnBKaHpDZGJHMENvbFY3aEtZenJGNGhmbERJclduSzE5bHpHUHROUUxxbm44YTNxOGh2X0w2UFA2U3R0OGFNTkwwcE9nWHFuX0pwRzh6TVM4ZDdZYkFIX0JV?oc=5 | https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1F6QTVSNlBCaW5lUGp5am5mSzE0R3JTR2RlZlNLblJNamRxZUk2el9lMmpISktPRGtDSW5tVTJxamNUdjNFY204WVNpQkZEUFpob2pPelYyaVRjRlUwWHg4elJJczFLUFZlblhOY2xGMWFqaDdXc2NqcEtCbTZNLWN5MHRCWFJ4RWNNS0ZHbm9fbnPSAZgBQVVfeXFMUGtkNmIxOXhaUDJST0UwMVZHWjIzTndHLWtVTW9tUlJhcVFPSmVhNGlSZlVvVDRDOXpNWmpWRmFZN1ZRMmY3ckpKWEx5NkdPSWxBbjQyUXVxSXUzRS0zNVE1bjU3ajJYZ1ZJWEJIZkQ5NTF4NWU4TjZSRnIwQTQtUnpuRmdQV29sUGFhQm1CazBjM01LU2tXNHc?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:14:27+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DclNxSE9IbGI1QS0wSzNrNWdLTEFuS3BPTkhmNHVrWmp3Z0lnV01QOGdUelE0UXhUTWxfSUhpWE95ZDJoX3lXS1ZlZUIyLVZtNFlZT0NaMW5XNE9XeHlj?oc=5 | https://news.google.com/rss/articles/CBMia0FVX3lxTE5kdzMzWW9JWFQySnBKaHpDZGJHMENvbFY3aEtZenJGNGhmbERJclduSzE5bHpHUHROUUxxbm44YTNxOGh2X0w2UFA2U3R0OGFNTkwwcE9nWHFuX0pwRzh6TVM4ZDdZYkFIX0JV?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:14:32+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSFhzc0dvcnUzeG5zbGw4NzVLbUdUemNNUUwwYU1kMGlJZ2tRRGhkdE1UY0JlRVFaLTFQYTZrM1VueGJ6bmZGYzJ3QzhJRUx1c0VlMWY0YkFlSmRTTXVhTXFXanFfU1E0SVVmSlc4UmJ1Q2t6UEc5ZnVObTZrZTRPQ0x2TGI0VlAxZVNIeElvQWJVQmdSbVF5UG5WN1BCM1h5TnRlYjJYYl9FTFBrVFBYajY2Zm1tY3ZXS0hGWmhmcWJ0MjltR2J0eFBwSlM?oc=5 | https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHhMNFpNUXhRM1BHY3d1VmJJTGJ0MXRBa2hjTW1SckZsZlhpZ2d0UjVkSGtGZEozZTYxWl93Y0xva3R3YUhVM0ZVbWlfcTB1aXpOU3hheDZzakhtQ3E5Wks2ajkwRktMcnZqbnBCVWtwZHRFdHlYOEtkVmRMMFVTVlgyUXVLN1RpR0dJS2FadTVUUGZEWTJYbkozbzhIcGI0VEhTLUtNcnFGcHlhT1VYd1FGLUFfZFluYndBc3VtQWtzVGlCUm10QzRUZ0JpQQ?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:14:35+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DclNxSE9IbGI1QS0wSzNrNWdLTEFuS3BPTkhmNHVrWmp3Z0lnV01QOGdUelE0UXhUTWxfSUhpWE95ZDJoX3lXS1ZlZUIyLVZtNFlZT0NaMW5XNE9XeHlj?oc=5 | https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/": {
+   "same": false,
+   "at": "2027-01-01T01:14:40+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kdzMzWW9JWFQySnBKaHpDZGJHMENvbFY3aEtZenJGNGhmbERJclduSzE5bHpHUHROUUxxbm44YTNxOGh2X0w2UFA2U3R0OGFNTkwwcE9nWHFuX0pwRzh6TVM4ZDdZYkFIX0JV?oc=5 | https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/": {
+   "same": false,
+   "at": "2027-01-01T01:14:45+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNUpHb2hzc1VZREViNzJNN0lmQnFwdmpuQWd2X0N6RHkzMTJPZExDR0pNSzlBNVBZTV8tbjhoLUNZNmZ4N0U2QnlFWVIyMmlvcndITUQxWk11SmhpX19iYWRNb3FldUNaY1llSGJSRDdNYzNveVllS2xDb0VOeXhGV3l3?oc=5 | https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3lJOUZmUHdLdE16OVZCZVpjRHF5YUZ1RDd6WUlkZGFhdUJRdWNxdjJ4NjFPMlRaRmNTdHlmR1hENjFUS3otZkljRlNYelE2TmtmWGFOOWFhNjZQLTVqVmVadjAtX04xTGcyQzV6R0gtMHNjaE1KZ3FOd1o5SEhkV0Q1OFc1b3Ewa2l0TUtjNzZrRnNCeUE?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:14:49+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3lJOUZmUHdLdE16OVZCZVpjRHF5YUZ1RDd6WUlkZGFhdUJRdWNxdjJ4NjFPMlRaRmNTdHlmR1hENjFUS3otZkljRlNYelE2TmtmWGFOOWFhNjZQLTVqVmVadjAtX04xTGcyQzV6R0gtMHNjaE1KZ3FOd1o5SEhkV0Q1OFc1b3Ewa2l0TUtjNzZrRnNCeUE?oc=5 | https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlhnWFpMSDZJS1NRcV9uMlNpVnN2dGFMaDlKS0xZY25ZNE50UEVhSGJ3TG5pdEluUHdxWkticWI3bGZMZC1GQjJBSV8xUVlyMFhJbTBlX0ZuY3UyaUR5ekFPdHp5Z3ZOWkFnWW82R0JVYWtKZjdzV3lPN1l0bmxYc2wyQ3RrNm9POFozbUVEenlqZHB4b2RTYjJkNUVZM1FQeEg3clhR?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:14:53+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWlLckhXcnlDbHF3ZjVoeF9SZmVBbnZpWWR4RkdndVVfckpyS1I2bE1WVWFQS0h1UTdxS2NfeVV2R3pDZ09qVWxnXzBhV0lVX2dUS2R4eWFRcUo0WWxqQ0RwWDVvOGdRVGtQb2REaTFIOUxqb0hUMlh1QlYxU05xWUx3UzVkQjJPOWfSAY8BQVVfeXFMTXJqOERrN0JGMDFvRnZwWUxxeGJNc0ItY0oxT240eU9fcnZYQzFmX1BwY1NVYzlNdjdvMUtBejdOZ1FBS2x4aUt5aFM0VlZfYjNmMkRwOVZWcF9oQllRakY5VE9GY1dPaWpsYVVWeGZxOUI5RHpmSjUyNUZ0NWJqS0VfWHplQWFnbFk0MndJSjQ?oc=5 | https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3lJOUZmUHdLdE16OVZCZVpjRHF5YUZ1RDd6WUlkZGFhdUJRdWNxdjJ4NjFPMlRaRmNTdHlmR1hENjFUS3otZkljRlNYelE2TmtmWGFOOWFhNjZQLTVqVmVadjAtX04xTGcyQzV6R0gtMHNjaE1KZ3FOd1o5SEhkV0Q1OFc1b3Ewa2l0TUtjNzZrRnNCeUE?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:14:57+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3lJOUZmUHdLdE16OVZCZVpjRHF5YUZ1RDd6WUlkZGFhdUJRdWNxdjJ4NjFPMlRaRmNTdHlmR1hENjFUS3otZkljRlNYelE2TmtmWGFOOWFhNjZQLTVqVmVadjAtX04xTGcyQzV6R0gtMHNjaE1KZ3FOd1o5SEhkV0Q1OFc1b3Ewa2l0TUtjNzZrRnNCeUE?oc=5 | https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5": {
+   "same": false,
+   "at": "2027-01-01T01:15:00+00:00"
   }
  }
 }
