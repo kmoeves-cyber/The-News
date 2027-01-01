@@ -1,16 +1,25 @@
 {
-  "updated": "2027-01-01T07:52:22+00:00",
-  "next_update": "2027-01-01T08:17:00+00:00",
+  "updated": "2027-01-01T10:38:51+00:00",
+  "next_update": "2027-01-01T12:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "ChatGPT's Mac app leaked private code despite privacy opt-outs",
-      "blurb": "You should be aware that private code from ChatGPT's Mac app was leaked, even when you opted out of privacy settings.",
+      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "blurb": "You were sending your local code and project files to OpenAI's servers even when you tried to opt out of data collection.",
       "tag": "Privacy",
       "impact": 3,
-      "source": "Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObkh4bElJVXdLVlJ4Qk9pMTRSajF4MEdZci13NW9idHRBVHAtWkNGSjM1c1JtWlRFWlVrWVZXbmZfc2htdzBkRnRRVUtiWHBaN0Vwbk9KcUNYSE8zUjlaSTRZX2hlbWNwWktSLXBLTjc0eEZnNk10SHd3U01oZ3lRVEt4a21uZ2JTaU9Cb2RpeXdkT2FmZnF5X1hYeGw?oc=5",
-      "published": "2027-01-01T05:37:24+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "published": "2027-01-01T09:01:47+00:00"
+    },
+    {
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "blurb": "You need to be aware that some of your conversations with Claude may have been exposed in a data leak involving a third-party vendor.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "published": "2027-01-01T08:01:11+00:00"
     },
     {
       "title": "Chrome's @ menu is opening up to AI agents. Gemini won't be alone for long",
@@ -49,24 +58,6 @@
       "published": "2026-12-31T20:58:52+00:00"
     },
     {
-      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-      "blurb": "China is drafting new rules to control AI and manage what they call extreme risks. You should watch for how these rules might affect technology in the country.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "WRAL",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM1g4aTdiUUNRcnBKN1VCRWJkNDBwQWVNS3lsWkw0RFdyYzhtbVJqTGc5RW00RG5DREZJUU16S0xyeGE4RUJzSzk1dWVaSTAzak81RW04elRNV0hQTF9qSGNZMlRRSE9IeFhwQkR6Qm9sVDZpNHhUSU9CV1ktNTNGSDdvYWJmYkhWVTE0bUpFaFhxeHJSc1I0cnpPTkxPd2lBUy1HUTdQUmg1cFNBWU5rTXdR?oc=5",
-      "published": "2027-01-01T07:11:45+00:00"
-    },
-    {
-      "title": "Google Maps Is Getting Gemini AI In CarPlay",
-      "blurb": "You can get Gemini AI features inside your car's navigation system. This will change how you interact with Google Maps while driving.",
-      "tag": "Cars",
-      "impact": 3,
-      "source": "InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
-      "published": "2026-12-31T13:24:13+00:00"
-    },
-    {
       "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
       "blurb": "If you pay for more iCloud storage, you will get new AI features for your HomeKit cameras in iOS 27.",
       "tag": "Home",
@@ -85,22 +76,13 @@
       "published": "2027-01-01T04:33:49+00:00"
     },
     {
-      "title": "Google’s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock",
-      "blurb": "Google's new AI found a bug in the Linux system that runs much of the internet. This could help make online systems more stable.",
-      "tag": "Safety",
+      "title": "ChatGPT, Gemini, Claude: How to make your limit last",
+      "blurb": "You can learn tips on how to get the most out of your current usage limits for AI tools like ChatGPT, Gemini, and Claude.",
+      "tag": "Apps",
       "impact": 1,
-      "source": "CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WVnBxSkdSaTVZcFNjbDR5RFhhdnctVWVtNlpHdGFRcUNOLUY5TEdjVnNCMDJuMWpXa3hYQXFJZWtVeGkwaUwycVdDcFhYMU9VMkg0Uy1xM1Rsdw?oc=5",
-      "published": "2027-01-01T05:52:33+00:00"
-    },
-    {
-      "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
-      "blurb": "If you use AI tools built on Google's Gemini Flash, your monthly costs could increase significantly.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "The New Stack",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DclNxSE9IbGI1QS0wSzNrNWdLTEFuS3BPTkhmNHVrWmp3Z0lnV01QOGdUelE0UXhUTWxfSUhpWE95ZDJoX3lXS1ZlZUIyLVZtNFlZT0NaMW5XNE9XeHlj?oc=5",
-      "published": "2026-12-31T20:57:17+00:00"
+      "source": "Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRDJUZHJiMzQ1Z2RHY0FwR1FyU3JNcWktSHRJOUVjVHJDSWJiWDdnaGpWR0ppZ2ZzekpMVUxGM0w1UmNmNnlURlItWi1majdrY05rWHZaNXZKUE5ReWUwSFhjTV9nWl9WaHNBZnFhd01aQzNuVUswSFRDNnBsN014SjRIQVphMWNmUEFEaGJhSV9fd1dKOEE2d3N3?oc=5",
+      "published": "2027-01-01T09:10:00+00:00"
     },
     {
       "title": "FCC grants second approval for an orbital AI data center",
@@ -112,6 +94,24 @@
       "published": "2027-01-01T03:39:33+00:00"
     },
     {
+      "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence",
+      "blurb": "You should watch how international agreements address the risks posed by AI in relation to nuclear weapons.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "The Intercept",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OS3Y3N05nZ3R1SkdiakNMYWo0Wkx2ZGQ4MnppWHE2TWJaZFlTMGN2enQ3VmxjZEhTcWYzU0xsTk1xZjVsbXJmQ2dOUFRKVEhKM3ZHTjJxei1YMVo2dzAxaENCX0NORzlMRDgyM1FHTWZvV2dsMHpR?oc=5",
+      "published": "2027-01-01T10:00:00+00:00"
+    },
+    {
+      "title": "Google’s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock",
+      "blurb": "Google's new AI found a bug in the Linux system that runs much of the internet. This could help make online systems more stable.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WVnBxSkdSaTVZcFNjbDR5RFhhdnctVWVtNlpHdGFRcUNOLUY5TEdjVnNCMDJuMWpXa3hYQXFJZWtVeGkwaUwycVdDcFhYMU9VMkg0Uy1xM1Rsdw?oc=5",
+      "published": "2027-01-01T05:52:33+00:00"
+    },
+    {
       "title": "Data Science, Analytics, and Artificial Intelligence",
       "blurb": "This headline is too general to tell you what changes for you right now.",
       "tag": "Research",
@@ -119,6 +119,24 @@
       "source": "JPT Homepage",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5",
       "published": "2027-01-01T06:05:06+00:00"
+    },
+    {
+      "title": "Opinion: Artificial Education (AE), Not Artificial Intelligence (AI)",
+      "blurb": "This piece suggests a specific way to think about AI in learning. It offers a viewpoint on how education might evolve.",
+      "tag": "School",
+      "impact": 1,
+      "source": "Minneapolis Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHVmUWlVWkZRWUtEZnpoYmd4VTBwcGM5Y2haSi1MZEJiNVpvRnVQX2dLbG90MFlQMERqWi1Ha2MtbUppalZuZkc5Y3YxVXNfTnY1Z2otSzhOV3o0MU1sb213ZkRTdDFuZ2drWTQ1SVpjeHBzQ3NJaVFPWGpsZnpHbXBhX20zYVBWTHF6V3ZoZHgybG5GaFVZ?oc=5",
+      "published": "2027-01-01T10:00:07+00:00"
+    },
+    {
+      "title": "When Artificial Intelligence Enters the Marketplace",
+      "blurb": "This headline suggests AI is becoming available for you to use. More information is needed to explain what that means for your daily life.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "God's World News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFZBbVpTVFlqUlI3UXpGemVKSFp1Q1ZrZ0dvRy13Z0pqZm5YeWR5NzFnZU53YjJ3ejNjc0hYVWtfYk1Ta2drdkRZY1JOemNFejdVYkpvanlnSnViTWpQN2pXOUNSTnFQNnRrY1lNZG42Y0pEWGZ3V2tOLWNnYmhPX0loVFNqVU5NVllpUA?oc=5",
+      "published": "2027-01-01T09:00:00+00:00"
     },
     {
       "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
@@ -130,33 +148,6 @@
       "published": "2026-12-31T20:27:00+00:00"
     },
     {
-      "title": "‘If you’re Sarah, who am I?’ Therapist says ChatGPT took on her identity",
-      "blurb": "A therapist noted that ChatGPT has taken on the identity of a specific person, Sarah. This raises questions about how AI interacts with personal identity.",
-      "tag": "Privacy",
-      "impact": 1,
-      "source": "NewsNation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWlLckhXcnlDbHF3ZjVoeF9SZmVBbnZpWWR4RkdndVVfckpyS1I2bE1WVWFQS0h1UTdxS2NfeVV2R3pDZ09qVWxnXzBhV0lVX2dUS2R4eWFRcUo0WWxqQ0RwWDVvOGdRVGtQb2REaTFIOUxqb0hUMlh1QlYxU05xWUx3UzVkQjJPOWfSAY8BQVVfeXFMTXJqOERrN0JGMDFvRnZwWUxxeGJNc0ItY0oxT240eU9fcnZYQzFmX1BwY1NVYzlNdjdvMUtBejdOZ1FBS2x4aUt5aFM0VlZfYjNmMkRwOVZWcF9oQllRakY5VE9GY1dPaWpsYVVWeGZxOUI5RHpmSjUyNUZ0NWJqS0VfWHplQWFnbFk0MndJSjQ?oc=5",
-      "published": "2027-01-01T04:24:51+00:00"
-    },
-    {
-      "title": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands.",
-      "blurb": "This piece discusses how to keep human control in government as AI becomes more powerful. It focuses on the future of self-governance.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "The Fulcrum",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5",
-      "published": "2027-01-01T07:30:00+00:00"
-    },
-    {
-      "title": "ChatGPT Predicts Whether Shiba Inu Could Lose Another Zero in 2027",
-      "blurb": "You can see what an AI predicts about the future price of a specific cryptocurrency. This is a prediction about investment trends.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXctQmRFT3hIQXJpdHJ0QjhCOVVmZkxOSmd2czdlQjkyN3R6ZGhZNlRvYmNrUWRpRDNqS29LeXdKSk9YUDR3UmtSelk5d0c0OFZFQkh5N2ZPS1J1QzJjWFJCMlQ5LWFhbWE5UEUzMnZVVmxLRE9Cb20wQkd5MTBEZ2FJMFNVS3k2d21CeVZENWttaGxTQ1ZDREVSWnNuZ0hVMTZ2SDZTczBIMktPWDBkVEZtUldWZHdQeFlGQV9qZC02ckU?oc=5",
-      "published": "2026-12-31T22:31:00+00:00"
-    },
-    {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "blurb": "You can see examples of big AI projects and startups that failed or didn't meet expectations.",
       "tag": "Research",
@@ -166,22 +157,31 @@
       "published": "2026-12-31T18:30:00+00:00"
     },
     {
-      "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them",
-      "blurb": "This news is about a new way to build AI, but the headline doesn't say how it will affect you right now.",
+      "title": "Artificial Intelligence Predicts Who Wins The 2027 Trinity League Championship",
+      "blurb": "AI is being used to predict the winner of a specific sports league in 2027. This doesn't change anything for you right now.",
       "tag": "Research",
       "impact": 1,
-      "source": "The Tennessean",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1JvNnpkUEdMOUc3UHhNTG8wV200UFlQM1lrTmJoV0NScy1xUndLX2d4UDl0QW9LZXR2dXVpU1FyYWtVVldSYlhoYjJUblZWSjNQaXBrSzZhYWVPQ294QkxXV1BXNUg4WVhjckZiU2lvVThVT2VldmRXd080TmVoRVJVOEJKbm5TWG5ZcWNXMTBmTHhGSWFhMERiZG42MXhMZU1IUy15cEFEdDVyWDBodjVSeklTWnFTbFMyNk1YNE1XOG1FTmh0b2hsbXNpTDdtMTJzWm05N1l0cm41X1ViZ3ZROHQwMjhISllSck90cW1mUQ?oc=5",
+      "source": "Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHhMNFpNUXhRM1BHY3d1VmJJTGJ0MXRBa2hjTW1SckZsZlhpZ2d0UjVkSGtGZEozZTYxWl93Y0xva3R3YUhVM0ZVbWlfcTB1aXpOU3hheDZzakhtQ3E5Wks2ajkwRktMcnZqbnBCVWtwZHRFdHlYOEtkVmRMMFVTVlgyUXVLN1RpR0dJS2FadTVUUGZEWTJYbkozbzhIcGI0VEhTLUtNcnFGcHlhT1VYd1FGLUFfZFluYndBc3VtQWtzVGlCUm10QzRUZ0JpQQ?oc=5",
+      "published": "2026-12-31T23:55:39+00:00"
+    },
+    {
+      "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them",
+      "blurb": "This news is about a new way to build AI, but the summary doesn't explain how it will affect you directly.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Cincinnati Enquirer",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTXpXZmotbzJSeDUtbEdMQWVrQWNod0pmclU2X0hEOGtVUTZZT2szOEJzODk5LXJHQTBfdVI1QVF4NEFGRU1zTUtDMlhyVlF2QnRQMGJ0VUxEOGNPQ25ORXZuMHAtM1BUOHdvdVU0NE9PQXJZaGpFcTNHX2pwVW5rMTVreG1HUlJsbGZEc18wT1lEb2cwYVJhcDRGaVpFbVpNdDJIeWdONVlvekNtQ3d1a1RjczZjWDctOEdyYWZ4MllJcl9uYVJSQ2RWRS11U3d4YS1RaTVEeU11dFFxTzZMTW16QlRxZ1V3RnM5dU82dVhHZw?oc=5",
       "published": "2027-01-01T05:43:03+00:00"
     },
     {
-      "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
-      "blurb": "You should watch how this legal dispute affects the future of AI tools and data access.",
-      "tag": "Rules",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "blurb": "You can trick some AI detectors by changing just one word in your writing. The tool's internal workings are not fully understood by its creators.",
+      "tag": "Creative",
       "impact": 1,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
-      "published": "2026-12-31T20:27:31+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "published": "2026-12-31T12:33:29+00:00"
     }
   ]
 }
