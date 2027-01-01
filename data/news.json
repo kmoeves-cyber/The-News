@@ -1,25 +1,16 @@
 {
-  "updated": "2027-01-01T21:10:47+00:00",
-  "next_update": "2027-01-01T22:17:00+00:00",
+  "updated": "2027-01-01T23:19:46+00:00",
+  "next_update": "2027-01-02T00:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
-      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "blurb": "You were sending your local code and project files to OpenAI's servers even when you tried to opt out of data collection.",
+      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "blurb": "Some of your data from Claude apps, like where you were and what pages you looked at, was sent to a fraud detection company without you knowing.",
       "tag": "Privacy",
       "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
-      "published": "2027-01-01T09:01:47+00:00"
-    },
-    {
-      "title": "Meet the new tech laws of 2027",
-      "blurb": "New rules are coming to limit online mental health risks, deepfakes, and how AI companies operate. You should watch for changes to social media and AI tools.",
-      "tag": "Rules",
-      "impact": 3,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "published": "2027-01-01T13:00:00+00:00"
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "published": "2027-01-01T22:36:00+00:00"
     },
     {
       "title": "Plaud says data breach compromised user recordings and AI transcripts",
@@ -31,13 +22,22 @@
       "published": "2027-01-01T16:18:19+00:00"
     },
     {
-      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "blurb": "Your chat titles and location data were sent to a third-party fraud prevention service without you knowing. You should check Anthropic's privacy settings.",
-      "tag": "Privacy",
+      "title": "Meet the new tech laws of 2027",
+      "blurb": "New rules are coming to limit online mental health risks, deepfakes, and how AI companies operate. You should watch for changes to social media and AI tools.",
+      "tag": "Rules",
       "impact": 3,
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "published": "2027-01-01T16:56:47+00:00"
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "published": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "title": "ChatGPT Desktop sent plaintext Git code to OpenAI even with training and analytics off",
+      "blurb": "Your local code was being sent to OpenAI's servers even when you thought you had privacy settings on. They have since disabled this feature.",
+      "tag": "Privacy",
+      "impact": 3,
+      "source": "Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzVCQW5oQVlONzFGa2N1M1lYUVRxVXpWWU5HdG1tbEQtM25rUVdkWXdmMlVUN3ZsbGVYMlBkTGhUbG1NbG8zcEZxc2xfa3hIR3R5bTRUaF9HUi1kdElvRnZydXlYZUtRWjVfVWJ4TmFSTG8zN0RKNHlaMEZ6RWo5UzlCeUxfTDg1SDYzdjBoeHdOR0dwWU0zdmg4c2c3aC1nZzRrMVVkbHk5S1dYZ3lkU2dIZnVsY0FVZWJqLTRwbF9WalVZMGJQVTlIQQ?oc=5",
+      "published": "2027-01-01T21:38:00+00:00"
     },
     {
       "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
@@ -49,22 +49,31 @@
       "published": "2027-01-01T17:12:50+00:00"
     },
     {
-      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
-      "blurb": "You need to be aware that some of your conversations with Claude may have been exposed in a data leak involving a third-party vendor.",
+      "title": "Axios investigation finds more undisclosed user tracking in Claude and ChatGPT",
+      "blurb": "You should know that investigations found more hidden ways Claude and ChatGPT track your data without telling you.",
       "tag": "Privacy",
       "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
-      "published": "2027-01-01T08:01:11+00:00"
+      "source": "Boing Boing",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSkdQd1Y5VTJyZkUwYVNHNkpKMlVCTkk0ejVVU1pPY1NCbGRUWmVWODZSbVFuUEcyZzhOczdZTkRKUVE3eFFhTk02dnhNU3ZiRWs4QWpWU2NvcENHb2JCTGdiZ3VkdTJ1bHNtV1RYOF92THJIWHZ3UHhObUxVQ1dCRlhhVlRUeTY1cGl4STVnUi1meTQydGJJY1pTOFRZT2tKX2g1ZUx6QzRWLW9VMUM1U01Ib2o2Ul9i0gG-AUFVX3lxTE5tUGUxTjhTWHFxTlUxdEFManhtNF9nSGliOGtIbjBjbVJIQk9qLTh2QzZiN1pZbDZQWnZybzhMaDR3eTJKd0hIWWJCLUVHZGNGeTZGOTdYcURudFk5UG0tUmVXaW1uVUVHRDdOSmJVNmxPc0oyam1vSU9wMjhyTTU4dDJVZ19HSDBRQXA0UURRQlMyTEtWcFBkRHBvN0pjUXliMmJuOVFoUzlRVU1XWm9HMzNXazVnd2hDb3Y3cWc?oc=5",
+      "published": "2027-01-01T19:53:45+00:00"
     },
     {
-      "title": "Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models",
-      "blurb": "A hacker stole code for two Gemini AI models, which means you should be aware of potential security risks with these AI tools.",
-      "tag": "Safety",
+      "title": "DDg Says ChatGPT Can Replace Lawyers, Says College Will Be ‘Irrelevant’",
+      "blurb": "You should watch how AI tools might change the legal profession and the value of a college degree.",
+      "tag": "Work",
       "impact": 2,
-      "source": "Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMUZZR0t1b3dCVlRJYnZCLWZ0bUxGODRYSlEwV1JkODVDTmdRaEFXd3J1aHVfb3NBRkhfVTZmbURNMXdHTjhtY2pIRUFLU1N4R251QVBGMVdIZnY1LTdNTjRPRGtyZEZlTUgzVjd6S0VRX0d6bkdlM3ptZTRkMTE0UTluMmxqZjFxRHZ0X0ZxaUQ4cUhkWkVjbw?oc=5",
-      "published": "2027-01-01T18:39:35+00:00"
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeXZfRmRTU0tsLU5aUnROR0dkaDBKUVk4WUwtOXNJOTBaNGdueWFxMnZ0V3lDRUZpRkM3Vm5KbG1SUWNLNzRMbGNKUGt2cElnamNIN1ZtaEdkNjUtb1kwbHRrQUlDQWhHN0treG9rcU9LZDVrck5KY2lLTTdvRDlZVHk0bDJEekoteW51ZmM4RXRMYURTbTlVMkg2ZzRqWGVKTndPUw?oc=5",
+      "published": "2027-01-01T22:41:25+00:00"
+    },
+    {
+      "title": "New 2027 laws in New York address artificial intelligence, social media, insurance and more",
+      "blurb": "New laws in New York will affect how AI, social media, and insurance operate in the state. You should watch for specific details on how these rules apply to you.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CTXdfOUgyMEQ4Z20xRGJmNVFtYWtmRWVfUWFfS1V0TUI3V2YxREtRckZlS1FycTBHZUN5WjUxR0tZU3NvdElXdlFyOGJaY3NNczcwV0k5ZEx0ckwxc0Q3Vmp5bDJyQmQwSWxLVg?oc=5",
+      "published": "2027-01-01T22:43:07+00:00"
     },
     {
       "title": "ChatGPT gave crisis contacts alongside dangerous information in suicide-risk study",
@@ -76,6 +85,15 @@
       "published": "2027-01-01T17:51:59+00:00"
     },
     {
+      "title": "Physical AI: Artificial Intelligence Meets the Real World",
+      "blurb": "AI is moving out of the computer and into physical objects. This means AI will start interacting with the real world around you.",
+      "tag": "Home",
+      "impact": 2,
+      "source": "RT Insights",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtGN2FzN1J6OTZMMWxVXzBLRDJMaVAtVXFxaDNjbHBXT0lReWsyVmxwdkI2dHRJcHN1emU5VVJwdmExZElJLWtDZjlUNC1HU2RMLVRaWHB2UzNwN3lDNkxua2R2MHA3aG1NRHBEMmRhdEdSNTJJU045czlBOFotTVJVWlY2N3NyaXRiVTQ1enhhbnNsNlBicUI4TDFaakNQbzBHWWpLVm4xeFpkT0pwdU1ZQ2Z0cG1Va0FRM3lTcl9fdw?oc=5",
+      "published": "2027-01-01T21:22:31+00:00"
+    },
+    {
       "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
       "blurb": "You can expect to hear about new Apple products like the iPhone Duo and M5 MacBook Air, along with updates on AI features in Final Cut Pro and Siri's future.",
       "tag": "Phones",
@@ -83,15 +101,6 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/",
       "published": "2026-12-31T22:05:48+00:00"
-    },
-    {
-      "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
-      "blurb": "China is drafting new rules to strictly control AI and manage what they call extreme risks. You should watch for how these new regulations might affect technology in the country.",
-      "tag": "Rules",
-      "impact": 2,
-      "source": "Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5",
-      "published": "2027-01-01T17:39:19+00:00"
     },
     {
       "title": "How to regain control of your feed if you’re sticking with social media",
@@ -103,13 +112,13 @@
       "published": "2027-01-01T18:00:00+00:00"
     },
     {
-      "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk",
-      "blurb": "AI is helping researchers look at liver scans to better estimate your risk for heart disease.",
-      "tag": "Health",
-      "impact": 2,
-      "source": "Georgia Public Broadcasting",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5",
-      "published": "2027-01-01T15:44:00+00:00"
+      "title": "Google Antigravity kicks of 2027 with Gemini quota reset",
+      "blurb": "Google is resetting the usage limits for its Gemini AI tool for the year 2027. This means you can continue using the service under the new limits.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/",
+      "published": "2027-01-01T23:13:16+00:00"
     },
     {
       "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
@@ -121,13 +130,22 @@
       "published": "2027-01-01T16:01:51+00:00"
     },
     {
-      "title": "Goodbye Camera Coach: Google kills a signature AI feature on Pixel phones due to lack of use",
-      "blurb": "You will no longer have the Camera Coach feature on your Pixel phone. This AI tool is being removed because not enough people were using it.",
-      "tag": "Phones",
+      "title": "ChatGPT’s Mac app sent three test files after a greeting, with analytics off",
+      "blurb": "The new ChatGPT Mac app sent test files after a greeting, even with analytics turned off. This is a technical detail about the app's behavior.",
+      "tag": "Apps",
       "impact": 1,
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96eEI2OHdvRkY1SGUzNnI0dnhtNlJrb2NTZEJRbHk4VmJRX1o3R29tOExheS1aNDFrM2tuMkdwZWQtUUlvY1RrVlAxMWw3YjZQS2J4UWFhVGtjVXFDNzF6dVRCVTRnSFBkR3d1SVFKemtteGtqLUtXeWJ2cw?oc=5",
-      "published": "2027-01-01T15:17:37+00:00"
+      "source": "Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVZjZFlaZWRjQnUzRkxjMGFSZzY3N3JjM0NVLXg2RVphVHVZYWNsNGsxbUxJQmotZTRlNmx0M0VhTlZoTTNwcHlVTWluQm1nbXFFVllDQTRTc09aR1ZjVUZETzV3YVhOcjNtQTJieW5rMFJkdVFINGdDb0lEaHlhN0JabnBqenhuQnlNUXpDelJfZ0xtd0tvZDhLdUY1NlhmU0xsY3R5dmRIYVR0eEE?oc=5",
+      "published": "2027-01-01T19:03:01+00:00"
+    },
+    {
+      "title": "24-year-old discovers her boyfriend uses a personalized ChatGPT clone to make decisions about work, dating, and gifts.",
+      "blurb": "You might see AI used to influence personal choices in relationships and daily life. This story highlights how personalized AI can be used in private matters.",
+      "tag": "Privacy",
+      "impact": 1,
+      "source": "Yahoo Lifestyle Singapore",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93NnBwaGNvNHJpVTBqVTlUcmRXZFlGWFY0LUtnUWRodTJfLXNEdXA1ekZZbGFKVUhuazF0QzBJRHBXRi1JM2lnN2hzX1Qta3M3SjhMS28zQ2xacGZiQTgwcVBkZERfbl9LTm5yNkh6SnJSWE1lWmRRSXpuUzA?oc=5",
+      "published": "2027-01-01T19:00:00+00:00"
     },
     {
       "title": "Gemini API Pricing Doubles for Flash",
@@ -139,24 +157,6 @@
       "published": "2027-01-01T19:30:24+00:00"
     },
     {
-      "title": "24-year-old discovers her boyfriend uses a personalized ChatGPT clone to make decisions about work, dating, and gifts.",
-      "blurb": "You might see AI being used in personal relationships to make choices for you. This raises questions about how much control you have over your own decisions.",
-      "tag": "Privacy",
-      "impact": 1,
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVThacGg4c09Cd19xQk9KS2t5c3BIYzRNUkpTb2dwQU56YWRCc2p0cDRfQ09vSTM3YWFDNHN3WHQ0eG1UVFBCZ2IxWUd2dTlCVVQ5ZXE4eWR2SUo5UGFlM0NKUDU2QUxQTVRvQ2RlTUtFWlJOZGRSYlFudlJFQUJ2RS1pbXJaZWR1S3pjWlhmdG4tdno4OXhRSUE1UkkzMXAwLXBndkc4Nkdtdk0?oc=5",
-      "published": "2027-01-01T19:00:00+00:00"
-    },
-    {
-      "title": "Krewe of Gemini to host 12th Night Mass and celebration Saturday",
-      "blurb": "This news is about a community event and does not affect your daily life or technology.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "KTBS 3",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLWtoc0RPQ3poMFJvNno1c0k1V3VJQWZZMFNScGV3Q3pQN2pGaEw1c0tjOWttNHdWdWVMRzlMWkQzaElmcF9XN0hkRFFVNzBtLUh1d1lyczVOWE91RUlzMzN0WDFYSnAtRjBIc1ptdjVtdkY5bUgwaWlQbjdEZzJVT0FKQzBnYU9qZDE4anhIM0FRSDZVcDBGQ09VZ1VjOEdMS1ZYUWE2X3hGWGhjWE5vZ1BFZEJyMm8xTXdkWUZMTzRDVEdYWTdKZHBzZ1ZkM0tIeGpvY3pLdVBDNEcxOHgxWTNpS2d5Y2lSbE9KZg?oc=5",
-      "published": "2027-01-01T20:00:00+00:00"
-    },
-    {
       "title": "Security Bite: Apple threat landscape review (December)",
       "blurb": "This report reviews the current security threats facing Apple devices. It mainly matters to organizations managing many Apple devices.",
       "tag": "Safety",
@@ -166,15 +166,6 @@
       "published": "2027-01-01T15:35:55+00:00"
     },
     {
-      "title": "A New Year’s resolution for the ChatGPT era: Do homework for fun",
-      "blurb": "This suggests a shift in how people view using AI tools for learning. You might start using AI for homework as a way to explore things.",
-      "tag": "School",
-      "impact": 1,
-      "source": "LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlNyTnN0by0tZjNod2pWTmVzQ3ZhdjdVVmZwT19pRkpKcEp4M0JpMDZfZHBHdW5oODVTR1JxX1Q0QUNDZ0drcTZRcktyMWg1eG5Vbkc0SUk1Z1hWYmg3ckJYY0RFdkFyNVc4bEtDQ0lkZU84cnRGMlNldW1FT0pLVjdBYW5DZ080WkhMV1k2NGhTbmhnUHIzenVwckRpSkhfRHlhUnphcy1Ucm5qZnZMVmRvblNJUXNWM1JIVUZlTHU?oc=5",
-      "published": "2027-01-01T19:30:04+00:00"
-    },
-    {
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
       "blurb": "The development of AI that interacts with the physical world is changing how work, military, and robotics are handled. Watch for how these trends affect industries.",
       "tag": "Work",
@@ -182,6 +173,15 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
       "published": "2027-01-01T12:00:59+00:00"
+    },
+    {
+      "title": "Krewe of Gemini to host 12th Night Mass and celebration Saturday",
+      "blurb": "This news is about a community event and does not affect your daily life or technology.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "KTBS 3",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLWtoc0RPQ3poMFJvNno1c0k1V3VJQWZZMFNScGV3Q3pQN2pGaEw1c0tjOWttNHdWdWVMRzlMWkQzaElmcF9XN0hkRFFVNzBtLUh1d1lyczVOWE91RUlzMzN0WDFYSnAtRjBIc1ptdjVtdkY5bUgwaWlQbjdEZzJVT0FKQzBnYU9qZDE4anhIM0FRSDZVcDBGQ09VZ1VjOEdMS1ZYUWE2X3hGWGhjWE5vZ1BFZEJyMm8xTXdkWUZMTzRDVEdYWTdKZHBzZ1ZkM0tIeGpvY3pLdVBDNEcxOHgxWTNpS2d5Y2lSbE9KZg?oc=5",
+      "published": "2027-01-01T20:00:00+00:00"
     }
   ]
 }
