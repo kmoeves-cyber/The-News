@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T04:26:57+00:00",
-  "next_update": "2027-01-02T06:17:00+00:00",
+  "updated": "2027-01-02T06:35:36+00:00",
+  "next_update": "2027-01-02T08:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,13 +13,22 @@
       "published": "2027-01-01T22:36:00+00:00"
     },
     {
-      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-      "blurb": "A hacker may have accessed your private recordings and conversations from a Plaud AI voice recorder. You should be concerned about your privacy.",
+      "title": "Plaud says data breach compromised user recordings and AI transcripts",
+      "blurb": "Your recorded files and AI transcripts from Plaud could have been accessed during a security incident. You should review the notice from the company regarding this breach.",
       "tag": "Privacy",
       "impact": 3,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-      "published": "2027-01-01T21:08:31+00:00"
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+      "published": "2027-01-01T16:18:19+00:00"
+    },
+    {
+      "title": "Gemini is my most-used app this year — from planning to medical results",
+      "blurb": "You are using Gemini for many things, from making plans to looking at health results. This suggests the AI is becoming a central part of your daily life.",
+      "tag": "Health",
+      "impact": 3,
+      "source": "Tom's Guide",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTFZWeGV3SHY3SE11R0xJdkgwM29tUGRvYzBFUUVDVWdDbkQycnlBRVhBckFPcVU2dVZJeDJERkZLU000ek12UEczbE1yTkdLV3FfbUtObURCbGw4di1tVWdETGRDQzFIRnFzbDlzNWduNU83MmRmWl9EcnhhMUFNZ1A3X0d0Q3A5OUdpMTRUZTFUZUVKVkhES2h2Ni1zVVRTeUxKUG9JdHpUNzQzbDJQdzRyYzR0Rm5GcUFROUthZ2c2Q2lqNm9VVGJlVnhrZUlXSTNGM1VQTDNsWVVCLWtHbTZnZTVma0VwQ2laeUZKTDQ?oc=5",
+      "published": "2027-01-02T06:03:58+00:00"
     },
     {
       "title": "Meet the new tech laws of 2027",
@@ -49,13 +58,67 @@
       "published": "2027-01-01T09:01:47+00:00"
     },
     {
-      "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
-      "blurb": "You can expect to hear about new Apple products like the iPhone Duo and M5 MacBook Air, along with updates on AI features in Final Cut Pro and Siri's future.",
+      "title": "Apple Tested an AI-Powered Apple Music Revamp With Gemini 3 Flash",
+      "blurb": "Apple is testing a new AI feature for Apple Music using Gemini 3 Flash. You may see changes to how you interact with your music library soon.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "The Mac Observer",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemFTUW9sdlloc2U0b3gtQXJhNzBjNm5oSmZZMy0zUndmQVFiSTVRWlJPQTJLX3dldVNlN0FXX1ZmMGVZSS0zS1JqNmFXQjhLUHZMOHlEUG52Rk0tSkwtdVcyamJybFVPc24xTXc5eTBfdDNZWTNzcWdveUZyQldfVW9ZSVJlU05GZEpzNzI1S0xkaDdZejJ5cXh3c04wZ1p1?oc=5",
+      "published": "2027-01-02T04:23:50+00:00"
+    },
+    {
+      "title": "New artificial intelligence laws go into effect",
+      "blurb": "New rules for artificial intelligence are now active. You should watch for how these laws affect technology you use.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "FOX21 News Colorado",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkRHLV9zVlNTak5YNDBFN3lBTVVUMC1ySlFVTVhISktyNTJ5R1pYVy0ya1FKSUx0LVNHUlh3R3Z5Q2l6Z1RZZ0ppRHZWN1Z1Z2RqSU1pd3BOMEdzckhvSjJ3WWJHeWRlR08tTlo3UDhWTmVJUjhtN2lQaUs5aDRsQ2xzN3M0UdIBiwFBVV95cUxON3duWFI3WnRKeWNwYkhVX3o0aFlhN0lfcVJUQkpreDUzTGRZWV9UbzA4WEJDY1B2YXZHd1JwSG5RUlE0YUhZeVpLQmd6eE1GUFV5NTQzUk81bmR1cmVNRVlBMlJVRHBkTVhMaEFWZzFZcHRyRzcwR1FjeFF0dEZxQmo0SFZxanVOSVJR?oc=5",
+      "published": "2027-01-01T23:31:11+00:00"
+    },
+    {
+      "title": "Google Gemini could soon send up to 10 files straight over Quick Share",
+      "blurb": "You can soon send up to 10 files at once using Google's Gemini feature with Quick Share.",
       "tag": "Phones",
       "impact": 2,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/",
-      "published": "2026-12-31T22:05:48+00:00"
+      "source": "Chrome Unboxed",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXozOEJiZHJ1Z0M1WFY3aVltc3NCM2hZU0c5LV9zVE1Ma081SFRMQm5pdTdsYVZUVU52bVVQbTc5ZEVGaWdfZG9NZlBQeXJIWlV6Uk9OeGhNaWZBS3FTenlsRFZ5My1KQXlZaUlEaVQ1MXlhaEk5MV9MdkMycEdFU19qVWpyWjVTS2Frc1hKNWxDTURlZG9mek1uZUZTQQ?oc=5",
+      "published": "2027-01-01T23:28:28+00:00"
+    },
+    {
+      "title": "Your One-Person Business Might Not Need More Leads in 2027. Here’s the ChatGPT Growth Audit I’d Run to Find Out.",
+      "blurb": "You might find that for your small business, finding new customers could change significantly by 2027. You should watch for audits that check how AI can help you grow without more leads.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVplUXdXMUM2WWJSVWFJUWtHcHFUNFVyVGVGeXc1cm9IV1E4WEw2NTZ3MWR3b3JGTVdSNWdxMEZ2aW1nRkZ4dVJ3V0tTalZUemMtM3Ixd0NGS2w1cHZjMTVKUnIxN1Ytekthc2NmTWFzS3RTMTBtQk95YTVrdTA5VE41VFZ5bTJqeTFsSDBIMjhRa0RxU1NROGVSblZjczJYcTA4b05wRVpqMTd3TS1TeVRyQnN6MEk?oc=5",
+      "published": "2027-01-02T03:00:00+00:00"
+    },
+    {
+      "title": "Viant Links Its Ad Platform to ChatGPT and Claude",
+      "blurb": "Ad platforms are connecting with ChatGPT and Claude. This could change how you see ads when using these AI tools.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjFBR1BBN0Q0dkplN3JLZzdNeDBxeDF1R0VoOXZkczc4WmhVYkthdkVsbkpoOHo2dVdhM3VrTC1QMkM3NXY3RndZaGtERlIyeFBMSE40ZmlUeXJpQzV5Y3VqTHJFa3c4LTZseWFybnN2V2NoY1RGNlk1eXQzUkRwXzVXdkU2X2NDZGppZVNSQjVPNWVjLWNJdFpTbDlRZw?oc=5",
+      "published": "2027-01-01T23:41:34+00:00"
+    },
+    {
+      "title": "DDg Says ChatGPT Can Replace Lawyers, Says College Will Be ‘Irrelevant’",
+      "blurb": "You should watch how AI tools might change the legal profession and the value of a college degree.",
+      "tag": "Work",
+      "impact": 2,
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeXZfRmRTU0tsLU5aUnROR0dkaDBKUVk4WUwtOXNJOTBaNGdueWFxMnZ0V3lDRUZpRkM3Vm5KbG1SUWNLNzRMbGNKUGt2cElnamNIN1ZtaEdkNjUtb1kwbHRrQUlDQWhHN0treG9rcU9LZDVrck5KY2lLTTdvRDlZVHk0bDJEekoteW51ZmM4RXRMYURTbTlVMkg2ZzRqWGVKTndPUw?oc=5",
+      "published": "2027-01-01T22:41:25+00:00"
+    },
+    {
+      "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk",
+      "blurb": "AI is helping researchers look at liver scans to better estimate your risk for heart disease.",
+      "tag": "Health",
+      "impact": 2,
+      "source": "Georgia Public Broadcasting",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5",
+      "published": "2027-01-01T15:44:00+00:00"
     },
     {
       "title": "How to regain control of your feed if you’re sticking with social media",
@@ -67,40 +130,22 @@
       "published": "2027-01-01T18:00:00+00:00"
     },
     {
-      "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
-      "blurb": "You can now find a dedicated Siri app on your iPhone's Home Screen if you choose to enable the new AI features.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/",
-      "published": "2026-12-30T12:15:00+00:00"
-    },
-    {
-      "title": "Google is updating devices as far back as Android 12 to improve security",
-      "blurb": "You will get security updates for older Android phones, even those running Android 12, to protect against new threats.",
-      "tag": "Phones",
-      "impact": 3,
+      "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
+      "blurb": "Google is resetting the usage limits for its Gemini AI tool for the year 2027. This means you can continue using the service under the new limits.",
+      "tag": "Apps",
+      "impact": 1,
       "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/",
-      "published": "2026-12-30T15:05:00+00:00"
+      "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/",
+      "published": "2027-01-01T23:13:16+00:00"
     },
     {
-      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
-      "blurb": "If you pay for more iCloud storage, you will get new AI features for your HomeKit cameras in iOS 27.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
-      "published": "2026-12-31T16:07:38+00:00"
-    },
-    {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "blurb": "The photo coaching feature on your Pixel phone is being removed. You will no longer get automated tips to help you take better pictures with your camera.",
-      "tag": "Phones",
-      "impact": 2,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "published": "2026-12-30T11:00:48+00:00"
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "blurb": "A hacker stole code from Gemini 4 AI during a Christmas intrusion. You should watch for any official updates from Google regarding security.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "GreenevilleSun.com",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa196X1plbkVNTFpWX2NqN3hYRWhiMTdLRzZBbld4WnFuLUxPYXlURWtscTdUaFBhQjl5cVMxVGhyRE8wUjdIQmpUNm54amRGWHE1SHNOZjdGUG5lT3BidXQtckloRFFzaDFIV3k1MTlwd0QxN2wyc3N6MjNyLUY2LUs5VEp5VjMyYXlYaTZpU1l6dC1GZVBxYkhrRGtsX3AxNUZ0VEljaUlkejZuSjNCUGNTN25HS3hKYlZOeDNuNXlZaDl3czEzdDREVHRqWFhTRnRETGlNMDE2Mi1NNEZmUlpZbkU1VTB5cHFXcnlVQk5US1ZMNjhxYlJR?oc=5",
+      "published": "2027-01-02T04:30:00+00:00"
     },
     {
       "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
@@ -112,13 +157,22 @@
       "published": "2027-01-01T16:01:51+00:00"
     },
     {
-      "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
-      "blurb": "Google is resetting the usage limits for its Gemini AI tool for the year 2027. This means you can continue using the service under the new limits.",
-      "tag": "Apps",
+      "title": "China’s robotics industry eyes its ‘ChatGPT moment’ as AI advances accelerate",
+      "blurb": "China's robotics sector is rapidly advancing its AI capabilities. This suggests future changes in automated systems.",
+      "tag": "Home",
       "impact": 1,
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/",
-      "published": "2027-01-01T23:13:16+00:00"
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjJoNWJWNXZlOW9PTkx5NUVnRXhYclpSdktJLUhPb1NWR0o2bXJGRnhOMUFwMDE3YnVyenJPNHNYcFVVeDRLenR0TnlQeWs2cU9WbW44QzZTSzF6emxlUlZfZ2RrNGpTc3pkQ29LZEc2OUJLZ3AwYlZhUzJSWWQ5eThfUHFPSVVMTEY4TlN0TFBMYWtmeG9sZ1hUSlBNSVJRdERpT3p0b0pUS2J5dmJZNnJLckJEWThOWU5mSjROSFNLcmVnTlNVRVFZZ2psVVc0?oc=5",
+      "published": "2027-01-02T06:00:16+00:00"
+    },
+    {
+      "title": "RQI: Your Mother Is Competing With Artificial Intelligence For A Place To Live (RQI)",
+      "blurb": "This headline suggests AI is impacting housing markets, but the summary provides no details on how this affects you directly.",
+      "tag": "Home",
+      "impact": 1,
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWEpDbEs0ckppWlJ3RGZZaEJtVGE0Z3pDOGpVOTJXRHh4OHBUZEdvZ01RSVhoeVE5N0tOU0oxVmRvQVBrRWJrRkNUUE9IN0FtcmpOLTd4b3Vfb21ETlEzQ0hWRzhDNmFUTGtSeE84MTJpTnFpZ2VHeXJROXpYWWVZMDEyTWd5eU4zZWlKdzU4YzBHRlNDdV9rVkI0RGlTTUd4YVMzQ0YzWmNfSGNZSlNqRTNWWW1OOElvMXc?oc=5",
+      "published": "2027-01-02T05:42:40+00:00"
     },
     {
       "title": "Security Bite: Apple threat landscape review (December)",
@@ -128,60 +182,6 @@
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/",
       "published": "2027-01-01T15:35:55+00:00"
-    },
-    {
-      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "blurb": "The development of AI that interacts with the physical world is changing how work, military, and robotics are handled. Watch for how these trends affect industries.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "published": "2027-01-01T12:00:59+00:00"
-    },
-    {
-      "title": "FCC grants second approval for an orbital AI data center",
-      "blurb": "You won't notice this right away, but it means more space is being used to host AI information from space.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
-      "published": "2027-01-01T03:39:33+00:00"
-    },
-    {
-      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
-      "blurb": "This news is about a company making AI training cheaper and faster. It mainly matters to AI companies and researchers.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
-      "published": "2027-01-01T14:58:32+00:00"
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "blurb": "You can see examples of big AI projects and startups that failed or didn't meet expectations.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "published": "2026-12-31T18:30:00+00:00"
-    },
-    {
-      "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
-      "blurb": "You should watch how this legal dispute affects the future of AI tools and data access.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
-      "published": "2026-12-31T20:27:31+00:00"
-    },
-    {
-      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-      "blurb": "You can trick some AI detectors by changing just one word in your writing. The tool's internal workings are not fully understood by its creators.",
-      "tag": "Creative",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "published": "2026-12-31T12:33:29+00:00"
     }
   ]
 }
