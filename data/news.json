@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T09:03:14+00:00",
-  "next_update": "2027-01-02T10:17:00+00:00",
+  "updated": "2027-01-02T11:32:32+00:00",
+  "next_update": "2027-01-02T12:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -13,6 +13,15 @@
       "published": "2027-01-01T22:36:00+00:00"
     },
     {
+      "title": "Pixel's new Gemini Call Screen beat almost every spam call I threw at it. Here's how to turn it on",
+      "blurb": "You can now use a new feature on your Pixel phone to automatically block most spam calls.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xaHhya3BBM2xDMFBLT0FWYm5FT2NxMmU4b0tFOFI0dTRhblBha1FhakpHNkc0OVd2SmduaGpicXVKNDRPTnlWNkp4SjFXampwckltRWNBR3R4eUdwSGJZOEowS2laekRkUzdjZUFna1pzZVhXSm02WXZGSmlSY2s?oc=5",
+      "published": "2027-01-02T10:00:00+00:00"
+    },
+    {
       "title": "Plaud says data breach compromised user recordings and AI transcripts",
       "blurb": "Your recorded files and AI transcripts from Plaud could have been accessed during a security incident. You should review the notice from the company regarding this breach.",
       "tag": "Privacy",
@@ -20,15 +29,6 @@
       "source": "9to5Google",
       "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
       "published": "2027-01-01T16:18:19+00:00"
-    },
-    {
-      "title": "Gemini is my most-used app this year — from planning to medical results",
-      "blurb": "You are using Gemini for many things, from making plans to looking at health results. This suggests the AI is becoming a central part of your daily life.",
-      "tag": "Health",
-      "impact": 3,
-      "source": "Tom's Guide",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTFZWeGV3SHY3SE11R0xJdkgwM29tUGRvYzBFUUVDVWdDbkQycnlBRVhBckFPcVU2dVZJeDJERkZLU000ek12UEczbE1yTkdLV3FfbUtObURCbGw4di1tVWdETGRDQzFIRnFzbDlzNWduNU83MmRmWl9EcnhhMUFNZ1A3X0d0Q3A5OUdpMTRUZTFUZUVKVkhES2h2Ni1zVVRTeUxKUG9JdHpUNzQzbDJQdzRyYzR0Rm5GcUFROUthZ2c2Q2lqNm9VVGJlVnhrZUlXSTNGM1VQTDNsWVVCLWtHbTZnZTVma0VwQ2laeUZKTDQ?oc=5",
-      "published": "2027-01-02T06:00:00+00:00"
     },
     {
       "title": "Meet the new tech laws of 2027",
@@ -40,13 +40,13 @@
       "published": "2027-01-01T13:00:00+00:00"
     },
     {
-      "title": "Google Maps Is Getting Gemini AI In CarPlay",
-      "blurb": "You can get Gemini AI features inside your car's navigation system. This will change how you interact with Google Maps while driving.",
-      "tag": "Cars",
-      "impact": 3,
-      "source": "InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
-      "published": "2027-01-01T21:45:53+00:00"
+      "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+      "blurb": "You can now use Gemini within Google Find Hub to save the location of items. This helps you keep track of things you might lose.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "WIRED",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc09kbUc4Q0REWk1Bb2tIVTh3TzZBZVdnd2pnbTM3eUJkTXQxR3o1OEd5OXYtV0U2b3B6UTVtUTdDR2laa0JOTWpDX1JEWXV6MDdBN2xpTENRVzF6UFlWMDJCSnE1SUg3TUVwb1dXZUhpcXp6eVlwTXJubkR6NjFWZG1yMUVXV3lCdTd3Y0d1WGIwbng2OEwxZGwzZEFZYms?oc=5",
+      "published": "2027-01-02T10:00:00+00:00"
     },
     {
       "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
@@ -67,40 +67,22 @@
       "published": "2027-01-01T09:01:47+00:00"
     },
     {
-      "title": "ChatGPT Helped Chinese Man Flee $15,000 Cambodia Scam Sale",
-      "blurb": "You can use AI tools like ChatGPT to help you identify and escape financial scams.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkl4NXVRWHJielBNMXJpbmxqcDJRRGMtOHRSUGxMSS1TRC1OSFdvY1lyTjFhVXU5c05OanNQMzBLY2IwT09DUGJuN0pyOU9vUERqcFdCMUlod1JHM3k2bjhkNHlOTk9qbFB6Zi1DdXpFLXREUzQzXzJLOTBtZDZQQjRwWEVITUU5clNr?oc=5",
-      "published": "2027-01-02T01:58:04+00:00"
-    },
-    {
-      "title": "Apple Tested an AI-Powered Apple Music Revamp With Gemini 3 Flash",
-      "blurb": "Apple is testing a new AI feature for Apple Music using Gemini 3 Flash. You may see changes to how you interact with your music library soon.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "The Mac Observer",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemFTUW9sdlloc2U0b3gtQXJhNzBjNm5oSmZZMy0zUndmQVFiSTVRWlJPQTJLX3dldVNlN0FXX1ZmMGVZSS0zS1JqNmFXQjhLUHZMOHlEUG52Rk0tSkwtdVcyamJybFVPc24xTXc5eTBfdDNZWTNzcWdveUZyQldfVW9ZSVJlU05GZEpzNzI1S0xkaDdZejJ5cXh3c04wZ1p1?oc=5",
-      "published": "2027-01-02T04:01:59+00:00"
-    },
-    {
-      "title": "New 2027 laws in New York address artificial intelligence, social media, insurance and more",
-      "blurb": "New laws in New York will affect how AI, social media, and insurance operate in the state. You should watch for specific details on how these rules apply to you.",
+      "title": "New artificial intelligence laws go into effect",
+      "blurb": "New rules for artificial intelligence are now active. You should watch for how these laws affect technology you use.",
       "tag": "Rules",
       "impact": 2,
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CTXdfOUgyMEQ4Z20xRGJmNVFtYWtmRWVfUWFfS1V0TUI3V2YxREtRckZlS1FycTBHZUN5WjUxR0tZU3NvdElXdlFyOGJaY3NNczcwV0k5ZEx0ckwxc0Q3Vmp5bDJyQmQwSWxLVg?oc=5",
-      "published": "2027-01-01T22:43:00+00:00"
+      "source": "FOX21 News Colorado",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkRHLV9zVlNTak5YNDBFN3lBTVVUMC1ySlFVTVhISktyNTJ5R1pYVy0ya1FKSUx0LVNHUlh3R3Z5Q2l6Z1RZZ0ppRHZWN1Z1Z2RqSU1pd3BOMEdzckhvSjJ3WWJHeWRlR08tTlo3UDhWTmVJUjhtN2lQaUs5aDRsQ2xzN3M0UdIBiwFBVV95cUxON3duWFI3WnRKeWNwYkhVX3o0aFlhN0lfcVJUQkpreDUzTGRZWV9UbzA4WEJDY1B2YXZHd1JwSG5RUlE0YUhZeVpLQmd6eE1GUFV5NTQzUk81bmR1cmVNRVlBMlJVRHBkTVhMaEFWZzFZcHRyRzcwR1FjeFF0dEZxQmo0SFZxanVOSVJR?oc=5",
+      "published": "2027-01-01T23:31:11+00:00"
     },
     {
-      "title": "Google Gemini could soon send up to 10 files straight over Quick Share",
-      "blurb": "You can soon send up to 10 files at once using Google's Gemini feature with Quick Share.",
-      "tag": "Phones",
+      "title": "Viant Links Its Ad Platform to ChatGPT and Claude",
+      "blurb": "Ad platforms are connecting with ChatGPT and Claude. This could change how you see ads when using these AI tools.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "Chrome Unboxed",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXozOEJiZHJ1Z0M1WFY3aVltc3NCM2hZU0c5LV9zVE1Ma081SFRMQm5pdTdsYVZUVU52bVVQbTc5ZEVGaWdfZG9NZlBQeXJIWlV6Uk9OeGhNaWZBS3FTenlsRFZ5My1KQXlZaUlEaVQ1MXlhaEk5MV9MdkMycEdFU19qVWpyWjVTS2Frc1hKNWxDTURlZG9mek1uZUZTQQ?oc=5",
-      "published": "2027-01-01T23:28:28+00:00"
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjFBR1BBN0Q0dkplN3JLZzdNeDBxeDF1R0VoOXZkczc4WmhVYkthdkVsbkpoOHo2dVdhM3VrTC1QMkM3NXY3RndZaGtERlIyeFBMSE40ZmlUeXJpQzV5Y3VqTHJFa3c4LTZseWFybnN2V2NoY1RGNlk1eXQzUkRwXzVXdkU2X2NDZGppZVNSQjVPNWVjLWNJdFpTbDlRZw?oc=5",
+      "published": "2027-01-01T23:41:34+00:00"
     },
     {
       "title": "Your One-Person Business Might Not Need More Leads in 2027. Here’s the ChatGPT Growth Audit I’d Run to Find Out.",
@@ -130,13 +112,67 @@
       "published": "2027-01-01T23:13:16+00:00"
     },
     {
-      "title": "Who Is Sundar Pichai? Google Says Attacker Stole Gemini 4 Code",
-      "blurb": "Google says an attacker stole code for Gemini 4. You should watch for any official updates from Google regarding this security issue.",
+      "title": "Google prepares Gemini 4 Neon 2, also known as Neon Next",
+      "blurb": "Google is developing a new version of its AI, Gemini 4 Neon 2. We don't have details on how this will affect you yet.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "TestingCatalog AI News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTE9iMEtncXZNcl9iSHpIV3ZmVzZvRWdIb0liYWlwY0NkQXh5ZTF3b0FHTzVqUU1naG1yaW54YVFMRzllOC02Si1Xa3RzSlVWd1RpdUJvRlQxUWRIcks1ZThmQ1VOZzhuSE5lMmlpOG5scUhSQWFRWUZ0U2F0ekNKWERPaDN1Nk5KX0JqSjNpdDNlRDA?oc=5",
+      "published": "2027-01-02T11:08:30+00:00"
+    },
+    {
+      "title": "AI Q&A Part III: Artificial intelligence, science, robots and the economy",
+      "blurb": "This headline is too general to tell you what specific changes are coming for your daily life.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Herald Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSnlncWtUWXdqTGVickw4WWV5anprQ3ZPQUVtQ01JeE1mUzhiTW9nUlB4VTc5MUpSOTdDWExKREtuajdENkJPaTJselREWlpJVEpOcm9UOTJ4QS1ZQklYY3MzTXoxQ09oR21US05fenFrdjlHcWRWMXJyOFh4T0xGZko2dC13UWEzX3o1QVBsRGotTXNSelBROGk5Q19PUlByWmZtb2EyMDJYTVRRZDF3bXlFSU5jWnd1YTMzbUFoc1Z3ckwydzNobHR1UEozX1RFcDBlSTZsbHlSamIyOUU2elV0M29NMHZ1Nkk5Sw?oc=5",
+      "published": "2027-01-02T11:00:00+00:00"
+    },
+    {
+      "title": "China's proposed AI law would protect open-source developers from liability",
+      "blurb": "This proposed law in China offers some protection to those who build and share open-source AI tools. It mainly affects the AI development community.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+      "published": "2027-01-02T11:21:22+00:00"
+    },
+    {
+      "title": "Will saying please and thank you to ChatGPT save you from an AI robot uprising?",
+      "blurb": "The headline suggests politeness might prevent AI from turning against you, but there is no information on how this affects you.",
       "tag": "Safety",
       "impact": 1,
-      "source": "The Profile | Polina Pompliano",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3aFRUVGNmWUxTNnVkOGREdC1Vb0hfNnFpNmpQS2V3c1NEenIzTTBrQzFJTmFPYWRubi14WlZqOXJrNHFiLWEtYmQ1NFNyM2NHTC1Dd1hreVlsOTkyNnMySnZ6QQ?oc=5",
-      "published": "2027-01-02T03:42:58+00:00"
+      "source": "Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPblZaMTVSN0JJTlVHbmRvemwwS0lWeDB2ckwzTWNLVnpodWV6UzhaX2JWWjQ3SGU1dEZ4aU1iYUthWW5IS2VxcnJyeEhlTXFHZjQwVWQ2TktSU0lxczdYc2V0SzdiUnY3SzVaVlI1QjBvTzJOa3QyUVpIeWdaZmMzbEpNeVVGcFVIMFB1azIzZDAxSTJMbjJDLXIzdnI4dW5iMmxmaFUyT3BGQzlmcjhlR2QzYWhaZERZc2xXMm1ZVdIB0wFBVV95cUxQSDBoZ0xWSk5WZFNsY1VBUnZzeGt6dWJLMXFKQlJiWWIxWmJfc19iUVNRWmx2S1FUdXQxSUdkZWkxejhSOXhvSTJjWE9mX0hhaXhoalYxTy0zU0xabzFmNGtsc094TzRJdUVlV2ZselhTUWN1dnNadFlETTNIeFhVd1pMR19kVExmMWxNMDFOc2J0VFNZWEJEcThRVWl4THFBSnNzYkhUdjQta3lSWVBDTEZWR3RQSXhqYkljQkZIRWw4Wnk1VmxXT01Jc0NhNVlIX0RJ?oc=5",
+      "published": "2027-01-02T11:00:00+00:00"
+    },
+    {
+      "title": "Copilot, ChatGPT and Rival AI Tools Share Data Center Sources, Study Finds",
+      "blurb": "The big AI tools you use are sharing the same physical computer centers. This is a finding about how these services are built.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTXZLUHdTWkVtNnlvYWQ4alpPdmRDdUlNRHZOSEYyV0ZFRlNINm1LTm9RV1FNelB2N1NJQ09Oc1JFaEs0aVFNd0RSdWZmSnlLeW1Ia2swRFBzV2JOeUFNWUdCT09KaENEZnI2Q3VEVHUteXFlV1VvNDZHY05jdGNHOHNNVHZpZ0RpMGhJVGk0MERHQ2JvaEZDWVFHeWJIUm0xSnF3dVVQV25fekJRZG1j?oc=5",
+      "published": "2027-01-02T06:52:28+00:00"
+    },
+    {
+      "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+      "blurb": "A Google researcher suggests managing AI risks through clear rules and monitoring instead of fearing it as a rival. This offers a practical approach to AI safety.",
+      "tag": "Safety",
+      "impact": 1,
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "published": "2027-01-02T09:46:41+00:00"
+    },
+    {
+      "title": "Artificial Intelligence and the New Limits of Growth",
+      "blurb": "This headline suggests a discussion about the future boundaries of how much AI can grow. It doesn't give specific details on what that means for you right now.",
+      "tag": "Research",
+      "impact": 1,
+      "source": "Hungarian Conservative",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUU9RbVJYdV9RUkRDWEdnZXpnR1I0TEN4VXlnX1VNa3IwcVQ2d3hLY0V1RlpUeGNOYVVSS0ZsM2Z2M0FSZmJOSGQwdW5ZVkJTTVREbkNXeVhyOTFBUmpzYlNfQVNKczB2NFIzNUFmY2pOOFExQ3F3VHB5bmhaSWlPYTF0NW44Y2otTWZ3?oc=5",
+      "published": "2027-01-02T10:28:54+00:00"
     },
     {
       "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
@@ -146,42 +182,6 @@
       "source": "The Decoder",
       "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
       "published": "2027-01-01T16:01:51+00:00"
-    },
-    {
-      "title": "2027, January 11: Find the Open Star Cluster M35 in Gemini",
-      "blurb": "This news is about astronomy and looking at a specific star cluster in the night sky. It does not affect your daily life or technology.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "When the Curves Line Up",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOW5KX2lBUjJfVEhPUkp2QmVoSFFwa1ZuNXo3TGRJdnduenFEc2JxUHlCUE0zNGVwV0VNdnlpdnhfVkNYNmZDZ2VtOWpvSkVfT1c3R0t4aWlxRFFmZnZGZDlnOXJMcU0yb0ZqcG1qa2RTR3JnTHdvUDBINVJGQklMVWZiYnlHX1F4ZXZob1RxYWZlcFBqTWFDVA?oc=5",
-      "published": "2027-01-02T08:00:00+00:00"
-    },
-    {
-      "title": "China’s robotics industry eyes its ‘ChatGPT moment’ as AI advances accelerate",
-      "blurb": "China's robotics sector is rapidly advancing its AI capabilities. This suggests future changes in automated systems.",
-      "tag": "Home",
-      "impact": 1,
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjJoNWJWNXZlOW9PTkx5NUVnRXhYclpSdktJLUhPb1NWR0o2bXJGRnhOMUFwMDE3YnVyenJPNHNYcFVVeDRLenR0TnlQeWs2cU9WbW44QzZTSzF6emxlUlZfZ2RrNGpTc3pkQ29LZEc2OUJLZ3AwYlZhUzJSWWQ5eThfUHFPSVVMTEY4TlN0TFBMYWtmeG9sZ1hUSlBNSVJRdERpT3p0b0pUS2J5dmJZNnJLckJEWThOWU5mSjROSFNLcmVnTlNVRVFZZ2psVVc0?oc=5",
-      "published": "2027-01-02T06:00:16+00:00"
-    },
-    {
-      "title": "I asked ChatGPT for 3 UK stocks that could double my money. Here’s what it gave me…",
-      "blurb": "You are seeing what an AI gave you when asked for stock tips. This shows how AI can be used for financial advice.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93dndNU1psRlZjak1JMDI5OXNrdnRfQ2ZpMXNTdkRTOFktTDB0MnZoSmNZeVFmNmNpUkFxWVZTUWswQ0Z3aTdHblB1LXJqb3dPN0RHODN5Vi11cDduUzlPWXc4NWdnYnpCOVFNS1QxNTJ2RnNuTkNoNnBxRnJwYmM?oc=5",
-      "published": "2027-01-02T08:13:00+00:00"
-    },
-    {
-      "title": "This year, artificial intelligence is coming for you",
-      "blurb": "The headline suggests that artificial intelligence is becoming a more direct part of your life this year. More specific details are needed to know exactly how.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "New Statesman",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzNVYWpVbjB1bGtWdnFmUENfVTNqdEF1YXQycllJcVBoWmJIN3hWRV90NW4tdGtrNHZhejBWRnBkV09TZERSTWZWWlBlZGl0Tzk3UFF3QjRJdms0b1dVVzdWU1MyYk5kbUVycXk1LThOUTlGVkV4QXVQMUJwc2gxRm9VdE1GcnV0elVXMFBGMXlRdmtVTDZYV1Fn?oc=5",
-      "published": "2027-01-02T05:52:43+00:00"
     }
   ]
 }
