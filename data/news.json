@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T23:19:46+00:00",
-  "next_update": "2027-01-02T00:17:00+00:00",
+  "updated": "2027-01-02T01:48:23+00:00",
+  "next_update": "2027-01-02T02:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
     {
@@ -31,13 +31,31 @@
       "published": "2027-01-01T13:00:00+00:00"
     },
     {
-      "title": "ChatGPT Desktop sent plaintext Git code to OpenAI even with training and analytics off",
-      "blurb": "Your local code was being sent to OpenAI's servers even when you thought you had privacy settings on. They have since disabled this feature.",
+      "title": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features",
+      "blurb": "You might see leaks about a new Samsung phone, but Google is removing some of its Gemini AI features.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON09Dai1NTFhwLXpCX0FDVTAtMm9lRVhlSF9jSEY5TkxDNzExSGhtMzhVU3licnpwSE1BQnQ1U0oxZzd2SFhqX2VYcDQ4YjVpX0NXc3hpZjdOc0JHY2w4TWM2SEgwWTFWVDY0NzNBU09UZ0tHT1g3b1k2Y1RxYmFsZW0xYVI0bVVQeU5zaC1ZUXJESEFGOE1oTkJWYnp4SU9yY1NGd2ZJYjRQU3BCNVlEYVR0ZWZxaV9waTZRaklHZVVaa1VxbUhNYlg0VU85VnVQcEZRZGV6ODJRQQ?oc=5",
+      "published": "2027-01-01T23:15:00+00:00"
+    },
+    {
+      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "blurb": "You were sending your local code and project files to OpenAI's servers even when you tried to opt out of data collection.",
       "tag": "Privacy",
       "impact": 3,
-      "source": "Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzVCQW5oQVlONzFGa2N1M1lYUVRxVXpWWU5HdG1tbEQtM25rUVdkWXdmMlVUN3ZsbGVYMlBkTGhUbG1NbG8zcEZxc2xfa3hIR3R5bTRUaF9HUi1kdElvRnZydXlYZUtRWjVfVWJ4TmFSTG8zN0RKNHlaMEZ6RWo5UzlCeUxfTDg1SDYzdjBoeHdOR0dwWU0zdmg4c2c3aC1nZzRrMVVkbHk5S1dYZ3lkU2dIZnVsY0FVZWJqLTRwbF9WalVZMGJQVTlIQQ?oc=5",
-      "published": "2027-01-01T21:38:00+00:00"
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "published": "2027-01-01T09:01:47+00:00"
+    },
+    {
+      "title": "New artificial intelligence laws go into effect",
+      "blurb": "New rules for artificial intelligence are now active. You should watch for how these laws affect the technology you use.",
+      "tag": "Rules",
+      "impact": 2,
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS1lWYy1qZHZzRVVxS3FDbUY0X0tvNHFVdkNqNmV4VDA3LTlRX3BaQU9TS0VlU0ZCNEFfcGhuZ0pWV1hYcGEzZE1Ldnhma0pkYzBLb1QwVjdfTXZFeWQwTFhBY2tVdVBaTWhlUGJ3bmNSeThNWktxQnBmOHRXbXFfbE5ONGNPeWZQU0k0Tg?oc=5",
+      "published": "2027-01-02T00:29:00+00:00"
     },
     {
       "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
@@ -49,6 +67,15 @@
       "published": "2027-01-01T17:12:50+00:00"
     },
     {
+      "title": "Google Maps Is Getting Gemini AI In CarPlay",
+      "blurb": "You can get Gemini AI features inside your car's navigation system. This will change how you interact with Google Maps while driving.",
+      "tag": "Cars",
+      "impact": 3,
+      "source": "InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+      "published": "2027-01-01T15:01:59+00:00"
+    },
+    {
       "title": "Axios investigation finds more undisclosed user tracking in Claude and ChatGPT",
       "blurb": "You should know that investigations found more hidden ways Claude and ChatGPT track your data without telling you.",
       "tag": "Privacy",
@@ -56,6 +83,24 @@
       "source": "Boing Boing",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSkdQd1Y5VTJyZkUwYVNHNkpKMlVCTkk0ejVVU1pPY1NCbGRUWmVWODZSbVFuUEcyZzhOczdZTkRKUVE3eFFhTk02dnhNU3ZiRWs4QWpWU2NvcENHb2JCTGdiZ3VkdTJ1bHNtV1RYOF92THJIWHZ3UHhObUxVQ1dCRlhhVlRUeTY1cGl4STVnUi1meTQydGJJY1pTOFRZT2tKX2g1ZUx6QzRWLW9VMUM1U01Ib2o2Ul9i0gG-AUFVX3lxTE5tUGUxTjhTWHFxTlUxdEFManhtNF9nSGliOGtIbjBjbVJIQk9qLTh2QzZiN1pZbDZQWnZybzhMaDR3eTJKd0hIWWJCLUVHZGNGeTZGOTdYcURudFk5UG0tUmVXaW1uVUVHRDdOSmJVNmxPc0oyam1vSU9wMjhyTTU4dDJVZ19HSDBRQXA0UURRQlMyTEtWcFBkRHBvN0pjUXliMmJuOVFoUzlRVU1XWm9HMzNXazVnd2hDb3Y3cWc?oc=5",
       "published": "2027-01-01T19:53:45+00:00"
+    },
+    {
+      "title": "Google Gemini could soon send up to 10 files straight over Quick Share",
+      "blurb": "You can soon send up to 10 files at once using Google's Gemini feature with Quick Share.",
+      "tag": "Phones",
+      "impact": 2,
+      "source": "Chrome Unboxed",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXozOEJiZHJ1Z0M1WFY3aVltc3NCM2hZU0c5LV9zVE1Ma081SFRMQm5pdTdsYVZUVU52bVVQbTc5ZEVGaWdfZG9NZlBQeXJIWlV6Uk9OeGhNaWZBS3FTenlsRFZ5My1KQXlZaUlEaVQ1MXlhaEk5MV9MdkMycEdFU19qVWpyWjVTS2Frc1hKNWxDTURlZG9mek1uZUZTQQ?oc=5",
+      "published": "2027-01-01T23:28:28+00:00"
+    },
+    {
+      "title": "Viant Links Its Ad Platform to ChatGPT and Claude",
+      "blurb": "Ad platforms are connecting with ChatGPT and Claude. This could change how you see ads when using these AI tools.",
+      "tag": "Apps",
+      "impact": 2,
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjFBR1BBN0Q0dkplN3JLZzdNeDBxeDF1R0VoOXZkczc4WmhVYkthdkVsbkpoOHo2dVdhM3VrTC1QMkM3NXY3RndZaGtERlIyeFBMSE40ZmlUeXJpQzV5Y3VqTHJFa3c4LTZseWFybnN2V2NoY1RGNlk1eXQzUkRwXzVXdkU2X2NDZGppZVNSQjVPNWVjLWNJdFpTbDlRZw?oc=5",
+      "published": "2027-01-01T23:41:34+00:00"
     },
     {
       "title": "DDg Says ChatGPT Can Replace Lawyers, Says College Will Be ‘Irrelevant’",
@@ -67,31 +112,13 @@
       "published": "2027-01-01T22:41:25+00:00"
     },
     {
-      "title": "New 2027 laws in New York address artificial intelligence, social media, insurance and more",
-      "blurb": "New laws in New York will affect how AI, social media, and insurance operate in the state. You should watch for specific details on how these rules apply to you.",
-      "tag": "Rules",
+      "title": "I tried Claude's Quick Write; now I want more from Gboard on Android",
+      "blurb": "You are seeing more interest in AI writing tools like Claude's Quick Write, which suggests you might want more similar features built into your Android phone's keyboard.",
+      "tag": "Apps",
       "impact": 2,
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CTXdfOUgyMEQ4Z20xRGJmNVFtYWtmRWVfUWFfS1V0TUI3V2YxREtRckZlS1FycTBHZUN5WjUxR0tZU3NvdElXdlFyOGJaY3NNczcwV0k5ZEx0ckwxc0Q3Vmp5bDJyQmQwSWxLVg?oc=5",
-      "published": "2027-01-01T22:43:07+00:00"
-    },
-    {
-      "title": "ChatGPT gave crisis contacts alongside dangerous information in suicide-risk study",
-      "blurb": "You should be aware that AI tools like ChatGPT have been found to provide dangerous information alongside helpful crisis contacts in studies.",
-      "tag": "Health",
-      "impact": 2,
-      "source": "Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHJyeXRSSWp1UnRHTlF2TDQtRktJcGVBWkVMXzRpQmRCVEZ0dXIzanoyNnZWVEhWUkM4UjI0N3lNaTR1WU5QWHlkNXR1cE15SENfbE91Rnd5cmRISGc2eGUwZzk4VWtSNTFDWC0tNVZxSWtrdXZzeUlsaTMxMTJwaFFObC02NkdraE1IcUtNcmVpWUYwSVEyam5EQkZ0RjRBd1A3VDlLOGdfc0MxX2llTEFtb2d4S1k?oc=5",
-      "published": "2027-01-01T17:51:59+00:00"
-    },
-    {
-      "title": "Physical AI: Artificial Intelligence Meets the Real World",
-      "blurb": "AI is moving out of the computer and into physical objects. This means AI will start interacting with the real world around you.",
-      "tag": "Home",
-      "impact": 2,
-      "source": "RT Insights",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtGN2FzN1J6OTZMMWxVXzBLRDJMaVAtVXFxaDNjbHBXT0lReWsyVmxwdkI2dHRJcHN1emU5VVJwdmExZElJLWtDZjlUNC1HU2RMLVRaWHB2UzNwN3lDNkxua2R2MHA3aG1NRHBEMmRhdEdSNTJJU045czlBOFotTVJVWlY2N3NyaXRiVTQ1enhhbnNsNlBicUI4TDFaakNQbzBHWWpLVm4xeFpkT0pwdU1ZQ2Z0cG1Va0FRM3lTcl9fdw?oc=5",
-      "published": "2027-01-01T21:22:31+00:00"
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDJhSUhFcWRVYjJQNnFDdFBCcDBhS0xBN2YzT3M3ZnhtUVhJUzh6eDBxLWw4QzByaXJKV1dTRWhuZTdtVkQ5UVF4cngtQ1hONjdpMUVvcDJ0eVIzT05NV3VCaUM5MHRMOC1zaWpyWldER0JubUVVQ21QNV80NkxUQkhWUk5HdVFoZ3NiZVJKa05RQVU?oc=5",
+      "published": "2027-01-01T22:00:17+00:00"
     },
     {
       "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
@@ -103,16 +130,7 @@
       "published": "2026-12-31T22:05:48+00:00"
     },
     {
-      "title": "How to regain control of your feed if you’re sticking with social media",
-      "blurb": "You can take steps to change how your social media feed works instead of quitting entirely. This helps you make the platforms work for you again.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-      "published": "2027-01-01T18:00:00+00:00"
-    },
-    {
-      "title": "Google Antigravity kicks of 2027 with Gemini quota reset",
+      "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
       "blurb": "Google is resetting the usage limits for its Gemini AI tool for the year 2027. This means you can continue using the service under the new limits.",
       "tag": "Apps",
       "impact": 1,
@@ -130,13 +148,13 @@
       "published": "2027-01-01T16:01:51+00:00"
     },
     {
-      "title": "ChatGPT’s Mac app sent three test files after a greeting, with analytics off",
-      "blurb": "The new ChatGPT Mac app sent test files after a greeting, even with analytics turned off. This is a technical detail about the app's behavior.",
-      "tag": "Apps",
+      "title": "Gemini API Pricing Doubles for Flash",
+      "blurb": "If you use AI tools built with Gemini, the cost for developers using the Flash model is doubling.",
+      "tag": "Money",
       "impact": 1,
-      "source": "Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVZjZFlaZWRjQnUzRkxjMGFSZzY3N3JjM0NVLXg2RVphVHVZYWNsNGsxbUxJQmotZTRlNmx0M0VhTlZoTTNwcHlVTWluQm1nbXFFVllDQTRTc09aR1ZjVUZETzV3YVhOcjNtQTJieW5rMFJkdVFINGdDb0lEaHlhN0JabnBqenhuQnlNUXpDelJfZ0xtd0tvZDhLdUY1NlhmU0xsY3R5dmRIYVR0eEE?oc=5",
-      "published": "2027-01-01T19:03:01+00:00"
+      "source": "App Developer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Ya0VVcmpoa08zTWw4UFpYTng2NFVWV2JIQlRTZEpLQWYwUFRqTmtNa1dHTHBUa0Nfc090QkFjUmM4NTRaOXRWVW1KRVo3TTFKUlRzcHNkWXc1dmZxWDVmQnVMVThCYTNtZjR0X2FWZDBONFN1UFhpd1Z3?oc=5",
+      "published": "2027-01-01T19:30:24+00:00"
     },
     {
       "title": "24-year-old discovers her boyfriend uses a personalized ChatGPT clone to make decisions about work, dating, and gifts.",
@@ -146,15 +164,6 @@
       "source": "Yahoo Lifestyle Singapore",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93NnBwaGNvNHJpVTBqVTlUcmRXZFlGWFY0LUtnUWRodTJfLXNEdXA1ekZZbGFKVUhuazF0QzBJRHBXRi1JM2lnN2hzX1Qta3M3SjhMS28zQ2xacGZiQTgwcVBkZERfbl9LTm5yNkh6SnJSWE1lWmRRSXpuUzA?oc=5",
       "published": "2027-01-01T19:00:00+00:00"
-    },
-    {
-      "title": "Gemini API Pricing Doubles for Flash",
-      "blurb": "If you use AI tools built with Gemini, the cost for developers using the Flash model is doubling.",
-      "tag": "Money",
-      "impact": 1,
-      "source": "App Developer Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Ya0VVcmpoa08zTWw4UFpYTng2NFVWV2JIQlRTZEpLQWYwUFRqTmtNa1dHTHBUa0Nfc090QkFjUmM4NTRaOXRWVW1KRVo3TTFKUlRzcHNkWXc1dmZxWDVmQnVMVThCYTNtZjR0X2FWZDBONFN1UFhpd1Z3?oc=5",
-      "published": "2027-01-01T19:30:24+00:00"
     },
     {
       "title": "Security Bite: Apple threat landscape review (December)",
@@ -173,15 +182,6 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
       "published": "2027-01-01T12:00:59+00:00"
-    },
-    {
-      "title": "Krewe of Gemini to host 12th Night Mass and celebration Saturday",
-      "blurb": "This news is about a community event and does not affect your daily life or technology.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "KTBS 3",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLWtoc0RPQ3poMFJvNno1c0k1V3VJQWZZMFNScGV3Q3pQN2pGaEw1c0tjOWttNHdWdWVMRzlMWkQzaElmcF9XN0hkRFFVNzBtLUh1d1lyczVOWE91RUlzMzN0WDFYSnAtRjBIc1ptdjVtdkY5bUgwaWlQbjdEZzJVT0FKQzBnYU9qZDE4anhIM0FRSDZVcDBGQ09VZ1VjOEdMS1ZYUWE2X3hGWGhjWE5vZ1BFZEJyMm8xTXdkWUZMTzRDVEdYWTdKZHBzZ1ZkM0tIeGpvY3pLdVBDNEcxOHgxWTNpS2d5Y2lSbE9KZg?oc=5",
-      "published": "2027-01-01T20:00:00+00:00"
     }
   ]
 }
