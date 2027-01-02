@@ -1,8 +1,26 @@
 {
-  "updated": "2027-01-02T11:32:32+00:00",
-  "next_update": "2027-01-02T12:17:00+00:00",
+  "updated": "2027-01-02T13:56:20+00:00",
+  "next_update": "2027-01-02T14:17:00+00:00",
   "model": "gemma4:e4b-it-qat",
   "items": [
+    {
+      "title": "4 unique Claude AI features you should be using",
+      "blurb": "You can now use Claude with custom phone widgets, desktop apps, a new voice mode, and Quick Write dictation.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2357370/unique-claude-ai-features-should-be-using/",
+      "published": "2027-01-02T13:15:00+00:00"
+    },
+    {
+      "title": "Gemini Live could soon control the app on your screen by voice",
+      "blurb": "You might soon be able to control the apps on your phone just by talking to it.",
+      "tag": "Apps",
+      "impact": 3,
+      "source": "PhoneArena",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDNXRURuOG5QRHNrOTQwS3g0RGJZZnRPaEZBdmNIeXdoUE9CSV9EVWd5VVZ5VURrOW1nRW5qSGNrQ2swTXgxTnluNElCN0lWZ3lFRUZhUDhhNlpYY3VFazNBOWxabkt4YjFZYVNZdndwc0xqSUxVSG43bXNFaTFQczhuanktdjVpbFJLaUF4eGE3bmlzVTY5NGNTSzQ2ZDEwck5Ld0Rn?oc=5",
+      "published": "2027-01-02T13:18:31+00:00"
+    },
     {
       "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
       "blurb": "Some of your data from Claude apps, like where you were and what pages you looked at, was sent to a fraud detection company without you knowing.",
@@ -13,15 +31,6 @@
       "published": "2027-01-01T22:36:00+00:00"
     },
     {
-      "title": "Pixel's new Gemini Call Screen beat almost every spam call I threw at it. Here's how to turn it on",
-      "blurb": "You can now use a new feature on your Pixel phone to automatically block most spam calls.",
-      "tag": "Phones",
-      "impact": 3,
-      "source": "Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xaHhya3BBM2xDMFBLT0FWYm5FT2NxMmU4b0tFOFI0dTRhblBha1FhakpHNkc0OVd2SmduaGpicXVKNDRPTnlWNkp4SjFXampwckltRWNBR3R4eUdwSGJZOEowS2laekRkUzdjZUFna1pzZVhXSm02WXZGSmlSY2s?oc=5",
-      "published": "2027-01-02T10:00:00+00:00"
-    },
-    {
       "title": "Plaud says data breach compromised user recordings and AI transcripts",
       "blurb": "Your recorded files and AI transcripts from Plaud could have been accessed during a security incident. You should review the notice from the company regarding this breach.",
       "tag": "Privacy",
@@ -29,6 +38,15 @@
       "source": "9to5Google",
       "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
       "published": "2027-01-01T16:18:19+00:00"
+    },
+    {
+      "title": "Pixel's new Gemini Call Screen beat almost every spam call I threw at it. Here's how to turn it on",
+      "blurb": "You can now use a new feature on your Pixel phone to automatically block most spam calls.",
+      "tag": "Phones",
+      "impact": 3,
+      "source": "Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xaHhya3BBM2xDMFBLT0FWYm5FT2NxMmU4b0tFOFI0dTRhblBha1FhakpHNkc0OVd2SmduaGpicXVKNDRPTnlWNkp4SjFXampwckltRWNBR3R4eUdwSGJZOEowS2laekRkUzdjZUFna1pzZVhXSm02WXZGSmlSY2s?oc=5",
+      "published": "2027-01-02T10:00:00+00:00"
     },
     {
       "title": "Meet the new tech laws of 2027",
@@ -49,40 +67,13 @@
       "published": "2027-01-02T10:00:00+00:00"
     },
     {
-      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
-      "blurb": "You should be aware that AI is making it easier and cheaper for hackers to launch attacks against businesses and government services.",
-      "tag": "Safety",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
-      "published": "2027-01-01T17:12:50+00:00"
-    },
-    {
-      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "blurb": "You were sending your local code and project files to OpenAI's servers even when you tried to opt out of data collection.",
-      "tag": "Privacy",
-      "impact": 3,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
-      "published": "2027-01-01T09:01:47+00:00"
-    },
-    {
-      "title": "New artificial intelligence laws go into effect",
-      "blurb": "New rules for artificial intelligence are now active. You should watch for how these laws affect technology you use.",
+      "title": "Texas Proposes EMS Artificial Intelligence Disclosure Rule",
+      "blurb": "Texas is looking into rules that require emergency services to disclose when they use artificial intelligence. This could affect how you interact with emergency systems in the state.",
       "tag": "Rules",
       "impact": 2,
-      "source": "FOX21 News Colorado",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkRHLV9zVlNTak5YNDBFN3lBTVVUMC1ySlFVTVhISktyNTJ5R1pYVy0ya1FKSUx0LVNHUlh3R3Z5Q2l6Z1RZZ0ppRHZWN1Z1Z2RqSU1pd3BOMEdzckhvSjJ3WWJHeWRlR08tTlo3UDhWTmVJUjhtN2lQaUs5aDRsQ2xzN3M0UdIBiwFBVV95cUxON3duWFI3WnRKeWNwYkhVX3o0aFlhN0lfcVJUQkpreDUzTGRZWV9UbzA4WEJDY1B2YXZHd1JwSG5RUlE0YUhZeVpLQmd6eE1GUFV5NTQzUk81bmR1cmVNRVlBMlJVRHBkTVhMaEFWZzFZcHRyRzcwR1FjeFF0dEZxQmo0SFZxanVOSVJR?oc=5",
-      "published": "2027-01-01T23:31:11+00:00"
-    },
-    {
-      "title": "Viant Links Its Ad Platform to ChatGPT and Claude",
-      "blurb": "Ad platforms are connecting with ChatGPT and Claude. This could change how you see ads when using these AI tools.",
-      "tag": "Apps",
-      "impact": 2,
-      "source": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjFBR1BBN0Q0dkplN3JLZzdNeDBxeDF1R0VoOXZkczc4WmhVYkthdkVsbkpoOHo2dVdhM3VrTC1QMkM3NXY3RndZaGtERlIyeFBMSE40ZmlUeXJpQzV5Y3VqTHJFa3c4LTZseWFybnN2V2NoY1RGNlk1eXQzUkRwXzVXdkU2X2NDZGppZVNSQjVPNWVjLWNJdFpTbDlRZw?oc=5",
-      "published": "2027-01-01T23:41:34+00:00"
+      "source": "The Texas Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMDR6M2dDVjlIcExJei0yUUdFQ1UtS3dlSDhHWDQyNXc5TWRFRldhdVdGRlVxTlRuNHNGMkZ6ZUEwZkVLN05QWHJOVTZfZGFNZDV3YkZLR2JtWVl3VXNnY1ZzSUtMcVlaS3h2ZXhZODA0cndaXzdzTlBUX2xXX1Q5dVp6a3NpYzBmRUNZVloyYjNCNlk?oc=5",
+      "published": "2027-01-02T13:17:25+00:00"
     },
     {
       "title": "Your One-Person Business Might Not Need More Leads in 2027. Here’s the ChatGPT Growth Audit I’d Run to Find Out.",
@@ -94,13 +85,13 @@
       "published": "2027-01-02T03:00:00+00:00"
     },
     {
-      "title": "How to regain control of your feed if you’re sticking with social media",
-      "blurb": "You can take steps to change how your social media feed works instead of quitting entirely. This helps you make the platforms work for you again.",
-      "tag": "Apps",
+      "title": "I stopped my Samsung Galaxy from overheating by disabling fast charging and putting apps to sleep",
+      "blurb": "You can stop your Samsung phone from getting too hot by turning off fast charging and putting apps to sleep.",
+      "tag": "Phones",
       "impact": 2,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-      "published": "2027-01-01T18:00:00+00:00"
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcU9zT2U4dHYxbnJNU2gwQi1Eb3ZLSFpHOG9Ydm1uMjhSdWRPM3ZqZ3JmeDhGaWNORmZ1T3hlN0JkRU0tWVduRXZFTXRpQ2tNbjN2UjVnYW84bDdPTG5MUnRsLU9XT01RQmFTeWVaR1JkVHRpc3hZZGwtZ0VkcE1WY0JuNXRRMkVBbGkxRWlxV2NqT25SeGZVWWJKZGtHdE9yQzlrMU00YXhNTElnWWxYb01R?oc=5",
+      "published": "2027-01-02T11:30:17+00:00"
     },
     {
       "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
@@ -112,6 +103,33 @@
       "published": "2027-01-01T23:13:16+00:00"
     },
     {
+      "title": "This simple timer application is the one missing feature from my Galaxy Watch",
+      "blurb": "You might want to check if a simple timer app is available for your Galaxy Watch since it seems to be a missing feature.",
+      "tag": "Apps",
+      "impact": 1,
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd2hZVzdlc1hmV1RjLXlpandHcU1Hb2dCQk42QzVGOUVMaFJxdnY5RXZZZkFUaHJYTVI3SXNYdU9ndU5xVVNpaExPLXktb2lBWjVSc0d1R1NzYXM5QTNEcUVZMVFmZG1lTWQ2WUY5eXJXYzd2TmtCQU9OX3VVVVRoa3NHdnU0aWVxcjIwVkZoVnhlMXVlMEo4?oc=5",
+      "published": "2027-01-02T11:00:17+00:00"
+    },
+    {
+      "title": "The 'ChatGPT Moment' and the Making of an AI Economy",
+      "blurb": "This headline suggests a big shift is happening in how the economy is built around AI. You should watch for how this affects your daily life.",
+      "tag": "Money",
+      "impact": 1,
+      "source": "Broadband Breakfast",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUDd4S3FMdUcxekpqeW90Ri1ISmVtbGtfM1F4N3AzdFQ4dWw2UVg0MnFtWFlINjBHY1UzdkdGNUhsekZoaDR5WlVPQjFkcW5vR3JiLVNEb2hkNnZNbktySUlpNzAyV21oTHdCRGNoakVVaWp1MV80dHBxX19tb1E2elJ4aUtaTUtyZkE?oc=5",
+      "published": "2027-01-02T13:01:59+00:00"
+    },
+    {
+      "title": "Mayo Clinic’s new CEO will lead health care giant's deep dive into AI",
+      "blurb": "A new leader at Mayo Clinic will be focusing on how AI can be used within the healthcare system.",
+      "tag": "Health",
+      "impact": 1,
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaTg2Y2pUcFBkRWprOGl4a3lsTEMwdzZvQTRXS2NLb251OWlGeTREY21hZUoxVnE5RDlKc3NBOTF0REw1MjBBZ0E1TVAtbWZQZ1NMQnVvZUxiYUFhYW1acXZ2X0Y1aG5sczdiSFd1VjMxUEMyLW52c0I3VS04a1pDZjRvUEFUWFAzZ212Z0Uya3ZXcGtHRGliSmVXVDZyNG9jVWplbFgxNV9Ycnpr?oc=5",
+      "published": "2027-01-02T13:00:00+00:00"
+    },
+    {
       "title": "Google prepares Gemini 4 Neon 2, also known as Neon Next",
       "blurb": "Google is developing a new version of its AI, Gemini 4 Neon 2. We don't have details on how this will affect you yet.",
       "tag": "Research",
@@ -119,24 +137,6 @@
       "source": "TestingCatalog AI News",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTE9iMEtncXZNcl9iSHpIV3ZmVzZvRWdIb0liYWlwY0NkQXh5ZTF3b0FHTzVqUU1naG1yaW54YVFMRzllOC02Si1Xa3RzSlVWd1RpdUJvRlQxUWRIcks1ZThmQ1VOZzhuSE5lMmlpOG5scUhSQWFRWUZ0U2F0ekNKWERPaDN1Nk5KX0JqSjNpdDNlRDA?oc=5",
       "published": "2027-01-02T11:08:30+00:00"
-    },
-    {
-      "title": "AI Q&A Part III: Artificial intelligence, science, robots and the economy",
-      "blurb": "This headline is too general to tell you what specific changes are coming for your daily life.",
-      "tag": "Research",
-      "impact": 1,
-      "source": "Herald Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSnlncWtUWXdqTGVickw4WWV5anprQ3ZPQUVtQ01JeE1mUzhiTW9nUlB4VTc5MUpSOTdDWExKREtuajdENkJPaTJselREWlpJVEpOcm9UOTJ4QS1ZQklYY3MzTXoxQ09oR21US05fenFrdjlHcWRWMXJyOFh4T0xGZko2dC13UWEzX3o1QVBsRGotTXNSelBROGk5Q19PUlByWmZtb2EyMDJYTVRRZDF3bXlFSU5jWnd1YTMzbUFoc1Z3ckwydzNobHR1UEozX1RFcDBlSTZsbHlSamIyOUU2elV0M29NMHZ1Nkk5Sw?oc=5",
-      "published": "2027-01-02T11:00:00+00:00"
-    },
-    {
-      "title": "China's proposed AI law would protect open-source developers from liability",
-      "blurb": "This proposed law in China offers some protection to those who build and share open-source AI tools. It mainly affects the AI development community.",
-      "tag": "Rules",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
-      "published": "2027-01-02T11:21:22+00:00"
     },
     {
       "title": "Will saying please and thank you to ChatGPT save you from an AI robot uprising?",
@@ -157,31 +157,31 @@
       "published": "2027-01-02T06:52:28+00:00"
     },
     {
-      "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
-      "blurb": "A Google researcher suggests managing AI risks through clear rules and monitoring instead of fearing it as a rival. This offers a practical approach to AI safety.",
-      "tag": "Safety",
+      "title": "China’s robotics industry eyes its ‘ChatGPT moment’ as AI advances accelerate",
+      "blurb": "China's robotics sector is rapidly advancing its AI capabilities. This could lead to changes in how automated systems operate in the future.",
+      "tag": "Home",
       "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
-      "published": "2027-01-02T09:46:41+00:00"
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjJoNWJWNXZlOW9PTkx5NUVnRXhYclpSdktJLUhPb1NWR0o2bXJGRnhOMUFwMDE3YnVyenJPNHNYcFVVeDRLenR0TnlQeWs2cU9WbW44QzZTSzF6emxlUlZfZ2RrNGpTc3pkQ29LZEc2OUJLZ3AwYlZhUzJSWWQ5eThfUHFPSVVMTEY4TlN0TFBMYWtmeG9sZ1hUSlBNSVJRdERpT3p0b0pUS2J5dmJZNnJLckJEWThOWU5mSjROSFNLcmVnTlNVRVFZZ2psVVc00gHQAUFVX3lxTFBoT1h0T2t5a2hVVkVwZkliRFhORkF4QkhzMmc2b1pnbVlmdGtqSXp3aWJwalpMeVRpTk80RTctTU10OGMtODY1MElpeGd4MmhKT0NJVjA4NWdjb1c3Y243U1BjYlUtSkdrYVhPdjd6Q25ZQUk2UFRwN0o0RkpXN3c0d2ZPdTh0RUZDUkplRTdRNDVYWTQyTWJvZFo0MjYybk5kOTV1NHFOY1dnVkxKNUFNR2c4U0FtUkxlRGJLdTYwRnI2YUVUbkUxNTVmYTVudHM?oc=5",
+      "published": "2027-01-02T06:00:16+00:00"
     },
     {
-      "title": "Artificial Intelligence and the New Limits of Growth",
-      "blurb": "This headline suggests a discussion about the future boundaries of how much AI can grow. It doesn't give specific details on what that means for you right now.",
+      "title": "NASCAR’s AI Debate Is Heating Up Ahead of the 2027 Season",
+      "blurb": "This story is about AI in racing, so it won't change your daily life right now. Watch for how this affects the sport.",
+      "tag": "Rules",
+      "impact": 1,
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFFncDRyXzlpX3FQc212eVBhSHRrYXR0blNEWnJ6cEN3VU1rc3dJVGpiZ2RITG8taU9SSWpwM2MxY1pmZlZoTHhMQ29WX1RJaGl0NU16Z0R0TUNzMWMzU2t3Tzk5dnk5X1RJRUs5U2tOUVZzNThzM2U4WjRmckNkTzVvSlFCa2loNGhzWmRiRQ?oc=5",
+      "published": "2027-01-02T11:30:00+00:00"
+    },
+    {
+      "title": "Letters — Artificial intelligence, Cuba, Elon Musk, Dallas Cowboys",
+      "blurb": "This headline mentions AI, Cuba, Elon Musk, and the Dallas Cowboys, but provides no details on how it affects you.",
       "tag": "Research",
       "impact": 1,
-      "source": "Hungarian Conservative",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUU9RbVJYdV9RUkRDWEdnZXpnR1I0TEN4VXlnX1VNa3IwcVQ2d3hLY0V1RlpUeGNOYVVSS0ZsM2Z2M0FSZmJOSGQwdW5ZVkJTTVREbkNXeVhyOTFBUmpzYlNfQVNKczB2NFIzNUFmY2pOOFExQ3F3VHB5bmhaSWlPYTF0NW44Y2otTWZ3?oc=5",
-      "published": "2027-01-02T10:28:54+00:00"
-    },
-    {
-      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-      "blurb": "You can test a new AI model, Grok 5, which is being used for coding and engineering tasks on SpaceX's platform.",
-      "tag": "Work",
-      "impact": 1,
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-      "published": "2027-01-01T16:01:51+00:00"
+      "source": "Dallas News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWh4UWtjYVZsOTM0Z2puNkxHeVd6bjM2MHNBUWlXT1czZnl6S2JBUGtuOUxzUWZuNzlDLU1iOWlmYkJXVGJGOEhMaGhqYjVrellITG1PdU9FM3dzWFo2XzhUTGVlWXBfaVg0SkxORnJFYjJkT1I4aFltZGl2OVp5Z204enJ2bUFwM1V1dGQ0d01pTEZ1dGMyVG4xa2E1R2xUMWlNdTk0dFlVajRwV2owT2VCaHhyNFZDVjQteHM0dzFPQQ?oc=5",
+      "published": "2027-01-02T10:34:06+00:00"
     }
   ]
 }
